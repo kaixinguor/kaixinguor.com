@@ -6,7 +6,14 @@
     <description>严格 24 小时窗口的 AI 日报，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 28 Nov 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 日报 · 2026 年 11 月 29 日</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-11-29.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-29.html</guid>
+      <pubDate>Sun, 29 Nov 2026 01:00:00 GMT</pubDate>
+      <description>中国电信用 8192 张昇腾 910C 把 2850 亿参数的 Xing4.1-Preview 训完，权重、API 和 32 页训练手册一起放出。小米把世界模型 2.0 用于辅助驾驶和机器人场景，台积电则把工艺经验做成 AI 设计套件。周末的算力生意没停：马斯克说谷歌想租更多 SpaceX 算力，黎曼猜想的 7.6 万行 Lean 证明通过了两组独立验证。 中国电信用 8192 张昇腾训出 285B 模型，权重和 32 页训练手册一起开源</description>
+    </item>
     <item>
       <title>AI 日报 · 2026 年 11 月 28 日</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-11-28.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-09.html</guid>
       <pubDate>Mon, 09 Nov 2026 01:00:00 GMT</pubDate>
       <description>今天的主线是「把等待和信任分别拿掉一层」。英伟达把 VLA 的推理文本从动作路径里摘出去，成功率不变、延迟最多降 3.4 倍；同一时间，Menlo Ventures 说企业开源模型支出的 89% 流向中国模型，而美国司法部起诉的 AI 冒充案把 1.29 亿美元的损失摊在了付款授权链上。让动作少等一次解码，和让付款多等一次回拨，是同一个问题的两端。 英伟达把 VLA 的推理文本从动作路径里摘掉：成功率不变，延迟最多降 3.4 倍</description>
-    </item>
-    <item>
-      <title>AI 日报 · 2026 年 11 月 8 日</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-08.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-08.html</guid>
-      <pubDate>Sun, 08 Nov 2026 01:00:00 GMT</pubDate>
-      <description>今天的主线是「能力落地之后，责任落在哪一层」。苹果把 HALO 装进宇树 G1，在 6 个未建图环境跑了 360 次单项任务，平均成功率 91%，训练与部署代码全部公开；同一天，Claude Code 的「不再询问」把 1,122 份含密钥的配置留在公开 GitHub，DeepSeek 网页与 API 中断 45 分钟，工信部与北京把机器人「一机一码」推进到落地部署。机器人学会在陌生房间干活，软件也得学会替自己的权限负责。 苹果 HALO 在宇树 G1 上跑通 6 个未建图环境，360 次单项任务平均成功率 91%</description>
     </item>
   </channel>
 </rss>
