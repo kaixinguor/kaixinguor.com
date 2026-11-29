@@ -6,7 +6,14 @@
     <description>An economy daily: central banks, growth and the companies that book the profit.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-economy-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 28 Nov 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Economic Daily · November 29, 2026</title>
+      <link>https://kaixinguor.com/daily-economy/web/2026-11-29-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-11-29-en.html</guid>
+      <pubDate>Sun, 29 Nov 2026 01:00:00 GMT</pubDate>
+      <description>S&amp;P kept France at A+ but cut its outlook to negative, with the deficit at 5.5% of GDP this year and 5.3% in 2027, above the government’s 5% target for that year. Hainan widened its zero-tariff list from 21% to 74% of items, and goods trade rose 49.8% in the first three quarters. China’s logistics bill grew 4.8% in January-October, a touch slower than in the first nine months. US Black Friday online sales reached $13.1bn, up 11%, while store traffic fell 2.9%. Shenzhen’s tech fair closed with Rmb175bn of intended deals, and Iran said two tankers hit mines in the Strait of Hormuz. S&amp;P cuts France’s outlook to negative, with the deficit at 5.5% this year and 5.3% in 2027</description>
+    </item>
     <item>
       <title>Economic Daily · November 28, 2026</title>
       <link>https://kaixinguor.com/daily-economy/web/2026-11-28-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-11-09-en.html</guid>
       <pubDate>Mon, 09 Nov 2026 01:00:00 GMT</pubDate>
       <description>Today&#39;s thread is upstream heat, downstream cold, and money looking for an exit in between. October CPI rose 0.7% year on year and PPI 5.7%, a five-point scissors gap: fresh vegetables at -16.9% and pork at -8.6% held consumer prices down, while coal at +36.6% and oil and gas at +35.0% pushed producer prices up. The same day, central SOEs signed more than $100bn at the import expo, and Japan&#39;s finance ministry disclosed ¥15.4tn of intervention in three days. The price split will end up as a redistribution on income statements. China&#39;s October CPI rises 0.7% y/y and PPI 5.7%, a five-point scissors gap</description>
-    </item>
-    <item>
-      <title>Economy Daily · November 8, 2026</title>
-      <link>https://kaixinguor.com/daily-economy/web/2026-11-08-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-11-08-en.html</guid>
-      <pubDate>Sun, 08 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Today&#39;s thread is that the story is running ahead of the ledger. Economic Daily took aim at solid-state battery marketing: Ouyang Minggao says everything claimed as industrialised is still a hybrid, the fastest sulphide route sits at TRL5, and the target for all-solid-state scale is 2030. Meanwhile Berkshire piled cash up to $377.4bn and bought back $9.6bn of stock, the Africa-China trade forum signed RMB 40.96bn of projects, and Shanghai&#39;s state-owned buyers placed $2.862bn of import-expo orders. Technology runs on TRL time; capital runs on quarterly time. Two regulators target online financial black markets, naming debt-avoidance, insurance-refund and credit-repair accounts</description>
     </item>
   </channel>
 </rss>
