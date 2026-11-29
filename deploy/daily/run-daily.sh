@@ -123,7 +123,9 @@ if [ "$RC" -eq 0 ]; then
   # 这里不赌 agent 的顺序：缺图就补跑，有图就再 sync 一次，让 /ks-<token>/<date>/ 真的能打开。
   if [ "$SECTION" = "ai" ]; then
     SOCIAL_DIR="$SITE_DIR/daily-ai/social/${DATE}"
-    if [ ! -s "$SOCIAL_DIR/wechat/01-cover.png" ]; then
+    # manifest.json 是 make-social 走完截图+尺寸校验后最后写的，没有它就算没跑完
+    # （截图中途挂掉会留下 01..0k 的半套图，不能只看第一张在不在）。
+    if [ ! -s "$SOCIAL_DIR/manifest.json" ] || [ ! -s "$SOCIAL_DIR/wechat/01-cover.png" ]; then
       echo "==> 配图缺失，补跑 make-social" | tee -a "$LOG"
       node scripts/make-social.mjs "daily-ai/web/${DATE}.html" --force >>"$LOG" 2>&1 \
         || echo "==> 警告：补跑配图失败（见 $LOG），日报照常发布" | tee -a "$LOG"
@@ -201,9 +203,14 @@ if [ "$RC" -eq 0 ]; then
      && [ -r /etc/kaixinguor/social-token ]; then
     TOKEN="$(tr -d '[:space:]' < /etc/kaixinguor/social-token)"
     KS_URL="https://kaixinguor.com/ks-${TOKEN}/${DATE}/"
-    # 别把空页链接发出去：先确认配图页是 200 且真的挂了图。
+    # 别把空页链接发出去：先确认配图页是 200 且真的挂了图。网络抖动重试三次。
     KS_TMP="$(mktemp)"
-    KS_CODE="$(curl -sL --max-time 20 -o "$KS_TMP" -w '%{http_code}' "$KS_URL" || true)"
+    KS_CODE=""
+    for attempt in 1 2 3; do
+      KS_CODE="$(curl -sL --max-time 20 -o "$KS_TMP" -w '%{http_code}' "$KS_URL" || true)"
+      [ "$KS_CODE" = "200" ] && grep -q "01-cover.png" "$KS_TMP" && break
+      sleep 5
+    done
     if [ "$KS_CODE" = "200" ] && grep -q "01-cover.png" "$KS_TMP"; then
       SOCIAL="\n配图（手机点开长按存图）：$KS_URL"
     else

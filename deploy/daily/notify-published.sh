@@ -77,9 +77,14 @@ if [ "$SECTION" = "ai" ] && [ -s "$SITE_DIR/daily-ai/social/${DATE}/wechat/01-co
    && [ -r "$TOKEN_FILE" ]; then
   TOKEN="$(tr -d '[:space:]' < "$TOKEN_FILE")"
   KS_URL="https://kaixinguor.com/ks-${TOKEN}/${DATE}/"
-  # 手动补发时也一样：配图页要真的打得开、真有图，才把链接放进通知。
+  # 手动补发时也一样：配图页要真的打得开、真有图，才把链接放进通知。网络抖动重试三次。
   KS_TMP="$(mktemp)"
-  KS_CODE="$(curl -sL --max-time 20 -o "$KS_TMP" -w '%{http_code}' "$KS_URL" || true)"
+  KS_CODE=""
+  for attempt in 1 2 3; do
+    KS_CODE="$(curl -sL --max-time 20 -o "$KS_TMP" -w '%{http_code}' "$KS_URL" || true)"
+    [ "$KS_CODE" = "200" ] && grep -q "01-cover.png" "$KS_TMP" && break
+    sleep 5
+  done
   if [ "$KS_CODE" = "200" ] && grep -q "01-cover.png" "$KS_TMP"; then
     SOCIAL="
 配图（手机点开长按存图）：$KS_URL"
