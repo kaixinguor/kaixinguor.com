@@ -118,16 +118,36 @@ MIN=$(( DUR / 60 ))
 echo "==> ${LABEL} ${DATE} 结束 rc=${RC} 用时 ${MIN} 分" | tee -a "$LOG"
 
 if [ "$RC" -eq 0 ]; then
+  # 公众号配图兜底（只有 AI 版块）。dsh 里 agent 常把 sync-site 跑在 make-social 之前，
+  # 渲染失败时还会留下一个空的 wechat 目录；两种情况下日报都算"成功"，但配图页是空的。
+  # 这里不赌 agent 的顺序：缺图就补跑，有图就再 sync 一次，让 /ks-<token>/<date>/ 真的能打开。
+  if [ "$SECTION" = "ai" ]; then
+    SOCIAL_DIR="$SITE_DIR/daily-ai/social/${DATE}"
+    if [ ! -s "$SOCIAL_DIR/wechat/01-cover.png" ]; then
+      echo "==> 配图缺失，补跑 make-social" | tee -a "$LOG"
+      node scripts/make-social.mjs "daily-ai/web/${DATE}.html" --force >>"$LOG" 2>&1 \
+        || echo "==> 警告：补跑配图失败（见 $LOG），日报照常发布" | tee -a "$LOG"
+    fi
+    if [ -s "$SOCIAL_DIR/wechat/01-cover.png" ]; then
+      if bash deploy/daily/sync-site.sh --no-build >>"$LOG" 2>&1; then
+        echo "==> 配图已重新同步到线上" | tee -a "$LOG"
+      else
+        echo "==> 警告：配图同步失败（见 $LOG）" | tee -a "$LOG"
+      fi
+    fi
+  fi
+
   # 提交 + 推送由这里做：agent 只负责写稿和 publish，不碰 git。
   # 这台机器到 GitHub 实测三成到一半的连接会超时，所以重试多次；
   # 推不上去也不算当天失败——站点已经通过 sync-site 上线，提交会在下一轮或人工补推。
   ISSUE="$(grep -o "第 [0-9]\+ 期" "$SITE_DIR/$URL_PART/web/${DATE}.html" 2>/dev/null | head -1)"
+  # 配图目录在 .gitignore 里（避免把历史几十天一起塞进仓库），先强制加当天那一份；
+  # 放在 status 判断之前，才不会出现"只补了图、没有别的改动"而不提交的情况。
+  if [ "$SECTION" = "ai" ] && [ -d "$SITE_DIR/daily-ai/social/${DATE}" ]; then
+    git add -f "daily-ai/social/${DATE}" >>"$LOG" 2>&1 || true
+  fi
   if [ -n "$(git status --porcelain)" ]; then
     git add -A >>"$LOG" 2>&1 || true
-    # 配图目录在 .gitignore 里（避免把历史几十天一起塞进仓库），只强制加当天那一份
-    if [ -d "$SITE_DIR/daily-ai/social/${DATE}" ]; then
-      git add -f "daily-ai/social/${DATE}" >>"$LOG" 2>&1 || true
-    fi
     if ! git -c user.name="kaixinguor daily" -c user.email="daily@kaixinguor.com" \
          commit --quiet -m "${URL_PART}: ${DATE} ${ISSUE:-日报}（服务器自动）" >>"$LOG" 2>&1; then
       echo "==> 警告：本地提交失败，见日志" | tee -a "$LOG"
@@ -177,9 +197,20 @@ if [ "$RC" -eq 0 ]; then
   fi
 
   SOCIAL=""
-  if [ -d "$SITE_DIR/$URL_PART/social/${DATE}/wechat" ] && [ -r /etc/kaixinguor/social-token ]; then
+  if [ "$SECTION" = "ai" ] && [ -s "$SITE_DIR/daily-ai/social/${DATE}/wechat/01-cover.png" ] \
+     && [ -r /etc/kaixinguor/social-token ]; then
     TOKEN="$(tr -d '[:space:]' < /etc/kaixinguor/social-token)"
-    SOCIAL="\n配图（手机点开长按存图）：https://kaixinguor.com/ks-${TOKEN}/${DATE}/"
+    KS_URL="https://kaixinguor.com/ks-${TOKEN}/${DATE}/"
+    # 别把空页链接发出去：先确认配图页是 200 且真的挂了图。
+    KS_TMP="$(mktemp)"
+    KS_CODE="$(curl -sL --max-time 20 -o "$KS_TMP" -w '%{http_code}' "$KS_URL" || true)"
+    if [ "$KS_CODE" = "200" ] && grep -q "01-cover.png" "$KS_TMP"; then
+      SOCIAL="\n配图（手机点开长按存图）：$KS_URL"
+    else
+      echo "==> 警告：配图页未通过检查（${KS_CODE:-fail}），通知里不附链接" | tee -a "$LOG"
+      SOCIAL="\n配图页暂时打不开，稍后重试或从日报页取图"
+    fi
+    rm -f "$KS_TMP"
   fi
   "$NOTIFY" success "${LABEL} ${DATE} 已发布（${MIN} 分） https://kaixinguor.com/${URL_PART}/${DATE}${SOCIAL}" || true
 elif [ "$RC" -eq 124 ] || [ "$RC" -eq 137 ]; then

@@ -26,6 +26,16 @@ for f in notify.sh notify-published.sh watchdog.sh sync-site.sh run-daily.sh run
   install -m 755 -o "$USER_NAME" -g "$USER_NAME" "$ROOT/deploy/daily/$f" "$BIN/$f"
 done
 
+echo "==> 渲染依赖（公众号配图要用的 Chromium）"
+# 缺一个库，make-social 就会卡在截图那一步：日报照发，配图页却是空的（2026-11-29 踩过）。
+if ! dpkg -s libatk-bridge2.0-0 >/dev/null 2>&1; then
+  DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
+    libatk1.0-0 libatk-bridge2.0-0 libatspi2.0-0 libgbm1 libxdamage1 >/dev/null 2>&1 \
+    || echo "！Chromium 系统依赖装失败，配图会出不来：apt-get install libatk1.0-0 libatk-bridge2.0-0 libatspi2.0-0 libgbm1 libxdamage1"
+fi
+sudo -u "$USER_NAME" python3 -c "import playwright" >/dev/null 2>&1 \
+  || echo "！kaixinguor 没装 python playwright：sudo -u kaixinguor python3 -m pip install playwright && sudo -u kaixinguor python3 -m playwright install chromium"
+
 echo "==> 安装提示词到 $PROMPTS"
 for f in "$ROOT"/deploy/daily/prompts/*.txt; do
   install -m 644 -o "$USER_NAME" -g "$USER_NAME" "$f" "$PROMPTS/$(basename "$f")"

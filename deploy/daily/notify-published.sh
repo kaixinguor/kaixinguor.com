@@ -73,10 +73,22 @@ DETAIL=""
 [ -n "$MIN" ] && DETAIL="${DETAIL:+${DETAIL}，}${MIN} 分"
 
 SOCIAL=""
-if [ -r "$TOKEN_FILE" ] && [ -d "$SITE_DIR/$URL_PART/social/${DATE}/wechat" ]; then
+if [ "$SECTION" = "ai" ] && [ -s "$SITE_DIR/daily-ai/social/${DATE}/wechat/01-cover.png" ] \
+   && [ -r "$TOKEN_FILE" ]; then
   TOKEN="$(tr -d '[:space:]' < "$TOKEN_FILE")"
-  SOCIAL="
-配图（手机点开长按存图）：https://kaixinguor.com/ks-${TOKEN}/${DATE}/"
+  KS_URL="https://kaixinguor.com/ks-${TOKEN}/${DATE}/"
+  # 手动补发时也一样：配图页要真的打得开、真有图，才把链接放进通知。
+  KS_TMP="$(mktemp)"
+  KS_CODE="$(curl -sL --max-time 20 -o "$KS_TMP" -w '%{http_code}' "$KS_URL" || true)"
+  if [ "$KS_CODE" = "200" ] && grep -q "01-cover.png" "$KS_TMP"; then
+    SOCIAL="
+配图（手机点开长按存图）：$KS_URL"
+  else
+    echo "配图页未通过检查（${KS_CODE:-fail}），通知里不附链接" >&2
+    SOCIAL="
+配图页暂时打不开，稍后重试"
+  fi
+  rm -f "$KS_TMP"
 fi
 
 NOTE=""
