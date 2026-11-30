@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · November 30, 2026</title>
+<meta name="description" content="AI Daily Issue 035, November 30, 2026: XPeng puts six robot bodies on one world model; Ant Group open-sources a 6B image model; Tencent launches Chatterfly; Claude names 55% of anonymous reviewers; a robotics exam scores nine models at zero; UBTech ships Walker S3; Samsung plans a CES 2027 humanoid debut; Trump says Nvidia will ship two new chips.">
+<meta property="og:title" content="AI Daily · November 30, 2026">
+<meta property="og:description" content="AI Daily Issue 035, November 30, 2026: XPeng puts six robot bodies on one world model; Ant Group open-sources a 6B image model; Tencent launches Chatterfly; Claude names 55% of anonymous reviewers; a robotics exam scores nine models at zero; UBTech ships Walker S3; Samsung plans a CES 2027 humanoid debut; Trump says Nvidia will ship two new chips.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-11-30-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-11-29T08:04:00+08:00/2026-11-30T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-11-30-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-11-30.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-11-30-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">AI Daily</a>
+      <a href="../../economy.html">Economic Daily</a>
+      <a href="../../education.html">Education Daily</a>
+      <a href="../../psychology.html">Psychology Daily</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2026-11-30.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 035</span>
+    </div>
+    <h1 class="date">November 30, 2026<span class="weekday">MON</span></h1>
+    <p class="deck">XPeng put cars, boats, drones and three kinds of robot arms on one world action model and claims 12 benchmark firsts; the technical report is not out, and every score is self-reported. Claude named 55% of anonymous peer reviewers from a single review, while a new robotics exam scored nine frontier models at zero on complete jobs. Ant Group also open-sourced a 6B image model, and Tencent turned voice input into an AI-native assistant.</p>
+    <div class="metabar"><span class="pill">Issue 035</span>
+      <span class="dot"></span>
+      <span>Window Nov 29, 08:04 – Nov 30, 08:00</span>
+      <span class="dot"></span>
+      <span>8 stories</span>
+      <span class="dot"></span>
+      <span>14 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#models"><span class="n">01</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">02</span>Products &amp; Agents</a>
+        <a href="#research"><span class="n">03</span>Research &amp; Safety</a>
+        <a href="#embodied"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>XPeng unveiled WorldGPT, one set of weights for cars, boats, drones and three kinds of robot arms, and says it ranks first on 12 public benchmarks across driving, manipulation, vision and video generation.</b> The technical report is not out, the results are dated November 12, and every score is self-reported.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>Trump said Nvidia will soon ship two new chips that are far ahead of Blackwell and will make it obsolete.</b> He gave no names, specs or dates, and Nvidia has not publicly confirmed the claim; Jensen Huang testifies on export controls this week.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>A paper gave 15,136 never-published ICML 2020 reviews to Claude Fable 5.2, which named the right author 55.4% of the time with no web access.</b> On active Reddit users, it named the username behind 69% of comments from a single post.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/29 09:25</span>
+          <a class="src" href="https://www.163.com/dy/article/LCT2S00D05568W0A.html" target="_blank" rel="noopener noreferrer">Synced ↗</a>
+        </div>
+        <h3>XPeng puts six robot bodies on one world model, claims 12 benchmark firsts</h3>
+        <p>XPeng unveiled WorldGPT at its annual tech day. The company calls it the first world action model that shares one set of weights across six embodiments: cars, boats, drones, single-arm robots, dual-arm robots and humanoids. Given about one second of camera video and an instruction, it predicts several seconds of multi-view video, action trajectories, depth and segmentation, and explains its decisions in plain language.</p>
+        <p>XPeng says the model ranks first on 12 public benchmarks across driving, manipulation, visual understanding and video generation. On the Waymo Open Dataset end-to-end challenge it reports an RFS of 8.3132. That dataset contains 4,021 long-tail scenarios, which the company says occur in less than 0.003% of real driving. On Meta-World MT50 it reports a 95.2% average success rate and also ranks first on LIBERO-Pro 2.0. The scores and project notes are on the <a href="https://worldgpt-1.github.io/" target="_blank" rel="noopener noreferrer">WorldGPT project page</a>.</p>
+        <p>Deployment follows a teacher-student split. XPeng says TuringPAI cuts inference cost by up to 40x, and TuringPAI-Drive generates trajectories at 12 Hz on Nvidia Orin-X with a 1.2% deviation from the full-token baseline. It plans to push the model to Orin-X cars by OTA. Its X-World 1.6 simulator cuts control latency to 426 ms.</p>
+        <p class="why"><b>Why it matters</b>Beyond the 12 first places, the question is whether one set of weights can survive on a car's chip. The project page dates the benchmark results to November 12, the technical report is “coming soon”, and there is no independent rerun, data mix or failure analysis. Embodied teams should try to reproduce three things first: long-horizon consistency from one second of input, accuracy loss after distillation to Orin-X, and which layers actually transfer across embodiments. The simulation and data loop are usable today; the “12 SOTA” conclusion is not.<br><b>Another angle</b>Pushing the model to the existing Orin-X fleet spreads the cost of the driving hardware over a new software feature. If 12 Hz and the 1.2% deviation hold on production cars, the upgrade bill lands on software and validation, and the pressure to swap chips is smaller.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/29 18:57</span>
+          <a class="src" href="https://m.ithome.com/html/1034198.htm" target="_blank" rel="noopener noreferrer">IT Home ↗</a>
+        </div>
+        <h3>Ant Group's Bailing opens a 6B text-to-image model that tops the open-weight chart</h3>
+        <p>Ant Group's Bailing team open-sourced Ming-Image-0.2-Design on November 29. The model has 6 billion parameters, and its weights are on Hugging Face and ModelScope. The team says the update improves complex composition, lighting and text rendering for e-commerce hero images, UI mockups and interior renders.</p>
+        <p>On Artificial Analysis's AA-Image-T2I v2.1 leaderboard, it ranks first among open-weight text-to-image models. The previous Ming-Image-0.1-Design-Layer could split a design into transparent layers; the new layer model goes down to character parts, with one example producing 35 sub-layers. Only the image generator is open-sourced this week. The layer model is due next week.</p>
+        <p class="why"><b>Why it matters</b>6B is small enough to run on a single GPU, so e-commerce and design teams can keep product images on their own machines instead of sending them to an API. A leaderboard rank only shows relative performance on public prompts, not on a catalog of products. Test three things first: Chinese text rendering, hands and props in crowded scenes, and whether the 35-layer output can be consumed by Figma or After Effects without manual renaming. The editing pipeline is incomplete until the layer model ships.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/29 16:33</span>
+          <a class="src" href="https://www.163.com/dy/article/LCTRBQ9R0511CPVM.html" target="_blank" rel="noopener noreferrer">Kuai Technology ↗</a>
+        </div>
+        <h3>Tencent turns voice input into an AI-native assistant, launching Chatterfly today</h3>
+        <p>Tencent said on November 29 that it will launch Chatterfly, an AI-native voice assistant, at 10:00 on November 30. The product is not a speech-to-text keyboard. It reads context and intent, then turns spoken fragments into structured emails, weekly reports and proposals.</p>
+        <p>The first release ships six scene skills: meeting notes, work reports, project updates, marketing copy, email polishing and prompt optimization for vibe coding. It also handles text creation, live translation and information extraction. A shortcut calls it from inside WeChat and QQ. The model underneath is Tencent's Hunyuan multimodal stack.</p>
+        <p>Chatterfly has been in beta since September on macOS, Windows and Android; iOS is still listed as coming soon. Tencent says voice transcripts and recordings stay on the local machine and are not uploaded. It also says the product was tuned for commuting, exercise, noisy rooms and weak networks.</p>
+        <p class="why"><b>Why it matters</b>Voice assistants live or die on the last step, not on recognition accuracy. Chatterfly narrows the model to six office templates, which makes output easier to accept or reject. The real tests are factual fidelity after a long spoken edit, speaker separation in a multi-person meeting, and how local storage coexists with cross-device sync. After the 10:00 launch, check whether cloud sync is on by default, and whether the vibe-coding prompts paste cleanly into Cursor or Claude Code.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/29 11:19</span>
+          <a class="src" href="https://m.huxiu.com/article/4909263.html?type=text" target="_blank" rel="noopener noreferrer">QbitAI ↗</a>
+        </div>
+        <h3>Claude names 55% of anonymous reviewers from a single review</h3>
+        <p>A paper updated on arXiv on November 23 gave 15,136 never-published ICML 2020 reviews to five models and asked one question: who wrote this? Claude Fable 5.2 named the right author 55.4% of the time with no web access, tools or candidate list. Claude Opus 5.5 reached 48.8%, Gemini 4 Argon 37.7%, GPT-6.1 Sol 22.3% and DeepSeek V4.1 Flash 5.4%. The paper is <a href="https://arxiv.org/abs/2611.26216" target="_blank" rel="noopener noreferrer">arXiv 2611.26216</a>.</p>
+        <p>On 398 private reviews from other conferences, Fable 5.2 stayed at 56%. On longer regular reviews it reached 68%. On Reddit, it named the user behind 69% of comments from people who posted more than 500 times in the past year; in C++ communities the rate was 79%. For infrequent posters it fell to about 2%.</p>
+        <p>The paper also tested AI-text detection and lab attribution. Gemini 4 Carbon detected 97% of pure AI text, matching the dedicated Pangram 4.1 detector. Fable 5.2 identified the lab behind text from OpenAI, Anthropic and Google with 99.8% accuracy, but only 35% for eight other labs; it named the exact model version in just one of 1,792 texts.</p>
+        <p class="why"><b>Why it matters</b>The study turns anonymity from a metadata problem into a style problem. The model had no web access and no candidate list; it relied on writing it had seen in pretraining. The more someone publishes, the easier they are to pick out. Double-blind review now has a technical hole, and ordinary pseudonymous posting is less private than it looks. The paper is a preprint, and the reviews come from ICML 2020. A 2026 model with web access could do better, while the old, never-public reviews make contamination less likely. The result still needs independent replication.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/29 15:18</span>
+          <a class="src" href="https://www.163.com/dy/article/LCTN3RCC0511AQHO.html" target="_blank" rel="noopener noreferrer">Synced ↗</a>
+        </div>
+        <h3>A new robotics exam gives nine frontier models zero on complete jobs</h3>
+        <p>Robots' Last Exam published its first set on November 28: 10 real workplaces, eight scenes and 16 complete workflows. The benchmark gives a general model the final deliverable, not step-by-step instructions. In Agent Mode, the model controls two floating grippers and a movable camera with no body constraints. In Embodied Mode, the same model is placed inside a simulated Astribot S1 mobile dual-arm robot. The project is at <a href="https://robots-last-exam.com/" target="_blank" rel="noopener noreferrer">robots-last-exam.com</a>.</p>
+        <p>In Agent Mode, Claude Fable 5.2 completed 5 of 16 workflows, a 31.25% success rate. Claude Opus 5.5 completed two, and GPT-6.2 Astra completed one. In Embodied Mode, all nine models, including Fable 5.2 and Astra, scored zero: none completed a single workflow.</p>
+        <p>Subtasks look much better. Opus 5.5 completed 48.75% of independent subtasks, and GPT-6 Astra, Gemini 4 Carbon and Qwen4-Max each cleared more than 20%. The gap comes from the starting state. A subtask begins from a known-good intermediate state; a full workflow begins from whatever the model left behind. Fable 5.2 averaged about five hours and 54 million input tokens plus 850,000 output tokens per workflow, and spent 38% of its tool calls on coding and file operations.</p>
+        <p>The team also ran three tasks, pouring water, erasing a whiteboard and lifting a trash bag, on both simulation and a real robot with the same code-as-policy program. Real-world success was 85.6%, 8 to 13 percentage points below simulation.</p>
+        <p class="why"><b>Why it matters</b>The exam separates “can do an action” from “can deliver a job”. Near-half subtask success with near-zero full workflows means errors accumulate across steps instead of being absorbed by a single skill. Embodied teams should invest in state checks and rollback, not just more demonstrations: at the end of each step, can the model tell whether the step actually succeeded? RLE runs each combination once, mostly in simulation, so the result needs more models and real-world replication. It is still a useful, checkable starting line.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/29 14:53</span>
+          <a class="src" href="https://www.ithome.com/1/034/100.htm" target="_blank" rel="noopener noreferrer">IT Home ↗</a>
+        </div>
+        <h3>UBTech cuts Walker S3 to 59.3 kg and raises compute to 2,070 TOPS</h3>
+        <p>UBTech released Walker S3, its next industrial humanoid, on November 29. It stands 174 cm, weighs 59.3 kg, 14.29% less than the previous generation, and has 51 degrees of freedom. It walks at 2 m/s. The company says it can start work out of the box and deploys 38% faster.</p>
+        <p>Compute rises 500% to 2,070 TOPS and runs a VLA model. UBTech says new-task adaptation is more than 50% faster. The sensing package uses nine cameras in a panoramic matrix plus 3MP stereo vision, with a 46% gain in recognition accuracy. A single charge lasts eight hours, and two batteries hot-swap in 30 seconds.</p>
+        <p>The body uses modular quick-release parts for arms and end effectors. UBTech says repair time falls 76% and assembly complexity drops 40%; wiring is down 66% and screws are down 50%. More than 93% of the supply chain is domestic.</p>
+        <p class="why"><b>Why it matters</b>Industrial humanoids are now competing on uptime, not on whether they can walk. The 59.3 kg frame, 30-second battery swap and 76% repair-time cut all target line stoppage. The 2,070 TOPS and VLA figures are the company's own, with no independent cycle-time test on a real workstation. A 93% domestic supply chain also does not mean every critical part is free of foreign dependence. Buyers should ask for three things: eight-hour cycle data, recalibration time after a line change, and an on-site replacement SOP.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/29 13:13</span>
+          <a class="src" href="https://m-en.yna.co.kr/view/AEN20261129001300320?section=k-biz/index" target="_blank" rel="noopener noreferrer">Yonhap ↗</a>
+        </div>
+        <h3>Yonhap: Samsung to unveil its first humanoid robot at CES 2027</h3>
+        <p>Samsung Electronics will show its first humanoid robot at CES 2027 in Las Vegas from January 6 to 9, Yonhap reported on November 29, citing industry officials. Last Thursday the company demonstrated a prototype to its board at its robotics research hub in southern Seoul. The demo covered full-body control and picking up and manipulating objects with its arms and hands.</p>
+        <p>Samsung set up a robotics experience unit in July that reports directly to co-CEO Roh Tae-moon. The report says Samsung is focusing on hands, applying precision machining and assembly know-how from its Galaxy foldable phones so the robot can grasp, turn and reposition objects reliably.</p>
+        <p>The report rests on industry officials. Samsung has not published a model name, specifications, price or production date. The public debut is still more than five weeks away, so the confirmed facts are the board demo and the plan to exhibit at CES.</p>
+        <p class="why"><b>Why it matters</b>Samsung's edge is not a foundation model; it is precision manufacturing and supply chain. Hand dexterity depends on tiny reducers, tactile sensors and assembly tolerances, all of which Samsung's phone lines already understand. A board demo is not the same as a full shift on a factory floor. Watch three things at CES: whether the robot grasps different materials in public, how many degrees of freedom each hand has, and whether Samsung names a pilot line inside its own plants.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/30 06:27</span>
+          <a class="src" href="https://en.sedaily.com/world/2026/11/30/trump-says-nvidia-to-unveil-two-chips-that-will-make" target="_blank" rel="noopener noreferrer">Seoul Economic Daily ↗</a>
+        </div>
+        <h3>Trump says Nvidia will ship two new chips that make Blackwell obsolete</h3>
+        <p>President Trump told reporters in Washington on November 29 that Nvidia CEO Jensen Huang will soon release two new chips that are far ahead of Blackwell and “so good they'll make Blackwell obsolete”. He gave no model names, specifications, prices or dates. Nvidia has not publicly confirmed the claim.</p>
+        <p>Trump also called Huang “the greatest figure the industry has ever had” and said this week's congressional hearings “will be interesting”. Huang is expected to appear at a closed-door joint session of three House committees on November 30 and at an open Senate Banking Committee hearing on December 2.</p>
+        <p>The backdrop is export control. Bloomberg reported that an Nvidia rack-scale server with Blackwell chips was installed at a China-linked data center. Blackwell is barred from export to China. Nvidia has not publicly confirmed the claim.</p>
+        <p class="why"><b>Why it matters</b>This is a political statement, not a product launch. Buyers still lack the four things that matter: model name, memory, interconnect and power. Blackwell's replacement cycle was supposed to be set by Nvidia's roadmap, and now it has been moved into a presidential aside. Watch two dates: how Huang explains China exports at the hearings, and whether Nvidia puts a formal name on the next part at its next event or earnings call. Without specs, a 2027 procurement plan should not move.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between November 29, 08:04 and November 30, 08:00 (Beijing time): 8 stories. Compiled at 11/30 08:00.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 035 · 24h window · Generated 2026-11-30 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">AI Daily</a>
+        <a href="../../economy.html">Economic Daily</a>
+        <a href="../../education.html">Education Daily</a>
+        <a href="../../psychology.html">Psychology Daily</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

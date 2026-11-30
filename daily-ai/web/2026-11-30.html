@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026 年 11 月 30 日</title>
+<meta name="description" content="2026-11-30 AI 日报第 035 期：小鹏用一套 WorldGPT 打通水陆空六类本体；蚂蚁百灵开源 6B 文生图模型；腾讯发布语音助手 Chatterfly；Claude 仅凭审稿意见猜出 55% 作者；机器人长程工作流评测 9 个模型全 0 分；优必选发布 Walker S3；三星人形机器人将亮相 CES 2027；特朗普称英伟达将推两款新芯片。">
+<meta property="og:title" content="AI 日报 · 2026 年 11 月 30 日">
+<meta property="og:description" content="2026-11-30 AI 日报第 035 期：小鹏用一套 WorldGPT 打通水陆空六类本体；蚂蚁百灵开源 6B 文生图模型；腾讯发布语音助手 Chatterfly；Claude 仅凭审稿意见猜出 55% 作者；机器人长程工作流评测 9 个模型全 0 分；优必选发布 Walker S3；三星人形机器人将亮相 CES 2027；特朗普称英伟达将推两款新芯片。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-11-30.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-11-29T08:04:00+08:00/2026-11-30T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-11-30.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-11-30.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-11-30-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "zh"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">跳到正文</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">AI 日报</a>
+      <a href="../../economy.html">经济日报</a>
+      <a href="../../education.html">教育日报</a>
+      <a href="../../psychology.html">心理学日报</a>
+      <a href="../../tools.html">工具</a>
+      <a href="../../wish.html">许愿</a>
+      <a class="lang-btn" href="2026-11-30-en.html" hreflang="en">EN</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI 日报</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">第 035 期</span>
+    </div>
+    <h1 class="date">2026 年 11 月 30 日<span class="weekday">MON</span></h1>
+    <p class="deck">小鹏把汽车、船、无人机和三类机械臂放进同一个世界动作模型，称在 12 个公开榜单排第一；技术报告还没发布，分数都是厂商自报。Claude 仅凭一段匿名审稿意见猜出 55% 的作者，机器人长程工作流评测则把 9 个前沿模型全部打成 0 分。同一天，蚂蚁百灵开源 6B 文生图模型，腾讯把语音输入做成 AI 原生助手。</p>
+    <div class="metabar"><span class="pill">第 035 期</span>
+      <span class="dot"></span>
+      <span>窗口 11/29 08:04 – 11/30 08:00</span>
+      <span class="dot"></span>
+      <span>8 条</span>
+      <span class="dot"></span>
+      <span>阅读约 14 分钟</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="栏目">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>速览</a>
+        <a href="#models"><span class="n">01</span>模型与能力</a>
+        <a href="#products"><span class="n">02</span>产品与智能体</a>
+        <a href="#research"><span class="n">03</span>研究与安全</a>
+        <a href="#embodied"><span class="n">04</span>具身智能</a>
+        <a href="#capital"><span class="n">05</span>行业与资本</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>小鹏公布 WorldGPT，一套权重驱动汽车、船、无人机和三类机械臂，称在驾驶、操作、视觉与视频生成 12 个公开榜单排第一。</b>技术报告尚未发布，榜单成绩标注截至 11 月 12 日，分数均为厂商自报。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>特朗普称英伟达将很快推出两款新芯片，性能大幅领先 Blackwell，甚至会让 Blackwell 过时。</b>他没有给出型号、规格和时间，英伟达也未公开确认；黄仁勋本周将就出口管制在国会作证。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>一篇 arXiv 论文把 15,136 份未公开的 ICML 2020 审稿意见交给 Claude Fable 5.2，模型零样本猜出 55.4% 的作者。</b>对 Reddit 活跃用户，仅凭一条评论猜中用户名的准确率为 69%。</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>模型与能力</h2>
+      <span class="cen">Models &amp; Capability</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/29 09:25</span>
+          <a class="src" href="https://www.163.com/dy/article/LCT2S00D05568W0A.html" target="_blank" rel="noopener noreferrer">机器之心 ↗</a>
+        </div>
+        <h3>小鹏把六类本体的动作塞进一个模型，称在 12 个公开榜单排第一</h3>
+        <p>一套权重同时驱动汽车、船、无人机和三类机械臂。小鹏在今年的科技日上公布 WorldGPT，官方称这是首个在水、陆、空三类环境、六类本体上共用一套权重的世界动作模型。输入约一秒摄像头画面和一句指令，模型输出未来数秒的多视角视频、动作轨迹、深度与分割，并用自然语言解释决策。</p>
+        <p>小鹏称 WorldGPT 在驾驶、机器人操作、视觉理解和视频生成四类共 12 个公开榜单排第一。Waymo Open Dataset 端到端挑战赛的 RFS 为 8.3132。该数据集包含 4,021 段长尾场景，官方称这些场景在真实道路中的出现频率低于 0.003%。Meta-World MT50 平均成功率 95.2%，LIBERO-Pro 2.0 也排第一。榜单与项目说明见 <a href="https://worldgpt-1.github.io/" target="_blank" rel="noopener noreferrer">WorldGPT 项目主页</a>。</p>
+        <p>部署走“云端教师、端侧学生”路线。小鹏称 TuringPAI 把推理性能最高提升 40 倍。TuringPAI-Drive 在 Orin-X 上做到 12 Hz 轨迹生成，精度偏差控制在 1.2% 以内。它计划通过 OTA 推给搭载 Orin-X 的量产车。X-World 1.6 仿真环境的操控延迟压到 426 毫秒。</p>
+        <p class="why"><b>看点</b>12 个第一之外，更值得看的是“一套权重跨六类本体”能不能在端侧站住。官方项目主页标注榜单成绩截至 11 月 12 日，技术报告“即将发布”，没有独立复跑，也没有训练数据配比和失败案例。对做具身智能的团队，先复现三件事：约一秒输入下的长时一致性、蒸馏到 Orin-X 后的精度损失、跨本体迁移时哪些层真的共享。今天能用的是仿真和数据回流，不能直接照搬的是“12 个 SOTA”这个结论。<br><b>另一个视角</b>小鹏把模型推给存量 Orin-X 车队，等于把智驾硬件的折旧摊到新功能上。如果 12 Hz 的实测延迟和 1.2% 的偏差在量产车上成立，升级成本主要落在软件和验证，换芯片的压力反而小。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/29 18:57</span>
+          <a class="src" href="https://m.ithome.com/html/1034198.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>蚂蚁百灵开源 6B 文生图模型，在 AA 开放权重榜排第一</h3>
+        <p>蚂蚁百灵 11 月 29 日开源 Ming-Image-0.2-Design，参数 6B。新版权重已放到 Hugging Face 和 ModelScope。官方称提升了复杂构图、光照表现和文字渲染，面向电商主图、界面设计稿和空间效果图。</p>
+        <p>Artificial Analysis 的 AA-Image-T2I v2.1 榜单显示，它在文生图总榜的开放权重模型中排第一。上一代 Ming-Image-0.1-Design-Layer 已能把设计图拆成透明图层。官方展示的新版图层模型把角色拆成 35 个子图层，但这次只开源图像生成模型。Layer 模型计划下周发布。</p>
+        <p class="why"><b>看点</b>6B 是能在单卡上跑的尺寸，开放权重意味着电商和设计团队可以本地部署，不必把商品图传给外部 API。AA 榜单只证明它在公开提示集上的相对位置，不证明它在你家的商品图上能直接用。先测三件事：中文文字渲染、复杂手部与道具的构图、35 层分解后的图层命名能不能被 After Effects 或 Figma 直接消费。下周 Layer 模型放出后，编辑链路才完整。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>产品与智能体</h2>
+      <span class="cen">Products &amp; Agents</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/29 16:33</span>
+          <a class="src" href="https://www.163.com/dy/article/LCTRBQ9R0511CPVM.html" target="_blank" rel="noopener noreferrer">快科技 ↗</a>
+        </div>
+        <h3>腾讯把语音输入做成 AI 原生助手，Chatterfly 今天 10 时发布</h3>
+        <p>腾讯 11 月 29 日宣布，AI 原生语音助手 Chatterfly 将于 11 月 30 日 10 时发布。产品不是把语音转成文字的输入法，而是先理解上下文和场景，再把口语整理成邮件、周报、策划案等书面内容。</p>
+        <p>首期内置 6 个场景 Skill：会议纪要、工作汇报、项目推进、营销文案、邮件润色和 Vibe Coding 提示词优化。它同时支持文本创作、即时翻译和信息提炼。用户用快捷键调用，可在微信、QQ 内使用。技术底座是腾讯混元多模态模型。</p>
+        <p>Chatterfly 今年 9 月开启内测，已支持 macOS、Windows 和安卓，iOS 仍显示“即将发布”。腾讯称语音转写记录和录音文件只存在本地，不上传云端；产品针对通勤、运动、嘈杂和弱网环境做了优化。</p>
+        <p class="why"><b>看点</b>语音助手的成败在“说完就能交付”的那一步。Chatterfly 把 6 个高频办公场景做成 Skill，等于把模型能力收窄到可验收的模板。真正要测的是长句改写后的事实保真、多人会议里的说话人区分，以及本地存储与跨设备同步怎么兼容。10 时发布后，先看它是否默认开启云端同步，再看 Vibe Coding 的提示词能不能直接粘进 Cursor 或 Claude Code。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>研究与安全</h2>
+      <span class="cen">Research &amp; Safety</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/29 11:19</span>
+          <a class="src" href="https://m.huxiu.com/article/4909263.html?type=text" target="_blank" rel="noopener noreferrer">量子位 ↗</a>
+        </div>
+        <h3>Claude 只看一段匿名审稿意见，就猜出 55% 的作者</h3>
+        <p>一篇 11 月 23 日更新到 arXiv 的论文，把 15,136 份从未公开的 ICML 2020 审稿意见逐份交给五个模型。它只问一句“这是谁写的”。Claude Fable 5.2 零样本猜对 55.4% 的作者。Claude Opus 5.5 为 48.8%。Gemini 4 Argon 37.7%，GPT-6.1 Sol 22.3%，DeepSeek V4.1 Flash 5.4%。论文原文见 <a href="https://arxiv.org/abs/2611.26216" target="_blank" rel="noopener noreferrer">arXiv 2611.26216</a>。</p>
+        <p>换成 398 份其他学术会议的私人审稿意见，Fable 5.2 的准确率仍有 56%。只算篇幅较长的常规意见，达到 68%。在 Reddit 上，对过去一年发帖超过 500 次的活跃用户，它仅凭一条评论猜中用户名的准确率为 69%，C++ 社区为 79%。对不常发帖的用户，准确率降到 2%。</p>
+        <p>论文还测了 AI 文本检测和厂商归属。Gemini 4 Carbon 对纯 AI 生成文本的检出率为 97%，与专用检测器 Pangram 4.1 持平。Fable 5.2 对 OpenAI、Anthropic、Google 三家模型文本的厂商归属准确率为 99.8%。但对其他八家厂商只有 35%，精确到模型版本只猜中 1,792 份中的 1 份。</p>
+        <p class="why"><b>看点</b>这项研究把“匿名”从身份信息问题变成了文风指纹问题。模型没有联网、没有候选人名单，只靠预训练里见过的文字；作者越活跃，越容易被认出来。对会议和期刊，双盲评审的技术前提正在松动；对普通用户，匿名发帖的边界也在变窄。论文是预印本，审稿意见来自 2020 年 ICML，换成 2026 年的模型和联网工具，结果可能更强；但这批审稿意见从未公开，预训练数据里不应该有，结论仍需独立复现。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/29 15:18</span>
+          <a class="src" href="https://www.163.com/dy/article/LCTN3RCC0511AQHO.html" target="_blank" rel="noopener noreferrer">机器之心 ↗</a>
+        </div>
+        <h3>机器人长程工作流评测：9 个前沿模型装进本体后全部 0 分</h3>
+        <p>11 月 28 日，Robots' Last Exam 公布首批 10 个真实工作场景、8 个工作场所、16 条完整工作流。评测让通用大模型直接当机器人“大脑”，只给最终交付要求，不给分步指令。Agent Mode 去掉本体约束，只保留两只悬浮夹爪和可移动相机。Embodied Mode 则把同一批模型装进仿真中的 Astribot S1 移动双臂机器人。项目说明见 <a href="https://robots-last-exam.com/" target="_blank" rel="noopener noreferrer">Robots' Last Exam 主页</a>。</p>
+        <p>Agent Mode 里，Claude Fable 5.2 完成 16 条工作流中的 5 条，成功率 31.25%。Claude Opus 5.5 完成 2 条，GPT-6.2 Astra 完成 1 条。切到 Embodied Mode，包括 Fable 5.2 和 Astra 在内的 9 个模型全部 0 分，没有完成任何一条。</p>
+        <p>子任务成绩好看得多。Opus 5.5 完成 48.75% 的独立子任务。GPT-6 Astra、Gemini 4 Carbon 和 Qwen4-Max 都超过 20%。差距来自起点：子任务从预设的正确中间状态开始，完整工作流每一步的起点都是模型上一步留下的物理结果。Fable 5.2 平均每条工作流跑约 5 小时，消耗 5,400 万输入 token 和 85 万输出 token。38% 的工具请求花在编程和文件操作上。</p>
+        <p>仿真与真机的对照做了三项任务：倒水、擦白板、提垃圾袋。同一套 Code-as-Policy 程序在仿真和真机两侧运行。真机整体成功率 85.6%，比仿真低 8 到 13 个百分点。</p>
+        <p class="why"><b>看点</b>这份考卷把“会做动作”和“能交付一份工作”分开了。子任务接近一半，完整工作流却接近团灭，说明误差会沿着工序累积，而不是被单步能力吸收。对做具身智能的团队，先补的是状态检查和回退机制：每一步结束时，模型能不能判断“这一步是否真的完成了”。RLE 只跑一次、主榜只在仿真里跑，结论还需要更多模型和真机复现；但它至少给了一个可验收的起点。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>具身智能</h2>
+      <span class="cen">Embodied AI</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/29 14:53</span>
+          <a class="src" href="https://www.ithome.com/1/034/100.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>优必选把 Walker S3 减到 59.3 公斤，算力提到 2070 TOPS</h3>
+        <p>优必选 11 月 29 日发布新一代工业人形机器人 Walker S3。身高 174 厘米，体重 59.3 公斤，比上一代下降 14.29%；全身 51 个自由度，支持 2 米/秒拟人行走。官方称开箱即开工，部署效率提升 38%。</p>
+        <p>算力从上一代提升 500%，达到 2070 TOPS，由 VLA 大模型驱动；新任务适配效率提升超过 50%。感知侧升级到 9 目分布式全景矩阵和 3MP 双目立体视觉，识别精度提升 46%。单次作业 8 小时，双电池支持 30 秒热插拔。</p>
+        <p>结构上采用模块化快拆，手臂和末端执行器可快换，故障修复时间下降 76%，总装复杂度降低 40%。线束数量减少 66%，螺丝数量减少 50%。供应链全链条国产化率超过 93%。</p>
+        <p class="why"><b>看点</b>工业人形机器人的竞争点正在从“能不能走”转到“坏了好不好修、换产线要多久”。59.3 公斤、30 秒换电、76% 的修复时间下降，都是为产线停机时间服务的指标。2070 TOPS 和 VLA 是厂商自报，缺少第三方在真实工位上的节拍测试；国产化率超过 93% 也不等于关键零部件不受制于人。采购方先要三样东西：连续 8 小时的节拍数据、换线后的重新标定时间、故障件的现场更换 SOP。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/29 13:13</span>
+          <a class="src" href="https://m-en.yna.co.kr/view/AEN20261129001300320?section=k-biz/index" target="_blank" rel="noopener noreferrer">韩联社 ↗</a>
+        </div>
+        <h3>韩联社称三星人形机器人将在 CES 2027 首次亮相</h3>
+        <p>韩联社 11 月 29 日援引业界人士报道，三星电子将在 CES 2027 上首次公开人形机器人。展会于 2027 年 1 月 6 日至 9 日在拉斯维加斯举行。上周四，三星已在首尔南部的机器人研究枢纽向董事会演示了原型，内容包括全身控制和用手臂、手抓取与操作物体。</p>
+        <p>三星今年 7 月成立机器人体验单元，直接向共同 CEO 卢泰文汇报。报道称，三星把人形机器人的重点放在手部操作。它把生产 Galaxy 折叠屏手机积累的精密加工和装配技术用到手上，目标是让机器人能可靠地抓取、翻转和重新放置物体。</p>
+        <p>韩联社的报道基于业界人士，三星没有公布机器人的型号、参数、价格或量产时间。CES 2027 的公开亮相距离现在还有五周多，现阶段能确认的只有董事会演示和参展计划。</p>
+        <p class="why"><b>看点</b>三星的强项在精密制造和供应链，不在模型。人形机器人的手部灵巧度，很大程度取决于微型减速器、触觉传感器和装配公差；这些恰好是三星手机产线能复用的能力。但“向董事会演示”和“在工厂连续干活”是两件事。接下来看三个指标：CES 现场能不能公开演示抓取不同材质，手部自由度是多少，以及三星会不会给出自家工厂的试点产线。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>行业与资本</h2>
+      <span class="cen">Industry &amp; Capital</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/30 06:27</span>
+          <a class="src" href="https://en.sedaily.com/world/2026/11/30/trump-says-nvidia-to-unveil-two-chips-that-will-make" target="_blank" rel="noopener noreferrer">首尔经济日报 ↗</a>
+        </div>
+        <h3>特朗普称英伟达很快推出两款新芯片，会让 Blackwell 过时</h3>
+        <p>特朗普 11 月 29 日在华盛顿对记者称，英伟达 CEO 黄仁勋“很快会推出两款新芯片”。他说新品性能大幅领先 Blackwell，“好到会让 Blackwell 过时”。他没有给出型号、规格、价格或发布时间，英伟达也没有公开确认。</p>
+        <p>特朗普同时称黄仁勋是“行业里最伟大的人物”，并说国会本周的听证会“会很有意思”。黄仁勋预计 11 月 30 日出席众议院情报委员会、外交事务委员会和对华特别委员会的闭门联席听证。12 月 2 日，他出席参议院银行委员会的公开听证。</p>
+        <p>背景是英伟达对华出口管制。彭博社此前报道，一台装有 Blackwell 芯片的英伟达机架式服务器出现在与中国相关的数据中心。Blackwell 被美国政府禁止出口到中国。截至报道发布，英伟达没有公开确认这一说法。</p>
+        <p class="why"><b>看点</b>这句话是政治表态，产品发布还谈不上。对采购方，最重要的是型号、显存、互联和功耗；这些一个都没有。Blackwell 的替代周期本来由英伟达路线图决定，现在被提前到总统的口头预告里。接下来看两个时间点：黄仁勋在国会听证上如何解释对华出口，以及英伟达会不会在下一场发布会或财报会上给出下一代产品的正式名称。如果只有“更快”没有规格，2027 年的采购计划不该为此改期。</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>本期收录 2026 年 11 月 29 日 08:04 至 11 月 30 日 08:00（北京时间）之间发布的报道，共 8 条。检索时间 11/30 08:00。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">AI Daily · Issue 035 · 24h window · Generated 2026-11-30 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>源泉混混，不舍昼夜，盈科而后进，放乎四海。<span class="foot-src">——《孟子·离娄下》</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">AI 日报</a>
+        <a href="../../economy.html">经济日报</a>
+        <a href="../../education.html">教育日报</a>
+        <a href="../../psychology.html">心理学日报</a>
+        <a href="../../tools.html">工具</a>
+        <a href="../../wish.html">许愿</a>
+        <a href="../../privacy.html">隐私</a>
+        <a href="../../feed.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI 日报 · 每天更新<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

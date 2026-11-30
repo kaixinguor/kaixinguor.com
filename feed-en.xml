@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 29 Nov 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · November 30, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-11-30-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-30-en.html</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <description>XPeng put cars, boats, drones and three kinds of robot arms on one world action model and claims 12 benchmark firsts; the technical report is not out, and every score is self-reported. Claude named 55% of anonymous peer reviewers from a single review, while a new robotics exam scored nine frontier models at zero on complete jobs. Ant Group also open-sourced a 6B image model, and Tencent turned voice input into an AI-native assistant. XPeng puts six robot bodies on one world model, claims 12 benchmark firsts</description>
+    </item>
     <item>
       <title>AI Daily · November 29, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-11-29-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-10-en.html</guid>
       <pubDate>Tue, 10 Nov 2026 01:00:00 GMT</pubDate>
       <description>Today&#39;s thread is that the price cut and the compute bill are written on the same sheet. Anthropic cut the API price of its most expensive models by a fifth, while its amended filing the same day put compute and infrastructure at 58% of Q3 revenue and $69.8bn of purchase commitments due within 12 months. Google put two 8i dies in one package, and Meta pushed its smallest model to $0.14 a task. Every decode and every dollar saved has to be paid for somewhere else. Anthropic ships Claude Fable 5.2 and Mythos 5.2: 20% cheaper, 49.1% on FrontierCode 2.0</description>
-    </item>
-    <item>
-      <title>AI Daily · November 9, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-09-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-09-en.html</guid>
-      <pubDate>Mon, 09 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Today&#39;s thread is about removing one layer of waiting and one layer of trust. Nvidia cut the reasoning text out of the VLA action path, holding success while cutting latency by up to 3.4x. The same day, Menlo Ventures said 89% of enterprise open-source model spend goes to Chinese models, and a US indictment put $129m of AI-impersonation losses on the payment-authorisation chain. Making an action wait one less decode and making a payment wait one more callback are two ends of the same problem. Nvidia cuts the reasoning text out of the VLA action path: same success, up to 3.4x lower latency</description>
     </item>
   </channel>
 </rss>
