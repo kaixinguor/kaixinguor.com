@@ -6,7 +6,14 @@
     <description>An education daily: policy, vocational training, classroom technology and the business of learning.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-education-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 30 Nov 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Education Daily · December 1, 2026</title>
+      <link>https://kaixinguor.com/daily-education/web/2026-12-01-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-education/web/2026-12-01-en.html</guid>
+      <pubDate>Tue, 01 Dec 2026 01:00:00 GMT</pubDate>
+      <description>A primary-school AI lesson now has 12 benchmarks to plan against. On November 30, the Ministry of Education published its framework for AI literacy in primary and secondary schools, splitting values, knowledge, skills and thinking into 12 indicators and adding them to student evaluation. People&#39;s Daily reported that the national teacher programme now has 43 universities and more than 700 graduates. Pingxiang now lends to sophomores; Jiangxi Foreign Trade Vocational University has opened as a new public vocational undergraduate; South China Normal University and iFlytek launched a PE model; Yuhua Education reported a 65.9% profit drop. China sets 12 AI-literacy benchmarks for schools and adds them to student evaluation</description>
+    </item>
     <item>
       <title>Education Daily · November 30, 2026</title>
       <link>https://kaixinguor.com/daily-education/web/2026-11-30-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-education/web/2026-11-11-en.html</guid>
       <pubDate>Wed, 11 Nov 2026 01:00:00 GMT</pubDate>
       <description>Today&#39;s thread is that school places must follow the children. The NDRC is moving the basis for allocating places from household registration to the resident school-age population: kindergartens and compulsory schooling have peaked, vacated buildings are to be repurposed, and senior-high and higher education still need to expand. The skills side offers a different table: the national contest adds AI trainer and connected-vehicle trades, and a top-20 finish now buys a higher skill grade. Places are being reallocated while the skill standard is being redrawn. NDRC: school-age numbers have peaked for kindergartens and compulsory schooling, and senior-high places must follow the children</description>
-    </item>
-    <item>
-      <title>Education Daily · November 10, 2026</title>
-      <link>https://kaixinguor.com/daily-education/web/2026-11-10-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-education/web/2026-11-10-en.html</guid>
-      <pubDate>Tue, 10 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Today&#39;s thread: who gets the places, and who can prove it. Three ministries have turned the rural and poor-county admissions programme into a rural-revitalisation track covering 160 national and 390 provincial priority counties, and swapped a rural household registration for three years of actual study at a county high school. It starts with the 2030 intake. One year into the school science-education plan, the countable stock is 134 pilot districts, 1,246 pilot schools and more than 3,000 platform resources. Zhejiang&#39;s autumn job fair links 29,000 posts. Every policy ends up as a list someone has to verify. Rural-revitalisation admissions track confirmed: 160 national plus 390 provincial counties, applied from 2030</description>
     </item>
   </channel>
 </rss>
