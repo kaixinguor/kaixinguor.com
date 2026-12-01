@@ -6,7 +6,14 @@
     <description>A psychology daily: social and behavioural science, clinical care and the technology of the mind.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-psychology-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 30 Nov 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Psychology Daily · December 1, 2026</title>
+      <link>https://kaixinguor.com/daily-psychology/web/2026-12-01-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-12-01-en.html</guid>
+      <pubDate>Tue, 01 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Thirty studies covering 14,168 asylum seekers put pooled PTSD prevalence in camps at 68.2%, with a confidence interval that runs from 24.6% to 99.3%. In 36.3 million English primary-care records, personality disorder diagnoses were almost five times more common in 2021 than in 2007, and 40.8% of patients had a prior adult self-harm record. Loneliness turns into extra GP visits only under one type of health system. Zhejiang has a psychological clinic in every county. A 61-sample meta-analysis gives digital mindfulness an average effect of 0.34 SD, with a prediction interval that crosses zero. Each story asks who the number lands on, and how far it travels. In 30 studies and 14,168 asylum seekers, pooled PTSD prevalence in camps reaches 68.2%</description>
+    </item>
     <item>
       <title>Psychology Daily · November 30, 2026</title>
       <link>https://kaixinguor.com/daily-psychology/web/2026-11-30-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-11-11-en.html</guid>
       <pubDate>Wed, 11 Nov 2026 01:00:00 GMT</pubDate>
       <description>Today&#39;s thread is that broad labels are being broken into measurable pieces. PMDD is not one condition but three subtypes with different onsets; the value of an antidepressant is not only how fast it works but whether it holds; and the chain from gender norms to distress mostly breaks in the middle in 1,651 adolescents. The finer the classification, the more specific the point of intervention. 1,651 Ethiopian adolescents: most direct paths from gender norms to distress did not hold</description>
-    </item>
-    <item>
-      <title>Psychology Daily · November 10, 2026</title>
-      <link>https://kaixinguor.com/daily-psychology/web/2026-11-10-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-11-10-en.html</guid>
-      <pubDate>Tue, 10 Nov 2026 01:00:00 GMT</pubDate>
-      <description>All five stories today sit in the same narrow band: the effect is real, it is small, and almost every design is missing the one feature that would settle it. One lost hour of sleep adds two points to a phishing click rate. Across 14 countries, shouting and hitting both travel with toddler behaviour problems, but not in a direction the data can fix. A choir for 14 children has no comparison group. A 145-patient emergency-department model has just nine positive cases in its 30-patient clinician comparison. Small is not the same as useless — but it does decide who should pay for the fix, and how much it is worth. One hour less sleep moved simulated phishing clicks from 15.56% to 17.76%</description>
     </item>
   </channel>
 </rss>
