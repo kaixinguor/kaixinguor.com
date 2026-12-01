@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026 年 12 月 1 日</title>
+<meta name="description" content="2026-12-01 AI 日报第 036 期：Anthropic 把下一代模型预训练推迟六周；中国对腿式机器人实施出口管制；Qwen4-Max API 提速到 100+ tokens/s；阶跃认领 HungerG；OpenAI 提出两条超级智能原则；STEPQuant 把循环状态压到 6-bit；奇算光启累计融资近 10 亿元。">
+<meta property="og:title" content="AI 日报 · 2026 年 12 月 1 日">
+<meta property="og:description" content="2026-12-01 AI 日报第 036 期：Anthropic 把下一代模型预训练推迟六周；中国对腿式机器人实施出口管制；Qwen4-Max API 提速到 100+ tokens/s；阶跃认领 HungerG；OpenAI 提出两条超级智能原则；STEPQuant 把循环状态压到 6-bit；奇算光启累计融资近 10 亿元。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-01.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-11-30T08:00:00+08:00/2026-12-01T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-01.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-01.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-01-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "zh"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">跳到正文</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">AI 日报</a>
+      <a href="../../economy.html">经济日报</a>
+      <a href="../../education.html">教育日报</a>
+      <a href="../../psychology.html">心理学日报</a>
+      <a href="../../tools.html">工具</a>
+      <a href="../../wish.html">许愿</a>
+      <a class="lang-btn" href="2026-12-01-en.html" hreflang="en">EN</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI 日报</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">第 036 期</span>
+    </div>
+    <h1 class="date">2026 年 12 月 1 日<span class="weekday">TUE</span></h1>
+    <p class="deck">Anthropic 把下一代模型的预训练从 11 月推到明年 1 月，至少晚六周，还给递归自我改进设了 14 天等待期。同一天，中国把腿式机器人、专用关节和整套软件技术列入出口管制；Qwen4-Max 的 API 输出速度提到 100+ tokens/s，价格没变。</p>
+    <div class="metabar"><span class="pill">第 036 期</span>
+      <span class="dot"></span>
+      <span>窗口 11/30 08:00 – 12/01 08:00</span>
+      <span class="dot"></span>
+      <span>8 条</span>
+      <span class="dot"></span>
+      <span>阅读约 14 分钟</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="栏目">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>速览</a>
+        <a href="#models"><span class="n">01</span>模型与能力</a>
+        <a href="#products"><span class="n">02</span>产品与智能体</a>
+        <a href="#research"><span class="n">03</span>研究与安全</a>
+        <a href="#embodied"><span class="n">04</span>具身智能</a>
+        <a href="#capital"><span class="n">05</span>行业与资本</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>Anthropic 把下一代模型的预训练从 11 月推到明年 1 月，至少晚六周，并给递归自我改进设了 14 天等待期。</b>公司说这不是因为安全事件；它同时修掉 1.8 万多个内部安全问题，调动 100 多名工程师。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>中国对腿式机器人、专用关节、软件和技术实施出口管制，12 月 29 日生效。</b>足式机器人含电池总重达到 80 公斤、速度达到 20 公里/小时等，任一指标越线就要申请许可。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>STEPQuant 把线性注意力的循环状态压到 6-bit，Qwen3.8-27B 的长推理准确率只比 FP32 低不到 0.1 个点。</b>在 SGLang 中，单请求状态从 144 MiB 降到 28.6 MiB，总服务显存最高降 68.7%。</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>模型与能力</h2>
+      <span class="cen">Models &amp; Capability</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/30 22:26</span>
+          <a class="src" href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2" target="_blank" rel="noopener noreferrer">Dario Amodei ↗</a>
+        </div>
+        <h3>Anthropic 把下一代模型预训练推迟六周，先给自我改进装上 14 天限速</h3>
+        <p>Anthropic 把下一代模型的预训练从 11 月推到明年 1 月，至少晚六周。CEO 达里奥·阿莫代伊在 11 月 30 日的长文里说，这是主动选择。公司没有发现安全或安防事件，也没有可靠迹象表明发生过。</p>
+        <p>延迟换来的时间用在两件事：给模型权重加更强的安全防护，继续做对齐。Anthropic 还把“递归自我改进”的限速写成了具体规则。每个前沿模型训练完成后的 14 天内，不能拿它去研究如何改进下一代模型。阿莫代伊建议立法时把等待期定在 60 到 90 天。</p>
+        <p>配套动作有三类。第一，把数十名来自强化学习、预训练和推理团队的人转到对齐、安全、监控岗位，再转 100 多人。第二，为核心模型搭限制更严的计算集群。第三，修掉内部系统 1.8 万多个安全问题。Anthropic 同时推迟了一些新模型的公开发布，也限制了一个前沿模型的内部全面部署。</p>
+        <p class="why"><b>看点</b>这不是一次能力发布，而是把“下一代 Claude 什么时候能开始训练”往后拨了六周。14 天等待期是 Anthropic 自己先试的第一条 RSI 限速。它只覆盖“用新模型改进下一代模型”这一种用法。基础研究和小规模实验不在内。接下来看两个点：1 月会不会再次延期；其他前沿实验室会不会跟进同样的等待期。<br><b>另一个视角</b> Anthropic 11 月 19 日刚在纳斯达克上市。据 <a href="https://fortune.com/2026/11/30/anthropic-delays-next-ai-model-safety-shares-rise-dario-amodei/" target="_blank" rel="noopener noreferrer">Fortune</a> 报道，推迟训练的消息出来后，股价开盘涨约 7%。市场把“慢一点”读成了安全溢价，但这份溢价要用后续模型的竞争力来兑现。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/30 18:43</span>
+          <a class="src" href="https://www.ithome.com/1/034/656.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>Qwen4-Max 的 API 输出速度提到 100+ tokens/s，三档单价没动</h3>
+        <p>阿里千问 11 月 30 日宣布，Qwen4-Max 的 API 输出速度已提升到 100+ tokens/s，价格不变。缓存命中的输入仍是 0.5 元/百万 tokens，未命中输入 10 元，输出 30 元。</p>
+        <p>Qwen4-Max 是 2.4 万亿参数的 MoE 模型，原生支持视觉理解，上下文窗口 100 万 tokens。千问称，它在 CodeArena、Arena 3D、DesignArena 等第三方评测中位居前列。</p>
+        <p>官方公告没有给测试条件，也没有给 p95 延迟。100+ tokens/s 是输出速度，不是端到端任务时间；输入越长、工具调用越多，差距会被摊薄。</p>
+        <p class="why"><b>看点</b>对写代码和跑 agent 的团队，输出速度直接决定一次任务要等多久。价格没变，单任务成本只有在输出长度不变时才会同比下降。先用自己的负载测三件事：长输出的持续速度、缓存命中率、以及 100 万上下文下的首 token 延迟。厂商口径的 100+ 需要独立复测。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/30 11:21</span>
+          <a class="src" href="http://www.eeo.com.cn/2026/1130/1107871.shtml" target="_blank" rel="noopener noreferrer">经济观察报 ↗</a>
+        </div>
+        <h3>阶跃星辰认领匿名模型 HungerG，说它是 Step 5 的早期测试版</h3>
+        <p>阶跃星辰 11 月 30 日发布预热视频，正式认领近期在海外开发者社区走红的匿名模型 HungerG。视频预告 HungerG 登场，Step 5 即将发布。董事长印奇说，HungerG 是 Step 5 的早期测试版。它和 Step 5 Preview 使用相同架构，但更聪明、更高效。</p>
+        <p>HungerG 此前没有公开研发团队、架构和参数，就登陆 OpenCode 和 Qoder 两个编程平台。它冲进 OpenCode 周总调用量前三。阶跃没有给 Step 5 的发布时间、权重、价格或上下文长度。</p>
+        <p class="why"><b>看点</b>这条新闻的重点是分发顺序：模型先以匿名身份进入开发者的工作流，实验室后认领。周调用量前三说明有人用，不说明能力排名；它也可能受平台推荐、免费额度或任务类型影响。对开发者，现在能做的是把 HungerG 的编程任务结果留档，等 Step 5 放出权重或 API 后做同题对比。没有权重和价格之前，不要把它写进生产选型。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>产品与智能体</h2>
+      <span class="cen">Products &amp; Agents</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/30 16:39</span>
+          <a class="src" href="https://www.jiemian.com/article/15391279.html" target="_blank" rel="noopener noreferrer">界面新闻 ↗</a>
+        </div>
+        <h3>阿里把 Accio 的品牌共建做成上门服务，首批拟邀 100 家</h3>
+        <p>阿里巴巴全球 B2B 总裁张阔 11 月 30 日宣布，旗下全球电商 AI 工作台 Accio 启动品牌 AI 共建计划。首批拟邀 100 家品牌企业，由 FDE 团队上门，一对一共建可落地的 AI 方案。</p>
+        <p>Accio 官方称，已服务全球超过 1000 万中小企业客户。截至 11 月底，年度经常性收入突破 1 亿美元。它还称自己是全球垂直电商 AI Agent 第一。计划的目标是让 AI 从辅助问答进入品牌的增长和交付环节。</p>
+        <p>Accio 没有公布这 100 家品牌的名单、收费方式和交付周期。</p>
+        <p class="why"><b>看点</b>垂直 Agent 的难点不在模型，而在把品牌自己的商品、库存、订单和投放数据接进工作流。FDE 驻场说明标准化 API 还不够，前 100 家更像联合开发。ARR 1 亿美元是厂商口径，“垂直电商 AI Agent 第一”没有第三方榜单支撑。接下来看续费率、单品牌覆盖的 SKU 数，以及驻场方案能不能沉淀成可复制的模板。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>研究与安全</h2>
+      <span class="cen">Research &amp; Safety</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card" data-followup="2026-11-23">
+        <div class="cmeta">
+          <span class="d">12/01 04:54</span>
+          <a class="src" href="https://openai.com/index/people-must-remain-in-control-of-the-future/" target="_blank" rel="noopener noreferrer">OpenAI ↗</a>
+        </div>
+        <h3>OpenAI 提出两条超级智能原则，第一条是相对人类能力的动态上限</h3>
+        <p>OpenAI 把“给超级智能设上限”写成了两条公司原则。第一条是相对人类能力的动态上限。第二条是跨过能力门槛前必须证明防护到位。文章由 Sam Altman、Greg Brockman 和 OpenAI 在 11 月 30 日联名发布。</p>
+        <p>OpenAI 说，即使模型完全对齐，能力远超人类理解时也可能超出控制。它提议用困惑度作为“模型 IQ”的近似，再配合其他评测；第一道门槛先看模型是否可监控。原则没有给出数字阈值，也没有说谁来认证。</p>
+        <p>这不是全新的想法。11 月 22 日，首席科学家 Jakub Pachocki 先提了共享的进步尺度和监控要求。这篇是公司层面的正式版本，并补上了 9 月暂停最强模型训练和评测的细节。OpenAI 说，那次暂停付出了竞争代价。</p>
+        <p class="why"><b>看点</b>真正决定它是不是约束的，是三个后续动作。第一，第一道门槛的具体分数。第二，第三方 evaluator 能不能看到训练内部。第三，别的实验室是否签同一套标准。如果只有 OpenAI 单方面放慢，原则就会变成竞争劣势。反过来，如果门槛写进合同或监管，它会影响下一代模型的训练时间表。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/30 13:42</span>
+          <a class="src" href="https://www.163.com/dy/article/LD03VRE80511AQHO.html" target="_blank" rel="noopener noreferrer">机器之心 ↗</a>
+        </div>
+        <h3>把线性注意力的循环状态压到 6-bit，长推理准确率只差 FP32 不到 0.1 个点</h3>
+        <p>浙江大学、中科院自动化所等团队提出的 STEPQuant，把 Delta 规则的循环状态压到 6-bit。Qwen3.8-27B 在七个长推理任务上的平均准确率，与 FP32 状态的差距不到 0.1 个点。</p>
+        <p>方法分两步。它按“记忆寿命”分配比特：活得久的状态给更高精度。再按 key 行的影响分数做双轴拟合，同时处理行和列上出现的异常值。论文与代码见 <a href="https://arxiv.org/abs/2609.38169" target="_blank" rel="noopener noreferrer">arXiv 2609.38169</a>。</p>
+        <p>在 SGLang 里，6-bit 状态把每个请求的循环状态从 144 MiB 压到 28.6 MiB，压缩超过 5 倍。batch 512、4-bit 权重下，总服务显存从 419.73 GiB 降到 131.18 GiB，降幅 68.7%。状态更新快 2.91 倍。BF16 权重下，解码吞吐提升约 20%。</p>
+        <p>对照很刺眼。均匀 INT6 把 Qwen3.8-27B 七个长推理任务的平均准确率从 80.60% 拉到 45.04%。INT4 只剩 12.73%。STEPQuant 的 4-bit 配置反而超过均匀 INT8。</p>
+        <p class="why"><b>看点</b>线性注意力省掉了随序列增长的 KV cache，却把显存压力转到随并发增长的循环状态池。高并发服务里，状态池会先撞墙。这篇是技术报告，v2 在 11 月 19 日更新，不是同行评审论文。68.7% 是特定 batch 和 4-bit 权重下的数字，换成你的模型、并发和序列长度会变。先复现 6-bit 在长输出上的准确率，再谈上线。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>具身智能</h2>
+      <span class="cen">Embodied AI</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/30 22:09</span>
+          <a class="src" href="http://english.news.cn/20261130/9deceabc0eff45c7b768fa5a417642dd/c.html" target="_blank" rel="noopener noreferrer">新华社 ↗</a>
+        </div>
+        <h3>中国把腿式机器人、专用关节和软件技术列入出口管制，12 月 29 日生效</h3>
+        <p>商务部、海关总署 11 月 30 日发布 2026 年第 63 号公告。公告对部分腿式机器人相关物项实施出口管制，12 月 29 日起正式实施。原文见<a href="https://www.mofcom.gov.cn:8443/zfxxgk/gkml/art/2026/art_ab666c4987634b348266a49ced981fc8.html" target="_blank" rel="noopener noreferrer">商务部网站</a>。</p>
+        <p>足式机器人只要满足一条就受控。含电池总重不低于 80 公斤，能在 55℃ 以上或 -30℃ 以下工作，有电台或卫星通信，最大速度不低于 20 公里/小时。续航、跳跃和攀越分别不低于 15 公里、60 厘米和 30 厘米；不含电池时重量门槛为 65 公斤。轮足机器人的四项门槛更高。</p>
+        <p>管制不止硬件。专门设计的机器人操作系统、仿真系统、云边端协同平台、数据采集与模型训练系统，都在清单里。机械臂设计、灵巧手、柔性关节、多模态感知、运动控制、任务决策、导航和多机协同等技术，也在清单里。基础研究用的运动与作业控制技术不在管制范围。出口要申请许可。</p>
+        <p class="why"><b>看点</b>这是一份专门针对腿式机器人的出口管制清单，而且把软件和技术一起管。对做硬件的团队，先对照参数表：重量、速度、续航、跳跃、攀越，任何一条越线都要重新算出口许可。对做软件的团队，机器人操作系统、仿真和数据训练系统如果“专门设计”用于受控机器人，也可能被纳入。12 月 29 日前只有一个月窗口，海外客户和联合研发要重新审合同。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>行业与资本</h2>
+      <span class="cen">Industry &amp; Capital</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/30 17:04</span>
+          <a class="src" href="https://www.cnfin.com/gs-lb/detail/20261130/4502036_1.html" target="_blank" rel="noopener noreferrer">新华财经 ↗</a>
+        </div>
+        <h3>奇算光启再融超 5 亿元，天使系列累计近 10 亿元</h3>
+        <p>光计算公司奇算光启完成新一轮超 5 亿元融资，天使系列轮次累计融资近 10 亿元。资金将用于光计算芯片迭代、光电协同系统集成和 AI 基础设施软件研发。</p>
+        <p>公司称，约一年半完成 4×4、16×16、128×128 到 256×256 四代光计算芯片。256×256 在 2026 年 5 月完成回片，关键功能验证还在推进。配套电子控制芯片已完成验证级投片，2.5D 光电封装方案完成设计。</p>
+        <p>本轮由一家头部科技企业的战略投资方领投，一家全球顶级风险投资机构联合领投。博原资本、方广资本、复容投资、海望资本、龙芯创投、深创投、中科创星等跟投。老股东张江浩珩、BV 百度风投、高瓴创投等追加。</p>
+        <p class="why"><b>看点</b>光计算的卖点是矩阵乘法的能效，难点在光电转换、控制和 I/O。256×256 的阵列规模仍远小于一颗主流 GPU 的完整矩阵算力，单芯片吞吐和精度要靠系统补。融资能买时间，不能证明可商用。接下来看三个数：256×256 在真实 AI 任务上的有效算力、光电封装后的良率、以及软件栈能不能接 PyTorch。</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>本期收录 2026 年 11 月 30 日 08:00 至 12 月 1 日 08:00（北京时间）之间发布的报道，共 8 条。检索时间 12/01 08:00。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">AI Daily · Issue 036 · 24h window · Generated 2026-12-01 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>源泉混混，不舍昼夜，盈科而后进，放乎四海。<span class="foot-src">——《孟子·离娄下》</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">AI 日报</a>
+        <a href="../../economy.html">经济日报</a>
+        <a href="../../education.html">教育日报</a>
+        <a href="../../psychology.html">心理学日报</a>
+        <a href="../../tools.html">工具</a>
+        <a href="../../wish.html">许愿</a>
+        <a href="../../privacy.html">隐私</a>
+        <a href="../../feed.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI 日报 · 每天更新<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

@@ -70,13 +70,13 @@
           <span class="zh">AI 日报</span>
           <span class="sep"></span>
           <span>Daily AI Brief</span>
-          <span class="issue-tag">第 035 期</span>
+          <span class="issue-tag">第 036 期</span>
         </div>
-        <h1 class="date">2026 年 11 月 30 日<span class="weekday">MON</span></h1>
-        <p class="deck">小鹏把汽车、船、无人机和三类机械臂放进同一个世界动作模型，称在 12 个公开榜单排第一；技术报告还没发布，分数都是厂商自报。Claude 仅凭一段匿名审稿意见猜出 55% 的作者，机器人长程工作流评测则把 9 个前沿模型全部打成 0 分。同一天，蚂蚁百灵开源 6B 文生图模型，腾讯把语音输入做成 AI 原生助手。</p>
-        <div class="metabar"><span class="pill">第 035 期</span>
+        <h1 class="date">2026 年 12 月 1 日<span class="weekday">TUE</span></h1>
+        <p class="deck">Anthropic 把下一代模型的预训练从 11 月推到明年 1 月，至少晚六周，还给递归自我改进设了 14 天等待期。同一天，中国把腿式机器人、专用关节和整套软件技术列入出口管制；Qwen4-Max 的 API 输出速度提到 100+ tokens/s，价格没变。</p>
+        <div class="metabar"><span class="pill">第 036 期</span>
       <span class="dot"></span>
-      <span>窗口 11/29 08:04 – 11/30 08:00</span>
+      <span>窗口 11/30 08:00 – 12/01 08:00</span>
       <span class="dot"></span>
       <span>8 条</span>
       <span class="dot"></span>
@@ -101,15 +101,15 @@
       <ol class="tldr" id="tldr-zh">
     <li>
       <span class="idx">01</span>
-      <p><b>小鹏公布 WorldGPT，一套权重驱动汽车、船、无人机和三类机械臂，称在驾驶、操作、视觉与视频生成 12 个公开榜单排第一。</b>技术报告尚未发布，榜单成绩标注截至 11 月 12 日，分数均为厂商自报。</p>
+      <p><b>Anthropic 把下一代模型的预训练从 11 月推到明年 1 月，至少晚六周，并给递归自我改进设了 14 天等待期。</b>公司说这不是因为安全事件；它同时修掉 1.8 万多个内部安全问题，调动 100 多名工程师。</p>
     </li>
     <li>
       <span class="idx">02</span>
-      <p><b>特朗普称英伟达将很快推出两款新芯片，性能大幅领先 Blackwell，甚至会让 Blackwell 过时。</b>他没有给出型号、规格和时间，英伟达也未公开确认；黄仁勋本周将就出口管制在国会作证。</p>
+      <p><b>中国对腿式机器人、专用关节、软件和技术实施出口管制，12 月 29 日生效。</b>足式机器人含电池总重达到 80 公斤、速度达到 20 公里/小时等，任一指标越线就要申请许可。</p>
     </li>
     <li>
       <span class="idx">03</span>
-      <p><b>一篇 arXiv 论文把 15,136 份未公开的 ICML 2020 审稿意见交给 Claude Fable 5.2，模型零样本猜出 55.4% 的作者。</b>对 Reddit 活跃用户，仅凭一条评论猜中用户名的准确率为 69%。</p>
+      <p><b>STEPQuant 把线性注意力的循环状态压到 6-bit，Qwen3.8-27B 的长推理准确率只比 FP32 低不到 0.1 个点。</b>在 SGLang 中，单请求状态从 144 MiB 降到 28.6 MiB，总服务显存最高降 68.7%。</p>
     </li>
       </ol>
 
@@ -124,25 +124,37 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">11/29 09:25</span>
-          <a class="src" href="https://www.163.com/dy/article/LCT2S00D05568W0A.html" target="_blank" rel="noopener noreferrer">机器之心 ↗</a>
+          <span class="d">11/30 22:26</span>
+          <a class="src" href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2" target="_blank" rel="noopener noreferrer">Dario Amodei ↗</a>
         </div>
-        <h3>小鹏把六类本体的动作塞进一个模型，称在 12 个公开榜单排第一</h3>
-        <p>一套权重同时驱动汽车、船、无人机和三类机械臂。小鹏在今年的科技日上公布 WorldGPT，官方称这是首个在水、陆、空三类环境、六类本体上共用一套权重的世界动作模型。输入约一秒摄像头画面和一句指令，模型输出未来数秒的多视角视频、动作轨迹、深度与分割，并用自然语言解释决策。</p>
-        <p>小鹏称 WorldGPT 在驾驶、机器人操作、视觉理解和视频生成四类共 12 个公开榜单排第一。Waymo Open Dataset 端到端挑战赛的 RFS 为 8.3132。该数据集包含 4,021 段长尾场景，官方称这些场景在真实道路中的出现频率低于 0.003%。Meta-World MT50 平均成功率 95.2%，LIBERO-Pro 2.0 也排第一。榜单与项目说明见 <a href="https://worldgpt-1.github.io/" target="_blank" rel="noopener noreferrer">WorldGPT 项目主页</a>。</p>
-        <p>部署走“云端教师、端侧学生”路线。小鹏称 TuringPAI 把推理性能最高提升 40 倍。TuringPAI-Drive 在 Orin-X 上做到 12 Hz 轨迹生成，精度偏差控制在 1.2% 以内。它计划通过 OTA 推给搭载 Orin-X 的量产车。X-World 1.6 仿真环境的操控延迟压到 426 毫秒。</p>
-        <p class="why"><b>看点</b>12 个第一之外，更值得看的是“一套权重跨六类本体”能不能在端侧站住。官方项目主页标注榜单成绩截至 11 月 12 日，技术报告“即将发布”，没有独立复跑，也没有训练数据配比和失败案例。对做具身智能的团队，先复现三件事：约一秒输入下的长时一致性、蒸馏到 Orin-X 后的精度损失、跨本体迁移时哪些层真的共享。今天能用的是仿真和数据回流，不能直接照搬的是“12 个 SOTA”这个结论。<br><b>另一个视角</b>小鹏把模型推给存量 Orin-X 车队，等于把智驾硬件的折旧摊到新功能上。如果 12 Hz 的实测延迟和 1.2% 的偏差在量产车上成立，升级成本主要落在软件和验证，换芯片的压力反而小。</p>
+        <h3>Anthropic 把下一代模型预训练推迟六周，先给自我改进装上 14 天限速</h3>
+        <p>Anthropic 把下一代模型的预训练从 11 月推到明年 1 月，至少晚六周。CEO 达里奥·阿莫代伊在 11 月 30 日的长文里说，这是主动选择。公司没有发现安全或安防事件，也没有可靠迹象表明发生过。</p>
+        <p>延迟换来的时间用在两件事：给模型权重加更强的安全防护，继续做对齐。Anthropic 还把“递归自我改进”的限速写成了具体规则。每个前沿模型训练完成后的 14 天内，不能拿它去研究如何改进下一代模型。阿莫代伊建议立法时把等待期定在 60 到 90 天。</p>
+        <p>配套动作有三类。第一，把数十名来自强化学习、预训练和推理团队的人转到对齐、安全、监控岗位，再转 100 多人。第二，为核心模型搭限制更严的计算集群。第三，修掉内部系统 1.8 万多个安全问题。Anthropic 同时推迟了一些新模型的公开发布，也限制了一个前沿模型的内部全面部署。</p>
+        <p class="why"><b>看点</b>这不是一次能力发布，而是把“下一代 Claude 什么时候能开始训练”往后拨了六周。14 天等待期是 Anthropic 自己先试的第一条 RSI 限速。它只覆盖“用新模型改进下一代模型”这一种用法。基础研究和小规模实验不在内。接下来看两个点：1 月会不会再次延期；其他前沿实验室会不会跟进同样的等待期。<br><b>另一个视角</b> Anthropic 11 月 19 日刚在纳斯达克上市。据 <a href="https://fortune.com/2026/11/30/anthropic-delays-next-ai-model-safety-shares-rise-dario-amodei/" target="_blank" rel="noopener noreferrer">Fortune</a> 报道，推迟训练的消息出来后，股价开盘涨约 7%。市场把“慢一点”读成了安全溢价，但这份溢价要用后续模型的竞争力来兑现。</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">11/29 18:57</span>
-          <a class="src" href="https://m.ithome.com/html/1034198.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+          <span class="d">11/30 18:43</span>
+          <a class="src" href="https://www.ithome.com/1/034/656.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
         </div>
-        <h3>蚂蚁百灵开源 6B 文生图模型，在 AA 开放权重榜排第一</h3>
-        <p>蚂蚁百灵 11 月 29 日开源 Ming-Image-0.2-Design，参数 6B。新版权重已放到 Hugging Face 和 ModelScope。官方称提升了复杂构图、光照表现和文字渲染，面向电商主图、界面设计稿和空间效果图。</p>
-        <p>Artificial Analysis 的 AA-Image-T2I v2.1 榜单显示，它在文生图总榜的开放权重模型中排第一。上一代 Ming-Image-0.1-Design-Layer 已能把设计图拆成透明图层。官方展示的新版图层模型把角色拆成 35 个子图层，但这次只开源图像生成模型。Layer 模型计划下周发布。</p>
-        <p class="why"><b>看点</b>6B 是能在单卡上跑的尺寸，开放权重意味着电商和设计团队可以本地部署，不必把商品图传给外部 API。AA 榜单只证明它在公开提示集上的相对位置，不证明它在你家的商品图上能直接用。先测三件事：中文文字渲染、复杂手部与道具的构图、35 层分解后的图层命名能不能被 After Effects 或 Figma 直接消费。下周 Layer 模型放出后，编辑链路才完整。</p>
+        <h3>Qwen4-Max 的 API 输出速度提到 100+ tokens/s，三档单价没动</h3>
+        <p>阿里千问 11 月 30 日宣布，Qwen4-Max 的 API 输出速度已提升到 100+ tokens/s，价格不变。缓存命中的输入仍是 0.5 元/百万 tokens，未命中输入 10 元，输出 30 元。</p>
+        <p>Qwen4-Max 是 2.4 万亿参数的 MoE 模型，原生支持视觉理解，上下文窗口 100 万 tokens。千问称，它在 CodeArena、Arena 3D、DesignArena 等第三方评测中位居前列。</p>
+        <p>官方公告没有给测试条件，也没有给 p95 延迟。100+ tokens/s 是输出速度，不是端到端任务时间；输入越长、工具调用越多，差距会被摊薄。</p>
+        <p class="why"><b>看点</b>对写代码和跑 agent 的团队，输出速度直接决定一次任务要等多久。价格没变，单任务成本只有在输出长度不变时才会同比下降。先用自己的负载测三件事：长输出的持续速度、缓存命中率、以及 100 万上下文下的首 token 延迟。厂商口径的 100+ 需要独立复测。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/30 11:21</span>
+          <a class="src" href="http://www.eeo.com.cn/2026/1130/1107871.shtml" target="_blank" rel="noopener noreferrer">经济观察报 ↗</a>
+        </div>
+        <h3>阶跃星辰认领匿名模型 HungerG，说它是 Step 5 的早期测试版</h3>
+        <p>阶跃星辰 11 月 30 日发布预热视频，正式认领近期在海外开发者社区走红的匿名模型 HungerG。视频预告 HungerG 登场，Step 5 即将发布。董事长印奇说，HungerG 是 Step 5 的早期测试版。它和 Step 5 Preview 使用相同架构，但更聪明、更高效。</p>
+        <p>HungerG 此前没有公开研发团队、架构和参数，就登陆 OpenCode 和 Qoder 两个编程平台。它冲进 OpenCode 周总调用量前三。阶跃没有给 Step 5 的发布时间、权重、价格或上下文长度。</p>
+        <p class="why"><b>看点</b>这条新闻的重点是分发顺序：模型先以匿名身份进入开发者的工作流，实验室后认领。周调用量前三说明有人用，不说明能力排名；它也可能受平台推荐、免费额度或任务类型影响。对开发者，现在能做的是把 HungerG 的编程任务结果留档，等 Step 5 放出权重或 API 后做同题对比。没有权重和价格之前，不要把它写进生产选型。</p>
       </article>
 
     </div>
@@ -159,14 +171,14 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">11/29 16:33</span>
-          <a class="src" href="https://www.163.com/dy/article/LCTRBQ9R0511CPVM.html" target="_blank" rel="noopener noreferrer">快科技 ↗</a>
+          <span class="d">11/30 16:39</span>
+          <a class="src" href="https://www.jiemian.com/article/15391279.html" target="_blank" rel="noopener noreferrer">界面新闻 ↗</a>
         </div>
-        <h3>腾讯把语音输入做成 AI 原生助手，Chatterfly 今天 10 时发布</h3>
-        <p>腾讯 11 月 29 日宣布，AI 原生语音助手 Chatterfly 将于 11 月 30 日 10 时发布。产品不是把语音转成文字的输入法，而是先理解上下文和场景，再把口语整理成邮件、周报、策划案等书面内容。</p>
-        <p>首期内置 6 个场景 Skill：会议纪要、工作汇报、项目推进、营销文案、邮件润色和 Vibe Coding 提示词优化。它同时支持文本创作、即时翻译和信息提炼。用户用快捷键调用，可在微信、QQ 内使用。技术底座是腾讯混元多模态模型。</p>
-        <p>Chatterfly 今年 9 月开启内测，已支持 macOS、Windows 和安卓，iOS 仍显示“即将发布”。腾讯称语音转写记录和录音文件只存在本地，不上传云端；产品针对通勤、运动、嘈杂和弱网环境做了优化。</p>
-        <p class="why"><b>看点</b>语音助手的成败在“说完就能交付”的那一步。Chatterfly 把 6 个高频办公场景做成 Skill，等于把模型能力收窄到可验收的模板。真正要测的是长句改写后的事实保真、多人会议里的说话人区分，以及本地存储与跨设备同步怎么兼容。10 时发布后，先看它是否默认开启云端同步，再看 Vibe Coding 的提示词能不能直接粘进 Cursor 或 Claude Code。</p>
+        <h3>阿里把 Accio 的品牌共建做成上门服务，首批拟邀 100 家</h3>
+        <p>阿里巴巴全球 B2B 总裁张阔 11 月 30 日宣布，旗下全球电商 AI 工作台 Accio 启动品牌 AI 共建计划。首批拟邀 100 家品牌企业，由 FDE 团队上门，一对一共建可落地的 AI 方案。</p>
+        <p>Accio 官方称，已服务全球超过 1000 万中小企业客户。截至 11 月底，年度经常性收入突破 1 亿美元。它还称自己是全球垂直电商 AI Agent 第一。计划的目标是让 AI 从辅助问答进入品牌的增长和交付环节。</p>
+        <p>Accio 没有公布这 100 家品牌的名单、收费方式和交付周期。</p>
+        <p class="why"><b>看点</b>垂直 Agent 的难点不在模型，而在把品牌自己的商品、库存、订单和投放数据接进工作流。FDE 驻场说明标准化 API 还不够，前 100 家更像联合开发。ARR 1 亿美元是厂商口径，“垂直电商 AI Agent 第一”没有第三方榜单支撑。接下来看续费率、单品牌覆盖的 SKU 数，以及驻场方案能不能沉淀成可复制的模板。</p>
       </article>
 
     </div>
@@ -181,29 +193,29 @@
     </div>
     <div class="items">
 
-      <article class="card">
+      <article class="card" data-followup="2026-11-23">
         <div class="cmeta">
-          <span class="d">11/29 11:19</span>
-          <a class="src" href="https://m.huxiu.com/article/4909263.html?type=text" target="_blank" rel="noopener noreferrer">量子位 ↗</a>
+          <span class="d">12/01 04:54</span>
+          <a class="src" href="https://openai.com/index/people-must-remain-in-control-of-the-future/" target="_blank" rel="noopener noreferrer">OpenAI ↗</a>
         </div>
-        <h3>Claude 只看一段匿名审稿意见，就猜出 55% 的作者</h3>
-        <p>一篇 11 月 23 日更新到 arXiv 的论文，把 15,136 份从未公开的 ICML 2020 审稿意见逐份交给五个模型。它只问一句“这是谁写的”。Claude Fable 5.2 零样本猜对 55.4% 的作者。Claude Opus 5.5 为 48.8%。Gemini 4 Argon 37.7%，GPT-6.1 Sol 22.3%，DeepSeek V4.1 Flash 5.4%。论文原文见 <a href="https://arxiv.org/abs/2611.26216" target="_blank" rel="noopener noreferrer">arXiv 2611.26216</a>。</p>
-        <p>换成 398 份其他学术会议的私人审稿意见，Fable 5.2 的准确率仍有 56%。只算篇幅较长的常规意见，达到 68%。在 Reddit 上，对过去一年发帖超过 500 次的活跃用户，它仅凭一条评论猜中用户名的准确率为 69%，C++ 社区为 79%。对不常发帖的用户，准确率降到 2%。</p>
-        <p>论文还测了 AI 文本检测和厂商归属。Gemini 4 Carbon 对纯 AI 生成文本的检出率为 97%，与专用检测器 Pangram 4.1 持平。Fable 5.2 对 OpenAI、Anthropic、Google 三家模型文本的厂商归属准确率为 99.8%。但对其他八家厂商只有 35%，精确到模型版本只猜中 1,792 份中的 1 份。</p>
-        <p class="why"><b>看点</b>这项研究把“匿名”从身份信息问题变成了文风指纹问题。模型没有联网、没有候选人名单，只靠预训练里见过的文字；作者越活跃，越容易被认出来。对会议和期刊，双盲评审的技术前提正在松动；对普通用户，匿名发帖的边界也在变窄。论文是预印本，审稿意见来自 2020 年 ICML，换成 2026 年的模型和联网工具，结果可能更强；但这批审稿意见从未公开，预训练数据里不应该有，结论仍需独立复现。</p>
+        <h3>OpenAI 提出两条超级智能原则，第一条是相对人类能力的动态上限</h3>
+        <p>OpenAI 把“给超级智能设上限”写成了两条公司原则。第一条是相对人类能力的动态上限。第二条是跨过能力门槛前必须证明防护到位。文章由 Sam Altman、Greg Brockman 和 OpenAI 在 11 月 30 日联名发布。</p>
+        <p>OpenAI 说，即使模型完全对齐，能力远超人类理解时也可能超出控制。它提议用困惑度作为“模型 IQ”的近似，再配合其他评测；第一道门槛先看模型是否可监控。原则没有给出数字阈值，也没有说谁来认证。</p>
+        <p>这不是全新的想法。11 月 22 日，首席科学家 Jakub Pachocki 先提了共享的进步尺度和监控要求。这篇是公司层面的正式版本，并补上了 9 月暂停最强模型训练和评测的细节。OpenAI 说，那次暂停付出了竞争代价。</p>
+        <p class="why"><b>看点</b>真正决定它是不是约束的，是三个后续动作。第一，第一道门槛的具体分数。第二，第三方 evaluator 能不能看到训练内部。第三，别的实验室是否签同一套标准。如果只有 OpenAI 单方面放慢，原则就会变成竞争劣势。反过来，如果门槛写进合同或监管，它会影响下一代模型的训练时间表。</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">11/29 15:18</span>
-          <a class="src" href="https://www.163.com/dy/article/LCTN3RCC0511AQHO.html" target="_blank" rel="noopener noreferrer">机器之心 ↗</a>
+          <span class="d">11/30 13:42</span>
+          <a class="src" href="https://www.163.com/dy/article/LD03VRE80511AQHO.html" target="_blank" rel="noopener noreferrer">机器之心 ↗</a>
         </div>
-        <h3>机器人长程工作流评测：9 个前沿模型装进本体后全部 0 分</h3>
-        <p>11 月 28 日，Robots' Last Exam 公布首批 10 个真实工作场景、8 个工作场所、16 条完整工作流。评测让通用大模型直接当机器人“大脑”，只给最终交付要求，不给分步指令。Agent Mode 去掉本体约束，只保留两只悬浮夹爪和可移动相机。Embodied Mode 则把同一批模型装进仿真中的 Astribot S1 移动双臂机器人。项目说明见 <a href="https://robots-last-exam.com/" target="_blank" rel="noopener noreferrer">Robots' Last Exam 主页</a>。</p>
-        <p>Agent Mode 里，Claude Fable 5.2 完成 16 条工作流中的 5 条，成功率 31.25%。Claude Opus 5.5 完成 2 条，GPT-6.2 Astra 完成 1 条。切到 Embodied Mode，包括 Fable 5.2 和 Astra 在内的 9 个模型全部 0 分，没有完成任何一条。</p>
-        <p>子任务成绩好看得多。Opus 5.5 完成 48.75% 的独立子任务。GPT-6 Astra、Gemini 4 Carbon 和 Qwen4-Max 都超过 20%。差距来自起点：子任务从预设的正确中间状态开始，完整工作流每一步的起点都是模型上一步留下的物理结果。Fable 5.2 平均每条工作流跑约 5 小时，消耗 5,400 万输入 token 和 85 万输出 token。38% 的工具请求花在编程和文件操作上。</p>
-        <p>仿真与真机的对照做了三项任务：倒水、擦白板、提垃圾袋。同一套 Code-as-Policy 程序在仿真和真机两侧运行。真机整体成功率 85.6%，比仿真低 8 到 13 个百分点。</p>
-        <p class="why"><b>看点</b>这份考卷把“会做动作”和“能交付一份工作”分开了。子任务接近一半，完整工作流却接近团灭，说明误差会沿着工序累积，而不是被单步能力吸收。对做具身智能的团队，先补的是状态检查和回退机制：每一步结束时，模型能不能判断“这一步是否真的完成了”。RLE 只跑一次、主榜只在仿真里跑，结论还需要更多模型和真机复现；但它至少给了一个可验收的起点。</p>
+        <h3>把线性注意力的循环状态压到 6-bit，长推理准确率只差 FP32 不到 0.1 个点</h3>
+        <p>浙江大学、中科院自动化所等团队提出的 STEPQuant，把 Delta 规则的循环状态压到 6-bit。Qwen3.8-27B 在七个长推理任务上的平均准确率，与 FP32 状态的差距不到 0.1 个点。</p>
+        <p>方法分两步。它按“记忆寿命”分配比特：活得久的状态给更高精度。再按 key 行的影响分数做双轴拟合，同时处理行和列上出现的异常值。论文与代码见 <a href="https://arxiv.org/abs/2609.38169" target="_blank" rel="noopener noreferrer">arXiv 2609.38169</a>。</p>
+        <p>在 SGLang 里，6-bit 状态把每个请求的循环状态从 144 MiB 压到 28.6 MiB，压缩超过 5 倍。batch 512、4-bit 权重下，总服务显存从 419.73 GiB 降到 131.18 GiB，降幅 68.7%。状态更新快 2.91 倍。BF16 权重下，解码吞吐提升约 20%。</p>
+        <p>对照很刺眼。均匀 INT6 把 Qwen3.8-27B 七个长推理任务的平均准确率从 80.60% 拉到 45.04%。INT4 只剩 12.73%。STEPQuant 的 4-bit 配置反而超过均匀 INT8。</p>
+        <p class="why"><b>看点</b>线性注意力省掉了随序列增长的 KV cache，却把显存压力转到随并发增长的循环状态池。高并发服务里，状态池会先撞墙。这篇是技术报告，v2 在 11 月 19 日更新，不是同行评审论文。68.7% 是特定 batch 和 4-bit 权重下的数字，换成你的模型、并发和序列长度会变。先复现 6-bit 在长输出上的准确率，再谈上线。</p>
       </article>
 
     </div>
@@ -220,26 +232,14 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">11/29 14:53</span>
-          <a class="src" href="https://www.ithome.com/1/034/100.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+          <span class="d">11/30 22:09</span>
+          <a class="src" href="http://english.news.cn/20261130/9deceabc0eff45c7b768fa5a417642dd/c.html" target="_blank" rel="noopener noreferrer">新华社 ↗</a>
         </div>
-        <h3>优必选把 Walker S3 减到 59.3 公斤，算力提到 2070 TOPS</h3>
-        <p>优必选 11 月 29 日发布新一代工业人形机器人 Walker S3。身高 174 厘米，体重 59.3 公斤，比上一代下降 14.29%；全身 51 个自由度，支持 2 米/秒拟人行走。官方称开箱即开工，部署效率提升 38%。</p>
-        <p>算力从上一代提升 500%，达到 2070 TOPS，由 VLA 大模型驱动；新任务适配效率提升超过 50%。感知侧升级到 9 目分布式全景矩阵和 3MP 双目立体视觉，识别精度提升 46%。单次作业 8 小时，双电池支持 30 秒热插拔。</p>
-        <p>结构上采用模块化快拆，手臂和末端执行器可快换，故障修复时间下降 76%，总装复杂度降低 40%。线束数量减少 66%，螺丝数量减少 50%。供应链全链条国产化率超过 93%。</p>
-        <p class="why"><b>看点</b>工业人形机器人的竞争点正在从“能不能走”转到“坏了好不好修、换产线要多久”。59.3 公斤、30 秒换电、76% 的修复时间下降，都是为产线停机时间服务的指标。2070 TOPS 和 VLA 是厂商自报，缺少第三方在真实工位上的节拍测试；国产化率超过 93% 也不等于关键零部件不受制于人。采购方先要三样东西：连续 8 小时的节拍数据、换线后的重新标定时间、故障件的现场更换 SOP。</p>
-      </article>
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">11/29 13:13</span>
-          <a class="src" href="https://m-en.yna.co.kr/view/AEN20261129001300320?section=k-biz/index" target="_blank" rel="noopener noreferrer">韩联社 ↗</a>
-        </div>
-        <h3>韩联社称三星人形机器人将在 CES 2027 首次亮相</h3>
-        <p>韩联社 11 月 29 日援引业界人士报道，三星电子将在 CES 2027 上首次公开人形机器人。展会于 2027 年 1 月 6 日至 9 日在拉斯维加斯举行。上周四，三星已在首尔南部的机器人研究枢纽向董事会演示了原型，内容包括全身控制和用手臂、手抓取与操作物体。</p>
-        <p>三星今年 7 月成立机器人体验单元，直接向共同 CEO 卢泰文汇报。报道称，三星把人形机器人的重点放在手部操作。它把生产 Galaxy 折叠屏手机积累的精密加工和装配技术用到手上，目标是让机器人能可靠地抓取、翻转和重新放置物体。</p>
-        <p>韩联社的报道基于业界人士，三星没有公布机器人的型号、参数、价格或量产时间。CES 2027 的公开亮相距离现在还有五周多，现阶段能确认的只有董事会演示和参展计划。</p>
-        <p class="why"><b>看点</b>三星的强项在精密制造和供应链，不在模型。人形机器人的手部灵巧度，很大程度取决于微型减速器、触觉传感器和装配公差；这些恰好是三星手机产线能复用的能力。但“向董事会演示”和“在工厂连续干活”是两件事。接下来看三个指标：CES 现场能不能公开演示抓取不同材质，手部自由度是多少，以及三星会不会给出自家工厂的试点产线。</p>
+        <h3>中国把腿式机器人、专用关节和软件技术列入出口管制，12 月 29 日生效</h3>
+        <p>商务部、海关总署 11 月 30 日发布 2026 年第 63 号公告。公告对部分腿式机器人相关物项实施出口管制，12 月 29 日起正式实施。原文见<a href="https://www.mofcom.gov.cn:8443/zfxxgk/gkml/art/2026/art_ab666c4987634b348266a49ced981fc8.html" target="_blank" rel="noopener noreferrer">商务部网站</a>。</p>
+        <p>足式机器人只要满足一条就受控。含电池总重不低于 80 公斤，能在 55℃ 以上或 -30℃ 以下工作，有电台或卫星通信，最大速度不低于 20 公里/小时。续航、跳跃和攀越分别不低于 15 公里、60 厘米和 30 厘米；不含电池时重量门槛为 65 公斤。轮足机器人的四项门槛更高。</p>
+        <p>管制不止硬件。专门设计的机器人操作系统、仿真系统、云边端协同平台、数据采集与模型训练系统，都在清单里。机械臂设计、灵巧手、柔性关节、多模态感知、运动控制、任务决策、导航和多机协同等技术，也在清单里。基础研究用的运动与作业控制技术不在管制范围。出口要申请许可。</p>
+        <p class="why"><b>看点</b>这是一份专门针对腿式机器人的出口管制清单，而且把软件和技术一起管。对做硬件的团队，先对照参数表：重量、速度、续航、跳跃、攀越，任何一条越线都要重新算出口许可。对做软件的团队，机器人操作系统、仿真和数据训练系统如果“专门设计”用于受控机器人，也可能被纳入。12 月 29 日前只有一个月窗口，海外客户和联合研发要重新审合同。</p>
       </article>
 
     </div>
@@ -256,14 +256,14 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">11/30 06:27</span>
-          <a class="src" href="https://en.sedaily.com/world/2026/11/30/trump-says-nvidia-to-unveil-two-chips-that-will-make" target="_blank" rel="noopener noreferrer">首尔经济日报 ↗</a>
+          <span class="d">11/30 17:04</span>
+          <a class="src" href="https://www.cnfin.com/gs-lb/detail/20261130/4502036_1.html" target="_blank" rel="noopener noreferrer">新华财经 ↗</a>
         </div>
-        <h3>特朗普称英伟达很快推出两款新芯片，会让 Blackwell 过时</h3>
-        <p>特朗普 11 月 29 日在华盛顿对记者称，英伟达 CEO 黄仁勋“很快会推出两款新芯片”。他说新品性能大幅领先 Blackwell，“好到会让 Blackwell 过时”。他没有给出型号、规格、价格或发布时间，英伟达也没有公开确认。</p>
-        <p>特朗普同时称黄仁勋是“行业里最伟大的人物”，并说国会本周的听证会“会很有意思”。黄仁勋预计 11 月 30 日出席众议院情报委员会、外交事务委员会和对华特别委员会的闭门联席听证。12 月 2 日，他出席参议院银行委员会的公开听证。</p>
-        <p>背景是英伟达对华出口管制。彭博社此前报道，一台装有 Blackwell 芯片的英伟达机架式服务器出现在与中国相关的数据中心。Blackwell 被美国政府禁止出口到中国。截至报道发布，英伟达没有公开确认这一说法。</p>
-        <p class="why"><b>看点</b>这句话是政治表态，产品发布还谈不上。对采购方，最重要的是型号、显存、互联和功耗；这些一个都没有。Blackwell 的替代周期本来由英伟达路线图决定，现在被提前到总统的口头预告里。接下来看两个时间点：黄仁勋在国会听证上如何解释对华出口，以及英伟达会不会在下一场发布会或财报会上给出下一代产品的正式名称。如果只有“更快”没有规格，2027 年的采购计划不该为此改期。</p>
+        <h3>奇算光启再融超 5 亿元，天使系列累计近 10 亿元</h3>
+        <p>光计算公司奇算光启完成新一轮超 5 亿元融资，天使系列轮次累计融资近 10 亿元。资金将用于光计算芯片迭代、光电协同系统集成和 AI 基础设施软件研发。</p>
+        <p>公司称，约一年半完成 4×4、16×16、128×128 到 256×256 四代光计算芯片。256×256 在 2026 年 5 月完成回片，关键功能验证还在推进。配套电子控制芯片已完成验证级投片，2.5D 光电封装方案完成设计。</p>
+        <p>本轮由一家头部科技企业的战略投资方领投，一家全球顶级风险投资机构联合领投。博原资本、方广资本、复容投资、海望资本、龙芯创投、深创投、中科创星等跟投。老股东张江浩珩、BV 百度风投、高瓴创投等追加。</p>
+        <p class="why"><b>看点</b>光计算的卖点是矩阵乘法的能效，难点在光电转换、控制和 I/O。256×256 的阵列规模仍远小于一颗主流 GPU 的完整矩阵算力，单芯片吞吐和精度要靠系统补。融资能买时间，不能证明可商用。接下来看三个数：256×256 在真实 AI 任务上的有效算力、光电封装后的良率、以及软件栈能不能接 PyTorch。</p>
       </article>
 
     </div>
@@ -272,9 +272,9 @@
 
     <footer class="issue-footer">
       <div class="wrap">
-        <p>本期收录 2026 年 11 月 29 日 08:04 至 11 月 30 日 08:00（北京时间）之间发布的报道，共 8 条。检索时间 11/30 08:00。</p>
+        <p>本期收录 2026 年 11 月 30 日 08:00 至 12 月 1 日 08:00（北京时间）之间发布的报道，共 8 条。检索时间 12/01 08:00。</p>
     <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
-    <p class="sig">AI Daily · Issue 035 · 24h window · Generated 2026-11-30 08:00</p>
+    <p class="sig">AI Daily · Issue 036 · 24h window · Generated 2026-12-01 08:00</p>
       </div>
     </footer>
       </div>
@@ -287,13 +287,13 @@
           <span class="zh">AI DAILY</span>
           <span class="sep"></span>
           <span>Daily AI Brief</span>
-          <span class="issue-tag">Issue 035</span>
+          <span class="issue-tag">Issue 036</span>
         </div>
-        <h1 class="date">November 30, 2026<span class="weekday">MON</span></h1>
-        <p class="deck">XPeng put cars, boats, drones and three kinds of robot arms on one world action model and claims 12 benchmark firsts; the technical report is not out, and every score is self-reported. Claude named 55% of anonymous peer reviewers from a single review, while a new robotics exam scored nine frontier models at zero on complete jobs. Ant Group also open-sourced a 6B image model, and Tencent turned voice input into an AI-native assistant.</p>
-        <div class="metabar"><span class="pill">Issue 035</span>
+        <h1 class="date">December 1, 2026<span class="weekday">TUE</span></h1>
+        <p class="deck">Anthropic pushed pretraining of its next model from November to January, at least six weeks, and set a 14-day waiting period on recursive self-improvement. On the same day, China placed legged robots, specialised joints and the software behind them under export controls, while Alibaba's Qwen4-Max API reached 100+ tokens/s with no price change.</p>
+        <div class="metabar"><span class="pill">Issue 036</span>
       <span class="dot"></span>
-      <span>Window Nov 29, 08:04 – Nov 30, 08:00</span>
+      <span>Window Nov 30, 08:00 – Dec 1, 08:00</span>
       <span class="dot"></span>
       <span>8 stories</span>
       <span class="dot"></span>
@@ -318,15 +318,15 @@
       <ol class="tldr" id="tldr-en">
     <li>
       <span class="idx">01</span>
-      <p><b>XPeng unveiled WorldGPT, one set of weights for cars, boats, drones and three kinds of robot arms, and says it ranks first on 12 public benchmarks across driving, manipulation, vision and video generation.</b> The technical report is not out, the results are dated November 12, and every score is self-reported.</p>
+      <p><b>Anthropic pushed pretraining of its next model from November to January, at least six weeks, and set a 14-day waiting period on recursive self-improvement.</b> The company says no incident triggered the move; it also fixed more than 18,000 internal security issues and moved more than 100 engineers.</p>
     </li>
     <li>
       <span class="idx">02</span>
-      <p><b>Trump said Nvidia will soon ship two new chips that are far ahead of Blackwell and will make it obsolete.</b> He gave no names, specs or dates, and Nvidia has not publicly confirmed the claim; Jensen Huang testifies on export controls this week.</p>
+      <p><b>China imposed export controls on legged robots, specialised joints, software and technology, effective December 29.</b> A footed robot triggers a licence if any one limit is crossed, including 80 kg with battery or a top speed of 20 km/h.</p>
     </li>
     <li>
       <span class="idx">03</span>
-      <p><b>A paper gave 15,136 never-published ICML 2020 reviews to Claude Fable 5.2, which named the right author 55.4% of the time with no web access.</b> On active Reddit users, it named the username behind 69% of comments from a single post.</p>
+      <p><b>STEPQuant cut the recurrent state of linear attention to 6 bits, and Qwen3.8-27B lost less than 0.1 point on long-reasoning accuracy versus FP32.</b> In SGLang, per-request state fell from 144 MiB to 28.6 MiB, and total serving memory dropped by up to 68.7%.</p>
     </li>
       </ol>
 
@@ -341,25 +341,37 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">11/29 09:25</span>
-          <a class="src" href="https://www.163.com/dy/article/LCT2S00D05568W0A.html" target="_blank" rel="noopener noreferrer">Synced ↗</a>
+          <span class="d">11/30 22:26</span>
+          <a class="src" href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2" target="_blank" rel="noopener noreferrer">Dario Amodei ↗</a>
         </div>
-        <h3>XPeng puts six robot bodies on one world model, claims 12 benchmark firsts</h3>
-        <p>XPeng unveiled WorldGPT at its annual tech day. The company calls it the first world action model that shares one set of weights across six embodiments: cars, boats, drones, single-arm robots, dual-arm robots and humanoids. Given about one second of camera video and an instruction, it predicts several seconds of multi-view video, action trajectories, depth and segmentation, and explains its decisions in plain language.</p>
-        <p>XPeng says the model ranks first on 12 public benchmarks across driving, manipulation, visual understanding and video generation. On the Waymo Open Dataset end-to-end challenge it reports an RFS of 8.3132. That dataset contains 4,021 long-tail scenarios, which the company says occur in less than 0.003% of real driving. On Meta-World MT50 it reports a 95.2% average success rate and also ranks first on LIBERO-Pro 2.0. The scores and project notes are on the <a href="https://worldgpt-1.github.io/" target="_blank" rel="noopener noreferrer">WorldGPT project page</a>.</p>
-        <p>Deployment follows a teacher-student split. XPeng says TuringPAI cuts inference cost by up to 40x, and TuringPAI-Drive generates trajectories at 12 Hz on Nvidia Orin-X with a 1.2% deviation from the full-token baseline. It plans to push the model to Orin-X cars by OTA. Its X-World 1.6 simulator cuts control latency to 426 ms.</p>
-        <p class="why"><b>Why it matters</b>Beyond the 12 first places, the question is whether one set of weights can survive on a car's chip. The project page dates the benchmark results to November 12, the technical report is “coming soon”, and there is no independent rerun, data mix or failure analysis. Embodied teams should try to reproduce three things first: long-horizon consistency from one second of input, accuracy loss after distillation to Orin-X, and which layers actually transfer across embodiments. The simulation and data loop are usable today; the “12 SOTA” conclusion is not.<br><b>Another angle</b>Pushing the model to the existing Orin-X fleet spreads the cost of the driving hardware over a new software feature. If 12 Hz and the 1.2% deviation hold on production cars, the upgrade bill lands on software and validation, and the pressure to swap chips is smaller.</p>
+        <h3>Anthropic pushes next-model pretraining to January and puts a 14-day brake on self-improvement</h3>
+        <p>Anthropic has pushed pretraining of its next model from November to January, a delay of at least six weeks. CEO Dario Amodei said in a November 30 essay that the decision was proactive, not a response to a safety or security incident, and that there was no credible sign one had occurred.</p>
+        <p>The time goes into weight security and alignment. Anthropic also turned its brake on recursive self-improvement into a rule: for 14 days after training a frontier model, it will not use that model for research aimed at improving the next one. Amodei proposed a 60- to 90-day waiting period in legislation.</p>
+        <p>The company moved dozens of engineers from reinforcement learning, pretraining and inference into alignment, security, monitoring and safeguards, and is moving more than 100 others. It built restricted compute clusters for its most sensitive models and fixed more than 18,000 internal security issues. It also delayed some model launches and limited full internal deployment of one frontier model.</p>
+        <p class="why"><b>Why it matters</b>This is not a capability launch. It moves the date when the next Claude can start training, and the 14-day rule is Anthropic’s first RSI brake concrete enough to write into a contract. It covers only one use: a new model improving the next generation. Basic research and small-scale experiments are exempt. Watch two things: whether the delay extends in January, and whether other frontier labs adopt the same waiting period.<br><b>Another angle</b> Anthropic listed on Nasdaq on November 19. <a href="https://fortune.com/2026/11/30/anthropic-delays-next-ai-model-safety-shares-rise-dario-amodei/" target="_blank" rel="noopener noreferrer">Fortune</a> reported that its shares rose about 7% at the open after the delay. The market read “slower” as a safety premium, but that premium has to be paid back by the next model’s competitiveness.</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">11/29 18:57</span>
-          <a class="src" href="https://m.ithome.com/html/1034198.htm" target="_blank" rel="noopener noreferrer">IT Home ↗</a>
+          <span class="d">11/30 18:43</span>
+          <a class="src" href="https://www.ithome.com/1/034/656.htm" target="_blank" rel="noopener noreferrer">IT Home ↗</a>
         </div>
-        <h3>Ant Group's Bailing opens a 6B text-to-image model that tops the open-weight chart</h3>
-        <p>Ant Group's Bailing team open-sourced Ming-Image-0.2-Design on November 29. The model has 6 billion parameters, and its weights are on Hugging Face and ModelScope. The team says the update improves complex composition, lighting and text rendering for e-commerce hero images, UI mockups and interior renders.</p>
-        <p>On Artificial Analysis's AA-Image-T2I v2.1 leaderboard, it ranks first among open-weight text-to-image models. The previous Ming-Image-0.1-Design-Layer could split a design into transparent layers; the new layer model goes down to character parts, with one example producing 35 sub-layers. Only the image generator is open-sourced this week. The layer model is due next week.</p>
-        <p class="why"><b>Why it matters</b>6B is small enough to run on a single GPU, so e-commerce and design teams can keep product images on their own machines instead of sending them to an API. A leaderboard rank only shows relative performance on public prompts, not on a catalog of products. Test three things first: Chinese text rendering, hands and props in crowded scenes, and whether the 35-layer output can be consumed by Figma or After Effects without manual renaming. The editing pipeline is incomplete until the layer model ships.</p>
+        <h3>Qwen4-Max API hits 100+ tokens/s with all three prices unchanged</h3>
+        <p>Alibaba's Qwen team said on November 30 that the Qwen4-Max API now outputs more than 100 tokens per second, with no price change. Cached input remains RMB 0.5 per million tokens, uncached input RMB 10 and output RMB 30.</p>
+        <p>Qwen4-Max is a 2.4-trillion-parameter mixture-of-experts model with native vision and a one-million-token context window. The team says it ranks near the top of third-party evaluations including CodeArena, Agents' Last Exam, Arena 3D, DesignArena and Vals Index.</p>
+        <p>The announcement gave no test conditions and no p95 latency. The 100+ figure is output speed, not end-to-end task time; longer inputs and more tool calls will dilute the gain.</p>
+        <p class="why"><b>Why it matters</b>For coding and agent teams, output speed decides how long one job takes. With prices unchanged, cost per task falls only if output length stays the same. Test three things on your own workload: sustained speed on long outputs, cache hit rate, and time to first token at a one-million-token context. The vendor's 100+ number needs an independent rerun.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/30 11:21</span>
+          <a class="src" href="http://www.eeo.com.cn/2026/1130/1107871.shtml" target="_blank" rel="noopener noreferrer">Economic Observer ↗</a>
+        </div>
+        <h3>StepFun claims the anonymous HungerG model as an early Step 5 build</h3>
+        <p>StepFun released a teaser video on November 30 with the line “HungerG, step into the light. Step 5 is coming.”, claiming the anonymous model that had drawn attention in overseas developer circles. Chairman Yin Qi said HungerG is an early test version of Step 5, built on the same architecture as Step 5 Preview but smarter and more efficient.</p>
+        <p>HungerG had landed on the OpenCode and Qoder coding platforms without disclosing its team, architecture or parameter count, and reached the top three in weekly calls on OpenCode. StepFun gave no release date, weights, price or context length for Step 5.</p>
+        <p class="why"><b>Why it matters</b>The interesting part is the order of distribution: the model entered developers' workflows anonymously, and the lab claimed it later. A top-three call ranking shows that people used it, not that it leads on capability; platform promotion, free quota or task mix can all move that number. For developers, the useful move is to archive HungerG's results on coding tasks and rerun the same tasks once Step 5 ships weights or an API. Without either, it should not go into a production shortlist.</p>
       </article>
 
     </div>
@@ -376,14 +388,14 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">11/29 16:33</span>
-          <a class="src" href="https://www.163.com/dy/article/LCTRBQ9R0511CPVM.html" target="_blank" rel="noopener noreferrer">Kuai Technology ↗</a>
+          <span class="d">11/30 16:39</span>
+          <a class="src" href="https://www.jiemian.com/article/15391279.html" target="_blank" rel="noopener noreferrer">Jiemian News ↗</a>
         </div>
-        <h3>Tencent turns voice input into an AI-native assistant, launching Chatterfly today</h3>
-        <p>Tencent said on November 29 that it will launch Chatterfly, an AI-native voice assistant, at 10:00 on November 30. The product is not a speech-to-text keyboard. It reads context and intent, then turns spoken fragments into structured emails, weekly reports and proposals.</p>
-        <p>The first release ships six scene skills: meeting notes, work reports, project updates, marketing copy, email polishing and prompt optimization for vibe coding. It also handles text creation, live translation and information extraction. A shortcut calls it from inside WeChat and QQ. The model underneath is Tencent's Hunyuan multimodal stack.</p>
-        <p>Chatterfly has been in beta since September on macOS, Windows and Android; iOS is still listed as coming soon. Tencent says voice transcripts and recordings stay on the local machine and are not uploaded. It also says the product was tuned for commuting, exercise, noisy rooms and weak networks.</p>
-        <p class="why"><b>Why it matters</b>Voice assistants live or die on the last step, not on recognition accuracy. Chatterfly narrows the model to six office templates, which makes output easier to accept or reject. The real tests are factual fidelity after a long spoken edit, speaker separation in a multi-person meeting, and how local storage coexists with cross-device sync. After the 10:00 launch, check whether cloud sync is on by default, and whether the vibe-coding prompts paste cleanly into Cursor or Claude Code.</p>
+        <h3>Alibaba turns Accio brand onboarding into an on-site service, starting with 100 brands</h3>
+        <p>Alibaba's global B2B president Zhang Kuo said on November 30 that Accio, its global e-commerce AI workspace, is starting a brand co-build programme. The first cohort is planned at 100 brands, with forward-deployed engineering teams working on site to build deployable AI systems one brand at a time.</p>
+        <p>Accio says it already serves more than 10 million small and medium-sized business customers, and that annual recurring revenue passed USD 100 million by the end of November. It calls itself the world's leading vertical e-commerce AI agent. The programme aims to move AI from question answering into brand growth and delivery.</p>
+        <p>Accio did not disclose the list of brands, pricing or delivery timelines.</p>
+        <p class="why"><b>Why it matters</b>The hard part of a vertical agent is not the model. It is wiring a brand's products, inventory, orders and ad data into the workflow. On-site engineers suggest that a standard API is not enough, and the first 100 brands look more like joint development. The USD 100 million ARR figure is company-reported, and the “leading vertical e-commerce agent” claim has no third-party ranking behind it. Watch renewals, the number of SKUs covered per brand, and whether the on-site work turns into reusable templates.</p>
       </article>
 
     </div>
@@ -398,29 +410,29 @@
     </div>
     <div class="items">
 
-      <article class="card">
+      <article class="card" data-followup="2026-11-23">
         <div class="cmeta">
-          <span class="d">11/29 11:19</span>
-          <a class="src" href="https://m.huxiu.com/article/4909263.html?type=text" target="_blank" rel="noopener noreferrer">QbitAI ↗</a>
+          <span class="d">12/01 04:54</span>
+          <a class="src" href="https://openai.com/index/people-must-remain-in-control-of-the-future/" target="_blank" rel="noopener noreferrer">OpenAI ↗</a>
         </div>
-        <h3>Claude names 55% of anonymous reviewers from a single review</h3>
-        <p>A paper updated on arXiv on November 23 gave 15,136 never-published ICML 2020 reviews to five models and asked one question: who wrote this? Claude Fable 5.2 named the right author 55.4% of the time with no web access, tools or candidate list. Claude Opus 5.5 reached 48.8%, Gemini 4 Argon 37.7%, GPT-6.1 Sol 22.3% and DeepSeek V4.1 Flash 5.4%. The paper is <a href="https://arxiv.org/abs/2611.26216" target="_blank" rel="noopener noreferrer">arXiv 2611.26216</a>.</p>
-        <p>On 398 private reviews from other conferences, Fable 5.2 stayed at 56%. On longer regular reviews it reached 68%. On Reddit, it named the user behind 69% of comments from people who posted more than 500 times in the past year; in C++ communities the rate was 79%. For infrequent posters it fell to about 2%.</p>
-        <p>The paper also tested AI-text detection and lab attribution. Gemini 4 Carbon detected 97% of pure AI text, matching the dedicated Pangram 4.1 detector. Fable 5.2 identified the lab behind text from OpenAI, Anthropic and Google with 99.8% accuracy, but only 35% for eight other labs; it named the exact model version in just one of 1,792 texts.</p>
-        <p class="why"><b>Why it matters</b>The study turns anonymity from a metadata problem into a style problem. The model had no web access and no candidate list; it relied on writing it had seen in pretraining. The more someone publishes, the easier they are to pick out. Double-blind review now has a technical hole, and ordinary pseudonymous posting is less private than it looks. The paper is a preprint, and the reviews come from ICML 2020. A 2026 model with web access could do better, while the old, never-public reviews make contamination less likely. The result still needs independent replication.</p>
+        <h3>OpenAI proposes two superintelligence principles, starting with a moving cap relative to people</h3>
+        <p>OpenAI has turned “put limits on superintelligence” into two company principles: a moving cap on how far it surpasses people, and a requirement to show safeguards are in place before crossing capability thresholds. Sam Altman, Greg Brockman and OpenAI published the post on November 30.</p>
+        <p>OpenAI says that even a perfectly aligned system may be beyond control if it far exceeds human understanding. It proposes perplexity, its closest approximation of model IQ, alongside other evaluations, with the first threshold focused on whether a model can be monitored. The principles give no numeric cutoff and no certifier.</p>
+        <p>The idea is not entirely new. On November 22, chief scientist Jakub Pachocki proposed shared measures of progress and monitoring requirements; this post is the company-level version and adds detail on the September pause in training and evaluation of its most capable models. OpenAI says that pause carried a competitive cost.</p>
+        <p class="why"><b>Why it matters</b>Three later moves will decide whether this is a constraint: the actual score for the first threshold, whether third-party evaluators can see inside training, and whether other labs sign the same standard. If only OpenAI slows down, the principles become a competitive disadvantage. If the thresholds enter contracts or regulation, they will change the training schedule for the next generation of models.</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">11/29 15:18</span>
-          <a class="src" href="https://www.163.com/dy/article/LCTN3RCC0511AQHO.html" target="_blank" rel="noopener noreferrer">Synced ↗</a>
+          <span class="d">11/30 13:42</span>
+          <a class="src" href="https://www.163.com/dy/article/LD03VRE80511AQHO.html" target="_blank" rel="noopener noreferrer">Machine Heart ↗</a>
         </div>
-        <h3>A new robotics exam gives nine frontier models zero on complete jobs</h3>
-        <p>Robots' Last Exam published its first set on November 28: 10 real workplaces, eight scenes and 16 complete workflows. The benchmark gives a general model the final deliverable, not step-by-step instructions. In Agent Mode, the model controls two floating grippers and a movable camera with no body constraints. In Embodied Mode, the same model is placed inside a simulated Astribot S1 mobile dual-arm robot. The project is at <a href="https://robots-last-exam.com/" target="_blank" rel="noopener noreferrer">robots-last-exam.com</a>.</p>
-        <p>In Agent Mode, Claude Fable 5.2 completed 5 of 16 workflows, a 31.25% success rate. Claude Opus 5.5 completed two, and GPT-6.2 Astra completed one. In Embodied Mode, all nine models, including Fable 5.2 and Astra, scored zero: none completed a single workflow.</p>
-        <p>Subtasks look much better. Opus 5.5 completed 48.75% of independent subtasks, and GPT-6 Astra, Gemini 4 Carbon and Qwen4-Max each cleared more than 20%. The gap comes from the starting state. A subtask begins from a known-good intermediate state; a full workflow begins from whatever the model left behind. Fable 5.2 averaged about five hours and 54 million input tokens plus 850,000 output tokens per workflow, and spent 38% of its tool calls on coding and file operations.</p>
-        <p>The team also ran three tasks, pouring water, erasing a whiteboard and lifting a trash bag, on both simulation and a real robot with the same code-as-policy program. Real-world success was 85.6%, 8 to 13 percentage points below simulation.</p>
-        <p class="why"><b>Why it matters</b>The exam separates “can do an action” from “can deliver a job”. Near-half subtask success with near-zero full workflows means errors accumulate across steps instead of being absorbed by a single skill. Embodied teams should invest in state checks and rollback, not just more demonstrations: at the end of each step, can the model tell whether the step actually succeeded? RLE runs each combination once, mostly in simulation, so the result needs more models and real-world replication. It is still a useful, checkable starting line.</p>
+        <h3>Linear attention's recurrent state squeezed to 6 bits, with long-reasoning accuracy within 0.1 point of FP32</h3>
+        <p>STEPQuant, a method from Zhejiang University, the Chinese Academy of Sciences' Institute of Automation and other institutions, compresses the recurrent state of Delta-rule linear attention to 6 bits. On Qwen3.8-27B, average accuracy across seven long-reasoning tasks is less than 0.1 point below the FP32 state.</p>
+        <p>It works in two steps. Bits are allocated by memory lifetime, so state that persists longer gets higher precision. A key-row-aware dual-axis fit then handles outliers that appear along both rows and columns. The paper and code are on <a href="https://arxiv.org/abs/2609.38169" target="_blank" rel="noopener noreferrer">arXiv 2609.38169</a>.</p>
+        <p>In SGLang, the 6-bit state cuts per-request recurrent state from 144 MiB to 28.6 MiB, more than 5x compression. At batch 512 with 4-bit weights, total serving memory falls from 419.73 GiB to 131.18 GiB, a 68.7% drop. State updates are 2.91x faster, and decode throughput rises about 20% with BF16 weights.</p>
+        <p>The contrast is stark: uniform INT6 drops Qwen3.8-27B's average accuracy on the seven tasks from 80.60% to 45.04%, and INT4 leaves 12.73%. STEPQuant's 4-bit configuration beats uniform INT8.</p>
+        <p class="why"><b>Why it matters</b>Linear attention removes the KV cache that grows with sequence length, but moves the memory pressure to a state pool that grows with concurrency. Under high concurrency, the pool hits the wall first. This is a technical report, updated to v2 on November 19, not a peer-reviewed paper; 68.7% is a specific batch and 4-bit-weight number and will move with your model, concurrency and sequence length. Reproduce the 6-bit accuracy on long outputs before talking about deployment.</p>
       </article>
 
     </div>
@@ -437,26 +449,14 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">11/29 14:53</span>
-          <a class="src" href="https://www.ithome.com/1/034/100.htm" target="_blank" rel="noopener noreferrer">IT Home ↗</a>
+          <span class="d">11/30 22:09</span>
+          <a class="src" href="http://english.news.cn/20261130/9deceabc0eff45c7b768fa5a417642dd/c.html" target="_blank" rel="noopener noreferrer">Xinhua ↗</a>
         </div>
-        <h3>UBTech cuts Walker S3 to 59.3 kg and raises compute to 2,070 TOPS</h3>
-        <p>UBTech released Walker S3, its next industrial humanoid, on November 29. It stands 174 cm, weighs 59.3 kg, 14.29% less than the previous generation, and has 51 degrees of freedom. It walks at 2 m/s. The company says it can start work out of the box and deploys 38% faster.</p>
-        <p>Compute rises 500% to 2,070 TOPS and runs a VLA model. UBTech says new-task adaptation is more than 50% faster. The sensing package uses nine cameras in a panoramic matrix plus 3MP stereo vision, with a 46% gain in recognition accuracy. A single charge lasts eight hours, and two batteries hot-swap in 30 seconds.</p>
-        <p>The body uses modular quick-release parts for arms and end effectors. UBTech says repair time falls 76% and assembly complexity drops 40%; wiring is down 66% and screws are down 50%. More than 93% of the supply chain is domestic.</p>
-        <p class="why"><b>Why it matters</b>Industrial humanoids are now competing on uptime, not on whether they can walk. The 59.3 kg frame, 30-second battery swap and 76% repair-time cut all target line stoppage. The 2,070 TOPS and VLA figures are the company's own, with no independent cycle-time test on a real workstation. A 93% domestic supply chain also does not mean every critical part is free of foreign dependence. Buyers should ask for three things: eight-hour cycle data, recalibration time after a line change, and an on-site replacement SOP.</p>
-      </article>
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">11/29 13:13</span>
-          <a class="src" href="https://m-en.yna.co.kr/view/AEN20261129001300320?section=k-biz/index" target="_blank" rel="noopener noreferrer">Yonhap ↗</a>
-        </div>
-        <h3>Yonhap: Samsung to unveil its first humanoid robot at CES 2027</h3>
-        <p>Samsung Electronics will show its first humanoid robot at CES 2027 in Las Vegas from January 6 to 9, Yonhap reported on November 29, citing industry officials. Last Thursday the company demonstrated a prototype to its board at its robotics research hub in southern Seoul. The demo covered full-body control and picking up and manipulating objects with its arms and hands.</p>
-        <p>Samsung set up a robotics experience unit in July that reports directly to co-CEO Roh Tae-moon. The report says Samsung is focusing on hands, applying precision machining and assembly know-how from its Galaxy foldable phones so the robot can grasp, turn and reposition objects reliably.</p>
-        <p>The report rests on industry officials. Samsung has not published a model name, specifications, price or production date. The public debut is still more than five weeks away, so the confirmed facts are the board demo and the plan to exhibit at CES.</p>
-        <p class="why"><b>Why it matters</b>Samsung's edge is not a foundation model; it is precision manufacturing and supply chain. Hand dexterity depends on tiny reducers, tactile sensors and assembly tolerances, all of which Samsung's phone lines already understand. A board demo is not the same as a full shift on a factory floor. Watch three things at CES: whether the robot grasps different materials in public, how many degrees of freedom each hand has, and whether Samsung names a pilot line inside its own plants.</p>
+        <h3>China puts legged robots, specialised joints and robot software under export controls from December 29</h3>
+        <p>China's Ministry of Commerce and General Administration of Customs issued Announcement No. 63 of 2026 on November 30, placing certain legged-robot items under export controls from December 29. The full text is on the <a href="https://www.mofcom.gov.cn:8443/zfxxgk/gkml/art/2026/art_ab666c4987634b348266a49ced981fc8.html" target="_blank" rel="noopener noreferrer">ministry's website</a>.</p>
+        <p>A footed robot is controlled if it meets any one limit: 80 kg or more with battery at rated load, or 65 kg or more without; stable operation at 55°C or above, or -30°C or below; radio or satellite communications; a top speed of 20 km/h or more; range of 15 km or more; a jump of 60 cm or more; or a climb of 30 cm or more. Wheel-legged robots face higher speed, range, jump and climb thresholds.</p>
+        <p>The controls go beyond hardware. Specially designed robot operating systems, simulation systems, cloud-edge-device platforms, and data-collection and model-training systems are covered, along with technologies for arm design, dexterous hands, flexible joints, multimodal sensing, motion and task control, navigation and multi-robot coordination. Motion-control technology for basic research is exempt. Exports require a licence.</p>
+        <p class="why"><b>Why it matters</b>This is an export-control list aimed specifically at legged robots, and it covers software and technology as well as hardware. Hardware teams should check the parameter table first: weight, speed, range, jump and climb. Any one line crossed means a licence calculation. Software teams should check whether their robot OS, simulator or training stack is “specially designed” for a controlled robot. With only a month before December 29, overseas customers and joint-development contracts need a fresh review.</p>
       </article>
 
     </div>
@@ -473,14 +473,14 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">11/30 06:27</span>
-          <a class="src" href="https://en.sedaily.com/world/2026/11/30/trump-says-nvidia-to-unveil-two-chips-that-will-make" target="_blank" rel="noopener noreferrer">Seoul Economic Daily ↗</a>
+          <span class="d">11/30 17:04</span>
+          <a class="src" href="https://www.cnfin.com/gs-lb/detail/20261130/4502036_1.html" target="_blank" rel="noopener noreferrer">Xinhua Finance ↗</a>
         </div>
-        <h3>Trump says Nvidia will ship two new chips that make Blackwell obsolete</h3>
-        <p>President Trump told reporters in Washington on November 29 that Nvidia CEO Jensen Huang will soon release two new chips that are far ahead of Blackwell and “so good they'll make Blackwell obsolete”. He gave no model names, specifications, prices or dates. Nvidia has not publicly confirmed the claim.</p>
-        <p>Trump also called Huang “the greatest figure the industry has ever had” and said this week's congressional hearings “will be interesting”. Huang is expected to appear at a closed-door joint session of three House committees on November 30 and at an open Senate Banking Committee hearing on December 2.</p>
-        <p>The backdrop is export control. Bloomberg reported that an Nvidia rack-scale server with Blackwell chips was installed at a China-linked data center. Blackwell is barred from export to China. Nvidia has not publicly confirmed the claim.</p>
-        <p class="why"><b>Why it matters</b>This is a political statement, not a product launch. Buyers still lack the four things that matter: model name, memory, interconnect and power. Blackwell's replacement cycle was supposed to be set by Nvidia's roadmap, and now it has been moved into a presidential aside. Watch two dates: how Huang explains China exports at the hearings, and whether Nvidia puts a formal name on the next part at its next event or earnings call. Without specs, a 2027 procurement plan should not move.</p>
+        <h3>Qishan Guangqi raises another RMB 500m, taking its angel series close to RMB 1bn</h3>
+        <p>Optical-computing company Qishan Guangqi has closed a new round of more than RMB 500 million, bringing its angel series to nearly RMB 1 billion. The money goes to optical chip iteration, optoelectronic system integration and AI infrastructure software.</p>
+        <p>The company says it has moved through four generations of optical chips in about 18 months, from 4×4 and 16×16 to 128×128 and 256×256. The 256×256 chip came back from the foundry in May 2026, and functional verification is still under way. Its electronic control chip has completed validation tape-out, and a 2.5D optoelectronic packaging design is done.</p>
+        <p>The round was led by a strategic investor from a large technology company, with a global venture firm co-leading. Boyuan Capital, Fangguang Capital, Furong Investment, Haiwang Capital, Loongson Venture, Shenzhen Capital Group and Zhongke Chuangxing joined, while existing investors including Zhangjiang Haohong, BV Baidu Ventures and Gaorong Ventures followed on.</p>
+        <p class="why"><b>Why it matters</b>Optical computing sells energy efficiency on matrix multiplication; the hard parts are optical-electrical conversion, control and I/O. A 256×256 array is still far below the full matrix throughput of a mainstream GPU, so throughput and precision have to be recovered at the system level. The funding buys time, not proof of commercial use. Watch three numbers: useful throughput on real AI tasks, yield after optoelectronic packaging, and whether the software stack can plug into PyTorch.</p>
       </article>
 
     </div>
@@ -489,9 +489,9 @@
 
     <footer class="issue-footer">
       <div class="wrap">
-        <p>This issue covers reports published between November 29, 08:04 and November 30, 08:00 (Beijing time): 8 stories. Compiled at 11/30 08:00.</p>
+        <p>This issue covers reports published between November 30, 08:00 and December 1, 08:00 (Beijing time): 8 stories. Compiled at 12/01 08:00.</p>
     <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
-    <p class="sig">AI Daily · Issue 035 · 24h window · Generated 2026-11-30 08:00</p>
+    <p class="sig">AI Daily · Issue 036 · 24h window · Generated 2026-12-01 08:00</p>
       </div>
     </footer>
       </div>
@@ -516,8 +516,15 @@
       <!-- ARCHIVE_SIDEBAR_ZH:START -->
       <div class="archive-lang" data-lang="zh">
       <details class="archive-month" open>
+        <summary><span>2026 年 12 月</span><span class="am-count">01</span></summary>
+        <a class="archive-link is-current" href="daily-ai/web/2026-12-01.html" title="Anthropic 把下一代模型预训练推迟六周，先给自我改进装上 14 天限速">
+          <span class="a-date">2026.12.01 <em>TUE</em></span>
+          <span class="a-head">Anthropic 把下一代模型预训练推迟六周，先给自我改进装上 14 天限速</span>
+        </a>
+      </details>
+      <details class="archive-month">
         <summary><span>2026 年 11 月</span><span class="am-count">29</span></summary>
-        <a class="archive-link is-current" href="daily-ai/web/2026-11-30.html" title="小鹏把六类本体的动作塞进一个模型，称在 12 个公开榜单排第一">
+        <a class="archive-link" href="daily-ai/web/2026-11-30.html" title="小鹏把六类本体的动作塞进一个模型，称在 12 个公开榜单排第一">
           <span class="a-date">2026.11.30 <em>MON</em></span>
           <span class="a-head">小鹏把六类本体的动作塞进一个模型，称在 12 个公开榜单排第一</span>
         </a>
@@ -666,8 +673,15 @@
       <!-- ARCHIVE_SIDEBAR_EN:START -->
       <div class="archive-lang" data-lang="en" hidden>
       <details class="archive-month" open>
+        <summary><span>December 2026</span><span class="am-count">01</span></summary>
+        <a class="archive-link is-current" href="daily-ai/web/2026-12-01-en.html" title="Anthropic pushes next-model pretraining to January and puts a 14-day brake on self-improvement">
+          <span class="a-date">2026.12.01 <em>TUE</em></span>
+          <span class="a-head">Anthropic pushes next-model pretraining to January and puts a 14-day brake on self-improvement</span>
+        </a>
+      </details>
+      <details class="archive-month">
         <summary><span>November 2026</span><span class="am-count">29</span></summary>
-        <a class="archive-link is-current" href="daily-ai/web/2026-11-30-en.html" title="XPeng puts six robot bodies on one world model, claims 12 benchmark firsts">
+        <a class="archive-link" href="daily-ai/web/2026-11-30-en.html" title="XPeng puts six robot bodies on one world model, claims 12 benchmark firsts">
           <span class="a-date">2026.11.30 <em>MON</em></span>
           <span class="a-head">XPeng puts six robot bodies on one world model, claims 12 benchmark firsts</span>
         </a>

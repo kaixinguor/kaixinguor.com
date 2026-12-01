@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · December 1, 2026</title>
+<meta name="description" content="AI Daily Issue 036, December 1, 2026: Anthropic delays next-model pretraining by six weeks; China imposes export controls on legged robots; Qwen4-Max API reaches 100+ tokens/s; StepFun claims HungerG as a Step 5 preview; OpenAI proposes two superintelligence principles; STEPQuant compresses recurrent states to 6 bits; Qishan Guangqi raises nearly RMB 1bn.">
+<meta property="og:title" content="AI Daily · December 1, 2026">
+<meta property="og:description" content="AI Daily Issue 036, December 1, 2026: Anthropic delays next-model pretraining by six weeks; China imposes export controls on legged robots; Qwen4-Max API reaches 100+ tokens/s; StepFun claims HungerG as a Step 5 preview; OpenAI proposes two superintelligence principles; STEPQuant compresses recurrent states to 6 bits; Qishan Guangqi raises nearly RMB 1bn.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-01-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-11-30T08:00:00+08:00/2026-12-01T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-01-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-01.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-01-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">AI Daily</a>
+      <a href="../../economy.html">Economic Daily</a>
+      <a href="../../education.html">Education Daily</a>
+      <a href="../../psychology.html">Psychology Daily</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2026-12-01.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 036</span>
+    </div>
+    <h1 class="date">December 1, 2026<span class="weekday">TUE</span></h1>
+    <p class="deck">Anthropic pushed pretraining of its next model from November to January, at least six weeks, and set a 14-day waiting period on recursive self-improvement. On the same day, China placed legged robots, specialised joints and the software behind them under export controls, while Alibaba's Qwen4-Max API reached 100+ tokens/s with no price change.</p>
+    <div class="metabar"><span class="pill">Issue 036</span>
+      <span class="dot"></span>
+      <span>Window Nov 30, 08:00 – Dec 1, 08:00</span>
+      <span class="dot"></span>
+      <span>8 stories</span>
+      <span class="dot"></span>
+      <span>14 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#models"><span class="n">01</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">02</span>Products &amp; Agents</a>
+        <a href="#research"><span class="n">03</span>Research &amp; Safety</a>
+        <a href="#embodied"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>Anthropic pushed pretraining of its next model from November to January, at least six weeks, and set a 14-day waiting period on recursive self-improvement.</b> The company says no incident triggered the move; it also fixed more than 18,000 internal security issues and moved more than 100 engineers.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>China imposed export controls on legged robots, specialised joints, software and technology, effective December 29.</b> A footed robot triggers a licence if any one limit is crossed, including 80 kg with battery or a top speed of 20 km/h.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>STEPQuant cut the recurrent state of linear attention to 6 bits, and Qwen3.8-27B lost less than 0.1 point on long-reasoning accuracy versus FP32.</b> In SGLang, per-request state fell from 144 MiB to 28.6 MiB, and total serving memory dropped by up to 68.7%.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/30 22:26</span>
+          <a class="src" href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2" target="_blank" rel="noopener noreferrer">Dario Amodei ↗</a>
+        </div>
+        <h3>Anthropic pushes next-model pretraining to January and puts a 14-day brake on self-improvement</h3>
+        <p>Anthropic has pushed pretraining of its next model from November to January, a delay of at least six weeks. CEO Dario Amodei said in a November 30 essay that the decision was proactive, not a response to a safety or security incident, and that there was no credible sign one had occurred.</p>
+        <p>The time goes into weight security and alignment. Anthropic also turned its brake on recursive self-improvement into a rule: for 14 days after training a frontier model, it will not use that model for research aimed at improving the next one. Amodei proposed a 60- to 90-day waiting period in legislation.</p>
+        <p>The company moved dozens of engineers from reinforcement learning, pretraining and inference into alignment, security, monitoring and safeguards, and is moving more than 100 others. It built restricted compute clusters for its most sensitive models and fixed more than 18,000 internal security issues. It also delayed some model launches and limited full internal deployment of one frontier model.</p>
+        <p class="why"><b>Why it matters</b>This is not a capability launch. It moves the date when the next Claude can start training, and the 14-day rule is Anthropic’s first RSI brake concrete enough to write into a contract. It covers only one use: a new model improving the next generation. Basic research and small-scale experiments are exempt. Watch two things: whether the delay extends in January, and whether other frontier labs adopt the same waiting period.<br><b>Another angle</b> Anthropic listed on Nasdaq on November 19. <a href="https://fortune.com/2026/11/30/anthropic-delays-next-ai-model-safety-shares-rise-dario-amodei/" target="_blank" rel="noopener noreferrer">Fortune</a> reported that its shares rose about 7% at the open after the delay. The market read “slower” as a safety premium, but that premium has to be paid back by the next model’s competitiveness.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/30 18:43</span>
+          <a class="src" href="https://www.ithome.com/1/034/656.htm" target="_blank" rel="noopener noreferrer">IT Home ↗</a>
+        </div>
+        <h3>Qwen4-Max API hits 100+ tokens/s with all three prices unchanged</h3>
+        <p>Alibaba's Qwen team said on November 30 that the Qwen4-Max API now outputs more than 100 tokens per second, with no price change. Cached input remains RMB 0.5 per million tokens, uncached input RMB 10 and output RMB 30.</p>
+        <p>Qwen4-Max is a 2.4-trillion-parameter mixture-of-experts model with native vision and a one-million-token context window. The team says it ranks near the top of third-party evaluations including CodeArena, Agents' Last Exam, Arena 3D, DesignArena and Vals Index.</p>
+        <p>The announcement gave no test conditions and no p95 latency. The 100+ figure is output speed, not end-to-end task time; longer inputs and more tool calls will dilute the gain.</p>
+        <p class="why"><b>Why it matters</b>For coding and agent teams, output speed decides how long one job takes. With prices unchanged, cost per task falls only if output length stays the same. Test three things on your own workload: sustained speed on long outputs, cache hit rate, and time to first token at a one-million-token context. The vendor's 100+ number needs an independent rerun.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/30 11:21</span>
+          <a class="src" href="http://www.eeo.com.cn/2026/1130/1107871.shtml" target="_blank" rel="noopener noreferrer">Economic Observer ↗</a>
+        </div>
+        <h3>StepFun claims the anonymous HungerG model as an early Step 5 build</h3>
+        <p>StepFun released a teaser video on November 30 with the line “HungerG, step into the light. Step 5 is coming.”, claiming the anonymous model that had drawn attention in overseas developer circles. Chairman Yin Qi said HungerG is an early test version of Step 5, built on the same architecture as Step 5 Preview but smarter and more efficient.</p>
+        <p>HungerG had landed on the OpenCode and Qoder coding platforms without disclosing its team, architecture or parameter count, and reached the top three in weekly calls on OpenCode. StepFun gave no release date, weights, price or context length for Step 5.</p>
+        <p class="why"><b>Why it matters</b>The interesting part is the order of distribution: the model entered developers' workflows anonymously, and the lab claimed it later. A top-three call ranking shows that people used it, not that it leads on capability; platform promotion, free quota or task mix can all move that number. For developers, the useful move is to archive HungerG's results on coding tasks and rerun the same tasks once Step 5 ships weights or an API. Without either, it should not go into a production shortlist.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/30 16:39</span>
+          <a class="src" href="https://www.jiemian.com/article/15391279.html" target="_blank" rel="noopener noreferrer">Jiemian News ↗</a>
+        </div>
+        <h3>Alibaba turns Accio brand onboarding into an on-site service, starting with 100 brands</h3>
+        <p>Alibaba's global B2B president Zhang Kuo said on November 30 that Accio, its global e-commerce AI workspace, is starting a brand co-build programme. The first cohort is planned at 100 brands, with forward-deployed engineering teams working on site to build deployable AI systems one brand at a time.</p>
+        <p>Accio says it already serves more than 10 million small and medium-sized business customers, and that annual recurring revenue passed USD 100 million by the end of November. It calls itself the world's leading vertical e-commerce AI agent. The programme aims to move AI from question answering into brand growth and delivery.</p>
+        <p>Accio did not disclose the list of brands, pricing or delivery timelines.</p>
+        <p class="why"><b>Why it matters</b>The hard part of a vertical agent is not the model. It is wiring a brand's products, inventory, orders and ad data into the workflow. On-site engineers suggest that a standard API is not enough, and the first 100 brands look more like joint development. The USD 100 million ARR figure is company-reported, and the “leading vertical e-commerce agent” claim has no third-party ranking behind it. Watch renewals, the number of SKUs covered per brand, and whether the on-site work turns into reusable templates.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card" data-followup="2026-11-23">
+        <div class="cmeta">
+          <span class="d">12/01 04:54</span>
+          <a class="src" href="https://openai.com/index/people-must-remain-in-control-of-the-future/" target="_blank" rel="noopener noreferrer">OpenAI ↗</a>
+        </div>
+        <h3>OpenAI proposes two superintelligence principles, starting with a moving cap relative to people</h3>
+        <p>OpenAI has turned “put limits on superintelligence” into two company principles: a moving cap on how far it surpasses people, and a requirement to show safeguards are in place before crossing capability thresholds. Sam Altman, Greg Brockman and OpenAI published the post on November 30.</p>
+        <p>OpenAI says that even a perfectly aligned system may be beyond control if it far exceeds human understanding. It proposes perplexity, its closest approximation of model IQ, alongside other evaluations, with the first threshold focused on whether a model can be monitored. The principles give no numeric cutoff and no certifier.</p>
+        <p>The idea is not entirely new. On November 22, chief scientist Jakub Pachocki proposed shared measures of progress and monitoring requirements; this post is the company-level version and adds detail on the September pause in training and evaluation of its most capable models. OpenAI says that pause carried a competitive cost.</p>
+        <p class="why"><b>Why it matters</b>Three later moves will decide whether this is a constraint: the actual score for the first threshold, whether third-party evaluators can see inside training, and whether other labs sign the same standard. If only OpenAI slows down, the principles become a competitive disadvantage. If the thresholds enter contracts or regulation, they will change the training schedule for the next generation of models.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/30 13:42</span>
+          <a class="src" href="https://www.163.com/dy/article/LD03VRE80511AQHO.html" target="_blank" rel="noopener noreferrer">Machine Heart ↗</a>
+        </div>
+        <h3>Linear attention's recurrent state squeezed to 6 bits, with long-reasoning accuracy within 0.1 point of FP32</h3>
+        <p>STEPQuant, a method from Zhejiang University, the Chinese Academy of Sciences' Institute of Automation and other institutions, compresses the recurrent state of Delta-rule linear attention to 6 bits. On Qwen3.8-27B, average accuracy across seven long-reasoning tasks is less than 0.1 point below the FP32 state.</p>
+        <p>It works in two steps. Bits are allocated by memory lifetime, so state that persists longer gets higher precision. A key-row-aware dual-axis fit then handles outliers that appear along both rows and columns. The paper and code are on <a href="https://arxiv.org/abs/2609.38169" target="_blank" rel="noopener noreferrer">arXiv 2609.38169</a>.</p>
+        <p>In SGLang, the 6-bit state cuts per-request recurrent state from 144 MiB to 28.6 MiB, more than 5x compression. At batch 512 with 4-bit weights, total serving memory falls from 419.73 GiB to 131.18 GiB, a 68.7% drop. State updates are 2.91x faster, and decode throughput rises about 20% with BF16 weights.</p>
+        <p>The contrast is stark: uniform INT6 drops Qwen3.8-27B's average accuracy on the seven tasks from 80.60% to 45.04%, and INT4 leaves 12.73%. STEPQuant's 4-bit configuration beats uniform INT8.</p>
+        <p class="why"><b>Why it matters</b>Linear attention removes the KV cache that grows with sequence length, but moves the memory pressure to a state pool that grows with concurrency. Under high concurrency, the pool hits the wall first. This is a technical report, updated to v2 on November 19, not a peer-reviewed paper; 68.7% is a specific batch and 4-bit-weight number and will move with your model, concurrency and sequence length. Reproduce the 6-bit accuracy on long outputs before talking about deployment.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/30 22:09</span>
+          <a class="src" href="http://english.news.cn/20261130/9deceabc0eff45c7b768fa5a417642dd/c.html" target="_blank" rel="noopener noreferrer">Xinhua ↗</a>
+        </div>
+        <h3>China puts legged robots, specialised joints and robot software under export controls from December 29</h3>
+        <p>China's Ministry of Commerce and General Administration of Customs issued Announcement No. 63 of 2026 on November 30, placing certain legged-robot items under export controls from December 29. The full text is on the <a href="https://www.mofcom.gov.cn:8443/zfxxgk/gkml/art/2026/art_ab666c4987634b348266a49ced981fc8.html" target="_blank" rel="noopener noreferrer">ministry's website</a>.</p>
+        <p>A footed robot is controlled if it meets any one limit: 80 kg or more with battery at rated load, or 65 kg or more without; stable operation at 55°C or above, or -30°C or below; radio or satellite communications; a top speed of 20 km/h or more; range of 15 km or more; a jump of 60 cm or more; or a climb of 30 cm or more. Wheel-legged robots face higher speed, range, jump and climb thresholds.</p>
+        <p>The controls go beyond hardware. Specially designed robot operating systems, simulation systems, cloud-edge-device platforms, and data-collection and model-training systems are covered, along with technologies for arm design, dexterous hands, flexible joints, multimodal sensing, motion and task control, navigation and multi-robot coordination. Motion-control technology for basic research is exempt. Exports require a licence.</p>
+        <p class="why"><b>Why it matters</b>This is an export-control list aimed specifically at legged robots, and it covers software and technology as well as hardware. Hardware teams should check the parameter table first: weight, speed, range, jump and climb. Any one line crossed means a licence calculation. Software teams should check whether their robot OS, simulator or training stack is “specially designed” for a controlled robot. With only a month before December 29, overseas customers and joint-development contracts need a fresh review.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">11/30 17:04</span>
+          <a class="src" href="https://www.cnfin.com/gs-lb/detail/20261130/4502036_1.html" target="_blank" rel="noopener noreferrer">Xinhua Finance ↗</a>
+        </div>
+        <h3>Qishan Guangqi raises another RMB 500m, taking its angel series close to RMB 1bn</h3>
+        <p>Optical-computing company Qishan Guangqi has closed a new round of more than RMB 500 million, bringing its angel series to nearly RMB 1 billion. The money goes to optical chip iteration, optoelectronic system integration and AI infrastructure software.</p>
+        <p>The company says it has moved through four generations of optical chips in about 18 months, from 4×4 and 16×16 to 128×128 and 256×256. The 256×256 chip came back from the foundry in May 2026, and functional verification is still under way. Its electronic control chip has completed validation tape-out, and a 2.5D optoelectronic packaging design is done.</p>
+        <p>The round was led by a strategic investor from a large technology company, with a global venture firm co-leading. Boyuan Capital, Fangguang Capital, Furong Investment, Haiwang Capital, Loongson Venture, Shenzhen Capital Group and Zhongke Chuangxing joined, while existing investors including Zhangjiang Haohong, BV Baidu Ventures and Gaorong Ventures followed on.</p>
+        <p class="why"><b>Why it matters</b>Optical computing sells energy efficiency on matrix multiplication; the hard parts are optical-electrical conversion, control and I/O. A 256×256 array is still far below the full matrix throughput of a mainstream GPU, so throughput and precision have to be recovered at the system level. The funding buys time, not proof of commercial use. Watch three numbers: useful throughput on real AI tasks, yield after optoelectronic packaging, and whether the software stack can plug into PyTorch.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between November 30, 08:00 and December 1, 08:00 (Beijing time): 8 stories. Compiled at 12/01 08:00.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 036 · 24h window · Generated 2026-12-01 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">AI Daily</a>
+        <a href="../../economy.html">Economic Daily</a>
+        <a href="../../education.html">Education Daily</a>
+        <a href="../../psychology.html">Psychology Daily</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

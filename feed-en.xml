@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 30 Nov 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 1, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-01-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-01-en.html</guid>
+      <pubDate>Tue, 01 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Anthropic pushed pretraining of its next model from November to January, at least six weeks, and set a 14-day waiting period on recursive self-improvement. On the same day, China placed legged robots, specialised joints and the software behind them under export controls, while Alibaba&#39;s Qwen4-Max API reached 100+ tokens/s with no price change. Anthropic pushes next-model pretraining to January and puts a 14-day brake on self-improvement</description>
+    </item>
     <item>
       <title>AI Daily · November 30, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-11-30-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-11-en.html</guid>
       <pubDate>Wed, 11 Nov 2026 01:00:00 GMT</pubDate>
       <description>Today&#39;s thread is that capability got stronger while the unit price got cheaper. Google shipped its strongest model at Argon&#39;s price by cutting rework rather than token cost; CoreWeave replaced unsecured debt with customer prepayments, pushing financing risk downstream; Anthropic set its IPO range at $70 to $78, a top valuation of $1.405 trillion, only about 45% above its May round. Capability is getting dearer, money is getting more expensive, and someone has to pay the difference. Google releases Gemini 4 Carbon: top on three agent benchmarks, under half the cost per task</description>
-    </item>
-    <item>
-      <title>AI Daily · November 10, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-10-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-10-en.html</guid>
-      <pubDate>Tue, 10 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Today&#39;s thread is that the price cut and the compute bill are written on the same sheet. Anthropic cut the API price of its most expensive models by a fifth, while its amended filing the same day put compute and infrastructure at 58% of Q3 revenue and $69.8bn of purchase commitments due within 12 months. Google put two 8i dies in one package, and Meta pushed its smallest model to $0.14 a task. Every decode and every dollar saved has to be paid for somewhere else. Anthropic ships Claude Fable 5.2 and Mythos 5.2: 20% cheaper, 49.1% on FrontierCode 2.0</description>
     </item>
   </channel>
 </rss>

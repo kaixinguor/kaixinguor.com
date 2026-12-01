@@ -6,7 +6,14 @@
     <description>严格 24 小时窗口的 AI 日报，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 30 Nov 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 日报 · 2026 年 12 月 1 日</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-01.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-01.html</guid>
+      <pubDate>Tue, 01 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Anthropic 把下一代模型的预训练从 11 月推到明年 1 月，至少晚六周，还给递归自我改进设了 14 天等待期。同一天，中国把腿式机器人、专用关节和整套软件技术列入出口管制；Qwen4-Max 的 API 输出速度提到 100+ tokens/s，价格没变。 Anthropic 把下一代模型预训练推迟六周，先给自我改进装上 14 天限速</description>
+    </item>
     <item>
       <title>AI 日报 · 2026 年 11 月 30 日</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-11-30.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-11.html</guid>
       <pubDate>Wed, 11 Nov 2026 01:00:00 GMT</pubDate>
       <description>今天的主线是「更强的能力，更便宜的单价」。Google 把最强模型按 Argon 的价格放出来，靠的是少返工而不是降 token 单价；CoreWeave 用客户预付款替掉无担保债，把融资风险推给下游；Anthropic 把上市区间压在 70 到 78 美元，最高估值 1.4 万亿美元，只比 5 月那轮高出四成多。能力在涨价，钱在变贵，中间那层差价要有人付。 Google 发布 Gemini 4 Carbon：三项 agent 基准登顶，每任务成本不到对手一半</description>
-    </item>
-    <item>
-      <title>AI 日报 · 2026 年 11 月 10 日</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-10.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-10.html</guid>
-      <pubDate>Tue, 10 Nov 2026 01:00:00 GMT</pubDate>
-      <description>今天的主线是「降价和算力账单写在同一张表上」。Anthropic 把最贵一档模型的 API 价格降了两成，同一天的修订版招股书显示三季度算力支出占营收 58%、12 个月内到期的采购承诺约 698 亿美元；Google 把两颗 8i 封进一个封装，Meta 把最小模型压到单任务 0.14 美元。省下来的每一次解码、每一美元，最后都要在别处兑现。 Anthropic 发布 Claude Fable 5.2 与 Mythos 5.2：API 降价两成，FrontierCode 2.0 拿到 49.1%</description>
     </item>
   </channel>
 </rss>
