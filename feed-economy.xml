@@ -6,7 +6,14 @@
     <description>经济日报：央行与利率、增长与结构、产业与公司，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed-economy.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 01 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>经济日报 · 2026 年 12 月 2 日</title>
+      <link>https://kaixinguor.com/daily-economy/web/2026-12-02.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-02.html</guid>
+      <pubDate>Wed, 02 Dec 2026 01:00:00 GMT</pubDate>
+      <description>欧盟统计局 12 月 1 日的初值显示，欧元区 11 月通胀降到 3.7%，五个月来首次回落，核心为 2.4%。央行同一天投放 1.397 万亿元隔夜资金，净投放 3135 亿元。美国 11 月 ISM 制造业 PMI 为 55.4，就业分项升到 54.2。日本三季度资本开支同比增 5.4%。巴菲特 12 月 1 日去世，享年 96 岁。 欧元区 11 月通胀降到 3.7%，核心 2.4% 回到 2 月水平</description>
+    </item>
     <item>
       <title>经济日报 · 2026 年 12 月 1 日</title>
       <link>https://kaixinguor.com/daily-economy/web/2026-12-01.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-11-12.html</guid>
       <pubDate>Thu, 12 Nov 2026 01:00:00 GMT</pubDate>
       <description>今天的主线是「钱的价格被重新标定」。央行三季度报告要把贷款定价的基准从单一参考 LPR 挪到多元，DR001 前三季度均值 1.34%、9 月新发放企业贷款利率略低于 3.0%；同一天，63 天贴现国债发到 1.05%，比 1.25% 的隔夜逆回购还低 20 个基点。资产端在分化：创业板指涨 3.11%，恒指跌 0.98%。短端被压平的时候，谁在承担久期，谁就在为这套价格付账。 央行三季度报告：贷款定价基准要从单一参考 LPR 转向多元，DR001 前三季度均值 1.34%</description>
-    </item>
-    <item>
-      <title>经济日报 · 2026 年 11 月 11 日</title>
-      <link>https://kaixinguor.com/daily-economy/web/2026-11-11.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-11-11.html</guid>
-      <pubDate>Wed, 11 Nov 2026 01:00:00 GMT</pubDate>
-      <description>今天的主线是「钱的价格先动，资产跟着重排」。美国 10 月 CPI 超预期，市场把 12 月加息定价到 100%，美元与短端美债一起上行；同一晚，阿里把平头哥推向港股、台积电批准 409 亿美元资本预算、进博会交出 854.5 亿美元的意向成交。融资的窗口在收窄，能自己造血的资产才有得谈。 美国 10 月 CPI 环比涨 0.4% 超预期：市场把 12 月加息定价到 100%</description>
     </item>
   </channel>
 </rss>
