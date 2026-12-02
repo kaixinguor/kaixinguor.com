@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026 年 12 月 2 日</title>
+<meta name="description" content="2026-12-02 AI 日报第 037 期：Amazon 开源 1.1 万亿参数的 Ergo，AI SWE 单任务 1.41 美元；阶跃星辰发布 Step 5，单任务输出 token 少 53%；NVIDIA 预告 Nemotron 4；Cursor 改名 Grok Build；NVIDIA 发布 Model Risk Bench；自变量办具身智能黑客松；英集动力完成亿元 C 轮；西湖机器人完成 A2 轮。">
+<meta property="og:title" content="AI 日报 · 2026 年 12 月 2 日">
+<meta property="og:description" content="2026-12-02 AI 日报第 037 期：Amazon 开源 1.1 万亿参数的 Ergo，AI SWE 单任务 1.41 美元；阶跃星辰发布 Step 5，单任务输出 token 少 53%；NVIDIA 预告 Nemotron 4；Cursor 改名 Grok Build；NVIDIA 发布 Model Risk Bench；自变量办具身智能黑客松；英集动力完成亿元 C 轮；西湖机器人完成 A2 轮。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-02.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-01T08:00:00+08:00/2026-12-02T08:07:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-02.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-02.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-02-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "zh"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">跳到正文</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">AI 日报</a>
+      <a href="../../economy.html">经济日报</a>
+      <a href="../../education.html">教育日报</a>
+      <a href="../../psychology.html">心理学日报</a>
+      <a href="../../tools.html">工具</a>
+      <a href="../../wish.html">许愿</a>
+      <a class="lang-btn" href="2026-12-02-en.html" hreflang="en">EN</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI 日报</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">第 037 期</span>
+    </div>
+    <h1 class="date">2026 年 12 月 2 日<span class="weekday">WED</span></h1>
+    <p class="deck">Amazon 把 1.1 万亿参数的 Ergo 开放权重放出，AI SWE 单任务均价 1.41 美元。阶跃星辰的 Step 5 把单任务输出 token 砍掉 53%。NVIDIA 的 Nemotron 4 要等到 2027 年，先发的是一颗 8B 决策模型。</p>
+    <div class="metabar"><span class="pill">第 037 期</span>
+      <span class="dot"></span>
+      <span>窗口 12/01 08:00 – 12/02 08:07</span>
+      <span class="dot"></span>
+      <span>8 条</span>
+      <span class="dot"></span>
+      <span>阅读约 14 分钟</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="栏目">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>速览</a>
+        <a href="#models"><span class="n">01</span>模型与能力</a>
+        <a href="#products"><span class="n">02</span>产品与智能体</a>
+        <a href="#research"><span class="n">03</span>研究与安全</a>
+        <a href="#embodied"><span class="n">04</span>具身智能</a>
+        <a href="#capital"><span class="n">05</span>行业与资本</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>Amazon 开放 1.1 万亿参数的 Ergo 权重，55B 激活、1M 上下文，AI SWE 单任务均价 1.41 美元。</b>在 Vera Rubin 上，SGLang 实测每 GPU 7.6 万 tokens/s；MXFP4 权重 626GB，本地部署仍要一个多卡节点。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>阶跃星辰发布 Step 5，600B 总参、27B 激活，AA 智能指数 40，单任务输出 token 比 Preview 少 53%。</b>API 单任务成本降 36%，Terminal-Bench 4.1 得分 44.4%。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>NVIDIA 联合微软、Hugging Face 等发布 Model Risk Bench，把网络安全、内容、人机交互等风险定义和评测放进同一个仓库。</b>Artificial Analysis 按同一套分类更新 Safety Index，同时测有害请求和正常请求。</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>模型与能力</h2>
+      <span class="cen">Models &amp; Capability</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/02 01:45</span>
+          <a class="src" href="https://www.aboutamazon.com/amazon-ergo" target="_blank" rel="noopener noreferrer">Amazon ↗</a>
+        </div>
+        <h3>Amazon 开源 1.1 万亿参数的 Ergo，编程任务均价 1.41 美元</h3>
+        <p>Amazon 在 re:Invent 上发布 Ergo。这是 Amazon Frontier Model Research 的第一个开放权重模型。它采用 MoE 架构，总参数 1.1 万亿，每个 token 激活 550 亿。上下文 100 万 tokens，最大输出 12.8 万 tokens。</p>
+        <p>Amazon 说，Ergo 在七个编程基准上都排在美国开放权重模型第一，在全部对比的开放权重模型里排第一或第二。AI SWE 上，它平均 14.3 分钟、1.41 美元完成一个任务，比 Kimi K3.1 Pro 快 50%，成本低约 10%。在 Amazon 自己的留出任务上，它超过了 GPT-5.5 和 Opus 4.8，这两款是上一代闭源模型。</p>
+        <p>权重按 MXFP4、MXFP8 和 BF16 三种精度放出，MXFP4 下载量 626GB。SGLang 和 Miles 当天支持。在 Vera Rubin NVL72 上，它跑出每 GPU 76,115 tokens/s，112 个并发请求，单请求 655 tokens/s。GB300 上是每 GPU 43,874 tokens/s。</p>
+        <p class="why"><b>看点</b>开放权重是真的，能本地跑也是真的，但门槛不在下载，在部署。626GB 的 MXFP4 权重起步是 4 张 GB300，或 2 台 DGX Station；1M 上下文下仅全局层的 KV cache 每个序列约 32GiB。1.41 美元来自 Amazon 自己的 AI SWE 设置，换到你的仓库和工具链会变；7.6 万 tokens/s 也是 NVIDIA 侧的 AgentX 成绩。今天能做的，是在 Bedrock 或 OpenRouter 上先跑自己的任务，再决定要不要自建。<br><b>另一个视角</b>AWS 免费放权重，卖的是 Trainium3 和 GPU 小时；模型越强，云账单越像新的许可证。</p>
+      </article>
+
+      <article class="card" data-followup="2026-11-30">
+        <div class="cmeta">
+          <span class="d">12/01 10:37</span>
+          <a class="src" href="https://www.stcn.com/article/detail/4360733.html" target="_blank" rel="noopener noreferrer">证券时报 ↗</a>
+        </div>
+        <h3>阶跃星辰正式发布 Step 5，单任务输出 token 比 Preview 少 53%</h3>
+        <p>阶跃星辰 12 月 1 日发布 Step 5，面向 AI 编程、软件工程和专业知识工作。它延续稀疏 MoE 架构，总参数约 600B，激活约 27B，上下文 100 万 tokens。</p>
+        <p>据<a href="https://w.geekpark.net/news/374726" target="_blank" rel="noopener noreferrer">极客公园</a>报道，Step 5 在 Artificial Analysis 的综合智能指数上得 40 分。阶跃称，在已知参数低于 1 万亿的参评模型里，它排第一。完成整套评测的输出 token 比 Preview 少约 38%。单任务加权平均输出 token 少 53%，API 成本降 36%。</p>
+        <p>分项上，Terminal-Bench 4.1 得 44.4%。FrontierCode-AA 2.0 比 Preview 提升一倍以上。AA-Briefcase v1.1 的 Elo 从 1,421 升到 1,479，单任务 token 少 47%。当天起在阶跃开放平台、阿里云百炼、OpenRouter 等渠道开放使用。</p>
+        <p class="why"><b>看点</b>这次发布的重点不是分数，是每个任务消耗的 token。Agent 任务里，输出 token 直接换延迟和账单；单任务少 53%，比智能指数多 1 分更能改变能不能天天用。40 分是第三方指数，但“低于 1 万亿参数第一”取决于参评名单，不是全市场排名。今天就能在多个平台调到 API，先用自己的 20 到 50 个真实任务对比 Preview，记录成功率、重试次数和总 token，再判断 36% 的成本下降能不能落到账单上。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/02 07:13</span>
+          <a class="src" href="https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/" target="_blank" rel="noopener noreferrer">NVIDIA ↗</a>
+        </div>
+        <h3>NVIDIA 的 Nemotron 4 要等到 2027 年，先发的是一颗 8B 决策模型</h3>
+        <p>NVIDIA 在 GTC 华盛顿站发布 Nemotron 4 开放模型家族。打头的是 Nemotron 4 Super，要到 2027 年初才可用。公司称 Nemotron 4 Super 在编程、数学和多语言基准上吞吐最高提升 5 倍，后续还有 Ultra 和 Lightning。</p>
+        <p>现在能拿到的是 Nemotron 3.5 Decision，一个 80 亿参数的决策模型，12 月 15 日开放。它从一组给定选项里做分类、路由和升级判断，可以在企业自己的数据上后训练。NVIDIA 同时放出 CodonFM 5B 和 Alpamayo 2 Edge，GR00T 2 的早期访问还没开放。</p>
+        <p>NVIDIA 说，CrowdStrike、微软、Rockwell、Salesforce 等伙伴用自己的数据后训练 Nemotron。它们报告准确率最高提升 60%，推理速度最高快 3 倍。这些是伙伴侧结果，不是统一评测。</p>
+        <p class="why"><b>看点</b>这份公告里最该记住的是可用时间，不是 5 倍吞吐。Nemotron 4 Super 还在 2027 年，今天能评估的只有 8B 的 Decision 和几个行业模型。8B 决策模型的用处很具体：在 agent 里做工具选择、工单分类、要不要升级给大模型；它便宜、能本地跑，但能力上限也清楚。5 倍和 60% 都来自厂商与伙伴，缺统一的测试集和基线。先拿你自己的路由日志做一次离线评测，看 8B 能不能替掉现在那次大模型调用。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>产品与智能体</h2>
+      <span class="cen">Products &amp; Agents</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/01 17:01</span>
+          <a class="src" href="https://forest.watch.impress.co.jp/docs/news/2160915.html" target="_blank" rel="noopener noreferrer">Impress Watch ↗</a>
+        </div>
+        <h3>Cursor 改名 Grok Build，重写的 Agents Window 不再依赖 VS Code</h3>
+        <p>SpaceXSI 在 11 月 30 日宣布，把 Cursor 改名为 Grok Build。Cursor 的桌面应用变成 Grok Build，终端版叫 Grok Build TUI。IDE、已有 agent 会话和第三方模型继续可用。</p>
+        <p>改动最大的是 Agents Window。它从零重写，不再建立在 VS Code 的内部实现上，按同时管理几十到几百个 agent 设计。SpaceXSI 称加载更快、内存更少，响应速度约 3 倍，agent 切换快 10 倍。当天开放公测。</p>
+        <p>终端版能调 Anthropic、Google 和开源模型。code mode 把大任务拆给数百个 agent，最后汇总成一份报告。它还支持跨会话记忆、agent 之间直接发消息、笔记本合盖后继续跑。用 /import-claude 可以一次导入 Claude Code 的权限、环境变量、MCP 和 hooks。/resume-claude 和 /resume-codex 能接着旧会话跑。</p>
+        <p class="why"><b>看点</b>改名本身不重要，重写才重要。放弃 VS Code 内部实现，说明它要优化的是几百个并行 agent 的调度和渲染，不是单个文件的编辑体验。3 倍和 10 倍是厂商自测，公测阶段还要看大仓库、长会话和弱网下的表现。对团队更实际的变化是迁移成本：终端版能导入 Claude Code 配置，也能直接调 Claude 和 Gemini，试错成本比换 IDE 低。12 月 7 日起，Slack、GitHub、Linear、Jira 里的 @Cursor 要改成 @Build。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>研究与安全</h2>
+      <span class="cen">Research &amp; Safety</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/01 18:00</span>
+          <a class="src" href="https://blogs.nvidia.com/blog/open-model-risk-management-framework/" target="_blank" rel="noopener noreferrer">NVIDIA ↗</a>
+        </div>
+        <h3>NVIDIA 联合微软、Hugging Face 统一模型风险评测</h3>
+        <p>NVIDIA 发布 Model Risk Bench，一套模型风险评估与缓解工具。它和微软一起定义了覆盖网络安全、数据保护、内容、人机交互和偏见的风险分类。然后它把评测、后训练和检测工具放进同一个仓库。</p>
+        <p>贡献方包括 Hugging Face 的 INTIMA 陪伴行为评测、Scale AI 的 DistressBench 和 FORTRESS、Gray Swan 的 12 个基准和 Frontier Hazard Tracker。Cisco 贡献代码与工具调用检测，Goodfire 贡献激活监控。Artificial Analysis 按同一套分类更新了 Safety Index。</p>
+        <p>这个指数同时测有害请求和正常请求，目的是看防护是否以牺牲有用行为为代价。NVIDIA 说，评估结果可以用来选择模型、做后训练，再复测行为变化。代码和分类已放在 GitHub。</p>
+        <p class="why"><b>看点</b>安全评测长期的问题是各测各的，分数没法横比。统一分类的价值在这里：同样叫“网络安全风险”，不同榜单终于能对上同一组定义。但这是一套由厂商和联盟主导的基准，基准本身的有效性还没有第三方验证。对做 agent 的团队，最实用的是把它当成检查表：工具越权、沙箱逃逸、过度拒答、陪伴依赖，分别用哪个数据集测。接下来看两件事：Safety Index 会不会公开可复现的方法，以及正常请求上的误杀率。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>具身智能</h2>
+      <span class="cen">Embodied AI</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/01 14:48</span>
+          <a class="src" href="https://www.xinhuanet.com/finance/20261201/91cb3429a29f46f7b2bd8f566f564156/c.html" target="_blank" rel="noopener noreferrer">新华网 ↗</a>
+        </div>
+        <h3>自变量把具身模型做成 API，物流分拣跑到 1911 件/小时</h3>
+        <p>自变量在深圳办了一场具身智能黑客松，48 小时里 30 支队伍提交了近 150 个任务。比赛提供 WALL-OSS-1.0 的 API 和机器人硬件。选手用上层 Agent 拆任务、编排步骤，再调具身模型执行动作。</p>
+        <p>香港科技大学的两人队伍用叠衣服拿到一等奖。他们报名时练的是黑色短袖，现场换成灰色长袖也能完成。自变量 CTO 王昊说，WALL-OSS-1.0 具备零样本泛化，不需要为每个任务重新采数据。它能把开发时间和算力各省掉约 100 倍。</p>
+        <p>商业化数字更具体。自变量称，在一家头部物流企业的产线上，模型用 10 小时产线数据学会分拣，迁移站点后仍保持 90% 以上效率。没有预训练的模型要 1,000 小时数据，迁移后只剩 10%。分拣效率 1,911 件/小时，比美国一家领先企业快 53%。硬件只用机械臂和两只夹爪，比人形加五指灵巧手便宜 70%。</p>
+        <p class="why"><b>看点</b>10 小时对 1,000 小时，是这条新闻里最该记住的对比。它决定了具身项目能不能从“每个场景采几个月数据”变成“带模型进场、现场微调”。但这是自变量自己办的黑客松，模型、硬件和评分都由它提供，选手和任务经过筛选。1,911 件/小时是一条产线的成绩，53% 的对比对象没有具名。真要判断能不能复制，得看三个数：现场人工接管频率、换 SKU 后的重新标定时间、以及 90% 效率能维持几个班次。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>行业与资本</h2>
+      <span class="cen">Industry &amp; Capital</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/01 09:38</span>
+          <a class="src" href="https://www.chinaventure.com.cn/news/114-20261201-394261.html" target="_blank" rel="noopener noreferrer">投中网 ↗</a>
+        </div>
+        <h3>英集动力拿亿元 C 轮，把物理模型和 AI 绑在供热与数据中心上</h3>
+        <p>浙江英集动力完成亿元 C 轮融资，京能基金和北创投联合加码，云岫资本担任独家财务顾问。公司上一轮由鼎晖基金在 2025 年投资。资金用于 AI+能源的核心技术研发、产品升级，以及城镇供热、工业综合能源和数据中心场景的规模化应用。</p>
+        <p>公司由浙江大学钟崴教授团队创立，做了 30 年能源系统物理建模仿真。它的平台把物理模型和 AI 放在一起，做供需预测和自主优化运行，已用在 40 多个城市。公司称核心技术“整体国际领先”。</p>
+        <p class="why"><b>看点</b>能源里的 Physical AI 不靠一个通用大模型，靠的是物理约束加长期运行数据。30 年仿真积累和 40 多个城市的运行记录，才是它拿单的底气。这条赛道的账也算得清：供热和数据中心冷却的优化，能直接换成燃料和电费。接下来看收入结构里软件和优化服务占多少，如果大头还是项目集成，估值逻辑就接近工程公司。“整体国际领先”是评价结论，不是可复现的 benchmark。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/01 10:28</span>
+          <a class="src" href="https://eu.36kr.com/en/newsflashes/4093053044605441" target="_blank" rel="noopener noreferrer">36氪 ↗</a>
+        </div>
+        <h3>西湖机器人四个月融完三轮 A 轮，钱砸向人形机器人的全身通用大脑</h3>
+        <p>西湖机器人完成 A2 轮融资，这是它四个月内第三轮，整个 A 轮到此收官。资金主要用于人形机器人全身通用大脑模型的迭代、真实场景落地，以及产品工程化优化和规模化应用。</p>
+        <p>投资方包括海源资本、翠微基金、银杏谷资本等机构。36氪的报道没有给出本轮金额和估值。</p>
+        <p class="why"><b>看点</b>四个月三轮，说明资本在往少数人形机器人团队集中。全身通用大脑是这类公司最难的部分：它要把视觉、本体感觉和动作控制放进一个模型，还要跑在机器人有限的算力上。没有金额和模型指标，这轮融资只能证明钱到位，不能证明能力到位。接下来看三个东西：大脑是端到端还是分层、板上推理的延迟、以及真实场景里连续工作的小时数。</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>本期收录 2026 年 12 月 1 日 08:00 至 12 月 2 日 08:07（北京时间）之间发布的报道，共 8 条。检索时间 12/02 08:07。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">AI Daily · Issue 037 · 24h window · Generated 2026-12-02 08:07</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>源泉混混，不舍昼夜，盈科而后进，放乎四海。<span class="foot-src">——《孟子·离娄下》</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">AI 日报</a>
+        <a href="../../economy.html">经济日报</a>
+        <a href="../../education.html">教育日报</a>
+        <a href="../../psychology.html">心理学日报</a>
+        <a href="../../tools.html">工具</a>
+        <a href="../../wish.html">许愿</a>
+        <a href="../../privacy.html">隐私</a>
+        <a href="../../feed.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI 日报 · 每天更新<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · December 2, 2026</title>
+<meta name="description" content="AI Daily Issue 037, December 2, 2026: Amazon opens 1.1T-parameter Ergo at $1.41 per AI SWE task; StepFun ships Step 5 with 53% fewer output tokens per task; NVIDIA previews Nemotron 4; Cursor becomes Grok Build; NVIDIA launches Model Risk Bench; X Square runs an embodied-AI hackathon; Yingji Power raises a RMB 100m C round; Westlake Robotics closes Series A2.">
+<meta property="og:title" content="AI Daily · December 2, 2026">
+<meta property="og:description" content="AI Daily Issue 037, December 2, 2026: Amazon opens 1.1T-parameter Ergo at $1.41 per AI SWE task; StepFun ships Step 5 with 53% fewer output tokens per task; NVIDIA previews Nemotron 4; Cursor becomes Grok Build; NVIDIA launches Model Risk Bench; X Square runs an embodied-AI hackathon; Yingji Power raises a RMB 100m C round; Westlake Robotics closes Series A2.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-02-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-01T08:00:00+08:00/2026-12-02T08:07:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-02-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-02.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-02-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">AI Daily</a>
+      <a href="../../economy.html">Economic Daily</a>
+      <a href="../../education.html">Education Daily</a>
+      <a href="../../psychology.html">Psychology Daily</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2026-12-02.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 037</span>
+    </div>
+    <h1 class="date">December 2, 2026<span class="weekday">WED</span></h1>
+    <p class="deck">Amazon released Ergo, a 1.1-trillion-parameter open-weights model that averages $1.41 per AI SWE task. StepFun's Step 5 cut output tokens per task by 53%. NVIDIA's Nemotron 4 slips to early 2027, with an 8B decision model arriving first.</p>
+    <div class="metabar"><span class="pill">Issue 037</span>
+      <span class="dot"></span>
+      <span>Window Dec 1, 08:00 – Dec 2, 08:07</span>
+      <span class="dot"></span>
+      <span>8 stories</span>
+      <span class="dot"></span>
+      <span>14 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#models"><span class="n">01</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">02</span>Products &amp; Agents</a>
+        <a href="#research"><span class="n">03</span>Research &amp; Safety</a>
+        <a href="#embodied"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>Amazon opened the weights of Ergo, a 1.1-trillion-parameter model with 55B active, a 1M-token context and an average of $1.41 per AI SWE task.</b> SGLang measured 76,115 tokens/s per GPU on Vera Rubin; the MXFP4 weights are 626 GB, so local deployment still takes a multi-GPU node.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>StepFun released Step 5, a 600B-parameter model with 27B active, an Artificial Analysis intelligence score of 40 and 53% fewer output tokens per task than Preview.</b> API cost per task fell 36%, and Terminal-Bench 4.1 came in at 44.4%.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>NVIDIA, Microsoft, Hugging Face and others launched Model Risk Bench, putting risk definitions and evaluations for cybersecurity, content and human-AI interaction into one repository.</b> Artificial Analysis aligned its Safety Index to the same taxonomy and tests both harmful and legitimate requests.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/02 01:45</span>
+          <a class="src" href="https://www.aboutamazon.com/amazon-ergo" target="_blank" rel="noopener noreferrer">Amazon ↗</a>
+        </div>
+        <h3>Amazon opens 1.1T-parameter Ergo at $1.41 per coding task</h3>
+        <p>Amazon used re:Invent to release Ergo, the first open-weights model from Amazon Frontier Model Research. It is a mixture-of-experts model with 1.1 trillion total parameters and 55 billion active per token, a 1M-token context and up to 128K output tokens.</p>
+        <p>Amazon says Ergo ranks first among U.S. open-weights models on all seven coding benchmarks it reports, and first or second among all the open-weights models it compared. On AI SWE it averages 14.3 minutes and $1.41 per task, 50% faster than Kimi K3.1 Pro and about 10% cheaper. On Amazon's held-out tasks it beat GPT-5.5 and Opus 4.8, both previous-generation closed models.</p>
+        <p>Weights ship in MXFP4, MXFP8 and BF16; the MXFP4 download is 626 GB. SGLang and Miles supported it on day one. On Vera Rubin NVL72 it reached 76,115 tokens/s per GPU at 112 concurrent requests, with 655 tokens/s for a single request; on GB300 the figure was 43,874 tokens/s per GPU.</p>
+        <p class="why"><b>Why it matters</b>The open weights are real, and so is local deployment, but the barrier is deployment, not a download. The 626 GB MXFP4 checkpoint starts at four GB300 GPUs or two DGX Stations, and a 1M-token sequence takes about 32 GiB of KV cache per sequence in the global layers alone. The $1.41 figure comes from Amazon's AI SWE setup and will move with your repository, tooling and retry policy. The 76,115 tokens/s number is NVIDIA-side AgentX data. The useful move today is to run your own tasks through Bedrock or OpenRouter before deciding to self-host.<br><b>Another angle</b>AWS gives the weights away and sells Trainium3 and GPU hours; the stronger the open model, the more the cloud bill looks like the real licence.</p>
+      </article>
+
+      <article class="card" data-followup="2026-11-30">
+        <div class="cmeta">
+          <span class="d">12/01 10:37</span>
+          <a class="src" href="https://www.stcn.com/article/detail/4360733.html" target="_blank" rel="noopener noreferrer">Securities Times ↗</a>
+        </div>
+        <h3>StepFun ships Step 5 with 53% fewer output tokens per task than Preview</h3>
+        <p>StepFun released Step 5 on December 1 for AI coding, software engineering and professional knowledge work. It keeps the sparse MoE design at about 600B total parameters and 27B active, with a 1M-token context.</p>
+        <p>Step 5 scored 40 on Artificial Analysis's Intelligence Index, <a href="https://w.geekpark.net/news/374726" target="_blank" rel="noopener noreferrer">Geekpark reported</a>. StepFun says it ranks first among evaluated models known to be under 1 trillion parameters. Across the full evaluation it used about 38% fewer output tokens than Preview; per task the weighted average fell 53%, and API cost per task fell 36%.</p>
+        <p>On individual tests, Terminal-Bench 4.1 came in at 44.4%, FrontierCode-AA 2.0 more than doubled Preview's score, and AA-Briefcase v1.1 rose from 1,421 to 1,479 Elo while using 47% fewer tokens per task. It is available from day one on StepFun's platform, Alibaba Cloud Bailian and OpenRouter, among others.</p>
+        <p class="why"><b>Why it matters</b>The number that matters is tokens per task, not the headline score. In agent work, output tokens turn directly into latency and bill; 53% fewer can change whether a workflow is economical to run all day, while one more point of intelligence may not. The 40 is a third-party score, but “first under 1T parameters” depends on who was in the comparison set, not on the whole market. The API is live now. Run 20 to 50 of your own tasks against Preview and record success rate, retries and total tokens before trusting the 36% cost cut.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/02 07:13</span>
+          <a class="src" href="https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/" target="_blank" rel="noopener noreferrer">NVIDIA ↗</a>
+        </div>
+        <h3>NVIDIA's Nemotron 4 waits for 2027; an 8B decision model ships first</h3>
+        <p>NVIDIA announced the Nemotron 4 open-model family at GTC Washington, D.C. Nemotron 4 Super leads it but will not be available until early 2027. NVIDIA says Nemotron 4 Super delivers up to 5x higher throughput on coding, math and multilingual benchmarks, with Ultra and Lightning to follow.</p>
+        <p>What developers can get now is Nemotron 3.5 Decision, an 8-billion-parameter model due December 15. It picks from a defined set of options for classification, routing and escalation, and can be post-trained on a company's own examples. NVIDIA also released CodonFM 5B and Alpamayo 2 Edge; GR00T 2 early access is not open yet.</p>
+        <p>NVIDIA says partners including CrowdStrike, Microsoft, Rockwell Automation and Salesforce post-trained Nemotron models on their own data and reported accuracy gains of up to 60% and up to 3x faster inference. Those are partner results, not a common evaluation.</p>
+        <p class="why"><b>Why it matters</b>The date matters more than the 5x throughput claim. Nemotron 4 Super is still a 2027 model; what can be evaluated today is the 8B Decision model and a set of industry models. The 8B job is concrete: choose a tool, classify a ticket, decide whether to escalate to a larger model. It is cheap and can run on premises, and its ceiling is equally clear. The 5x and 60% figures come from NVIDIA and its partners, without a shared test set or baseline. Start with your own routing logs and see whether the 8B model can replace the large-model call you make today.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/01 17:01</span>
+          <a class="src" href="https://forest.watch.impress.co.jp/docs/news/2160915.html" target="_blank" rel="noopener noreferrer">Impress Watch ↗</a>
+        </div>
+        <h3>Cursor becomes Grok Build, with an Agents Window rewritten off VS Code</h3>
+        <p>SpaceXSI announced on November 30 that Cursor is now Grok Build. The Cursor desktop app becomes Grok Build, and the terminal tool becomes Grok Build TUI. The IDE, existing agent sessions and third-party models keep working.</p>
+        <p>The bigger change is the Agents Window. It was rewritten from scratch and no longer sits on VS Code internals, designed to manage dozens to hundreds of agents at once. SpaceXSI says it loads faster, uses less memory, responds about 3x faster and switches between agents 10x faster. It opened as a public beta the same day.</p>
+        <p>The terminal version can call Anthropic, Google and open models. A code mode splits a large task across hundreds of agents, checks the work and returns one report. It also adds memory across sessions, direct messages between agents and remote control after a laptop is closed. /import-claude pulls in Claude Code permissions, environment variables, MCP servers and hooks; /resume-claude and /resume-codex reopen earlier sessions.</p>
+        <p class="why"><b>Why it matters</b>The name change is the small part; the rewrite is the important one. Dropping VS Code internals shows the target is scheduling and rendering hundreds of parallel agents, not editing one file. The 3x and 10x numbers are vendor claims, and a public beta still has to prove itself on large repositories, long sessions and weak networks. For teams, the practical change is switching cost: the terminal can import Claude Code settings and call Claude and Gemini directly, so trying it is cheaper than changing an IDE. From December 7, @Cursor mentions in Slack, GitHub, Linear and Jira must become @Build.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/01 18:00</span>
+          <a class="src" href="https://blogs.nvidia.com/blog/open-model-risk-management-framework/" target="_blank" rel="noopener noreferrer">NVIDIA ↗</a>
+        </div>
+        <h3>NVIDIA, Microsoft and Hugging Face put model risk under one taxonomy</h3>
+        <p>NVIDIA released Model Risk Bench, a suite for assessing and mitigating model risk. With Microsoft it defined a taxonomy covering cybersecurity, data protection, content, human-AI interaction and bias, then put evaluations, post-training and detection tools into one repository.</p>
+        <p>Contributions include Hugging Face's INTIMA benchmark for companion behaviour, Scale AI's DistressBench and FORTRESS, Gray Swan's 12 benchmarks and Frontier Hazard Tracker, Cisco's code and tool-call detection, and Goodfire's activation monitors. Artificial Analysis applied the same taxonomy in its Safety Index.</p>
+        <p>The index tests harmful and legitimate requests, so teams can see whether safeguards come at the cost of useful behaviour. NVIDIA says the results can be used to select a model, run post-training and re-test the change. The code and taxonomy are on GitHub.</p>
+        <p class="why"><b>Why it matters</b>Safety evaluations have long been hard to compare because every lab defines risk differently. A shared taxonomy lets two leaderboards that both say “cybersecurity risk” finally mean the same thing. But this is a vendor- and alliance-led benchmark, and its own validity has not been independently established. For agent teams, the practical use is as a checklist: tool overreach, sandbox escape, over-refusal and companion dependency each need a different dataset. Watch two things: whether the Safety Index publishes a reproducible method, and its false-positive rate on legitimate requests.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/01 14:48</span>
+          <a class="src" href="https://www.xinhuanet.com/finance/20261201/91cb3429a29f46f7b2bd8f566f564156/c.html" target="_blank" rel="noopener noreferrer">Xinhua ↗</a>
+        </div>
+        <h3>X Square turns embodied models into an API, and a logistics line hits 1,911 pieces an hour</h3>
+        <p>X Square ran an embodied-AI hackathon in Shenzhen. Thirty teams submitted nearly 150 tasks in 48 hours. The event supplied the WALL-OSS-1.0 API and robot hardware; teams used an upper-layer agent to break down tasks and call the embodied model for actions.</p>
+        <p>A two-person team from HKUST won first prize by folding clothes. They had practised on black short-sleeve shirts and the robot handled a grey long-sleeve shirt on site. CTO Wang Hao says WALL-OSS-1.0 has zero-shot generalisation and needs no task-specific data collection, cutting development time and compute by about 100x each.</p>
+        <p>The commercial numbers are more specific. X Square says the model learned sorting at a leading logistics company from 10 hours of line data and kept more than 90% efficiency after moving sites. A model trained only on line data needed 1,000 hours and fell to 10% after the move. The line sorts 1,911 pieces an hour, 53% faster than a leading U.S. company, with only robot arms and two grippers, 70% cheaper than a humanoid with five-finger hands.</p>
+        <p class="why"><b>Why it matters</b>The 10-hour versus 1,000-hour comparison is the number to remember. It decides whether an embodied project can arrive with a model and fine-tune on site, instead of collecting data for months per scenario. But this was X Square's own hackathon, with its model, hardware and scoring, and selected teams and tasks. The 1,911 pieces an hour comes from one line, and the 53% comparison is unnamed. To judge replication, ask for three numbers: how often humans take over, how long a new SKU takes to recalibrate, and how many shifts the 90% efficiency holds.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/01 09:38</span>
+          <a class="src" href="https://www.chinaventure.com.cn/news/114-20261201-394261.html" target="_blank" rel="noopener noreferrer">ChinaVenture ↗</a>
+        </div>
+        <h3>Yingji Power raises a RMB 100m C round to tie physical models to heating and data centres</h3>
+        <p>Zhejiang Yingji Power has closed a RMB 100 million Series C, with Beijing Energy Fund and Beichuang Investment joining and Yunxiu Capital as exclusive financial adviser. Dinghui invested in 2025. The money goes to AI-plus-energy R&amp;D, product upgrades and deployment in district heating, industrial energy and data centres.</p>
+        <p>The company was founded by a Zhejiang University team led by Professor Zhong Wei and has 30 years of work in physical modelling and simulation of energy systems. Its platform combines physical models with AI for supply-demand forecasting and autonomous optimisation, and is used in more than 40 cities. The company calls its core technology “internationally leading”.</p>
+        <p class="why"><b>Why it matters</b>Physical AI in energy does not rest on a general-purpose model. It rests on physical constraints plus years of operating data. Thirty years of simulation and records from more than 40 cities are what win contracts. The economics are also concrete: optimisation in district heating and data-centre cooling turns directly into fuel and electricity savings. Watch the revenue mix. If project integration still dominates, the valuation looks like an engineering firm's. “Internationally leading” is an appraisal, not a reproducible benchmark.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/01 10:28</span>
+          <a class="src" href="https://eu.36kr.com/en/newsflashes/4093053044605441" target="_blank" rel="noopener noreferrer">36Kr ↗</a>
+        </div>
+        <h3>Westlake Robotics closes a third A round in four months for a whole-body robot brain</h3>
+        <p>Westlake Robotics has closed a Series A2, its third round in four months, wrapping up the whole A round. The money goes mainly to iterating its whole-body general brain model for humanoid robots, deploying it in real settings, and moving products into engineering optimisation and larger-scale production.</p>
+        <p>Investors include Haiyuan Capital, Cuiwei Fund, Gingko Valley Capital, Westlake Sci-Tech Venture Capital, Zhongshan Venture Capital and Zhongkai Capital. The 36Kr report did not give the amount or valuation.</p>
+        <p class="why"><b>Why it matters</b>Three rounds in four months show capital concentrating on a small set of humanoid teams. The whole-body brain is the hard part: it has to combine vision, proprioception and motion control in one model and still run on the robot's limited compute. Without an amount or model metrics, the round proves the money arrived, not that the capability did. Watch three things: whether the brain is end-to-end or hierarchical, the on-board inference latency, and how many hours it runs continuously in a real setting.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between December 1, 08:00 and December 2, 08:07 (Beijing time): 8 stories. Compiled at 12/02 08:07.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 037 · 24h window · Generated 2026-12-02 08:07</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">AI Daily</a>
+        <a href="../../economy.html">Economic Daily</a>
+        <a href="../../education.html">Education Daily</a>
+        <a href="../../psychology.html">Psychology Daily</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>
