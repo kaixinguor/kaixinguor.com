@@ -6,7 +6,14 @@
     <description>经济日报：央行与利率、增长与结构、产业与公司，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed-economy.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 02 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>经济日报 · 2026 年 12 月 3 日</title>
+      <link>https://kaixinguor.com/daily-economy/web/2026-12-03.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-03.html</guid>
+      <pubDate>Thu, 03 Dec 2026 01:00:00 GMT</pubDate>
+      <description>美国 10 年期国债收益率 12 月 1 日回到 5.06%，利率掉期押注到 2027 年底至少加息三次。央行 11 月 MLF 净回笼 2000 亿元，用结构性工具和国债买卖补缺口。欧元区 10 月失业率升到 6.6%，美国 11 月私营部门新增 7.6 万个岗位。Salesforce 三季度营收 116 亿美元，自由现金流降 33%；欧洲电价回到 2022 年高位，布伦特原油收在 95.33 美元。 10年期美债收益率回到5.06%，掉期市场押注明年底前至少加息三次</description>
+    </item>
     <item>
       <title>经济日报 · 2026 年 12 月 2 日</title>
       <link>https://kaixinguor.com/daily-economy/web/2026-12-02.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-11-13.html</guid>
       <pubDate>Fri, 13 Nov 2026 01:00:00 GMT</pubDate>
       <description>今天两只手同时伸出来，方向相反。证监会副主席在上交所国际投资者大会给出三组可计量的数字：第三批互换便利已操作 1000 亿元、中长期资金年初以来净买入 A 股超 6000 亿元、分红回购规模超过 IPO 与再融资；同一天，发改委把汽、柴油每吨下调 645 元、625 元，而国际油价当晚涨 3.3%，布伦特收在 95.82 美元。一头用制度把资产价格托住，一头把能源成本往下压——两笔账最后都记在居民的资产负债表上。 证监会副主席：第三批互换便利已操作 1000 亿元，中长期资金年初以来净买入 A 股超 6000 亿元</description>
-    </item>
-    <item>
-      <title>经济日报 · 2026 年 11 月 12 日</title>
-      <link>https://kaixinguor.com/daily-economy/web/2026-11-12.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-11-12.html</guid>
-      <pubDate>Thu, 12 Nov 2026 01:00:00 GMT</pubDate>
-      <description>今天的主线是「钱的价格被重新标定」。央行三季度报告要把贷款定价的基准从单一参考 LPR 挪到多元，DR001 前三季度均值 1.34%、9 月新发放企业贷款利率略低于 3.0%；同一天，63 天贴现国债发到 1.05%，比 1.25% 的隔夜逆回购还低 20 个基点。资产端在分化：创业板指涨 3.11%，恒指跌 0.98%。短端被压平的时候，谁在承担久期，谁就在为这套价格付账。 央行三季度报告：贷款定价基准要从单一参考 LPR 转向多元，DR001 前三季度均值 1.34%</description>
     </item>
   </channel>
 </rss>
