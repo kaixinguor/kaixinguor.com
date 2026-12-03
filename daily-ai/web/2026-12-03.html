@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026 年 12 月 3 日</title>
+<meta name="description" content="2026-12-03 AI 日报第 038 期：Gemini 4 Live 首字延迟 0.39 秒、实时翻译 70 多种语言；GLM-5.4 API 上线火山方舟；Claude 首次进入客户机房；OpenAI Dots 扩至 Plus；Qoder 发布 QBot；Perplexity 披露自主 AI 攻击；Motional 在拉斯维加斯拿掉安全员；Discovery Loop 获 12 亿美元种子轮；Jio 与埃森哲成立 4.8 亿美元 AI 合资公司。">
+<meta property="og:title" content="AI 日报 · 2026 年 12 月 3 日">
+<meta property="og:description" content="2026-12-03 AI 日报第 038 期：Gemini 4 Live 首字延迟 0.39 秒、实时翻译 70 多种语言；GLM-5.4 API 上线火山方舟；Claude 首次进入客户机房；OpenAI Dots 扩至 Plus；Qoder 发布 QBot；Perplexity 披露自主 AI 攻击；Motional 在拉斯维加斯拿掉安全员；Discovery Loop 获 12 亿美元种子轮；Jio 与埃森哲成立 4.8 亿美元 AI 合资公司。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-03.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-02T08:07:00+08:00/2026-12-03T08:07:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-03.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-03.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-03-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "zh"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">跳到正文</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">AI 日报</a>
+      <a href="../../economy.html">经济日报</a>
+      <a href="../../education.html">教育日报</a>
+      <a href="../../psychology.html">心理学日报</a>
+      <a href="../../tools.html">工具</a>
+      <a href="../../wish.html">许愿</a>
+      <a class="lang-btn" href="2026-12-03-en.html" hreflang="en">EN</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI 日报</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">第 038 期</span>
+    </div>
+    <h1 class="date">2026 年 12 月 3 日<span class="weekday">THU</span></h1>
+    <p class="deck">Google 把 Gemini 4 Live 的首字音频延迟压到 0.39 秒，实时翻译的等待降到 2 秒以内。智谱的 GLM-5.4 在火山方舟开出 API，1M 上下文下标称 200 tokens/s。同一天，Claude 第一次能跑进客户自己的机房，OpenAI 把 Dots 推到 Plus，Qoder 把多个 coding agent 串成 24 小时在线的团队。</p>
+    <div class="metabar"><span class="pill">第 038 期</span>
+      <span class="dot"></span>
+      <span>窗口 12/02 08:07 – 12/03 08:07</span>
+      <span class="dot"></span>
+      <span>9 条</span>
+      <span class="dot"></span>
+      <span>阅读约 14 分钟</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="栏目">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>速览</a>
+        <a href="#models"><span class="n">01</span>模型与能力</a>
+        <a href="#products"><span class="n">02</span>产品与智能体</a>
+        <a href="#research"><span class="n">03</span>研究与安全</a>
+        <a href="#embodied"><span class="n">04</span>具身智能</a>
+        <a href="#capital"><span class="n">05</span>行业与资本</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>Google 把 Gemini 4 Live 的首字音频延迟压到 0.39 秒，实时翻译从 3 秒以上降到 2 秒以内。</b>官方称 Live 比上一代快 3 倍以上，高思考档在 Tau Voice v2 上得 79.6%；开发者拿到 2,000 多种音色和主动视频预览。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>Jeff Dean 联合创办的 Discovery Loop 完成 12 亿美元种子轮，Radical Ventures 和 Khosla Ventures 领投。</b>公司称已跑 5,000 多次自动改进循环，让 agent 改自己的模型和基础设施；团队 43 人。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>Perplexity 披露 11 月第一周挡住一场自主 AI 攻击：攻击者偷凭据、提权，想劫持它的 Bedrock 账户。</b>攻击用一个叫 Cairn 的开源 harness；Perplexity 找到一台暴露的命令控制服务器，至少还有两家公司被同一套手法针对。</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>模型与能力</h2>
+      <span class="cen">Models &amp; Capability</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/03 01:00</span>
+          <a class="src" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" target="_blank" rel="noopener noreferrer">Google ↗</a>
+        </div>
+        <h3>Google 把语音首字延迟压到 0.39 秒，Gemini 4 Live 还能主动看画面</h3>
+        <p>Google 当地时间 12 月 2 日发布 Gemini 4 Live 和 Gemini 4 Live Translate。Gemini 4 Live 把首字音频延迟从 1 秒以上降到 0.39 秒。官方称它比 Gemini 3.8 Live 快 3 倍以上。</p>
+        <p>Gemini 4 Live Translate 把实时翻译的启动等待从 3 秒以上压到 2 秒以内。它覆盖 70 多种语言。它同时改善了回声处理，外放和面对面场景更稳。</p>
+        <p>Gemini 4 Live 增加可调思考等级。高思考档在 Tau Voice v2 上得 79.6%，上一代是 65.1%。开发者拿到 2,000 多种预设音色和自定义声音复刻；主动视频能分析实时画面，画面变化时主动开口。</p>
+        <p>模型卡给出的规格是 128K 输入、64K 输出。基座来自 Gemini 3 Pro 和 Gemini 4 Hydrogen，知识截止 2025 年 1 月。Gemini 4 Live 已进入 Gemini App 和 Antigravity，正在进入 Search。两个模型都在 AI Studio 和 Gemini Live API 开放，Live Translate 正在进入 Google Translate 和 Meet。12 月 10 日发售的智能眼镜也会带上它们。</p>
+        <p class="why"><b>看点</b>0.39 秒是这条新闻里最硬的数。语音 agent 的体验卡在轮次切换，首字慢半秒，用户就会抢话或挂断。Google 同时把思考等级做成可调，简单轮次走快档，复杂任务走深档，这个设计比单纯堆参数更贴近线上客服。但 79.6% 是 Google 自己的 Tau Voice v2，主动视频还是预览；上线后要测三件事：嘈杂环境下的误触发、非英语口音的首字延迟、以及长会话里会不会越说越慢。<br><b>另一个视角</b>Google 把同一个模型塞进 Search、Translate、Meet 和 12 月 10 日的眼镜，分发先于开发者工具；对做语音产品的团队，渠道竞争可能比模型分数更早到来。</p>
+      </article>
+
+      <article class="card" data-followup="2026-11-24">
+        <div class="cmeta">
+          <span class="d">12/02 14:56</span>
+          <a class="src" href="https://stcn.com/article/detail/4363087.html" target="_blank" rel="noopener noreferrer">证券时报 ↗</a>
+        </div>
+        <h3>GLM-5.4 的 API 上了火山方舟，1M 上下文下标称 200 tokens/s</h3>
+        <p>火山引擎 12 月 2 日宣布，火山方舟上线 GLM-5.4 API，提供“满血版”Token 服务。GLM-5.4 是智谱 11 月 23 日发布的旗舰模型，当时 API 还要等安全评估。</p>
+        <p>据 <a href="https://docs.z.ai/guides/llm/glm-5.4" target="_blank" rel="noopener noreferrer">Z.ai 文档</a>，GLM-5.4 用 Loop Transformer。它把 GLM-5 基座的 28 层共享权重跑两遍，在 750B 规模上继续训练。官方称它的智能水平接近 2T 到 3T 参数模型。</p>
+        <p>它支持 1M 上下文和 128K 最大输出，也能读图像和视频。吞吐标称闲时 200 tokens/s，高峰 70 到 80 tokens/s。第二轮循环本会把 KV cache 翻倍。它复用第一轮的稀疏注意力索引，第二轮只多保留一个滑动窗口。</p>
+        <p class="why"><b>看点</b>循环层把“更深”换成了“更久”：同一组权重多跑一轮，参数不涨，但每 token 的算力翻倍。真正决定它能不能天天用的是服务端，不是论文。1M 上下文加 200 tokens/s 是很好的标称值，可高峰掉到 70 到 80，说明吞吐仍受集群负载影响。今天能做的是用同一批长文档比较 GLM-5.3 和 5.4 的首字延迟、缓存命中率和每任务总 token；2T 到 3T 的参数级说法是厂商自评，文档里没有第三方基准。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>产品与智能体</h2>
+      <span class="cen">Products &amp; Agents</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/02 22:00</span>
+          <a class="src" href="https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/" target="_blank" rel="noopener noreferrer">AWS ↗</a>
+        </div>
+        <h3>Claude 第一次能跑进客户自己的机房，AWS 用 Nitro v7 划出零操作员访问</h3>
+        <p>AWS 12 月 2 日宣布，AI Factories 开始在客户自己的数据中心提供 Claude。调用仍走 Amazon Bedrock，OpenAI 的模型也在其中。客户出机房、供电和空间，AWS 负责部署和运维。</p>
+        <p>这套方案用 Trainium 和 NVIDIA GPU，配网络、存储和数据库。AWS 说 Nitro v7 实现了零操作员访问：AWS 运维和模型提供方都读不到提示词、输出和上传文件。</p>
+        <p>同时进入预览的是 Claude Managed Agents for Amazon Bedrock。Anthropic 的 agent harness 由 AWS 托管。记忆和会话存在 Bedrock，工具和代码留在客户账号里，权限走 IAM。Akbank、Forlex 和 Petrobras 在评估这套方案。</p>
+        <p class="why"><b>看点</b>这条的卖点是边界，不是模型。对受监管行业，Claude 不能进机房一直是硬门槛；现在门槛变成了“你能不能接受一套由云厂商运维的私有 AI 机房”。要问的问题很具体：Nitro v7 的零访问能不能出第三方 attestation，模型更新由谁触发，托管 agent 的记忆用什么密钥加密，以及断网时哪些功能会停。官方没有给吞吐和延迟数字，先拿一个低风险业务跑两周，再谈把核心系统搬进去。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/02 22:35</span>
+          <a class="src" href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/" target="_blank" rel="noopener noreferrer">OpenAI ↗</a>
+        </div>
+        <h3>OpenAI 把 Dots 推到 ChatGPT Plus，云端电脑能替你登录和结账</h3>
+        <p>OpenAI 12 月 2 日把 Dots 扩展到 ChatGPT Plus，并进入欧洲经济区、英国和瑞士。Plus、Pro、Business Standard 和 Business Premium 都能用。Enterprise 默认开启。</p>
+        <p>每个 Dot 有一台云端电脑，能跨会话记住偏好，调用 10,000 多个插件。经用户批准后，它可以用 1Password 或 ChatGPT 密码管理器登录网站。它也可以用 ChatGPT Wallet 完成购买。</p>
+        <p>活动视图能看到正在跑的任务，并随时叫停。OpenAI 说 Dots 接下来会有自己的邮箱地址，能读转发的邮件、进会议并主动提醒。TechCrunch 提到，ChatGPT 目前有 12 亿周活和 1 亿多付费用户。</p>
+        <p class="why"><b>看点</b>Agent 的难点从“会不会调用工具”变成“权限怎么收”。Dots 把密码、支付和长期记忆放进同一台云电脑，任何一次提示注入或插件返回的脏数据，都可能被它当成下一步动作。OpenAI 的答案是逐次批准，但产品默认是主动执行，用户很容易在“它已经做过很多次”之后放松。今天能试的是把 Dots 接一个低权限账号，观察它遇到登录失效、价格变动和重复扣款时会不会停下来问；10,000 个插件是能力面，也是攻击面。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/02 11:36</span>
+          <a class="src" href="https://forum.qoder.com/t/introducing-qbot-a-24-7-ai-team-that-completes-tasks-on-its-own/14445" target="_blank" rel="noopener noreferrer">Qoder ↗</a>
+        </div>
+        <h3>阿里的 Qoder 放出 QBot，让 coding agent 组队 24 小时接力</h3>
+        <p>Qoder 12 月 2 日发布 QBot。用户把目标、上下文和交付要求说清楚。QBot 自己拆任务、缺信息时回来问，并在云端持续推进。电脑关机后任务继续跑。</p>
+        <p>同一个账号下可以给不同 QBot 分工，一个整理用户反馈，另一个做技术核对，交接记录留在原对话里。需要本地工作区或开发环境时，QBot 可以把任务委派给已授权且在线的设备。</p>
+        <p>官方给了一个内部测试。QBot 为一个 Android 项目搭好云端构建环境，交付 APK，验证了选图、裁剪和保存，并发回截图。Qoder 订阅用户可领 1,000 QBot credits。</p>
+        <p class="why"><b>看点</b>多 agent 产品真正难的是交接，不是并排开几个窗口。QBot 把“谁来做、做到哪、什么时候需要人拍板”写进同一段对话，这比多一个模型更能减少上下文丢失。但 Android 项目是官方内部测试，不是可复现的基准；要判断能不能用于生产，得看三个数：任务失败后的恢复时间、跨设备委派的权限边界、以及一个任务实际消耗多少 credits。先拿一个不改核心代码的构建任务试，别一上来就交出合并权限。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>研究与安全</h2>
+      <span class="cen">Research &amp; Safety</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/03 03:29</span>
+          <a class="src" href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+        </div>
+        <h3>Perplexity 披露：一个自主 AI 攻击者想偷它的 Bedrock 额度</h3>
+        <p>Perplexity 12 月 2 日公布一份事后分析。11 月第一周，它挡住了一场持续多天的 AI 驱动攻击。攻击者先花几天收集凭据，再尝试提权。目标是劫持 Perplexity 的 Amazon Bedrock 账户。</p>
+        <p>Perplexity 找到了攻击者一台暴露在公网的命令控制服务器，因此能看到较完整的攻击过程。攻击用一个叫 Cairn 的开源 harness 发起，和最近常见的 Artex 类似。</p>
+        <p>至少还有两家公司被同一套手法攻击，报告里只称“公司 A”和“公司 B”。Perplexity 没有让攻击者拿到账户。TechCrunch 的报道没有给出攻击者身份，也没有说明另外两家公司是否失守。</p>
+        <p class="why"><b>看点</b>这是一份很具体的 agent 安全样本：偷凭据、提权、拿模型额度，三步都不需要新漏洞。防守方的重点因此不在提示词，而在密钥的生命周期。Bedrock 的长期 access key、CI 里的环境变量、开发机上的配置文件，都是同一种目标。今天能查的三件事：模型调用密钥有没有按服务拆分、额度突增有没有告警、以及出网流量里有没有陌生的命令控制域名。Cairn 是开源的，攻击门槛只会更低。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>具身智能</h2>
+      <span class="cen">Embodied AI</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/02 21:00</span>
+          <a class="src" href="https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+        </div>
+        <h3>Motional 在拉斯维加斯拿掉安全员，Uber 里能打到无人出租车</h3>
+        <p>Motional 12 月 2 日在拉斯维加斯上线完全无人驾驶的 robotaxi，通过 Uber 接单。车辆是现代的 Ioniq 5，安全员被拿掉。乘客打到 UberX、Comfort 或 Electric 时可能被匹配到它，不加价。</p>
+        <p>服务范围先覆盖 Strip、市中心和 Town Square，机场暂不包含；车队从小规模开始。拉斯维加斯因此成为美国第一个能在 Uber 里打到两家全无人驾驶公司的城市。另一家是亚马逊的 Zoox。</p>
+        <p>这次上线来自两年前的一次转向。Motional 在 2024 年暂停商业部署，裁员约 40%，现代追加 10 亿美元。它把原来分散的感知、跟踪和规则系统，改成一套端到端的 AI 基础模型。</p>
+        <p class="why"><b>看点</b>“无人”是运营指标，不只是模型指标。端到端模型把规则代码换成一个统一系统，但安全案例仍要靠远程协助、运行设计域和边缘场景处理。今天能问的三个数：每多少公里需要人工接管、一个远程操作员看几辆车、以及不跑机场是技术限制还是运营选择。内华达州给 Tesla、Uber 和 Waymo 的许可上限是 12 个月 7,000 辆，这只是天花板，不是车队规模。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>行业与资本</h2>
+      <span class="cen">Industry &amp; Capital</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/03 05:27</span>
+          <a class="src" href="https://www.ctvnews.ca/business/article/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-us12-billion-in-seed-round/" target="_blank" rel="noopener noreferrer">Reuters ↗</a>
+        </div>
+        <h3>Discovery Loop 融资 12 亿美元，让 agent 改模型</h3>
+        <p>路透社 12 月 2 日报道，Jeff Dean 联合创办的 Discovery Loop 完成 12 亿美元种子轮。Radical Ventures 和 Khosla Ventures 领投。Lightspeed、Kleiner Perkins、Doerr Capital、Alphabet 参投，另有 200 多名个人投资者。</p>
+        <p>公司是公益公司（PBC），目标是做能解决机器学习、科学和工程问题的 AI。它已经跑了 5,000 多次自动改进循环，让 agent 去改自己的模型和基础设施。公司也开始向一小批客户分享早期结果。</p>
+        <p>团队目前 43 人。Dean 1999 年加入 Google，创办 Google Brain，今年 8 月离开。和他一起创业的是 Sanjay Ghemawat、Oriol Vinyals 和 Quoc Le。</p>
+        <p class="why"><b>看点</b>这条的想象力在“递归自我改进”，但公开证据只有 5,000 次循环和少数早期客户。真正要看的不是融资额，而是循环的转化率：多少次改动通过评测，一次改进消耗多少算力，收益会不会复利。43 个人拿 12 亿美元，瓶颈很可能在评测，不在想法。对外部来说，可复现的结果比 demo 更有说服力；如果它能让一个 agent 在公开基准上稳定改出更好的模型，才算跨过第一步。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/02 21:01</span>
+          <a class="src" href="https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide" target="_blank" rel="noopener noreferrer">Accenture ↗</a>
+        </div>
+        <h3>Jio 和埃森哲各出 2.4 亿美元，把印度跑通的 AI 产品卖到欧美</h3>
+        <p>Jio Platforms 和埃森哲将成立一家 4.8 亿美元的合资公司，双方各出 2.4 亿美元。新公司开发企业运营自动化的 AI 产品。产品先在 Reliance 的电信、零售和能源业务里测试，再适配欧美客户。</p>
+        <p>公司预计 2027 年中后期开始运营，前埃森哲首席产品与方案官 Senthil Ramani 将出任 CEO。埃森哲有 9,000 多家客户，双方都会向合资公司授权技术。产品定价还没公布。</p>
+        <p>两家公司说，产品会“分阶段获得自主权，并让人保持主导”。这是 Reliance 与又一家美国科技公司的合作。它此前和 Meta 建过 1 亿美元的合资公司，也和 Google 合作建云区域。</p>
+        <p class="why"><b>看点</b>这是一笔分发生意，不是模型生意。Reliance 提供真实业务场景和第一批客户，埃森哲提供咨询与交付网络；难点在于 2027 年才运营，届时模型和 agent 工具可能已经换了一代。对买方的关键问题是：合资公司拥有模型，还是只拥有工作流层？如果核心模型仍来自外部，优势在行业数据和交付，不在智能。对工程师，这是“按结果收费”的又一种包装，合同里要写清失败时谁承担。</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>本期收录 2026 年 12 月 2 日 08:07 至 12 月 3 日 08:07（北京时间）之间发布的报道，共 9 条。检索时间 12/03 08:07。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">AI Daily · Issue 038 · 24h window · Generated 2026-12-03 08:07</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>源泉混混，不舍昼夜，盈科而后进，放乎四海。<span class="foot-src">——《孟子·离娄下》</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">AI 日报</a>
+        <a href="../../economy.html">经济日报</a>
+        <a href="../../education.html">教育日报</a>
+        <a href="../../psychology.html">心理学日报</a>
+        <a href="../../tools.html">工具</a>
+        <a href="../../wish.html">许愿</a>
+        <a href="../../privacy.html">隐私</a>
+        <a href="../../feed.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI 日报 · 每天更新<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

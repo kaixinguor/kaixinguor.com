@@ -6,7 +6,14 @@
     <description>严格 24 小时窗口的 AI 日报，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 02 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 日报 · 2026 年 12 月 3 日</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-03.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-03.html</guid>
+      <pubDate>Thu, 03 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Google 把 Gemini 4 Live 的首字音频延迟压到 0.39 秒，实时翻译的等待降到 2 秒以内。智谱的 GLM-5.4 在火山方舟开出 API，1M 上下文下标称 200 tokens/s。同一天，Claude 第一次能跑进客户自己的机房，OpenAI 把 Dots 推到 Plus，Qoder 把多个 coding agent 串成 24 小时在线的团队。 Google 把语音首字延迟压到 0.39 秒，Gemini 4 Live 还能主动看画面</description>
+    </item>
     <item>
       <title>AI 日报 · 2026 年 12 月 2 日</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-02.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-13.html</guid>
       <pubDate>Fri, 13 Nov 2026 01:00:00 GMT</pubDate>
       <description>英伟达在四天内完成换帅：黄仁勋辞去总裁、CEO 与董事职务，CFO 克雷斯接任临时 CEO，董事会首次设主席。同一天，谷歌把「决策」从生成里拆出来做成一个 API；百度用稀疏注意力压搜索推理成本、用三态建模压视频成本；火山引擎把 Seedance 打进 0.99 元/秒。安全侧的反面教材是 3.7 万个 Grok 生成的应用：默认「知道链接就能进」，等于把内部工具挂上公网。算力、单价、权限，三个默认值今天同时被重设。 英伟达宣布黄仁勋辞去 CEO 与董事职务、即刻生效：CFO 克雷斯任临时 CEO，董事会首次设主席</description>
-    </item>
-    <item>
-      <title>AI 日报 · 2026 年 11 月 12 日</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-12.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-12.html</guid>
-      <pubDate>Thu, 12 Nov 2026 01:00:00 GMT</pubDate>
-      <description>同一天，三家中国模型厂商各推了一步：阿里把 Qwen4-Max 的上下文拉到 100 万 token、输出上限 39 万 token，只放在 Token Plan 里两周；百度用 2800 亿总参数、140 亿激活换 200 token/s 的出词速度；MiniMax 把 4K 图像生成压进 10 秒并开放权重。海外的两条线是「往下游走」：DeepMind 把基因模型做到单细胞分辨率，Fractile 拿 7.2 亿美元押一条不依赖 HBM 的芯片路线。上下文、单价、带宽，三条曲线今天同时拐了一下。 阿里上线 Qwen4-Max 预览版：100 万 token 上下文、39 万 token 输出，只卖 Token Plan</description>
     </item>
   </channel>
 </rss>

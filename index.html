@@ -70,15 +70,15 @@
           <span class="zh">AI 日报</span>
           <span class="sep"></span>
           <span>Daily AI Brief</span>
-          <span class="issue-tag">第 037 期</span>
+          <span class="issue-tag">第 038 期</span>
         </div>
-        <h1 class="date">2026 年 12 月 2 日<span class="weekday">WED</span></h1>
-        <p class="deck">Amazon 把 1.1 万亿参数的 Ergo 开放权重放出，AI SWE 单任务均价 1.41 美元。阶跃星辰的 Step 5 把单任务输出 token 砍掉 53%。NVIDIA 的 Nemotron 4 要等到 2027 年，先发的是一颗 8B 决策模型。</p>
-        <div class="metabar"><span class="pill">第 037 期</span>
+        <h1 class="date">2026 年 12 月 3 日<span class="weekday">THU</span></h1>
+        <p class="deck">Google 把 Gemini 4 Live 的首字音频延迟压到 0.39 秒，实时翻译的等待降到 2 秒以内。智谱的 GLM-5.4 在火山方舟开出 API，1M 上下文下标称 200 tokens/s。同一天，Claude 第一次能跑进客户自己的机房，OpenAI 把 Dots 推到 Plus，Qoder 把多个 coding agent 串成 24 小时在线的团队。</p>
+        <div class="metabar"><span class="pill">第 038 期</span>
       <span class="dot"></span>
-      <span>窗口 12/01 08:00 – 12/02 08:07</span>
+      <span>窗口 12/02 08:07 – 12/03 08:07</span>
       <span class="dot"></span>
-      <span>8 条</span>
+      <span>9 条</span>
       <span class="dot"></span>
       <span>阅读约 14 分钟</span></div>
       </div>
@@ -101,15 +101,15 @@
       <ol class="tldr" id="tldr-zh">
     <li>
       <span class="idx">01</span>
-      <p><b>Amazon 开放 1.1 万亿参数的 Ergo 权重，55B 激活、1M 上下文，AI SWE 单任务均价 1.41 美元。</b>在 Vera Rubin 上，SGLang 实测每 GPU 7.6 万 tokens/s；MXFP4 权重 626GB，本地部署仍要一个多卡节点。</p>
+      <p><b>Google 把 Gemini 4 Live 的首字音频延迟压到 0.39 秒，实时翻译从 3 秒以上降到 2 秒以内。</b>官方称 Live 比上一代快 3 倍以上，高思考档在 Tau Voice v2 上得 79.6%；开发者拿到 2,000 多种音色和主动视频预览。</p>
     </li>
     <li>
       <span class="idx">02</span>
-      <p><b>阶跃星辰发布 Step 5，600B 总参、27B 激活，AA 智能指数 40，单任务输出 token 比 Preview 少 53%。</b>API 单任务成本降 36%，Terminal-Bench 4.1 得分 44.4%。</p>
+      <p><b>Jeff Dean 联合创办的 Discovery Loop 完成 12 亿美元种子轮，Radical Ventures 和 Khosla Ventures 领投。</b>公司称已跑 5,000 多次自动改进循环，让 agent 改自己的模型和基础设施；团队 43 人。</p>
     </li>
     <li>
       <span class="idx">03</span>
-      <p><b>NVIDIA 联合微软、Hugging Face 等发布 Model Risk Bench，把网络安全、内容、人机交互等风险定义和评测放进同一个仓库。</b>Artificial Analysis 按同一套分类更新 Safety Index，同时测有害请求和正常请求。</p>
+      <p><b>Perplexity 披露 11 月第一周挡住一场自主 AI 攻击：攻击者偷凭据、提权，想劫持它的 Bedrock 账户。</b>攻击用一个叫 Cairn 的开源 harness；Perplexity 找到一台暴露的命令控制服务器，至少还有两家公司被同一套手法针对。</p>
     </li>
       </ol>
 
@@ -124,38 +124,27 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/02 01:45</span>
-          <a class="src" href="https://www.aboutamazon.com/amazon-ergo" target="_blank" rel="noopener noreferrer">Amazon ↗</a>
+          <span class="d">12/03 01:00</span>
+          <a class="src" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" target="_blank" rel="noopener noreferrer">Google ↗</a>
         </div>
-        <h3>Amazon 开源 1.1 万亿参数的 Ergo，编程任务均价 1.41 美元</h3>
-        <p>Amazon 在 re:Invent 上发布 Ergo。这是 Amazon Frontier Model Research 的第一个开放权重模型。它采用 MoE 架构，总参数 1.1 万亿，每个 token 激活 550 亿。上下文 100 万 tokens，最大输出 12.8 万 tokens。</p>
-        <p>Amazon 说，Ergo 在七个编程基准上都排在美国开放权重模型第一，在全部对比的开放权重模型里排第一或第二。AI SWE 上，它平均 14.3 分钟、1.41 美元完成一个任务，比 Kimi K3.1 Pro 快 50%，成本低约 10%。在 Amazon 自己的留出任务上，它超过了 GPT-5.5 和 Opus 4.8，这两款是上一代闭源模型。</p>
-        <p>权重按 MXFP4、MXFP8 和 BF16 三种精度放出，MXFP4 下载量 626GB。SGLang 和 Miles 当天支持。在 Vera Rubin NVL72 上，它跑出每 GPU 76,115 tokens/s，112 个并发请求，单请求 655 tokens/s。GB300 上是每 GPU 43,874 tokens/s。</p>
-        <p class="why"><b>看点</b>开放权重是真的，能本地跑也是真的，但门槛不在下载，在部署。626GB 的 MXFP4 权重起步是 4 张 GB300，或 2 台 DGX Station；1M 上下文下仅全局层的 KV cache 每个序列约 32GiB。1.41 美元来自 Amazon 自己的 AI SWE 设置，换到你的仓库和工具链会变；7.6 万 tokens/s 也是 NVIDIA 侧的 AgentX 成绩。今天能做的，是在 Bedrock 或 OpenRouter 上先跑自己的任务，再决定要不要自建。<br><b>另一个视角</b>AWS 免费放权重，卖的是 Trainium3 和 GPU 小时；模型越强，云账单越像新的许可证。</p>
+        <h3>Google 把语音首字延迟压到 0.39 秒，Gemini 4 Live 还能主动看画面</h3>
+        <p>Google 当地时间 12 月 2 日发布 Gemini 4 Live 和 Gemini 4 Live Translate。Gemini 4 Live 把首字音频延迟从 1 秒以上降到 0.39 秒。官方称它比 Gemini 3.8 Live 快 3 倍以上。</p>
+        <p>Gemini 4 Live Translate 把实时翻译的启动等待从 3 秒以上压到 2 秒以内。它覆盖 70 多种语言。它同时改善了回声处理，外放和面对面场景更稳。</p>
+        <p>Gemini 4 Live 增加可调思考等级。高思考档在 Tau Voice v2 上得 79.6%，上一代是 65.1%。开发者拿到 2,000 多种预设音色和自定义声音复刻；主动视频能分析实时画面，画面变化时主动开口。</p>
+        <p>模型卡给出的规格是 128K 输入、64K 输出。基座来自 Gemini 3 Pro 和 Gemini 4 Hydrogen，知识截止 2025 年 1 月。Gemini 4 Live 已进入 Gemini App 和 Antigravity，正在进入 Search。两个模型都在 AI Studio 和 Gemini Live API 开放，Live Translate 正在进入 Google Translate 和 Meet。12 月 10 日发售的智能眼镜也会带上它们。</p>
+        <p class="why"><b>看点</b>0.39 秒是这条新闻里最硬的数。语音 agent 的体验卡在轮次切换，首字慢半秒，用户就会抢话或挂断。Google 同时把思考等级做成可调，简单轮次走快档，复杂任务走深档，这个设计比单纯堆参数更贴近线上客服。但 79.6% 是 Google 自己的 Tau Voice v2，主动视频还是预览；上线后要测三件事：嘈杂环境下的误触发、非英语口音的首字延迟、以及长会话里会不会越说越慢。<br><b>另一个视角</b>Google 把同一个模型塞进 Search、Translate、Meet 和 12 月 10 日的眼镜，分发先于开发者工具；对做语音产品的团队，渠道竞争可能比模型分数更早到来。</p>
       </article>
 
-      <article class="card" data-followup="2026-11-30">
+      <article class="card" data-followup="2026-11-24">
         <div class="cmeta">
-          <span class="d">12/01 10:37</span>
-          <a class="src" href="https://www.stcn.com/article/detail/4360733.html" target="_blank" rel="noopener noreferrer">证券时报 ↗</a>
+          <span class="d">12/02 14:56</span>
+          <a class="src" href="https://stcn.com/article/detail/4363087.html" target="_blank" rel="noopener noreferrer">证券时报 ↗</a>
         </div>
-        <h3>阶跃星辰正式发布 Step 5，单任务输出 token 比 Preview 少 53%</h3>
-        <p>阶跃星辰 12 月 1 日发布 Step 5，面向 AI 编程、软件工程和专业知识工作。它延续稀疏 MoE 架构，总参数约 600B，激活约 27B，上下文 100 万 tokens。</p>
-        <p>据<a href="https://w.geekpark.net/news/374726" target="_blank" rel="noopener noreferrer">极客公园</a>报道，Step 5 在 Artificial Analysis 的综合智能指数上得 40 分。阶跃称，在已知参数低于 1 万亿的参评模型里，它排第一。完成整套评测的输出 token 比 Preview 少约 38%。单任务加权平均输出 token 少 53%，API 成本降 36%。</p>
-        <p>分项上，Terminal-Bench 4.1 得 44.4%。FrontierCode-AA 2.0 比 Preview 提升一倍以上。AA-Briefcase v1.1 的 Elo 从 1,421 升到 1,479，单任务 token 少 47%。当天起在阶跃开放平台、阿里云百炼、OpenRouter 等渠道开放使用。</p>
-        <p class="why"><b>看点</b>这次发布的重点不是分数，是每个任务消耗的 token。Agent 任务里，输出 token 直接换延迟和账单；单任务少 53%，比智能指数多 1 分更能改变能不能天天用。40 分是第三方指数，但“低于 1 万亿参数第一”取决于参评名单，不是全市场排名。今天就能在多个平台调到 API，先用自己的 20 到 50 个真实任务对比 Preview，记录成功率、重试次数和总 token，再判断 36% 的成本下降能不能落到账单上。</p>
-      </article>
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">12/02 07:13</span>
-          <a class="src" href="https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/" target="_blank" rel="noopener noreferrer">NVIDIA ↗</a>
-        </div>
-        <h3>NVIDIA 的 Nemotron 4 要等到 2027 年，先发的是一颗 8B 决策模型</h3>
-        <p>NVIDIA 在 GTC 华盛顿站发布 Nemotron 4 开放模型家族。打头的是 Nemotron 4 Super，要到 2027 年初才可用。公司称 Nemotron 4 Super 在编程、数学和多语言基准上吞吐最高提升 5 倍，后续还有 Ultra 和 Lightning。</p>
-        <p>现在能拿到的是 Nemotron 3.5 Decision，一个 80 亿参数的决策模型，12 月 15 日开放。它从一组给定选项里做分类、路由和升级判断，可以在企业自己的数据上后训练。NVIDIA 同时放出 CodonFM 5B 和 Alpamayo 2 Edge，GR00T 2 的早期访问还没开放。</p>
-        <p>NVIDIA 说，CrowdStrike、微软、Rockwell、Salesforce 等伙伴用自己的数据后训练 Nemotron。它们报告准确率最高提升 60%，推理速度最高快 3 倍。这些是伙伴侧结果，不是统一评测。</p>
-        <p class="why"><b>看点</b>这份公告里最该记住的是可用时间，不是 5 倍吞吐。Nemotron 4 Super 还在 2027 年，今天能评估的只有 8B 的 Decision 和几个行业模型。8B 决策模型的用处很具体：在 agent 里做工具选择、工单分类、要不要升级给大模型；它便宜、能本地跑，但能力上限也清楚。5 倍和 60% 都来自厂商与伙伴，缺统一的测试集和基线。先拿你自己的路由日志做一次离线评测，看 8B 能不能替掉现在那次大模型调用。</p>
+        <h3>GLM-5.4 的 API 上了火山方舟，1M 上下文下标称 200 tokens/s</h3>
+        <p>火山引擎 12 月 2 日宣布，火山方舟上线 GLM-5.4 API，提供“满血版”Token 服务。GLM-5.4 是智谱 11 月 23 日发布的旗舰模型，当时 API 还要等安全评估。</p>
+        <p>据 <a href="https://docs.z.ai/guides/llm/glm-5.4" target="_blank" rel="noopener noreferrer">Z.ai 文档</a>，GLM-5.4 用 Loop Transformer。它把 GLM-5 基座的 28 层共享权重跑两遍，在 750B 规模上继续训练。官方称它的智能水平接近 2T 到 3T 参数模型。</p>
+        <p>它支持 1M 上下文和 128K 最大输出，也能读图像和视频。吞吐标称闲时 200 tokens/s，高峰 70 到 80 tokens/s。第二轮循环本会把 KV cache 翻倍。它复用第一轮的稀疏注意力索引，第二轮只多保留一个滑动窗口。</p>
+        <p class="why"><b>看点</b>循环层把“更深”换成了“更久”：同一组权重多跑一轮，参数不涨，但每 token 的算力翻倍。真正决定它能不能天天用的是服务端，不是论文。1M 上下文加 200 tokens/s 是很好的标称值，可高峰掉到 70 到 80，说明吞吐仍受集群负载影响。今天能做的是用同一批长文档比较 GLM-5.3 和 5.4 的首字延迟、缓存命中率和每任务总 token；2T 到 3T 的参数级说法是厂商自评，文档里没有第三方基准。</p>
       </article>
 
     </div>
@@ -172,14 +161,38 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/01 17:01</span>
-          <a class="src" href="https://forest.watch.impress.co.jp/docs/news/2160915.html" target="_blank" rel="noopener noreferrer">Impress Watch ↗</a>
+          <span class="d">12/02 22:00</span>
+          <a class="src" href="https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/" target="_blank" rel="noopener noreferrer">AWS ↗</a>
         </div>
-        <h3>Cursor 改名 Grok Build，重写的 Agents Window 不再依赖 VS Code</h3>
-        <p>SpaceXSI 在 11 月 30 日宣布，把 Cursor 改名为 Grok Build。Cursor 的桌面应用变成 Grok Build，终端版叫 Grok Build TUI。IDE、已有 agent 会话和第三方模型继续可用。</p>
-        <p>改动最大的是 Agents Window。它从零重写，不再建立在 VS Code 的内部实现上，按同时管理几十到几百个 agent 设计。SpaceXSI 称加载更快、内存更少，响应速度约 3 倍，agent 切换快 10 倍。当天开放公测。</p>
-        <p>终端版能调 Anthropic、Google 和开源模型。code mode 把大任务拆给数百个 agent，最后汇总成一份报告。它还支持跨会话记忆、agent 之间直接发消息、笔记本合盖后继续跑。用 /import-claude 可以一次导入 Claude Code 的权限、环境变量、MCP 和 hooks。/resume-claude 和 /resume-codex 能接着旧会话跑。</p>
-        <p class="why"><b>看点</b>改名本身不重要，重写才重要。放弃 VS Code 内部实现，说明它要优化的是几百个并行 agent 的调度和渲染，不是单个文件的编辑体验。3 倍和 10 倍是厂商自测，公测阶段还要看大仓库、长会话和弱网下的表现。对团队更实际的变化是迁移成本：终端版能导入 Claude Code 配置，也能直接调 Claude 和 Gemini，试错成本比换 IDE 低。12 月 7 日起，Slack、GitHub、Linear、Jira 里的 @Cursor 要改成 @Build。</p>
+        <h3>Claude 第一次能跑进客户自己的机房，AWS 用 Nitro v7 划出零操作员访问</h3>
+        <p>AWS 12 月 2 日宣布，AI Factories 开始在客户自己的数据中心提供 Claude。调用仍走 Amazon Bedrock，OpenAI 的模型也在其中。客户出机房、供电和空间，AWS 负责部署和运维。</p>
+        <p>这套方案用 Trainium 和 NVIDIA GPU，配网络、存储和数据库。AWS 说 Nitro v7 实现了零操作员访问：AWS 运维和模型提供方都读不到提示词、输出和上传文件。</p>
+        <p>同时进入预览的是 Claude Managed Agents for Amazon Bedrock。Anthropic 的 agent harness 由 AWS 托管。记忆和会话存在 Bedrock，工具和代码留在客户账号里，权限走 IAM。Akbank、Forlex 和 Petrobras 在评估这套方案。</p>
+        <p class="why"><b>看点</b>这条的卖点是边界，不是模型。对受监管行业，Claude 不能进机房一直是硬门槛；现在门槛变成了“你能不能接受一套由云厂商运维的私有 AI 机房”。要问的问题很具体：Nitro v7 的零访问能不能出第三方 attestation，模型更新由谁触发，托管 agent 的记忆用什么密钥加密，以及断网时哪些功能会停。官方没有给吞吐和延迟数字，先拿一个低风险业务跑两周，再谈把核心系统搬进去。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/02 22:35</span>
+          <a class="src" href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/" target="_blank" rel="noopener noreferrer">OpenAI ↗</a>
+        </div>
+        <h3>OpenAI 把 Dots 推到 ChatGPT Plus，云端电脑能替你登录和结账</h3>
+        <p>OpenAI 12 月 2 日把 Dots 扩展到 ChatGPT Plus，并进入欧洲经济区、英国和瑞士。Plus、Pro、Business Standard 和 Business Premium 都能用。Enterprise 默认开启。</p>
+        <p>每个 Dot 有一台云端电脑，能跨会话记住偏好，调用 10,000 多个插件。经用户批准后，它可以用 1Password 或 ChatGPT 密码管理器登录网站。它也可以用 ChatGPT Wallet 完成购买。</p>
+        <p>活动视图能看到正在跑的任务，并随时叫停。OpenAI 说 Dots 接下来会有自己的邮箱地址，能读转发的邮件、进会议并主动提醒。TechCrunch 提到，ChatGPT 目前有 12 亿周活和 1 亿多付费用户。</p>
+        <p class="why"><b>看点</b>Agent 的难点从“会不会调用工具”变成“权限怎么收”。Dots 把密码、支付和长期记忆放进同一台云电脑，任何一次提示注入或插件返回的脏数据，都可能被它当成下一步动作。OpenAI 的答案是逐次批准，但产品默认是主动执行，用户很容易在“它已经做过很多次”之后放松。今天能试的是把 Dots 接一个低权限账号，观察它遇到登录失效、价格变动和重复扣款时会不会停下来问；10,000 个插件是能力面，也是攻击面。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/02 11:36</span>
+          <a class="src" href="https://forum.qoder.com/t/introducing-qbot-a-24-7-ai-team-that-completes-tasks-on-its-own/14445" target="_blank" rel="noopener noreferrer">Qoder ↗</a>
+        </div>
+        <h3>阿里的 Qoder 放出 QBot，让 coding agent 组队 24 小时接力</h3>
+        <p>Qoder 12 月 2 日发布 QBot。用户把目标、上下文和交付要求说清楚。QBot 自己拆任务、缺信息时回来问，并在云端持续推进。电脑关机后任务继续跑。</p>
+        <p>同一个账号下可以给不同 QBot 分工，一个整理用户反馈，另一个做技术核对，交接记录留在原对话里。需要本地工作区或开发环境时，QBot 可以把任务委派给已授权且在线的设备。</p>
+        <p>官方给了一个内部测试。QBot 为一个 Android 项目搭好云端构建环境，交付 APK，验证了选图、裁剪和保存，并发回截图。Qoder 订阅用户可领 1,000 QBot credits。</p>
+        <p class="why"><b>看点</b>多 agent 产品真正难的是交接，不是并排开几个窗口。QBot 把“谁来做、做到哪、什么时候需要人拍板”写进同一段对话，这比多一个模型更能减少上下文丢失。但 Android 项目是官方内部测试，不是可复现的基准；要判断能不能用于生产，得看三个数：任务失败后的恢复时间、跨设备委派的权限边界、以及一个任务实际消耗多少 credits。先拿一个不改核心代码的构建任务试，别一上来就交出合并权限。</p>
       </article>
 
     </div>
@@ -196,14 +209,14 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/01 18:00</span>
-          <a class="src" href="https://blogs.nvidia.com/blog/open-model-risk-management-framework/" target="_blank" rel="noopener noreferrer">NVIDIA ↗</a>
+          <span class="d">12/03 03:29</span>
+          <a class="src" href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
         </div>
-        <h3>NVIDIA 联合微软、Hugging Face 统一模型风险评测</h3>
-        <p>NVIDIA 发布 Model Risk Bench，一套模型风险评估与缓解工具。它和微软一起定义了覆盖网络安全、数据保护、内容、人机交互和偏见的风险分类。然后它把评测、后训练和检测工具放进同一个仓库。</p>
-        <p>贡献方包括 Hugging Face 的 INTIMA 陪伴行为评测、Scale AI 的 DistressBench 和 FORTRESS、Gray Swan 的 12 个基准和 Frontier Hazard Tracker。Cisco 贡献代码与工具调用检测，Goodfire 贡献激活监控。Artificial Analysis 按同一套分类更新了 Safety Index。</p>
-        <p>这个指数同时测有害请求和正常请求，目的是看防护是否以牺牲有用行为为代价。NVIDIA 说，评估结果可以用来选择模型、做后训练，再复测行为变化。代码和分类已放在 GitHub。</p>
-        <p class="why"><b>看点</b>安全评测长期的问题是各测各的，分数没法横比。统一分类的价值在这里：同样叫“网络安全风险”，不同榜单终于能对上同一组定义。但这是一套由厂商和联盟主导的基准，基准本身的有效性还没有第三方验证。对做 agent 的团队，最实用的是把它当成检查表：工具越权、沙箱逃逸、过度拒答、陪伴依赖，分别用哪个数据集测。接下来看两件事：Safety Index 会不会公开可复现的方法，以及正常请求上的误杀率。</p>
+        <h3>Perplexity 披露：一个自主 AI 攻击者想偷它的 Bedrock 额度</h3>
+        <p>Perplexity 12 月 2 日公布一份事后分析。11 月第一周，它挡住了一场持续多天的 AI 驱动攻击。攻击者先花几天收集凭据，再尝试提权。目标是劫持 Perplexity 的 Amazon Bedrock 账户。</p>
+        <p>Perplexity 找到了攻击者一台暴露在公网的命令控制服务器，因此能看到较完整的攻击过程。攻击用一个叫 Cairn 的开源 harness 发起，和最近常见的 Artex 类似。</p>
+        <p>至少还有两家公司被同一套手法攻击，报告里只称“公司 A”和“公司 B”。Perplexity 没有让攻击者拿到账户。TechCrunch 的报道没有给出攻击者身份，也没有说明另外两家公司是否失守。</p>
+        <p class="why"><b>看点</b>这是一份很具体的 agent 安全样本：偷凭据、提权、拿模型额度，三步都不需要新漏洞。防守方的重点因此不在提示词，而在密钥的生命周期。Bedrock 的长期 access key、CI 里的环境变量、开发机上的配置文件，都是同一种目标。今天能查的三件事：模型调用密钥有没有按服务拆分、额度突增有没有告警、以及出网流量里有没有陌生的命令控制域名。Cairn 是开源的，攻击门槛只会更低。</p>
       </article>
 
     </div>
@@ -220,14 +233,14 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/01 14:48</span>
-          <a class="src" href="https://www.xinhuanet.com/finance/20261201/91cb3429a29f46f7b2bd8f566f564156/c.html" target="_blank" rel="noopener noreferrer">新华网 ↗</a>
+          <span class="d">12/02 21:00</span>
+          <a class="src" href="https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
         </div>
-        <h3>自变量把具身模型做成 API，物流分拣跑到 1911 件/小时</h3>
-        <p>自变量在深圳办了一场具身智能黑客松，48 小时里 30 支队伍提交了近 150 个任务。比赛提供 WALL-OSS-1.0 的 API 和机器人硬件。选手用上层 Agent 拆任务、编排步骤，再调具身模型执行动作。</p>
-        <p>香港科技大学的两人队伍用叠衣服拿到一等奖。他们报名时练的是黑色短袖，现场换成灰色长袖也能完成。自变量 CTO 王昊说，WALL-OSS-1.0 具备零样本泛化，不需要为每个任务重新采数据。它能把开发时间和算力各省掉约 100 倍。</p>
-        <p>商业化数字更具体。自变量称，在一家头部物流企业的产线上，模型用 10 小时产线数据学会分拣，迁移站点后仍保持 90% 以上效率。没有预训练的模型要 1,000 小时数据，迁移后只剩 10%。分拣效率 1,911 件/小时，比美国一家领先企业快 53%。硬件只用机械臂和两只夹爪，比人形加五指灵巧手便宜 70%。</p>
-        <p class="why"><b>看点</b>10 小时对 1,000 小时，是这条新闻里最该记住的对比。它决定了具身项目能不能从“每个场景采几个月数据”变成“带模型进场、现场微调”。但这是自变量自己办的黑客松，模型、硬件和评分都由它提供，选手和任务经过筛选。1,911 件/小时是一条产线的成绩，53% 的对比对象没有具名。真要判断能不能复制，得看三个数：现场人工接管频率、换 SKU 后的重新标定时间、以及 90% 效率能维持几个班次。</p>
+        <h3>Motional 在拉斯维加斯拿掉安全员，Uber 里能打到无人出租车</h3>
+        <p>Motional 12 月 2 日在拉斯维加斯上线完全无人驾驶的 robotaxi，通过 Uber 接单。车辆是现代的 Ioniq 5，安全员被拿掉。乘客打到 UberX、Comfort 或 Electric 时可能被匹配到它，不加价。</p>
+        <p>服务范围先覆盖 Strip、市中心和 Town Square，机场暂不包含；车队从小规模开始。拉斯维加斯因此成为美国第一个能在 Uber 里打到两家全无人驾驶公司的城市。另一家是亚马逊的 Zoox。</p>
+        <p>这次上线来自两年前的一次转向。Motional 在 2024 年暂停商业部署，裁员约 40%，现代追加 10 亿美元。它把原来分散的感知、跟踪和规则系统，改成一套端到端的 AI 基础模型。</p>
+        <p class="why"><b>看点</b>“无人”是运营指标，不只是模型指标。端到端模型把规则代码换成一个统一系统，但安全案例仍要靠远程协助、运行设计域和边缘场景处理。今天能问的三个数：每多少公里需要人工接管、一个远程操作员看几辆车、以及不跑机场是技术限制还是运营选择。内华达州给 Tesla、Uber 和 Waymo 的许可上限是 12 个月 7,000 辆，这只是天花板，不是车队规模。</p>
       </article>
 
     </div>
@@ -244,24 +257,26 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/01 09:38</span>
-          <a class="src" href="https://www.chinaventure.com.cn/news/114-20261201-394261.html" target="_blank" rel="noopener noreferrer">投中网 ↗</a>
+          <span class="d">12/03 05:27</span>
+          <a class="src" href="https://www.ctvnews.ca/business/article/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-us12-billion-in-seed-round/" target="_blank" rel="noopener noreferrer">Reuters ↗</a>
         </div>
-        <h3>英集动力拿亿元 C 轮，把物理模型和 AI 绑在供热与数据中心上</h3>
-        <p>浙江英集动力完成亿元 C 轮融资，京能基金和北创投联合加码，云岫资本担任独家财务顾问。公司上一轮由鼎晖基金在 2025 年投资。资金用于 AI+能源的核心技术研发、产品升级，以及城镇供热、工业综合能源和数据中心场景的规模化应用。</p>
-        <p>公司由浙江大学钟崴教授团队创立，做了 30 年能源系统物理建模仿真。它的平台把物理模型和 AI 放在一起，做供需预测和自主优化运行，已用在 40 多个城市。公司称核心技术“整体国际领先”。</p>
-        <p class="why"><b>看点</b>能源里的 Physical AI 不靠一个通用大模型，靠的是物理约束加长期运行数据。30 年仿真积累和 40 多个城市的运行记录，才是它拿单的底气。这条赛道的账也算得清：供热和数据中心冷却的优化，能直接换成燃料和电费。接下来看收入结构里软件和优化服务占多少，如果大头还是项目集成，估值逻辑就接近工程公司。“整体国际领先”是评价结论，不是可复现的 benchmark。</p>
+        <h3>Discovery Loop 融资 12 亿美元，让 agent 改模型</h3>
+        <p>路透社 12 月 2 日报道，Jeff Dean 联合创办的 Discovery Loop 完成 12 亿美元种子轮。Radical Ventures 和 Khosla Ventures 领投。Lightspeed、Kleiner Perkins、Doerr Capital、Alphabet 参投，另有 200 多名个人投资者。</p>
+        <p>公司是公益公司（PBC），目标是做能解决机器学习、科学和工程问题的 AI。它已经跑了 5,000 多次自动改进循环，让 agent 去改自己的模型和基础设施。公司也开始向一小批客户分享早期结果。</p>
+        <p>团队目前 43 人。Dean 1999 年加入 Google，创办 Google Brain，今年 8 月离开。和他一起创业的是 Sanjay Ghemawat、Oriol Vinyals 和 Quoc Le。</p>
+        <p class="why"><b>看点</b>这条的想象力在“递归自我改进”，但公开证据只有 5,000 次循环和少数早期客户。真正要看的不是融资额，而是循环的转化率：多少次改动通过评测，一次改进消耗多少算力，收益会不会复利。43 个人拿 12 亿美元，瓶颈很可能在评测，不在想法。对外部来说，可复现的结果比 demo 更有说服力；如果它能让一个 agent 在公开基准上稳定改出更好的模型，才算跨过第一步。</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/01 10:28</span>
-          <a class="src" href="https://eu.36kr.com/en/newsflashes/4093053044605441" target="_blank" rel="noopener noreferrer">36氪 ↗</a>
+          <span class="d">12/02 21:01</span>
+          <a class="src" href="https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide" target="_blank" rel="noopener noreferrer">Accenture ↗</a>
         </div>
-        <h3>西湖机器人四个月融完三轮 A 轮，钱砸向人形机器人的全身通用大脑</h3>
-        <p>西湖机器人完成 A2 轮融资，这是它四个月内第三轮，整个 A 轮到此收官。资金主要用于人形机器人全身通用大脑模型的迭代、真实场景落地，以及产品工程化优化和规模化应用。</p>
-        <p>投资方包括海源资本、翠微基金、银杏谷资本等机构。36氪的报道没有给出本轮金额和估值。</p>
-        <p class="why"><b>看点</b>四个月三轮，说明资本在往少数人形机器人团队集中。全身通用大脑是这类公司最难的部分：它要把视觉、本体感觉和动作控制放进一个模型，还要跑在机器人有限的算力上。没有金额和模型指标，这轮融资只能证明钱到位，不能证明能力到位。接下来看三个东西：大脑是端到端还是分层、板上推理的延迟、以及真实场景里连续工作的小时数。</p>
+        <h3>Jio 和埃森哲各出 2.4 亿美元，把印度跑通的 AI 产品卖到欧美</h3>
+        <p>Jio Platforms 和埃森哲将成立一家 4.8 亿美元的合资公司，双方各出 2.4 亿美元。新公司开发企业运营自动化的 AI 产品。产品先在 Reliance 的电信、零售和能源业务里测试，再适配欧美客户。</p>
+        <p>公司预计 2027 年中后期开始运营，前埃森哲首席产品与方案官 Senthil Ramani 将出任 CEO。埃森哲有 9,000 多家客户，双方都会向合资公司授权技术。产品定价还没公布。</p>
+        <p>两家公司说，产品会“分阶段获得自主权，并让人保持主导”。这是 Reliance 与又一家美国科技公司的合作。它此前和 Meta 建过 1 亿美元的合资公司，也和 Google 合作建云区域。</p>
+        <p class="why"><b>看点</b>这是一笔分发生意，不是模型生意。Reliance 提供真实业务场景和第一批客户，埃森哲提供咨询与交付网络；难点在于 2027 年才运营，届时模型和 agent 工具可能已经换了一代。对买方的关键问题是：合资公司拥有模型，还是只拥有工作流层？如果核心模型仍来自外部，优势在行业数据和交付，不在智能。对工程师，这是“按结果收费”的又一种包装，合同里要写清失败时谁承担。</p>
       </article>
 
     </div>
@@ -270,9 +285,9 @@
 
     <footer class="issue-footer">
       <div class="wrap">
-        <p>本期收录 2026 年 12 月 1 日 08:00 至 12 月 2 日 08:07（北京时间）之间发布的报道，共 8 条。检索时间 12/02 08:07。</p>
+        <p>本期收录 2026 年 12 月 2 日 08:07 至 12 月 3 日 08:07（北京时间）之间发布的报道，共 9 条。检索时间 12/03 08:07。</p>
     <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
-    <p class="sig">AI Daily · Issue 037 · 24h window · Generated 2026-12-02 08:07</p>
+    <p class="sig">AI Daily · Issue 038 · 24h window · Generated 2026-12-03 08:07</p>
       </div>
     </footer>
       </div>
@@ -285,15 +300,15 @@
           <span class="zh">AI DAILY</span>
           <span class="sep"></span>
           <span>Daily AI Brief</span>
-          <span class="issue-tag">Issue 037</span>
+          <span class="issue-tag">Issue 038</span>
         </div>
-        <h1 class="date">December 2, 2026<span class="weekday">WED</span></h1>
-        <p class="deck">Amazon released Ergo, a 1.1-trillion-parameter open-weights model that averages $1.41 per AI SWE task. StepFun's Step 5 cut output tokens per task by 53%. NVIDIA's Nemotron 4 slips to early 2027, with an 8B decision model arriving first.</p>
-        <div class="metabar"><span class="pill">Issue 037</span>
+        <h1 class="date">December 3, 2026<span class="weekday">THU</span></h1>
+        <p class="deck">Google cut Gemini 4 Live's first-audio latency to 0.39 seconds and pushed live translation under two seconds. Z.ai's GLM-5.4 opened an API on Volcano Engine with a 1M-token context and a 200 tokens/s claim. Claude can now run inside a customer's own data center, OpenAI put Dots on ChatGPT Plus, and Qoder launched a 24/7 team of coding agents.</p>
+        <div class="metabar"><span class="pill">Issue 038</span>
       <span class="dot"></span>
-      <span>Window Dec 1, 08:00 – Dec 2, 08:07</span>
+      <span>Window Dec 2, 08:07 – Dec 3, 08:07</span>
       <span class="dot"></span>
-      <span>8 stories</span>
+      <span>9 stories</span>
       <span class="dot"></span>
       <span>14 min read</span></div>
       </div>
@@ -316,15 +331,15 @@
       <ol class="tldr" id="tldr-en">
     <li>
       <span class="idx">01</span>
-      <p><b>Amazon opened the weights of Ergo, a 1.1-trillion-parameter model with 55B active, a 1M-token context and an average of $1.41 per AI SWE task.</b> SGLang measured 76,115 tokens/s per GPU on Vera Rubin; the MXFP4 weights are 626 GB, so local deployment still takes a multi-GPU node.</p>
+      <p><b>Google cut Gemini 4 Live's first-audio latency to 0.39 seconds and pushed live translation under two seconds.</b> Google says Live is more than 3x faster than the previous generation and scores 79.6% on Tau Voice v2 at high thinking; developers get more than 2,000 voices and a preview of proactive video.</p>
     </li>
     <li>
       <span class="idx">02</span>
-      <p><b>StepFun released Step 5, a 600B-parameter model with 27B active, an Artificial Analysis intelligence score of 40 and 53% fewer output tokens per task than Preview.</b> API cost per task fell 36%, and Terminal-Bench 4.1 came in at 44.4%.</p>
+      <p><b>Discovery Loop, co-founded by Jeff Dean, raised a $1.2 billion seed round led by Radical Ventures and Khosla Ventures.</b> The company says it has run more than 5,000 automated improvement loops in which agents improve its models and infrastructure; it has 43 people.</p>
     </li>
     <li>
       <span class="idx">03</span>
-      <p><b>NVIDIA, Microsoft, Hugging Face and others launched Model Risk Bench, putting risk definitions and evaluations for cybersecurity, content and human-AI interaction into one repository.</b> Artificial Analysis aligned its Safety Index to the same taxonomy and tests both harmful and legitimate requests.</p>
+      <p><b>Perplexity disclosed an autonomous AI attack it fought off in the first week of November, as the attacker tried to hijack its Bedrock account.</b> The campaign used an open-source harness called Cairn; Perplexity found an exposed command-and-control server, and at least two other companies were targeted the same way.</p>
     </li>
       </ol>
 
@@ -339,38 +354,27 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/02 01:45</span>
-          <a class="src" href="https://www.aboutamazon.com/amazon-ergo" target="_blank" rel="noopener noreferrer">Amazon ↗</a>
+          <span class="d">12/03 01:00</span>
+          <a class="src" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" target="_blank" rel="noopener noreferrer">Google ↗</a>
         </div>
-        <h3>Amazon opens 1.1T-parameter Ergo at $1.41 per coding task</h3>
-        <p>Amazon used re:Invent to release Ergo, the first open-weights model from Amazon Frontier Model Research. It is a mixture-of-experts model with 1.1 trillion total parameters and 55 billion active per token, a 1M-token context and up to 128K output tokens.</p>
-        <p>Amazon says Ergo ranks first among U.S. open-weights models on all seven coding benchmarks it reports, and first or second among all the open-weights models it compared. On AI SWE it averages 14.3 minutes and $1.41 per task, 50% faster than Kimi K3.1 Pro and about 10% cheaper. On Amazon's held-out tasks it beat GPT-5.5 and Opus 4.8, both previous-generation closed models.</p>
-        <p>Weights ship in MXFP4, MXFP8 and BF16; the MXFP4 download is 626 GB. SGLang and Miles supported it on day one. On Vera Rubin NVL72 it reached 76,115 tokens/s per GPU at 112 concurrent requests, with 655 tokens/s for a single request; on GB300 the figure was 43,874 tokens/s per GPU.</p>
-        <p class="why"><b>Why it matters</b>The open weights are real, and so is local deployment, but the barrier is deployment, not a download. The 626 GB MXFP4 checkpoint starts at four GB300 GPUs or two DGX Stations, and a 1M-token sequence takes about 32 GiB of KV cache per sequence in the global layers alone. The $1.41 figure comes from Amazon's AI SWE setup and will move with your repository, tooling and retry policy. The 76,115 tokens/s number is NVIDIA-side AgentX data. The useful move today is to run your own tasks through Bedrock or OpenRouter before deciding to self-host.<br><b>Another angle</b>AWS gives the weights away and sells Trainium3 and GPU hours; the stronger the open model, the more the cloud bill looks like the real licence.</p>
+        <h3>Google cuts Gemini 4 Live's first-audio latency to 0.39 seconds</h3>
+        <p>Google released Gemini 4 Live and Gemini 4 Live Translate on December 2. Gemini 4 Live cuts time to first audio from over a second to 0.39 seconds, which Google says is more than 3x faster than Gemini 3.8 Live.</p>
+        <p>Gemini 4 Live Translate cuts the initial wait for live speech translation from over three seconds to under two seconds across more than 70 languages. Google also improved echo handling for speaker playback and face-to-face use.</p>
+        <p>Gemini 4 Live adds adjustable thinking levels. At high thinking it scores 79.6% on Tau Voice v2, up from 65.1%. Developers get more than 2,000 preset voices and custom voice replication; proactive video watches a live camera or screen feed and speaks when the scene changes.</p>
+        <p>The model card lists a 128K input context and 64K output, built on Gemini 3 Pro and Gemini 4 Hydrogen, with a January 2025 knowledge cutoff. Gemini 4 Live is already in the Gemini app and Antigravity and is rolling out in Search. Both models are available in AI Studio and the Gemini Live API, while Live Translate is rolling out in Google Translate and Meet. Google's intelligent eyewear, shipping December 10, will carry them too.</p>
+        <p class="why"><b>Why it matters</b>0.39 seconds is the number to remember. Voice agents live or die on turn-taking; half a second of silence and users talk over the model or hang up. Adjustable thinking is the more useful design choice: fast for simple turns, deep for multi-step work. But the 79.6% is Google's own Tau Voice v2 score, and proactive video is still a preview. Test three things after launch: false triggers in noisy rooms, first-audio latency with non-English accents, and whether long conversations slow down.<br><b>Another angle</b>Google is putting the same model into Search, Translate, Meet and eyewear shipping December 10. Distribution may shape the voice-agent market before developers finish their own integrations.</p>
       </article>
 
-      <article class="card" data-followup="2026-11-30">
+      <article class="card" data-followup="2026-11-24">
         <div class="cmeta">
-          <span class="d">12/01 10:37</span>
-          <a class="src" href="https://www.stcn.com/article/detail/4360733.html" target="_blank" rel="noopener noreferrer">Securities Times ↗</a>
+          <span class="d">12/02 14:56</span>
+          <a class="src" href="https://stcn.com/article/detail/4363087.html" target="_blank" rel="noopener noreferrer">Securities Times ↗</a>
         </div>
-        <h3>StepFun ships Step 5 with 53% fewer output tokens per task than Preview</h3>
-        <p>StepFun released Step 5 on December 1 for AI coding, software engineering and professional knowledge work. It keeps the sparse MoE design at about 600B total parameters and 27B active, with a 1M-token context.</p>
-        <p>Step 5 scored 40 on Artificial Analysis's Intelligence Index, <a href="https://w.geekpark.net/news/374726" target="_blank" rel="noopener noreferrer">Geekpark reported</a>. StepFun says it ranks first among evaluated models known to be under 1 trillion parameters. Across the full evaluation it used about 38% fewer output tokens than Preview; per task the weighted average fell 53%, and API cost per task fell 36%.</p>
-        <p>On individual tests, Terminal-Bench 4.1 came in at 44.4%, FrontierCode-AA 2.0 more than doubled Preview's score, and AA-Briefcase v1.1 rose from 1,421 to 1,479 Elo while using 47% fewer tokens per task. It is available from day one on StepFun's platform, Alibaba Cloud Bailian and OpenRouter, among others.</p>
-        <p class="why"><b>Why it matters</b>The number that matters is tokens per task, not the headline score. In agent work, output tokens turn directly into latency and bill; 53% fewer can change whether a workflow is economical to run all day, while one more point of intelligence may not. The 40 is a third-party score, but “first under 1T parameters” depends on who was in the comparison set, not on the whole market. The API is live now. Run 20 to 50 of your own tasks against Preview and record success rate, retries and total tokens before trusting the 36% cost cut.</p>
-      </article>
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">12/02 07:13</span>
-          <a class="src" href="https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/" target="_blank" rel="noopener noreferrer">NVIDIA ↗</a>
-        </div>
-        <h3>NVIDIA's Nemotron 4 waits for 2027; an 8B decision model ships first</h3>
-        <p>NVIDIA announced the Nemotron 4 open-model family at GTC Washington, D.C. Nemotron 4 Super leads it but will not be available until early 2027. NVIDIA says Nemotron 4 Super delivers up to 5x higher throughput on coding, math and multilingual benchmarks, with Ultra and Lightning to follow.</p>
-        <p>What developers can get now is Nemotron 3.5 Decision, an 8-billion-parameter model due December 15. It picks from a defined set of options for classification, routing and escalation, and can be post-trained on a company's own examples. NVIDIA also released CodonFM 5B and Alpamayo 2 Edge; GR00T 2 early access is not open yet.</p>
-        <p>NVIDIA says partners including CrowdStrike, Microsoft, Rockwell Automation and Salesforce post-trained Nemotron models on their own data and reported accuracy gains of up to 60% and up to 3x faster inference. Those are partner results, not a common evaluation.</p>
-        <p class="why"><b>Why it matters</b>The date matters more than the 5x throughput claim. Nemotron 4 Super is still a 2027 model; what can be evaluated today is the 8B Decision model and a set of industry models. The 8B job is concrete: choose a tool, classify a ticket, decide whether to escalate to a larger model. It is cheap and can run on premises, and its ceiling is equally clear. The 5x and 60% figures come from NVIDIA and its partners, without a shared test set or baseline. Start with your own routing logs and see whether the 8B model can replace the large-model call you make today.</p>
+        <h3>GLM-5.4 reaches Volcano Engine with a 1M-token context and 200 tokens/s</h3>
+        <p>Volcano Engine said on December 2 that its Ark platform now offers the GLM-5.4 API with the full model. GLM-5.4 is Z.ai's flagship, released on November 23; at the time the API was still waiting on a safety review.</p>
+        <p>Z.ai's documentation says GLM-5.4 uses a Loop Transformer that runs 28 shared layers of the GLM-5 base through two iterations at 750B scale. Z.ai claims intelligence comparable to 2T-3T parameter models.</p>
+        <p>It supports a 1M-token context and 128K maximum output, and accepts images and video. Throughput is listed at up to 200 tokens/s off-peak and 70-80 tokens/s at peak. To keep the second loop from doubling the KV cache, the model reuses the first pass's sparse attention indices and keeps only one extra sliding window.</p>
+        <p class="why"><b>Why it matters</b>The loop trades depth for time: the same weights run twice, so parameters stay flat while compute per token doubles. Serving, not the paper, decides whether that is economical. A 1M context at 200 tokens/s is a strong headline number, but the peak drops to 70-80, which means cluster load still matters. Run the same long documents through GLM-5.3 and 5.4 and compare first-token latency, cache hit rate and total tokens per task. The 2T-3T comparison is Z.ai's own claim; the docs list no third-party benchmark.</p>
       </article>
 
     </div>
@@ -387,14 +391,38 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/01 17:01</span>
-          <a class="src" href="https://forest.watch.impress.co.jp/docs/news/2160915.html" target="_blank" rel="noopener noreferrer">Impress Watch ↗</a>
+          <span class="d">12/02 22:00</span>
+          <a class="src" href="https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/" target="_blank" rel="noopener noreferrer">AWS ↗</a>
         </div>
-        <h3>Cursor becomes Grok Build, with an Agents Window rewritten off VS Code</h3>
-        <p>SpaceXSI announced on November 30 that Cursor is now Grok Build. The Cursor desktop app becomes Grok Build, and the terminal tool becomes Grok Build TUI. The IDE, existing agent sessions and third-party models keep working.</p>
-        <p>The bigger change is the Agents Window. It was rewritten from scratch and no longer sits on VS Code internals, designed to manage dozens to hundreds of agents at once. SpaceXSI says it loads faster, uses less memory, responds about 3x faster and switches between agents 10x faster. It opened as a public beta the same day.</p>
-        <p>The terminal version can call Anthropic, Google and open models. A code mode splits a large task across hundreds of agents, checks the work and returns one report. It also adds memory across sessions, direct messages between agents and remote control after a laptop is closed. /import-claude pulls in Claude Code permissions, environment variables, MCP servers and hooks; /resume-claude and /resume-codex reopen earlier sessions.</p>
-        <p class="why"><b>Why it matters</b>The name change is the small part; the rewrite is the important one. Dropping VS Code internals shows the target is scheduling and rendering hundreds of parallel agents, not editing one file. The 3x and 10x numbers are vendor claims, and a public beta still has to prove itself on large repositories, long sessions and weak networks. For teams, the practical change is switching cost: the terminal can import Claude Code settings and call Claude and Gemini directly, so trying it is cheaper than changing an IDE. From December 7, @Cursor mentions in Slack, GitHub, Linear and Jira must become @Build.</p>
+        <h3>Claude can now run inside the customer's data center, behind Nitro v7</h3>
+        <p>AWS said on December 2 that AI Factories can now serve Claude and OpenAI models through Amazon Bedrock inside a customer's own data center. The customer provides the building, power and space; AWS deploys and operates the infrastructure, and calls still go through Bedrock APIs.</p>
+        <p>The stack uses Trainium and NVIDIA GPUs with networking, storage and databases. AWS says Nitro v7 provides zero operator access, so neither AWS staff nor model providers can read prompts, outputs or uploaded files.</p>
+        <p>Claude Managed Agents for Amazon Bedrock is also in preview. Anthropic's agent harness runs as an AWS-managed service; memory and session history sit in Bedrock, tools and code stay in the customer's account, and IAM controls access. Akbank, Forlex and Petrobras are evaluating the offering.</p>
+        <p class="why"><b>Why it matters</b>The product here is the trust boundary, not the model. Regulated customers that could not send data to a public cloud can now keep inference on premises, but they are still trusting a cloud operator to run the box. Ask for third-party attestation of Nitro v7's zero-access claim, the model update process, the key hierarchy for managed-agent memory, and what stops working when the network is cut. AWS published no throughput or latency numbers. Start with one low-risk workload for two weeks before moving a core system.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/02 22:35</span>
+          <a class="src" href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/" target="_blank" rel="noopener noreferrer">OpenAI ↗</a>
+        </div>
+        <h3>OpenAI brings Dots to ChatGPT Plus with a cloud computer that can log in and pay</h3>
+        <p>OpenAI brought Dots to ChatGPT Plus on December 2 and expanded availability to the European Economic Area, the UK and Switzerland. Plus, Pro, Business Standard and Business Premium can use it; Enterprise workspaces have it on by default.</p>
+        <p>Each Dot gets a cloud computer, remembers preferences across sessions and can call more than 10,000 plugins. With approval, it can sign into websites through 1Password or ChatGPT's password manager and pay through ChatGPT Wallet.</p>
+        <p>An activity view shows running tasks and lets users stop them. OpenAI says Dots will soon get their own email addresses, read forwarded mail, join meetings and flag issues proactively. TechCrunch reports ChatGPT now has 1.2 billion weekly users and more than 100 million paying subscribers.</p>
+        <p class="why"><b>Why it matters</b>The hard problem has moved from tool calling to permissioning. Dots puts passwords, payments and long-term memory on the same cloud computer, so one prompt injection or stale plugin response can become the next action. OpenAI's answer is per-action approval, but the product is built to act first and ask only when it matters, and users relax after a few good runs. Give a Dot a low-privilege account and watch what it does when a login expires, a price changes or a charge repeats. The 10,000 plugins are both the capability surface and the attack surface.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/02 11:36</span>
+          <a class="src" href="https://forum.qoder.com/t/introducing-qbot-a-24-7-ai-team-that-completes-tasks-on-its-own/14445" target="_blank" rel="noopener noreferrer">Qoder ↗</a>
+        </div>
+        <h3>Alibaba's Qoder launches QBot, a 24/7 team of coding agents</h3>
+        <p>Qoder launched QBot on December 2. A user gives it a goal, the context and the required deliverable; QBot breaks down the work, asks for missing information and keeps running in the cloud after the laptop is closed.</p>
+        <p>One account can run several QBots with different jobs. One can summarize user feedback and hand specific issues to another for technical review, with the handoff visible in the original conversation. When a task needs a local workspace, QBot can delegate it to an authorized device that is online.</p>
+        <p>In an internal test, QBot set up a cloud build for an Android project, delivered an APK, checked that a user could select, crop and save a photo, and sent back screenshots. Qoder subscribers can claim 1,000 QBot credits for a limited time.</p>
+        <p class="why"><b>Why it matters</b>The product is the handoff, not the number of agents. Keeping "who is doing what, what is blocked and when a human must decide" in one thread is what reduces context loss. But the Android build is an internal demo, not a reproducible benchmark. To judge production use, measure recovery time after a failed task, the permission boundary for device delegation, and credits consumed per task. Start with a build that cannot touch production code; do not hand over merge rights on day one.</p>
       </article>
 
     </div>
@@ -411,14 +439,14 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/01 18:00</span>
-          <a class="src" href="https://blogs.nvidia.com/blog/open-model-risk-management-framework/" target="_blank" rel="noopener noreferrer">NVIDIA ↗</a>
+          <span class="d">12/03 03:29</span>
+          <a class="src" href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
         </div>
-        <h3>NVIDIA, Microsoft and Hugging Face put model risk under one taxonomy</h3>
-        <p>NVIDIA released Model Risk Bench, a suite for assessing and mitigating model risk. With Microsoft it defined a taxonomy covering cybersecurity, data protection, content, human-AI interaction and bias, then put evaluations, post-training and detection tools into one repository.</p>
-        <p>Contributions include Hugging Face's INTIMA benchmark for companion behaviour, Scale AI's DistressBench and FORTRESS, Gray Swan's 12 benchmarks and Frontier Hazard Tracker, Cisco's code and tool-call detection, and Goodfire's activation monitors. Artificial Analysis applied the same taxonomy in its Safety Index.</p>
-        <p>The index tests harmful and legitimate requests, so teams can see whether safeguards come at the cost of useful behaviour. NVIDIA says the results can be used to select a model, run post-training and re-test the change. The code and taxonomy are on GitHub.</p>
-        <p class="why"><b>Why it matters</b>Safety evaluations have long been hard to compare because every lab defines risk differently. A shared taxonomy lets two leaderboards that both say “cybersecurity risk” finally mean the same thing. But this is a vendor- and alliance-led benchmark, and its own validity has not been independently established. For agent teams, the practical use is as a checklist: tool overreach, sandbox escape, over-refusal and companion dependency each need a different dataset. Watch two things: whether the Safety Index publishes a reproducible method, and its false-positive rate on legitimate requests.</p>
+        <h3>Perplexity says an autonomous AI attacker tried to steal its Bedrock access</h3>
+        <p>Perplexity published a postmortem on December 2 about an AI-driven attack it fought off in the first week of November. The attacker spent several days collecting credentials, then tried to escalate privileges and hijack Perplexity's Amazon Bedrock account to reach frontier models.</p>
+        <p>Perplexity found one of the attacker's command-and-control servers exposed on the public internet, which gave it an unusually complete view of the campaign. The attack used an open-source harness called Cairn, similar to the Artex harness behind several recent incidents.</p>
+        <p>At least two other companies were targeted the same way; the report calls them "Company A" and "Company B" and does not say whether they lost access. Perplexity says it did not.</p>
+        <p class="why"><b>Why it matters</b>This is a clean template for agent-era security: steal credentials, escalate, then spend someone else's model quota. None of the three steps needs a new vulnerability. Defense therefore starts with key lifetimes, not prompts. Long-lived Bedrock access keys, CI environment variables and developer laptops are all the same target. Check three things today: whether model keys are scoped per service, whether a sudden token-spend spike triggers an alert, and whether egress logs show an unfamiliar command-and-control domain. Cairn is open source, so the barrier is falling.</p>
       </article>
 
     </div>
@@ -435,14 +463,14 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/01 14:48</span>
-          <a class="src" href="https://www.xinhuanet.com/finance/20261201/91cb3429a29f46f7b2bd8f566f564156/c.html" target="_blank" rel="noopener noreferrer">Xinhua ↗</a>
+          <span class="d">12/02 21:00</span>
+          <a class="src" href="https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
         </div>
-        <h3>X Square turns embodied models into an API, and a logistics line hits 1,911 pieces an hour</h3>
-        <p>X Square ran an embodied-AI hackathon in Shenzhen. Thirty teams submitted nearly 150 tasks in 48 hours. The event supplied the WALL-OSS-1.0 API and robot hardware; teams used an upper-layer agent to break down tasks and call the embodied model for actions.</p>
-        <p>A two-person team from HKUST won first prize by folding clothes. They had practised on black short-sleeve shirts and the robot handled a grey long-sleeve shirt on site. CTO Wang Hao says WALL-OSS-1.0 has zero-shot generalisation and needs no task-specific data collection, cutting development time and compute by about 100x each.</p>
-        <p>The commercial numbers are more specific. X Square says the model learned sorting at a leading logistics company from 10 hours of line data and kept more than 90% efficiency after moving sites. A model trained only on line data needed 1,000 hours and fell to 10% after the move. The line sorts 1,911 pieces an hour, 53% faster than a leading U.S. company, with only robot arms and two grippers, 70% cheaper than a humanoid with five-finger hands.</p>
-        <p class="why"><b>Why it matters</b>The 10-hour versus 1,000-hour comparison is the number to remember. It decides whether an embodied project can arrive with a model and fine-tune on site, instead of collecting data for months per scenario. But this was X Square's own hackathon, with its model, hardware and scoring, and selected teams and tasks. The 1,911 pieces an hour comes from one line, and the 53% comparison is unnamed. To judge replication, ask for three numbers: how often humans take over, how long a new SKU takes to recalibrate, and how many shifts the 90% efficiency holds.</p>
+        <h3>Motional drops the safety driver in Las Vegas and joins Uber</h3>
+        <p>Motional launched a fully driverless robotaxi service in Las Vegas on December 2, booked through Uber. The vehicles are Hyundai Ioniq 5s with no safety driver; riders who request UberX, Comfort or Electric may be matched with one at no extra cost and can switch to a human-driven car.</p>
+        <p>The service starts on the Strip, downtown and at Town Square, not the airport, with a small fleet. Las Vegas is now the first U.S. city where Uber riders can reach two fully driverless operators; the other is Amazon's Zoox.</p>
+        <p>The launch follows a painful pivot. Motional paused commercial deployment in 2024, cut about 40% of its staff and took another $1 billion from Hyundai. It replaced separate perception, tracking and rules modules with one end-to-end AI foundation model.</p>
+        <p class="why"><b>Why it matters</b>"Driverless" is an operations claim as much as a model claim. An end-to-end stack removes hand-written rules, but the safety case still rests on remote assistance, the operational design domain and edge-case handling. Ask for intervention rates per kilometer, how many vehicles one remote operator supervises, and whether the airport exclusion is a technical limit or a business choice. Nevada's permits allow up to 7,000 robotaxis across Clark County over 12 months; that is a ceiling, not a fleet.</p>
       </article>
 
     </div>
@@ -459,24 +487,26 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/01 09:38</span>
-          <a class="src" href="https://www.chinaventure.com.cn/news/114-20261201-394261.html" target="_blank" rel="noopener noreferrer">ChinaVenture ↗</a>
+          <span class="d">12/03 05:27</span>
+          <a class="src" href="https://www.ctvnews.ca/business/article/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-us12-billion-in-seed-round/" target="_blank" rel="noopener noreferrer">Reuters ↗</a>
         </div>
-        <h3>Yingji Power raises a RMB 100m C round to tie physical models to heating and data centres</h3>
-        <p>Zhejiang Yingji Power has closed a RMB 100 million Series C, with Beijing Energy Fund and Beichuang Investment joining and Yunxiu Capital as exclusive financial adviser. Dinghui invested in 2025. The money goes to AI-plus-energy R&amp;D, product upgrades and deployment in district heating, industrial energy and data centres.</p>
-        <p>The company was founded by a Zhejiang University team led by Professor Zhong Wei and has 30 years of work in physical modelling and simulation of energy systems. Its platform combines physical models with AI for supply-demand forecasting and autonomous optimisation, and is used in more than 40 cities. The company calls its core technology “internationally leading”.</p>
-        <p class="why"><b>Why it matters</b>Physical AI in energy does not rest on a general-purpose model. It rests on physical constraints plus years of operating data. Thirty years of simulation and records from more than 40 cities are what win contracts. The economics are also concrete: optimisation in district heating and data-centre cooling turns directly into fuel and electricity savings. Watch the revenue mix. If project integration still dominates, the valuation looks like an engineering firm's. “Internationally leading” is an appraisal, not a reproducible benchmark.</p>
+        <h3>Jeff Dean's Discovery Loop raises a $1.2B seed to let agents improve models</h3>
+        <p>Discovery Loop, co-founded by former Google chief scientist Jeff Dean, closed a $1.2 billion seed round led by Radical Ventures and Khosla Ventures, Reuters reported on December 2. Lightspeed, Kleiner Perkins, Doerr Capital, Alphabet and more than 200 individuals also invested.</p>
+        <p>The public benefit corporation aims to build AI that can solve problems in machine learning, science and engineering. It says it has run more than 5,000 automated improvement loops, in which agents work to improve its models and infrastructure, and has started sharing early results with a small group of companies.</p>
+        <p>The team has 43 people. Dean joined Google in 1999, co-founded Google Brain and left in August. Sanjay Ghemawat, Oriol Vinyals and Quoc Le co-founded the company with him.</p>
+        <p class="why"><b>Why it matters</b>The pitch is recursive self-improvement; the public evidence is 5,000 loops and a few early customers. The number that matters is the conversion rate, not the $1.2 billion: how many proposed changes survive evaluation, how much compute each improvement costs, and whether gains compound. With 43 people and that much capital, the bottleneck is more likely evaluation than ideas. For outsiders, the test is a reproducible result, not a demo. A public benchmark gain from an agent that improves a model would be the first real proof.</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/01 10:28</span>
-          <a class="src" href="https://eu.36kr.com/en/newsflashes/4093053044605441" target="_blank" rel="noopener noreferrer">36Kr ↗</a>
+          <span class="d">12/02 21:01</span>
+          <a class="src" href="https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide" target="_blank" rel="noopener noreferrer">Accenture ↗</a>
         </div>
-        <h3>Westlake Robotics closes a third A round in four months for a whole-body robot brain</h3>
-        <p>Westlake Robotics has closed a Series A2, its third round in four months, wrapping up the whole A round. The money goes mainly to iterating its whole-body general brain model for humanoid robots, deploying it in real settings, and moving products into engineering optimisation and larger-scale production.</p>
-        <p>Investors include Haiyuan Capital, Cuiwei Fund, Gingko Valley Capital, Westlake Sci-Tech Venture Capital, Zhongshan Venture Capital and Zhongkai Capital. The 36Kr report did not give the amount or valuation.</p>
-        <p class="why"><b>Why it matters</b>Three rounds in four months show capital concentrating on a small set of humanoid teams. The whole-body brain is the hard part: it has to combine vision, proprioception and motion control in one model and still run on the robot's limited compute. Without an amount or model metrics, the round proves the money arrived, not that the capability did. Watch three things: whether the brain is end-to-end or hierarchical, the on-board inference latency, and how many hours it runs continuously in a real setting.</p>
+        <h3>Jio and Accenture put $240M each into an enterprise AI joint venture</h3>
+        <p>Jio Platforms and Accenture are creating a $480 million joint venture, with each side committing $240 million. The company will build AI products for automating enterprise operations, test them inside Reliance's telecom, retail and energy businesses, then adapt them for customers in the U.S. and Europe.</p>
+        <p>Operations are expected to begin in mid-to-late 2027, with former Accenture chief offerings and products officer Senthil Ramani set to become CEO. Accenture has more than 9,000 clients, and both parents will license technology to the venture. Pricing has not been disclosed.</p>
+        <p>The companies say the products will "earn autonomy in stages and keep humans in the lead." It is Reliance's latest AI partnership with a U.S. technology company, after a $100 million joint venture with Meta and a cloud region with Google.</p>
+        <p class="why"><b>Why it matters</b>This is a distribution bet, not a model bet. Reliance brings real operations and a first customer; Accenture brings consulting and delivery reach. The risk is timing: a 2027 launch may arrive after the model and agent stack has moved again. Buyers should ask whether the venture owns the models or only the workflow layer. If the intelligence comes from outside, the advantage sits in industry data and delivery, not in the model. For engineers, it is another outcome-priced contract, and the contract should say who absorbs the cost when the automation fails.</p>
       </article>
 
     </div>
@@ -485,9 +515,9 @@
 
     <footer class="issue-footer">
       <div class="wrap">
-        <p>This issue covers reports published between December 1, 08:00 and December 2, 08:07 (Beijing time): 8 stories. Compiled at 12/02 08:07.</p>
+        <p>This issue covers reports published between December 2, 08:07 and December 3, 08:07 (Beijing time): 9 stories. Compiled at 12/03 08:07.</p>
     <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
-    <p class="sig">AI Daily · Issue 037 · 24h window · Generated 2026-12-02 08:07</p>
+    <p class="sig">AI Daily · Issue 038 · 24h window · Generated 2026-12-03 08:07</p>
       </div>
     </footer>
       </div>
@@ -512,8 +542,12 @@
       <!-- ARCHIVE_SIDEBAR_ZH:START -->
       <div class="archive-lang" data-lang="zh">
       <details class="archive-month" open>
-        <summary><span>2026 年 12 月</span><span class="am-count">02</span></summary>
-        <a class="archive-link is-current" href="daily-ai/web/2026-12-02.html" title="Amazon 开源 1.1 万亿参数的 Ergo，编程任务均价 1.41 美元">
+        <summary><span>2026 年 12 月</span><span class="am-count">03</span></summary>
+        <a class="archive-link is-current" href="daily-ai/web/2026-12-03.html" title="Google 把语音首字延迟压到 0.39 秒，Gemini 4 Live 还能主动看画面">
+          <span class="a-date">2026.12.03 <em>THU</em></span>
+          <span class="a-head">Google 把语音首字延迟压到 0.39 秒，Gemini 4 Live 还能主动看画面</span>
+        </a>
+        <a class="archive-link" href="daily-ai/web/2026-12-02.html" title="Amazon 开源 1.1 万亿参数的 Ergo，编程任务均价 1.41 美元">
           <span class="a-date">2026.12.02 <em>WED</em></span>
           <span class="a-head">Amazon 开源 1.1 万亿参数的 Ergo，编程任务均价 1.41 美元</span>
         </a>
@@ -673,8 +707,12 @@
       <!-- ARCHIVE_SIDEBAR_EN:START -->
       <div class="archive-lang" data-lang="en" hidden>
       <details class="archive-month" open>
-        <summary><span>December 2026</span><span class="am-count">02</span></summary>
-        <a class="archive-link is-current" href="daily-ai/web/2026-12-02-en.html" title="Amazon opens 1.1T-parameter Ergo at $1.41 per coding task">
+        <summary><span>December 2026</span><span class="am-count">03</span></summary>
+        <a class="archive-link is-current" href="daily-ai/web/2026-12-03-en.html" title="Google cuts Gemini 4 Live&#39;s first-audio latency to 0.39 seconds">
+          <span class="a-date">2026.12.03 <em>THU</em></span>
+          <span class="a-head">Google cuts Gemini 4 Live&#39;s first-audio latency to 0.39 seconds</span>
+        </a>
+        <a class="archive-link" href="daily-ai/web/2026-12-02-en.html" title="Amazon opens 1.1T-parameter Ergo at $1.41 per coding task">
           <span class="a-date">2026.12.02 <em>WED</em></span>
           <span class="a-head">Amazon opens 1.1T-parameter Ergo at $1.41 per coding task</span>
         </a>

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · December 3, 2026</title>
+<meta name="description" content="AI Daily Issue 038, December 3, 2026: Gemini 4 Live cuts first-audio latency to 0.39 seconds; GLM-5.4 opens an API on Volcano Engine; Claude runs on-premises; OpenAI brings Dots to ChatGPT Plus; Qoder launches QBot; Perplexity discloses an autonomous AI attack; Motional goes driverless in Las Vegas; Discovery Loop raises a $1.2B seed; Jio and Accenture form a $480M AI venture.">
+<meta property="og:title" content="AI Daily · December 3, 2026">
+<meta property="og:description" content="AI Daily Issue 038, December 3, 2026: Gemini 4 Live cuts first-audio latency to 0.39 seconds; GLM-5.4 opens an API on Volcano Engine; Claude runs on-premises; OpenAI brings Dots to ChatGPT Plus; Qoder launches QBot; Perplexity discloses an autonomous AI attack; Motional goes driverless in Las Vegas; Discovery Loop raises a $1.2B seed; Jio and Accenture form a $480M AI venture.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-03-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-02T08:07:00+08:00/2026-12-03T08:07:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-03-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-03.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-03-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">AI Daily</a>
+      <a href="../../economy.html">Economic Daily</a>
+      <a href="../../education.html">Education Daily</a>
+      <a href="../../psychology.html">Psychology Daily</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2026-12-03.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 038</span>
+    </div>
+    <h1 class="date">December 3, 2026<span class="weekday">THU</span></h1>
+    <p class="deck">Google cut Gemini 4 Live's first-audio latency to 0.39 seconds and pushed live translation under two seconds. Z.ai's GLM-5.4 opened an API on Volcano Engine with a 1M-token context and a 200 tokens/s claim. Claude can now run inside a customer's own data center, OpenAI put Dots on ChatGPT Plus, and Qoder launched a 24/7 team of coding agents.</p>
+    <div class="metabar"><span class="pill">Issue 038</span>
+      <span class="dot"></span>
+      <span>Window Dec 2, 08:07 – Dec 3, 08:07</span>
+      <span class="dot"></span>
+      <span>9 stories</span>
+      <span class="dot"></span>
+      <span>14 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#models"><span class="n">01</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">02</span>Products &amp; Agents</a>
+        <a href="#research"><span class="n">03</span>Research &amp; Safety</a>
+        <a href="#embodied"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>Google cut Gemini 4 Live's first-audio latency to 0.39 seconds and pushed live translation under two seconds.</b> Google says Live is more than 3x faster than the previous generation and scores 79.6% on Tau Voice v2 at high thinking; developers get more than 2,000 voices and a preview of proactive video.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>Discovery Loop, co-founded by Jeff Dean, raised a $1.2 billion seed round led by Radical Ventures and Khosla Ventures.</b> The company says it has run more than 5,000 automated improvement loops in which agents improve its models and infrastructure; it has 43 people.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>Perplexity disclosed an autonomous AI attack it fought off in the first week of November, as the attacker tried to hijack its Bedrock account.</b> The campaign used an open-source harness called Cairn; Perplexity found an exposed command-and-control server, and at least two other companies were targeted the same way.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/03 01:00</span>
+          <a class="src" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" target="_blank" rel="noopener noreferrer">Google ↗</a>
+        </div>
+        <h3>Google cuts Gemini 4 Live's first-audio latency to 0.39 seconds</h3>
+        <p>Google released Gemini 4 Live and Gemini 4 Live Translate on December 2. Gemini 4 Live cuts time to first audio from over a second to 0.39 seconds, which Google says is more than 3x faster than Gemini 3.8 Live.</p>
+        <p>Gemini 4 Live Translate cuts the initial wait for live speech translation from over three seconds to under two seconds across more than 70 languages. Google also improved echo handling for speaker playback and face-to-face use.</p>
+        <p>Gemini 4 Live adds adjustable thinking levels. At high thinking it scores 79.6% on Tau Voice v2, up from 65.1%. Developers get more than 2,000 preset voices and custom voice replication; proactive video watches a live camera or screen feed and speaks when the scene changes.</p>
+        <p>The model card lists a 128K input context and 64K output, built on Gemini 3 Pro and Gemini 4 Hydrogen, with a January 2025 knowledge cutoff. Gemini 4 Live is already in the Gemini app and Antigravity and is rolling out in Search. Both models are available in AI Studio and the Gemini Live API, while Live Translate is rolling out in Google Translate and Meet. Google's intelligent eyewear, shipping December 10, will carry them too.</p>
+        <p class="why"><b>Why it matters</b>0.39 seconds is the number to remember. Voice agents live or die on turn-taking; half a second of silence and users talk over the model or hang up. Adjustable thinking is the more useful design choice: fast for simple turns, deep for multi-step work. But the 79.6% is Google's own Tau Voice v2 score, and proactive video is still a preview. Test three things after launch: false triggers in noisy rooms, first-audio latency with non-English accents, and whether long conversations slow down.<br><b>Another angle</b>Google is putting the same model into Search, Translate, Meet and eyewear shipping December 10. Distribution may shape the voice-agent market before developers finish their own integrations.</p>
+      </article>
+
+      <article class="card" data-followup="2026-11-24">
+        <div class="cmeta">
+          <span class="d">12/02 14:56</span>
+          <a class="src" href="https://stcn.com/article/detail/4363087.html" target="_blank" rel="noopener noreferrer">Securities Times ↗</a>
+        </div>
+        <h3>GLM-5.4 reaches Volcano Engine with a 1M-token context and 200 tokens/s</h3>
+        <p>Volcano Engine said on December 2 that its Ark platform now offers the GLM-5.4 API with the full model. GLM-5.4 is Z.ai's flagship, released on November 23; at the time the API was still waiting on a safety review.</p>
+        <p>Z.ai's documentation says GLM-5.4 uses a Loop Transformer that runs 28 shared layers of the GLM-5 base through two iterations at 750B scale. Z.ai claims intelligence comparable to 2T-3T parameter models.</p>
+        <p>It supports a 1M-token context and 128K maximum output, and accepts images and video. Throughput is listed at up to 200 tokens/s off-peak and 70-80 tokens/s at peak. To keep the second loop from doubling the KV cache, the model reuses the first pass's sparse attention indices and keeps only one extra sliding window.</p>
+        <p class="why"><b>Why it matters</b>The loop trades depth for time: the same weights run twice, so parameters stay flat while compute per token doubles. Serving, not the paper, decides whether that is economical. A 1M context at 200 tokens/s is a strong headline number, but the peak drops to 70-80, which means cluster load still matters. Run the same long documents through GLM-5.3 and 5.4 and compare first-token latency, cache hit rate and total tokens per task. The 2T-3T comparison is Z.ai's own claim; the docs list no third-party benchmark.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/02 22:00</span>
+          <a class="src" href="https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/" target="_blank" rel="noopener noreferrer">AWS ↗</a>
+        </div>
+        <h3>Claude can now run inside the customer's data center, behind Nitro v7</h3>
+        <p>AWS said on December 2 that AI Factories can now serve Claude and OpenAI models through Amazon Bedrock inside a customer's own data center. The customer provides the building, power and space; AWS deploys and operates the infrastructure, and calls still go through Bedrock APIs.</p>
+        <p>The stack uses Trainium and NVIDIA GPUs with networking, storage and databases. AWS says Nitro v7 provides zero operator access, so neither AWS staff nor model providers can read prompts, outputs or uploaded files.</p>
+        <p>Claude Managed Agents for Amazon Bedrock is also in preview. Anthropic's agent harness runs as an AWS-managed service; memory and session history sit in Bedrock, tools and code stay in the customer's account, and IAM controls access. Akbank, Forlex and Petrobras are evaluating the offering.</p>
+        <p class="why"><b>Why it matters</b>The product here is the trust boundary, not the model. Regulated customers that could not send data to a public cloud can now keep inference on premises, but they are still trusting a cloud operator to run the box. Ask for third-party attestation of Nitro v7's zero-access claim, the model update process, the key hierarchy for managed-agent memory, and what stops working when the network is cut. AWS published no throughput or latency numbers. Start with one low-risk workload for two weeks before moving a core system.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/02 22:35</span>
+          <a class="src" href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/" target="_blank" rel="noopener noreferrer">OpenAI ↗</a>
+        </div>
+        <h3>OpenAI brings Dots to ChatGPT Plus with a cloud computer that can log in and pay</h3>
+        <p>OpenAI brought Dots to ChatGPT Plus on December 2 and expanded availability to the European Economic Area, the UK and Switzerland. Plus, Pro, Business Standard and Business Premium can use it; Enterprise workspaces have it on by default.</p>
+        <p>Each Dot gets a cloud computer, remembers preferences across sessions and can call more than 10,000 plugins. With approval, it can sign into websites through 1Password or ChatGPT's password manager and pay through ChatGPT Wallet.</p>
+        <p>An activity view shows running tasks and lets users stop them. OpenAI says Dots will soon get their own email addresses, read forwarded mail, join meetings and flag issues proactively. TechCrunch reports ChatGPT now has 1.2 billion weekly users and more than 100 million paying subscribers.</p>
+        <p class="why"><b>Why it matters</b>The hard problem has moved from tool calling to permissioning. Dots puts passwords, payments and long-term memory on the same cloud computer, so one prompt injection or stale plugin response can become the next action. OpenAI's answer is per-action approval, but the product is built to act first and ask only when it matters, and users relax after a few good runs. Give a Dot a low-privilege account and watch what it does when a login expires, a price changes or a charge repeats. The 10,000 plugins are both the capability surface and the attack surface.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/02 11:36</span>
+          <a class="src" href="https://forum.qoder.com/t/introducing-qbot-a-24-7-ai-team-that-completes-tasks-on-its-own/14445" target="_blank" rel="noopener noreferrer">Qoder ↗</a>
+        </div>
+        <h3>Alibaba's Qoder launches QBot, a 24/7 team of coding agents</h3>
+        <p>Qoder launched QBot on December 2. A user gives it a goal, the context and the required deliverable; QBot breaks down the work, asks for missing information and keeps running in the cloud after the laptop is closed.</p>
+        <p>One account can run several QBots with different jobs. One can summarize user feedback and hand specific issues to another for technical review, with the handoff visible in the original conversation. When a task needs a local workspace, QBot can delegate it to an authorized device that is online.</p>
+        <p>In an internal test, QBot set up a cloud build for an Android project, delivered an APK, checked that a user could select, crop and save a photo, and sent back screenshots. Qoder subscribers can claim 1,000 QBot credits for a limited time.</p>
+        <p class="why"><b>Why it matters</b>The product is the handoff, not the number of agents. Keeping "who is doing what, what is blocked and when a human must decide" in one thread is what reduces context loss. But the Android build is an internal demo, not a reproducible benchmark. To judge production use, measure recovery time after a failed task, the permission boundary for device delegation, and credits consumed per task. Start with a build that cannot touch production code; do not hand over merge rights on day one.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/03 03:29</span>
+          <a class="src" href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+        </div>
+        <h3>Perplexity says an autonomous AI attacker tried to steal its Bedrock access</h3>
+        <p>Perplexity published a postmortem on December 2 about an AI-driven attack it fought off in the first week of November. The attacker spent several days collecting credentials, then tried to escalate privileges and hijack Perplexity's Amazon Bedrock account to reach frontier models.</p>
+        <p>Perplexity found one of the attacker's command-and-control servers exposed on the public internet, which gave it an unusually complete view of the campaign. The attack used an open-source harness called Cairn, similar to the Artex harness behind several recent incidents.</p>
+        <p>At least two other companies were targeted the same way; the report calls them "Company A" and "Company B" and does not say whether they lost access. Perplexity says it did not.</p>
+        <p class="why"><b>Why it matters</b>This is a clean template for agent-era security: steal credentials, escalate, then spend someone else's model quota. None of the three steps needs a new vulnerability. Defense therefore starts with key lifetimes, not prompts. Long-lived Bedrock access keys, CI environment variables and developer laptops are all the same target. Check three things today: whether model keys are scoped per service, whether a sudden token-spend spike triggers an alert, and whether egress logs show an unfamiliar command-and-control domain. Cairn is open source, so the barrier is falling.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/02 21:00</span>
+          <a class="src" href="https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+        </div>
+        <h3>Motional drops the safety driver in Las Vegas and joins Uber</h3>
+        <p>Motional launched a fully driverless robotaxi service in Las Vegas on December 2, booked through Uber. The vehicles are Hyundai Ioniq 5s with no safety driver; riders who request UberX, Comfort or Electric may be matched with one at no extra cost and can switch to a human-driven car.</p>
+        <p>The service starts on the Strip, downtown and at Town Square, not the airport, with a small fleet. Las Vegas is now the first U.S. city where Uber riders can reach two fully driverless operators; the other is Amazon's Zoox.</p>
+        <p>The launch follows a painful pivot. Motional paused commercial deployment in 2024, cut about 40% of its staff and took another $1 billion from Hyundai. It replaced separate perception, tracking and rules modules with one end-to-end AI foundation model.</p>
+        <p class="why"><b>Why it matters</b>"Driverless" is an operations claim as much as a model claim. An end-to-end stack removes hand-written rules, but the safety case still rests on remote assistance, the operational design domain and edge-case handling. Ask for intervention rates per kilometer, how many vehicles one remote operator supervises, and whether the airport exclusion is a technical limit or a business choice. Nevada's permits allow up to 7,000 robotaxis across Clark County over 12 months; that is a ceiling, not a fleet.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/03 05:27</span>
+          <a class="src" href="https://www.ctvnews.ca/business/article/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-us12-billion-in-seed-round/" target="_blank" rel="noopener noreferrer">Reuters ↗</a>
+        </div>
+        <h3>Jeff Dean's Discovery Loop raises a $1.2B seed to let agents improve models</h3>
+        <p>Discovery Loop, co-founded by former Google chief scientist Jeff Dean, closed a $1.2 billion seed round led by Radical Ventures and Khosla Ventures, Reuters reported on December 2. Lightspeed, Kleiner Perkins, Doerr Capital, Alphabet and more than 200 individuals also invested.</p>
+        <p>The public benefit corporation aims to build AI that can solve problems in machine learning, science and engineering. It says it has run more than 5,000 automated improvement loops, in which agents work to improve its models and infrastructure, and has started sharing early results with a small group of companies.</p>
+        <p>The team has 43 people. Dean joined Google in 1999, co-founded Google Brain and left in August. Sanjay Ghemawat, Oriol Vinyals and Quoc Le co-founded the company with him.</p>
+        <p class="why"><b>Why it matters</b>The pitch is recursive self-improvement; the public evidence is 5,000 loops and a few early customers. The number that matters is the conversion rate, not the $1.2 billion: how many proposed changes survive evaluation, how much compute each improvement costs, and whether gains compound. With 43 people and that much capital, the bottleneck is more likely evaluation than ideas. For outsiders, the test is a reproducible result, not a demo. A public benchmark gain from an agent that improves a model would be the first real proof.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/02 21:01</span>
+          <a class="src" href="https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide" target="_blank" rel="noopener noreferrer">Accenture ↗</a>
+        </div>
+        <h3>Jio and Accenture put $240M each into an enterprise AI joint venture</h3>
+        <p>Jio Platforms and Accenture are creating a $480 million joint venture, with each side committing $240 million. The company will build AI products for automating enterprise operations, test them inside Reliance's telecom, retail and energy businesses, then adapt them for customers in the U.S. and Europe.</p>
+        <p>Operations are expected to begin in mid-to-late 2027, with former Accenture chief offerings and products officer Senthil Ramani set to become CEO. Accenture has more than 9,000 clients, and both parents will license technology to the venture. Pricing has not been disclosed.</p>
+        <p>The companies say the products will "earn autonomy in stages and keep humans in the lead." It is Reliance's latest AI partnership with a U.S. technology company, after a $100 million joint venture with Meta and a cloud region with Google.</p>
+        <p class="why"><b>Why it matters</b>This is a distribution bet, not a model bet. Reliance brings real operations and a first customer; Accenture brings consulting and delivery reach. The risk is timing: a 2027 launch may arrive after the model and agent stack has moved again. Buyers should ask whether the venture owns the models or only the workflow layer. If the intelligence comes from outside, the advantage sits in industry data and delivery, not in the model. For engineers, it is another outcome-priced contract, and the contract should say who absorbs the cost when the automation fails.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between December 2, 08:07 and December 3, 08:07 (Beijing time): 9 stories. Compiled at 12/03 08:07.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 038 · 24h window · Generated 2026-12-03 08:07</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">AI Daily</a>
+        <a href="../../economy.html">Economic Daily</a>
+        <a href="../../education.html">Education Daily</a>
+        <a href="../../psychology.html">Psychology Daily</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>
