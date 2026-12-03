@@ -6,7 +6,14 @@
     <description>A psychology daily: social and behavioural science, clinical care and the technology of the mind.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-psychology-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 02 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Psychology Daily · December 3, 2026</title>
+      <link>https://kaixinguor.com/daily-psychology/web/2026-12-03-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-12-03-en.html</guid>
+      <pubDate>Thu, 03 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Among 8,427 older Chinese adults, the offline-only 26.5% was the only group with elevated depressive symptoms. In 130 depressed inpatients, pharmacogenetic testing did not separate 28-day response rates; patients with one or no prior drug trial moved favourably, but p=0.35. Sixty-six women after pregnancy loss finished four weeks of online mindfulness, with grief scores falling 14.81 points more than usual care. And a brain-connectivity classifier reached 77.2% accuracy across seven sites, where patients were only 32.9% of the sample. Among 8,427 older Chinese adults, the offline-only group was the only one with elevated depressive symptoms</description>
+    </item>
     <item>
       <title>Psychology Daily · December 2, 2026</title>
       <link>https://kaixinguor.com/daily-psychology/web/2026-12-02-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-11-13-en.html</guid>
       <pubDate>Fri, 13 Nov 2026 01:00:00 GMT</pubDate>
       <description>All four items today run into the same problem: telling a change in people apart from a change in the instrument. Sleep regularity is recalculated from an average of 154 days of ring data per person, and short observation windows shrink the association. Campus mental health improves for a third year, while 7% of students now take support from a chatbot. Reports of sexual harassment double in six years, and the authors themselves cannot say whether incidents rose or disclosure did. And the ninefold hospitalisation gap for parents with intellectual disability is probably need and detection working together. The bigger the number, the more it matters where it came from. About 23,000 adults with 154 days of wearable data each: less regular sleep-wake timing goes with worse depression and anxiety</description>
-    </item>
-    <item>
-      <title>Psychology Daily · November 12, 2026</title>
-      <link>https://kaixinguor.com/daily-psychology/web/2026-11-12-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-11-12-en.html</guid>
-      <pubDate>Thu, 12 Nov 2026 01:00:00 GMT</pubDate>
-      <description>All five items today ask the same question: which layer are you measuring? Ask a child and a parent the same diagnostic interview and in 65%-98% of cases only one of them reports the diagnosis. Finnish registers covering 282,000 children put cumulative conduct-disorder incidence at 0.8% by age 12, with 40.6% comorbid ADHD. Of 113 digital mental health policies across 40 countries, only 14.2% are actually about digital mental health. Change the instrument, change the finding. 3,816 Chinese adolescents, two waves five months apart: phone-related impairment tracks later emotion-regulation difficulty</description>
     </item>
   </channel>
 </rss>
