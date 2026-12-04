@@ -6,7 +6,14 @@
     <description>An economy daily: central banks, growth and the companies that book the profit.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-economy-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 03 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Economic Daily · December 4, 2026</title>
+      <link>https://kaixinguor.com/daily-economy/web/2026-12-04-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-04-en.html</guid>
+      <pubDate>Fri, 04 Dec 2026 01:00:00 GMT</pubDate>
+      <description>The People’s Bank of China will conduct 800 billion yuan of three-month outright reverse repos on December 4, adding a net 300 billion yuan that covers year-end and Spring Festival funding. The yuan midpoint rose to 6.7052, the strongest since July 2022, even as the dollar index held above 105. Services PMI rose to 51.4 in November, but hiring fell for the first time since April. Services trade reached 6.4 trillion yuan in January-October, the deficit narrowed by 108.7 billion yuan, EU gas storage dropped to 63.94%, HKEX opened a consultation on longer trading hours, and the EU preliminarily found Meta in breach of the DSA over scam ads. PBoC to conduct 800 billion yuan of three-month repos, adding 300 billion net</description>
+    </item>
     <item>
       <title>Economic Daily · December 3, 2026</title>
       <link>https://kaixinguor.com/daily-economy/web/2026-12-03-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-11-15-en.html</guid>
       <pubDate>Sun, 15 Nov 2026 01:00:00 GMT</pubDate>
       <description>This issue asks who is still borrowing. The central bank&#39;s October credit report opens the ledger: social financing rose Rmb28.61trn in ten months, Rmb2.29trn less than a year earlier, held up by Rmb11.49trn of net government bond issuance, while household loans fell Rmb1.46trn and household deposits rose Rmb8.47trn. The same day the PBoC trimmed its six-month outright reverse repo to Rmb200bn, draining a net Rmb300bn across both tenors in November, and US October PPI inflation of 6.5%, the highest since November 2022, made a December hike the consensus. Money is shrinking in quantity; its price is being re-marked in two directions at once. Social financing stock grows 7.2% and M2 7.1%, but ten-month issuance is Rmb2.29trn below last year</description>
-    </item>
-    <item>
-      <title>Economic Daily · November 13, 2026</title>
-      <link>https://kaixinguor.com/daily-economy/web/2026-11-13-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-11-13-en.html</guid>
-      <pubDate>Fri, 13 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Two hands reached in opposite directions today. At the Shanghai Stock Exchange&#39;s international investors conference the CSRC put three auditable numbers on the table: Rmb100bn of the third swap-facility tranche already deployed, more than Rmb600bn of A-shares bought by long-term money this year, and dividends plus buybacks now larger than IPO and refinancing proceeds. Hours later the NDRC cut petrol and diesel by Rmb645 and Rmb625 a tonne, while Brent rose 3.3% to US$95.82. One hand holds up the price of assets with rules; the other presses down the cost of energy. Both bills land on household balance sheets. CSRC: Rmb100bn of the third swap facility is deployed as long-term money buys over Rmb600bn of A-shares</description>
     </item>
   </channel>
 </rss>
