@@ -125,8 +125,8 @@ const CSS = `
 :root{
   --paper:#14110f;--paper-2:#1c1815;--ink:#f2ece3;--ink-2:#cfc5b6;--muted:#948a7d;
   --line:#302922;--line-soft:#262019;--accent:#e8805f;
-  --serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC","Noto Serif SC",Georgia,serif;
-  --sans:"PingFang SC","Noto Sans CJK SC","Source Han Sans SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC","Noto Serif SC",Georgia,"Noto Sans CJK SC","WenQuanYi Micro Hei",serif;
+  --sans:"PingFang SC","Noto Sans CJK SC","Source Han Sans SC","Hiragino Sans GB","Microsoft YaHei","WenQuanYi Micro Hei",sans-serif;
   --mono:"SF Mono",ui-monospace,Menlo,Consolas,"Liberation Mono",monospace;
 }
 html,body{width:1242px;height:1656px}

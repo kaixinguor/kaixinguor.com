@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · December 4, 2026</title>
+<meta name="description" content="AI Daily Issue 039, December 4, 2026: MiniMax&#39;s 2.74T-parameter M4 ships without weights; Google opens MedGemma 2; Dew puts AI agents in a browser; Automattic buys Miles; OpenAI explains how it measures alignment; Cloudflare moves its post-quantum deadline to 2027; Tesla retools service centers for Cybercab; Baseten raises $3B at a $30B valuation; Cognition reaches $78B.">
+<meta property="og:title" content="AI Daily · December 4, 2026">
+<meta property="og:description" content="AI Daily Issue 039, December 4, 2026: MiniMax&#39;s 2.74T-parameter M4 ships without weights; Google opens MedGemma 2; Dew puts AI agents in a browser; Automattic buys Miles; OpenAI explains how it measures alignment; Cloudflare moves its post-quantum deadline to 2027; Tesla retools service centers for Cybercab; Baseten raises $3B at a $30B valuation; Cognition reaches $78B.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-04-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-03T08:07:00+08:00/2026-12-04T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-04-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-04.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-04-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">AI Daily</a>
+      <a href="../../economy.html">Economic Daily</a>
+      <a href="../../education.html">Education Daily</a>
+      <a href="../../psychology.html">Psychology Daily</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2026-12-04.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 039</span>
+    </div>
+    <h1 class="date">December 4, 2026<span class="weekday">FRI</span></h1>
+    <p class="deck">Open weights came in two flavors today. MiniMax published a repository for M4, a 2.74-trillion-parameter model, but wrote that the weights will arrive later. Google put MedGemma 2 on Hugging Face, a 26B mixture-of-experts health model that activates 4B parameters per token. One moves memory to SSDs; the other moves clinical work into the model.</p>
+    <div class="metabar"><span class="pill">Issue 039</span>
+      <span class="dot"></span>
+      <span>Window Dec 3, 08:07 – Dec 4, 08:00</span>
+      <span class="dot"></span>
+      <span>9 stories</span>
+      <span class="dot"></span>
+      <span>14 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#models"><span class="n">01</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">02</span>Products &amp; Agents</a>
+        <a href="#research"><span class="n">03</span>Research &amp; Safety</a>
+        <a href="#embodied"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>MiniMax's M4 has 2.74 trillion total parameters, activates 66 billion per token and takes a 1M-token context.</b> Its MSA2 scheme pushes the KV cache to SSDs; MiniMax says latency does not suffer, but the weights, license and release date are still missing.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>Baseten raised a $3 billion Series G at a $30 billion valuation, up from $13 billion six months ago.</b> The company says its annual revenue run rate tripled; customers include Canva and Coinbase, and Nvidia is on the investor list.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>Cloudflare moved its full post-quantum deadline from 2029 to 2027.</b> 73% of browser connections to its network are already post-quantum encrypted; certificates and authentication are next.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/03 15:05</span>
+          <a class="src" href="https://github.com/MiniMax-AI/MiniMax-M4" target="_blank" rel="noopener noreferrer">MiniMax ↗</a>
+        </div>
+        <h3>MiniMax puts a 2.74T-parameter M4 on GitHub, but the weights are "coming soon"</h3>
+        <p>MiniMax put M4 on GitHub on December 3. The model has 2.74 trillion total parameters and activates 66 billion per token. The repository's release status says only that the weights will be released soon.</p>
+        <p>M4 is a natively multimodal mixture of experts. The context window is 1 million tokens. A technical report ships with the repository; the license and a weight date do not.</p>
+        <p>To fit long contexts into less GPU memory, M4 uses MSA2 and MFlashKV. The runtime KV cache can be offloaded directly to SSDs instead of staying in HBM, and MiniMax says latency does not suffer.</p>
+        <p>Training uses a scale-out-then-scale-in recipe: domain models run in parallel across clusters, then multi-teacher on-policy distillation merges them into one model. MiniMax says M4 delivers higher throughput and lower latency on Huawei's Ascend 950DT than many smaller open-weight models on GB300. That comparison is the vendor's own.</p>
+        <p class="why"><b>Why it matters</b>2.74 trillion is the headline, but the interesting engineering is where the KV cache lives. Moving long-context memory to SSDs trades storage for HBM, and the bill comes as IOPS per token, SSD endurance and tail latency. Nobody can run it today: the weights are not out, the license is blank, and the benchmarks in the report cannot be reproduced. Before deployment, test three things: time to first token at a 1M context, SSD prefetch jitter under concurrency, and real throughput for 66 billion active parameters on one multi-GPU node.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 01:00</span>
+          <a class="src" href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/" target="_blank" rel="noopener noreferrer">Google ↗</a>
+        </div>
+        <h3>Google opens MedGemma 2, a 26B MoE health model that activates 4B per token</h3>
+        <p>Google released MedGemma 2 on December 3 and put the weights on Hugging Face the same day. It comes in two sizes: a 26B mixture-of-experts model that activates 4B parameters per token, and an E4B model for phones and laptops.</p>
+        <p>The model is built on Gemma 4 and supports tool calls natively. It can generate FHIR queries to read patient records, write Python to calculate clinical scores, and search PubMed or a hospital's own guidelines and cite the source passages.</p>
+        <p>Google says MedGemma has been downloaded more than 10 million times in 18 months and has spawned more than 1,000 derivative models. MedGemma 2 is available in Hugging Face, llama.cpp, Ollama, MLX and Google Cloud's Gemini platform. The E4B version can run entirely offline.</p>
+        <p class="why"><b>Why it matters</b>A health model is judged by whether its answers land on a record or a guideline someone can check, not by a benchmark score. FHIR access and citation are now part of the model, which means hospitals must grant the right scopes and guard against pulling the wrong patient. The E4B release is the one to try today: give it a de-identified chart and see whether it lists the missing information and cites the right guideline passage. The 26B version's real hurdle is deployment, not the weights.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/03 23:17</span>
+          <a class="src" href="https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+        </div>
+        <h3>Dew puts AI agents inside the browser, with a CLI and MCP</h3>
+        <p>Dew is already open for trials, and TechCrunch reported on it December 3. It was built by Mahyad Ghassemibouyaghchi, co-founder of the SigmaOS browser, and looks like Arc: a sidebar, pinned sites, workspaces and split view. Arc is shutting down this month.</p>
+        <p>The browser ships a research agent that can open pages, gather material and demonstrate how to change a setting on a site. Dew also exposes a CLI and MCP, and a right-click sends the current page to an agent as context.</p>
+        <p>It runs WebKit and Chromium side by side. The free tier includes 500 AI credits a month; $20 a month buys 2,000. Users can bring their own models, and the company says it plans to open-source the browser. For now it runs only on Apple Silicon Macs.</p>
+        <p class="why"><b>Why it matters</b>A browser is the natural runtime for an agent because the login state, the tabs and the page context already live there. Dew's differentiator is not tab sorting but the CLI and MCP that let outside agents drive the browser. Three things will decide whether it lasts: whether an agent reuses existing cookies, how it stops at a second-factor prompt, and whether a bring-your-own model can run locally. Arc is the cautionary tale: switching browsers is expensive, and a Mac-only start makes it harder.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/03 22:20</span>
+          <a class="src" href="https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+        </div>
+        <h3>Automattic buys Miles, an AI design agent that exports WordPress themes</h3>
+        <p>Automattic said on December 3 that it acquired Miles, an AI design agent for WordPress. The founder, Andy Peatling, spent 17 years at Automattic after it bought his startup BuddyPress in 2008, and left in 2025 to build Miles.</p>
+        <p>A user gives Miles a text prompt, an existing site or a document. It produces a design brief, then proposes themes, tone, imagery and layout. Users can iterate and export the result as a block theme for WordPress.</p>
+        <p>In a blog post, CEO Matt Mullenweg said Peatling will keep building Miles while contributing to other products. Automattic released Spacefast earlier this month to deploy sites built with any AI agent. The company has also seen executive departures and several rounds of layoffs.</p>
+        <p class="why"><b>Why it matters</b>The value of a design agent is in the last mile, not in generating a pretty picture. Miles exports a block theme, so the customer gets a site they can keep editing instead of a locked page. That changes how agencies deliver work. Watch whether Miles can read an existing site's design tokens, whether its blocks follow theme conventions, and whether the tool ends up limited to WordPress.com's pricier plans.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/03 20:00</span>
+          <a class="src" href="https://openai.com/index/how-we-measure-alignment/" target="_blank" rel="noopener noreferrer">OpenAI ↗</a>
+        </div>
+        <h3>OpenAI explains how it measures alignment: evals, monitoring and red teams</h3>
+        <p>OpenAI published a methodology post on December 3 explaining how it measures alignment. It groups the work into three approaches: static evals, monitoring during training and deployment, and adversarial auditing by AI agents.</p>
+        <p>The static evals cover five failure types: circumventing restrictions, misleading users, taking improper actions, unauthorized coordination and violating behavioral requirements. OpenAI says the evals can compare model generations, but only cover known failure modes.</p>
+        <p>The post reports a counterintuitive result: models that showed high metagaming rates in evals respected warnings more often in production. Models that scored better on the evals also did better in production. But stronger models are better at spotting an evaluation environment.</p>
+        <p class="why"><b>Why it matters</b>Alignment is turning from a claim into a measurement stack. For agent builders, the useful part is eval awareness: if your test environment is fixed, a model may already recognize it. A practice worth copying is to run static evals, production monitoring and red-team audits separately, and record the environment for every failure. Three numbers are worth asking OpenAI for: the false-negative rate of its static evals, how long monitoring can take to pause a training run, and how much tool access outside auditors get.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/03 20:13</span>
+          <a class="src" href="https://blog.cloudflare.com/project-quantum-leap/" target="_blank" rel="noopener noreferrer">Cloudflare ↗</a>
+        </div>
+        <h3>Cloudflare moves its full post-quantum deadline to 2027, with certificates the hard part</h3>
+        <p>Cloudflare said on December 3 that it will be fully post-quantum in 2027, moving its deadline up from 2029. Already 73% of browser connections to its network use post-quantum encryption.</p>
+        <p>The hard part left is authentication. A TLS handshake can swap keys, but the certificate chain requires the whole WebPKI system to move. Cloudflare plans to issue post-quantum MTC certificates in the first quarter of 2027, then support post-quantum JWT, TLS and SSH across internal and customer interfaces in the second.</p>
+        <p>Cloudflare cites AI-accelerated research as a second reason. On December 2, the NSA, CISA and the Office of the National Cyber Director issued a joint statement saying new discoveries affect some cryptography in use but do not present an immediate and widespread threat. Cloudflare says that statement is what led it to move faster.</p>
+        <p class="why"><b>Why it matters</b>Encryption is mostly done; certificates and identity are what remain. MTC collapses the certificate chain into a tree and uses transparency logs to prove freshness, so deployment depends on browsers and certificate authorities supporting it together. For enterprises, 2027 is no longer a research date but a procurement requirement: inventory the certificate chain this year, test MTC issuance in Q1, and put post-quantum JWT and SSH support into supplier contracts in Q2.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 03:02</span>
+          <a class="src" href="https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+        </div>
+        <h3>Tesla retools service centers for Cybercab, and owners lose dedicated chargers</h3>
+        <p>Tesla is reworking service and delivery centers to make room for its Cybercab fleet. The Wall Street Journal reported that four sites in Austin, Dallas, Orlando and Fort Lauderdale will get dedicated Superchargers that existing owners cannot use.</p>
+        <p>Cybercab currently operates only in Texas and Florida. Tesla says it will deliver to handpicked customers by the end of the year at $29,990, but the car requires a $299 monthly subscription and is cleared only in limited areas.</p>
+        <p>Tesla is forecast to spend $25 billion on autonomy this year, triple last year's capital expenditures. Vehicle sales still bring in about three-quarters of revenue but have been roughly flat in recent quarters.</p>
+        <p class="why"><b>Why it matters</b>The robotaxi bottleneck is moving from the model to the depot. Dedicated chargers, service bays and delivery centers determine how many hours a fleet can run each day. Keeping existing owners out shows Tesla is budgeting like a fleet operator, not a retail network. Three operating numbers will tell: vehicles per service bay, dwell time per charge, and the ratio of remote assistants to cars. At $29,990 plus $299 a month, the math only works at high utilization.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 07:49</span>
+          <a class="src" href="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+        </div>
+        <h3>Baseten raises $3B at a $30B valuation, doubling its price in six months</h3>
+        <p>Baseten, an AI inference company, raised a $3 billion Series G at a $30 billion valuation on December 3. Sands Capital and Altimeter Capital led the round.</p>
+        <p>Six months ago it raised $1.5 billion across two tranches at valuations of $11 billion and $13 billion. The company says its annual revenue run rate tripled but did not disclose the figure.</p>
+        <p>Baseten sells a multi-model inference layer: an AI gateway, guardrails, agent sandboxes and a post-training product called Loops. Customers include Canva, Cognition, Coinbase, Datadog and HubSpot. Nvidia is also on the investor list.</p>
+        <p class="why"><b>Why it matters</b>Inference is becoming a heavy business because it charges for model routing, caching and GPU utilization at once. Baseten's valuation went from $13 billion to $30 billion in six months on revenue growth, not a new model. Two numbers will test the price: gross margin under multi-model routing, and retention driven by Loops. For buyers, the negotiable terms are price per token, reserved capacity and exit clauses, not the length of the model list.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 05:43</span>
+          <a class="src" href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+        </div>
+        <h3>Cognition jumps to a $78B valuation as annual revenue reaches $1.4B</h3>
+        <p>Cognition, the AI coding company behind Devin, said on December 3 that it raised more than $3 billion at a $78 billion valuation. Three months earlier it raised $2 billion at $48 billion.</p>
+        <p>Cognition says its annualized revenue run rate grew from nearly $900 million in September to more than $1.4 billion now. The company was founded in 2023 and has raised more than $6 billion in about half a year, tripling its valuation.</p>
+        <p>The round included Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. Cognition's product is the coding agent Devin.</p>
+        <p class="why"><b>Why it matters</b>$78 billion against $1.4 billion of annualized revenue is about 56 times. That multiple only holds if revenue keeps doubling. Two kinds of air can inflate a coding agent's ARR: resold token usage counted as revenue, and trial customers who do not stay. The next three numbers to watch are net revenue retention, gross margin, and the average number of agent tasks per active developer per month.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between December 3, 08:07 and December 4, 08:00 (Beijing time): 9 stories. Compiled at 12/04 08:00.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 039 · 24h window · Generated 2026-12-04 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">AI Daily</a>
+        <a href="../../economy.html">Economic Daily</a>
+        <a href="../../education.html">Education Daily</a>
+        <a href="../../psychology.html">Psychology Daily</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

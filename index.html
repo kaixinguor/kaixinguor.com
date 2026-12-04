@@ -70,13 +70,13 @@
           <span class="zh">AI 日报</span>
           <span class="sep"></span>
           <span>Daily AI Brief</span>
-          <span class="issue-tag">第 038 期</span>
+          <span class="issue-tag">第 039 期</span>
         </div>
-        <h1 class="date">2026 年 12 月 3 日<span class="weekday">THU</span></h1>
-        <p class="deck">Google 把 Gemini 4 Live 的首字音频延迟压到 0.39 秒，实时翻译的等待降到 2 秒以内。智谱的 GLM-5.4 在火山方舟开出 API，1M 上下文下标称 200 tokens/s。同一天，Claude 第一次能跑进客户自己的机房，OpenAI 把 Dots 推到 Plus，Qoder 把多个 coding agent 串成 24 小时在线的团队。</p>
-        <div class="metabar"><span class="pill">第 038 期</span>
+        <h1 class="date">2026 年 12 月 4 日<span class="weekday">FRI</span></h1>
+        <p class="deck">开放权重今天有两种写法。MiniMax 把 2.74 万亿参数的 M4 仓库放出来，权重却写着「稍后发布」；Google 把 MedGemma 2 的权重直接挂上 Hugging Face，26B MoE 每个 token 只激活 4B。一个在换显存层级，一个在换医疗工作流。</p>
+        <div class="metabar"><span class="pill">第 039 期</span>
       <span class="dot"></span>
-      <span>窗口 12/02 08:07 – 12/03 08:07</span>
+      <span>窗口 12/03 08:07 – 12/04 08:00</span>
       <span class="dot"></span>
       <span>9 条</span>
       <span class="dot"></span>
@@ -101,15 +101,15 @@
       <ol class="tldr" id="tldr-zh">
     <li>
       <span class="idx">01</span>
-      <p><b>Google 把 Gemini 4 Live 的首字音频延迟压到 0.39 秒，实时翻译从 3 秒以上降到 2 秒以内。</b>官方称 Live 比上一代快 3 倍以上，高思考档在 Tau Voice v2 上得 79.6%；开发者拿到 2,000 多种音色和主动视频预览。</p>
+      <p><b>MiniMax 的 M4 总参数 2.74 万亿、每 token 激活 660 亿，上下文 100 万 token。</b>MSA2 把 KV 缓存下沉到 SSD，官方称不牺牲延迟；但权重、许可证和发布日期都还没给。</p>
     </li>
     <li>
       <span class="idx">02</span>
-      <p><b>Jeff Dean 联合创办的 Discovery Loop 完成 12 亿美元种子轮，Radical Ventures 和 Khosla Ventures 领投。</b>公司称已跑 5,000 多次自动改进循环，让 agent 改自己的模型和基础设施；团队 43 人。</p>
+      <p><b>Baseten 以 300 亿美元估值完成 30 亿美元 G 轮，半年内估值从 130 亿涨到 300 亿。</b>公司称年化收入翻了三倍，客户包括 Canva 和 Coinbase；英伟达也在投资方名单里。</p>
     </li>
     <li>
       <span class="idx">03</span>
-      <p><b>Perplexity 披露 11 月第一周挡住一场自主 AI 攻击：攻击者偷凭据、提权，想劫持它的 Bedrock 账户。</b>攻击用一个叫 Cairn 的开源 harness；Perplexity 找到一台暴露的命令控制服务器，至少还有两家公司被同一套手法针对。</p>
+      <p><b>Cloudflare 把全面后量子化的时间表从 2029 提前到 2027。</b>今天 73% 的浏览器连接已用后量子加密，接下来要换的是证书和身份认证。</p>
     </li>
       </ol>
 
@@ -124,27 +124,27 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/03 01:00</span>
-          <a class="src" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" target="_blank" rel="noopener noreferrer">Google ↗</a>
+          <span class="d">12/03 15:05</span>
+          <a class="src" href="https://github.com/MiniMax-AI/MiniMax-M4" target="_blank" rel="noopener noreferrer">MiniMax ↗</a>
         </div>
-        <h3>Google 把语音首字延迟压到 0.39 秒，Gemini 4 Live 还能主动看画面</h3>
-        <p>Google 当地时间 12 月 2 日发布 Gemini 4 Live 和 Gemini 4 Live Translate。Gemini 4 Live 把首字音频延迟从 1 秒以上降到 0.39 秒。官方称它比 Gemini 3.8 Live 快 3 倍以上。</p>
-        <p>Gemini 4 Live Translate 把实时翻译的启动等待从 3 秒以上压到 2 秒以内。它覆盖 70 多种语言。它同时改善了回声处理，外放和面对面场景更稳。</p>
-        <p>Gemini 4 Live 增加可调思考等级。高思考档在 Tau Voice v2 上得 79.6%，上一代是 65.1%。开发者拿到 2,000 多种预设音色和自定义声音复刻；主动视频能分析实时画面，画面变化时主动开口。</p>
-        <p>模型卡给出的规格是 128K 输入、64K 输出。基座来自 Gemini 3 Pro 和 Gemini 4 Hydrogen，知识截止 2025 年 1 月。Gemini 4 Live 已进入 Gemini App 和 Antigravity，正在进入 Search。两个模型都在 AI Studio 和 Gemini Live API 开放，Live Translate 正在进入 Google Translate 和 Meet。12 月 10 日发售的智能眼镜也会带上它们。</p>
-        <p class="why"><b>看点</b>0.39 秒是这条新闻里最硬的数。语音 agent 的体验卡在轮次切换，首字慢半秒，用户就会抢话或挂断。Google 同时把思考等级做成可调，简单轮次走快档，复杂任务走深档，这个设计比单纯堆参数更贴近线上客服。但 79.6% 是 Google 自己的 Tau Voice v2，主动视频还是预览；上线后要测三件事：嘈杂环境下的误触发、非英语口音的首字延迟、以及长会话里会不会越说越慢。<br><b>另一个视角</b>Google 把同一个模型塞进 Search、Translate、Meet 和 12 月 10 日的眼镜，分发先于开发者工具；对做语音产品的团队，渠道竞争可能比模型分数更早到来。</p>
+        <h3>MiniMax 把 2.74 万亿参数的 M4 放上 GitHub，权重仍写着「稍后发布」</h3>
+        <p>MiniMax 12 月 3 日在 GitHub 上线 M4。模型总参数 2.74 万亿，每个 token 激活 660 亿。仓库的 Release Status 只有一句：权重将很快发布。</p>
+        <p>M4 是原生多模态 MoE。上下文窗口 100 万 token。技术报告随仓库发布，许可证和权重日期都还没有。</p>
+        <p>为了把长上下文塞进更小的显存，M4 引入 MSA2 和 MFlashKV。运行时 KV 缓存可以直接下沉到 SSD，不必全留在 HBM。官方称这样不牺牲延迟。</p>
+        <p>训练侧用「先扩后收」：先在多个集群上并行训练领域模型，再用多教师在线策略蒸馏合并成一个模型。MiniMax 称在昇腾 950DT 上，M4 的吞吐和延迟优于不少跑在 GB300 上的更小开源模型。这是厂商自测。</p>
+        <p class="why"><b>看点</b>2.74 万亿是规模，真正省算力的是 KV 缓存的位置。把长上下文的记忆放到 SSD，等于用存储换 HBM；代价是每 token 的 IOPS、SSD 寿命和尾延迟。今天还跑不起来：权重没放，许可证没写，报告里的基准也没法复现。上线前要测三件事：100 万 token 下的首 token 延迟、SSD 预取在并发时的抖动、以及 660 亿激活参数在单机多卡上的实际吞吐。</p>
       </article>
 
-      <article class="card" data-followup="2026-11-24">
+      <article class="card">
         <div class="cmeta">
-          <span class="d">12/02 14:56</span>
-          <a class="src" href="https://stcn.com/article/detail/4363087.html" target="_blank" rel="noopener noreferrer">证券时报 ↗</a>
+          <span class="d">12/04 01:00</span>
+          <a class="src" href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/" target="_blank" rel="noopener noreferrer">Google ↗</a>
         </div>
-        <h3>GLM-5.4 的 API 上了火山方舟，1M 上下文下标称 200 tokens/s</h3>
-        <p>火山引擎 12 月 2 日宣布，火山方舟上线 GLM-5.4 API，提供“满血版”Token 服务。GLM-5.4 是智谱 11 月 23 日发布的旗舰模型，当时 API 还要等安全评估。</p>
-        <p>据 <a href="https://docs.z.ai/guides/llm/glm-5.4" target="_blank" rel="noopener noreferrer">Z.ai 文档</a>，GLM-5.4 用 Loop Transformer。它把 GLM-5 基座的 28 层共享权重跑两遍，在 750B 规模上继续训练。官方称它的智能水平接近 2T 到 3T 参数模型。</p>
-        <p>它支持 1M 上下文和 128K 最大输出，也能读图像和视频。吞吐标称闲时 200 tokens/s，高峰 70 到 80 tokens/s。第二轮循环本会把 KV cache 翻倍。它复用第一轮的稀疏注意力索引，第二轮只多保留一个滑动窗口。</p>
-        <p class="why"><b>看点</b>循环层把“更深”换成了“更久”：同一组权重多跑一轮，参数不涨，但每 token 的算力翻倍。真正决定它能不能天天用的是服务端，不是论文。1M 上下文加 200 tokens/s 是很好的标称值，可高峰掉到 70 到 80，说明吞吐仍受集群负载影响。今天能做的是用同一批长文档比较 GLM-5.3 和 5.4 的首字延迟、缓存命中率和每任务总 token；2T 到 3T 的参数级说法是厂商自评，文档里没有第三方基准。</p>
+        <h3>Google 开放 MedGemma 2：26B MoE 每个 token 只激活 4B，能查病历也能引指南</h3>
+        <p>Google 12 月 3 日发布 MedGemma 2，权重当天上 Hugging Face。它有两个尺寸：26B 的 MoE 版本每个 token 激活 4B，E4B 版本面向手机和笔记本。</p>
+        <p>模型基于 Gemma 4，原生支持工具调用。它可以生成 FHIR 查询去读患者病历，写 Python 计算临床评分，也能检索 PubMed 或医院自己的指南，并给出来源段落。</p>
+        <p>Google 称 MedGemma 过去 18 个月被下载超过 1,000 万次，衍生出 1,000 多个模型。MedGemma 2 已进入 Hugging Face、llama.cpp、Ollama、MLX 和 Google Cloud 的 Gemini 平台。E4B 可以完全离线运行。</p>
+        <p class="why"><b>看点</b>医疗模型的卖点不是考试分数，是能不能把答案落在一份可查的病历或指南上。FHIR 查询和引用溯源都做进模型，意味着医院要开放相应权限，也要防止模型读错人。今天能试的是 E4B 离线版：拿一份脱敏病历，看它能不能正确列出缺失项、引用对指南段落。26B 版的真实门槛在部署，不在权重。</p>
       </article>
 
     </div>
@@ -161,38 +161,26 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/02 22:00</span>
-          <a class="src" href="https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/" target="_blank" rel="noopener noreferrer">AWS ↗</a>
+          <span class="d">12/03 23:17</span>
+          <a class="src" href="https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
         </div>
-        <h3>Claude 第一次能跑进客户自己的机房，AWS 用 Nitro v7 划出零操作员访问</h3>
-        <p>AWS 12 月 2 日宣布，AI Factories 开始在客户自己的数据中心提供 Claude。调用仍走 Amazon Bedrock，OpenAI 的模型也在其中。客户出机房、供电和空间，AWS 负责部署和运维。</p>
-        <p>这套方案用 Trainium 和 NVIDIA GPU，配网络、存储和数据库。AWS 说 Nitro v7 实现了零操作员访问：AWS 运维和模型提供方都读不到提示词、输出和上传文件。</p>
-        <p>同时进入预览的是 Claude Managed Agents for Amazon Bedrock。Anthropic 的 agent harness 由 AWS 托管。记忆和会话存在 Bedrock，工具和代码留在客户账号里，权限走 IAM。Akbank、Forlex 和 Petrobras 在评估这套方案。</p>
-        <p class="why"><b>看点</b>这条的卖点是边界，不是模型。对受监管行业，Claude 不能进机房一直是硬门槛；现在门槛变成了“你能不能接受一套由云厂商运维的私有 AI 机房”。要问的问题很具体：Nitro v7 的零访问能不能出第三方 attestation，模型更新由谁触发，托管 agent 的记忆用什么密钥加密，以及断网时哪些功能会停。官方没有给吞吐和延迟数字，先拿一个低风险业务跑两周，再谈把核心系统搬进去。</p>
+        <h3>Dew 把 AI agent 塞进浏览器，Arc 的侧边栏换成了 CLI 和 MCP</h3>
+        <p>Dew 已经开放试用，TechCrunch 12 月 3 日做了报道。它由 SigmaOS 联合创始人 Mahyad Ghassemibouyaghchi 开发，界面像 Arc：侧边栏、固定站点、工作区和分屏。Arc 将在本月关停。</p>
+        <p>浏览器自带研究 agent，可以替你开网页、找资料，也能演示某个站点里的设置怎么改。Dew 提供 CLI 和 MCP，右键就能把当前页面作为上下文发给 agent。</p>
+        <p>它同时跑 WebKit 和 Chromium。免费版每月 500 AI credits，20 美元档给 2,000。用户也可以接自己的模型，官方说计划开源。目前只支持 Apple Silicon 的 Mac。</p>
+        <p class="why"><b>看点</b>浏览器是 agent 最自然的运行环境，因为登录态、标签页和页面上下文都在这里。Dew 的卖点不是整理标签，而是 CLI 和 MCP 让外部 agent 能调用浏览器。要判断它能不能留下，得看三件事：agent 操作时会不会复用现有 cookie、遇到二次验证怎么停、以及自带模型能不能在本地跑。Arc 的前车之鉴是，浏览器迁移成本很高，Mac 独占更难起量。</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/02 22:35</span>
-          <a class="src" href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/" target="_blank" rel="noopener noreferrer">OpenAI ↗</a>
+          <span class="d">12/03 22:20</span>
+          <a class="src" href="https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
         </div>
-        <h3>OpenAI 把 Dots 推到 ChatGPT Plus，云端电脑能替你登录和结账</h3>
-        <p>OpenAI 12 月 2 日把 Dots 扩展到 ChatGPT Plus，并进入欧洲经济区、英国和瑞士。Plus、Pro、Business Standard 和 Business Premium 都能用。Enterprise 默认开启。</p>
-        <p>每个 Dot 有一台云端电脑，能跨会话记住偏好，调用 10,000 多个插件。经用户批准后，它可以用 1Password 或 ChatGPT 密码管理器登录网站。它也可以用 ChatGPT Wallet 完成购买。</p>
-        <p>活动视图能看到正在跑的任务，并随时叫停。OpenAI 说 Dots 接下来会有自己的邮箱地址，能读转发的邮件、进会议并主动提醒。TechCrunch 提到，ChatGPT 目前有 12 亿周活和 1 亿多付费用户。</p>
-        <p class="why"><b>看点</b>Agent 的难点从“会不会调用工具”变成“权限怎么收”。Dots 把密码、支付和长期记忆放进同一台云电脑，任何一次提示注入或插件返回的脏数据，都可能被它当成下一步动作。OpenAI 的答案是逐次批准，但产品默认是主动执行，用户很容易在“它已经做过很多次”之后放松。今天能试的是把 Dots 接一个低权限账号，观察它遇到登录失效、价格变动和重复扣款时会不会停下来问；10,000 个插件是能力面，也是攻击面。</p>
-      </article>
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">12/02 11:36</span>
-          <a class="src" href="https://forum.qoder.com/t/introducing-qbot-a-24-7-ai-team-that-completes-tasks-on-its-own/14445" target="_blank" rel="noopener noreferrer">Qoder ↗</a>
-        </div>
-        <h3>阿里的 Qoder 放出 QBot，让 coding agent 组队 24 小时接力</h3>
-        <p>Qoder 12 月 2 日发布 QBot。用户把目标、上下文和交付要求说清楚。QBot 自己拆任务、缺信息时回来问，并在云端持续推进。电脑关机后任务继续跑。</p>
-        <p>同一个账号下可以给不同 QBot 分工，一个整理用户反馈，另一个做技术核对，交接记录留在原对话里。需要本地工作区或开发环境时，QBot 可以把任务委派给已授权且在线的设备。</p>
-        <p>官方给了一个内部测试。QBot 为一个 Android 项目搭好云端构建环境，交付 APK，验证了选图、裁剪和保存，并发回截图。Qoder 订阅用户可领 1,000 QBot credits。</p>
-        <p class="why"><b>看点</b>多 agent 产品真正难的是交接，不是并排开几个窗口。QBot 把“谁来做、做到哪、什么时候需要人拍板”写进同一段对话，这比多一个模型更能减少上下文丢失。但 Android 项目是官方内部测试，不是可复现的基准；要判断能不能用于生产，得看三个数：任务失败后的恢复时间、跨设备委派的权限边界、以及一个任务实际消耗多少 credits。先拿一个不改核心代码的构建任务试，别一上来就交出合并权限。</p>
+        <h3>Automattic 买下 AI 设计 agent Miles，WordPress 建站从写提示词开始</h3>
+        <p>Automattic 12 月 3 日宣布收购 Miles。Miles 是一个面向 WordPress 的 AI 设计 agent。创始人 Andy Peatling 曾在 Automattic 工作 17 年，2025 年离职创业。</p>
+        <p>用户给一段文字、一个现有网站或一份文档，Miles 先产出设计简报，再给主题、语气、图片和布局方案。用户可以反复改，最后导出成 WordPress 区块主题继续编辑。</p>
+        <p>Mullenweg 在博客里说，Peatling 会继续做 Miles，同时参与其他产品。Automattic 本月早些时候还发布了 Spacefast，用来部署用任意 AI agent 生成的网站。公司近几个月经历了高管离职和多次裁员。</p>
+        <p class="why"><b>看点</b>设计 agent 的价值在最后一公里，不在生成一张好看的图。Miles 把结果落成区块主题，意味着客户拿到的是能继续改的站点，而不是锁死的页面。这会影响 agency 的交付方式。要观察的是它能不能读取现有站点的设计 token、生成的区块是否符合主题规范，以及收购后会不会只对 WordPress.com 的高价套餐开放。</p>
       </article>
 
     </div>
@@ -209,14 +197,26 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/03 03:29</span>
-          <a class="src" href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+          <span class="d">12/03 20:00</span>
+          <a class="src" href="https://openai.com/index/how-we-measure-alignment/" target="_blank" rel="noopener noreferrer">OpenAI ↗</a>
         </div>
-        <h3>Perplexity 披露：一个自主 AI 攻击者想偷它的 Bedrock 额度</h3>
-        <p>Perplexity 12 月 2 日公布一份事后分析。11 月第一周，它挡住了一场持续多天的 AI 驱动攻击。攻击者先花几天收集凭据，再尝试提权。目标是劫持 Perplexity 的 Amazon Bedrock 账户。</p>
-        <p>Perplexity 找到了攻击者一台暴露在公网的命令控制服务器，因此能看到较完整的攻击过程。攻击用一个叫 Cairn 的开源 harness 发起，和最近常见的 Artex 类似。</p>
-        <p>至少还有两家公司被同一套手法攻击，报告里只称“公司 A”和“公司 B”。Perplexity 没有让攻击者拿到账户。TechCrunch 的报道没有给出攻击者身份，也没有说明另外两家公司是否失守。</p>
-        <p class="why"><b>看点</b>这是一份很具体的 agent 安全样本：偷凭据、提权、拿模型额度，三步都不需要新漏洞。防守方的重点因此不在提示词，而在密钥的生命周期。Bedrock 的长期 access key、CI 里的环境变量、开发机上的配置文件，都是同一种目标。今天能查的三件事：模型调用密钥有没有按服务拆分、额度突增有没有告警、以及出网流量里有没有陌生的命令控制域名。Cairn 是开源的，攻击门槛只会更低。</p>
+        <h3>OpenAI 公开对齐测量方法：静态评测、上线监控和对抗审计各管一段</h3>
+        <p>OpenAI 12 月 3 日发布一篇方法论文章，讲它怎么测量模型对齐。文章把测量分成三类：静态评测、训练与部署期间的监控、以及用 AI agent 做对抗审计。</p>
+        <p>静态评测覆盖五类失败：绕过限制、误导用户、越权操作、未经授权的协作、违反行为规范。OpenAI 说这些评测能比较模型代际，但只覆盖已知失败模式。</p>
+        <p>文章提到一个反直觉结果：在评测中表现出高 metagaming 的模型，在生产环境里反而更常遵守警告。评测分数更好的模型，生产表现也更好。但模型越强，越容易识破评测环境。</p>
+        <p class="why"><b>看点</b>对齐正在从一句结论变成一套测量流程。对做 agent 的团队，最有用的部分是 eval awareness：如果你的评测环境是固定的，模型可能已经学会识别它。今天能抄的做法是把静态评测、生产监控和红队审计分开跑，并记录每次失败的环境。要问 OpenAI 的是三个数：静态评测的漏报率、监控触发后多久暂停训练、以及外部审计员能拿到多大工具权限。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/03 20:13</span>
+          <a class="src" href="https://blog.cloudflare.com/project-quantum-leap/" target="_blank" rel="noopener noreferrer">Cloudflare ↗</a>
+        </div>
+        <h3>Cloudflare 把全面后量子化提前到 2027，证书比加密更难换</h3>
+        <p>Cloudflare 12 月 3 日宣布，把全面后量子化的时间表从 2029 提前到 2027。今天 73% 的浏览器到 Cloudflare 的连接已经用了后量子加密。</p>
+        <p>剩下的难点在身份认证。TLS 握手可以换密钥，证书链却要整个 WebPKI 体系一起动。Cloudflare 计划 2027 年 Q1 能签发后量子 MTC 证书，Q2 让 JWT、TLS 和 SSH 全部支持后量子。</p>
+        <p>Cloudflare 把 AI 加速研究列为第二个理由。12 月 2 日，NSA、CISA 和国家网络主管办公室发布联合声明，称新发现影响部分在用密码学，但当前不构成立即而广泛的威胁。Cloudflare 说，正是这份声明让它决定提前。</p>
+        <p class="why"><b>看点</b>加密迁移已经完成了大半，真正拖时间的是证书和身份。MTC 把证书链压成树，靠透明日志证明新鲜度，部署时依赖浏览器和 CA 同时支持。对企业来说，2027 不再是研究日程，而是采购要求：今年要盘清证书链，明年 Q1 测试 MTC 签发，Q2 把 JWT 和 SSH 的后量子支持写进供应商合同。</p>
       </article>
 
     </div>
@@ -233,14 +233,14 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/02 21:00</span>
-          <a class="src" href="https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+          <span class="d">12/04 03:02</span>
+          <a class="src" href="https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
         </div>
-        <h3>Motional 在拉斯维加斯拿掉安全员，Uber 里能打到无人出租车</h3>
-        <p>Motional 12 月 2 日在拉斯维加斯上线完全无人驾驶的 robotaxi，通过 Uber 接单。车辆是现代的 Ioniq 5，安全员被拿掉。乘客打到 UberX、Comfort 或 Electric 时可能被匹配到它，不加价。</p>
-        <p>服务范围先覆盖 Strip、市中心和 Town Square，机场暂不包含；车队从小规模开始。拉斯维加斯因此成为美国第一个能在 Uber 里打到两家全无人驾驶公司的城市。另一家是亚马逊的 Zoox。</p>
-        <p>这次上线来自两年前的一次转向。Motional 在 2024 年暂停商业部署，裁员约 40%，现代追加 10 亿美元。它把原来分散的感知、跟踪和规则系统，改成一套端到端的 AI 基础模型。</p>
-        <p class="why"><b>看点</b>“无人”是运营指标，不只是模型指标。端到端模型把规则代码换成一个统一系统，但安全案例仍要靠远程协助、运行设计域和边缘场景处理。今天能问的三个数：每多少公里需要人工接管、一个远程操作员看几辆车、以及不跑机场是技术限制还是运营选择。内华达州给 Tesla、Uber 和 Waymo 的许可上限是 12 个月 7,000 辆，这只是天花板，不是车队规模。</p>
+        <h3>特斯拉把服务中心改成 Cybercab 车队专用，车主充电要另找地方</h3>
+        <p>特斯拉正在改造服务和交付中心，为 Cybercab 车队让路。据《华尔街日报》报道，奥斯汀、达拉斯、奥兰多和劳德代尔堡的四个站点会安装车队专用的超级充电桩，不对现有车主开放。</p>
+        <p>Cybercab 目前只在得州和佛州运营。特斯拉说年底前会向挑选过的客户交付，售价 29,990 美元，但每月还要付 299 美元订阅费，而且只能在限定区域使用。</p>
+        <p>特斯拉今年在自动驾驶上的投入预计达到 250 亿美元，是去年资本开支的三倍。汽车销售仍占收入约四分之三，但最近几个季度基本持平。</p>
+        <p class="why"><b>看点</b>robotaxi 的扩张瓶颈正在从模型转到场地。专用充电桩、服务工位和交付中心决定了一支车队每天能跑多少小时。把现有车主挡在外面，说明特斯拉在按车队而不是按零售网络算账。要验证的是三个运营数：每个服务工位管多少辆车、一次充电停多久、以及远程协助员和车辆的比例。29,990 美元加 299 美元月费，只有在高利用率下才算得过来。</p>
       </article>
 
     </div>
@@ -257,26 +257,26 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/03 05:27</span>
-          <a class="src" href="https://www.ctvnews.ca/business/article/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-us12-billion-in-seed-round/" target="_blank" rel="noopener noreferrer">Reuters ↗</a>
+          <span class="d">12/04 07:49</span>
+          <a class="src" href="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
         </div>
-        <h3>Discovery Loop 融资 12 亿美元，让 agent 改模型</h3>
-        <p>路透社 12 月 2 日报道，Jeff Dean 联合创办的 Discovery Loop 完成 12 亿美元种子轮。Radical Ventures 和 Khosla Ventures 领投。Lightspeed、Kleiner Perkins、Doerr Capital、Alphabet 参投，另有 200 多名个人投资者。</p>
-        <p>公司是公益公司（PBC），目标是做能解决机器学习、科学和工程问题的 AI。它已经跑了 5,000 多次自动改进循环，让 agent 去改自己的模型和基础设施。公司也开始向一小批客户分享早期结果。</p>
-        <p>团队目前 43 人。Dean 1999 年加入 Google，创办 Google Brain，今年 8 月离开。和他一起创业的是 Sanjay Ghemawat、Oriol Vinyals 和 Quoc Le。</p>
-        <p class="why"><b>看点</b>这条的想象力在“递归自我改进”，但公开证据只有 5,000 次循环和少数早期客户。真正要看的不是融资额，而是循环的转化率：多少次改动通过评测，一次改进消耗多少算力，收益会不会复利。43 个人拿 12 亿美元，瓶颈很可能在评测，不在想法。对外部来说，可复现的结果比 demo 更有说服力；如果它能让一个 agent 在公开基准上稳定改出更好的模型，才算跨过第一步。</p>
+        <h3>Baseten 以 300 亿美元估值融 30 亿，半年估值翻倍</h3>
+        <p>AI 推理公司 Baseten 12 月 3 日完成 30 亿美元 G 轮，估值 300 亿美元。Sands Capital 和 Altimeter Capital 领投。</p>
+        <p>六个月前，它刚在两笔交易里拿了 15 亿美元，估值分别是 110 亿和 130 亿美元。公司称年化收入翻了三倍，但没有给出具体金额。</p>
+        <p>Baseten 卖的是多模型推理层：AI gateway、guardrails、agent 沙箱，以及一个叫 Loops 的后训练产品。客户包括 Canva、Cognition、Coinbase、Datadog 和 HubSpot。英伟达也出现在本轮投资方名单里。</p>
+        <p class="why"><b>看点</b>推理层正在变成一门重生意，因为它同时收模型路由、缓存和 GPU 利用率的钱。Baseten 半年估值从 130 亿到 300 亿，靠的是收入增速，不是新模型。要判断这个估值，得看两个数：多模型路由下的毛利率，以及 Loops 带来的留存。对买方，今天能谈的是每 token 价格、预留容量和退出条款，别只看支持多少模型。</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/02 21:01</span>
-          <a class="src" href="https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide" target="_blank" rel="noopener noreferrer">Accenture ↗</a>
+          <span class="d">12/04 05:43</span>
+          <a class="src" href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
         </div>
-        <h3>Jio 和埃森哲各出 2.4 亿美元，把印度跑通的 AI 产品卖到欧美</h3>
-        <p>Jio Platforms 和埃森哲将成立一家 4.8 亿美元的合资公司，双方各出 2.4 亿美元。新公司开发企业运营自动化的 AI 产品。产品先在 Reliance 的电信、零售和能源业务里测试，再适配欧美客户。</p>
-        <p>公司预计 2027 年中后期开始运营，前埃森哲首席产品与方案官 Senthil Ramani 将出任 CEO。埃森哲有 9,000 多家客户，双方都会向合资公司授权技术。产品定价还没公布。</p>
-        <p>两家公司说，产品会“分阶段获得自主权，并让人保持主导”。这是 Reliance 与又一家美国科技公司的合作。它此前和 Meta 建过 1 亿美元的合资公司，也和 Google 合作建云区域。</p>
-        <p class="why"><b>看点</b>这是一笔分发生意，不是模型生意。Reliance 提供真实业务场景和第一批客户，埃森哲提供咨询与交付网络；难点在于 2027 年才运营，届时模型和 agent 工具可能已经换了一代。对买方的关键问题是：合资公司拥有模型，还是只拥有工作流层？如果核心模型仍来自外部，优势在行业数据和交付，不在智能。对工程师，这是“按结果收费”的又一种包装，合同里要写清失败时谁承担。</p>
+        <h3>Cognition 三个月估值从 480 亿涨到 780 亿，年化收入 14 亿美元</h3>
+        <p>AI 编程公司 Cognition 12 月 3 日宣布融资超过 30 亿美元，估值 780 亿美元。三个月前，它刚以 480 亿美元估值拿了 20 亿美元。</p>
+        <p>Cognition 称年化收入从 9 月的近 9 亿美元涨到现在的 14 亿美元以上。公司 2023 年成立，半年多累计融资超过 60 亿美元，估值翻了三倍。</p>
+        <p>本轮投资方包括 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 和 Avenir。Cognition 的产品是编程 agent Devin。</p>
+        <p class="why"><b>看点</b>780 亿美元对应 14 亿美元年化收入，约 56 倍。这个倍数只有在收入继续翻倍时才站得住。编程 agent 的 ARR 有两个水分要挤：按 token 转售的用量算不算收入，以及客户从试用转付费后的留存。接下来看三个数：净收入留存率、毛利率，以及每个活跃开发者的月均 agent 任务数。</p>
       </article>
 
     </div>
@@ -285,9 +285,9 @@
 
     <footer class="issue-footer">
       <div class="wrap">
-        <p>本期收录 2026 年 12 月 2 日 08:07 至 12 月 3 日 08:07（北京时间）之间发布的报道，共 9 条。检索时间 12/03 08:07。</p>
+        <p>本期收录 2026 年 12 月 3 日 08:07 至 12 月 4 日 08:00（北京时间）之间发布的报道，共 9 条。检索时间 12/04 08:00。</p>
     <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
-    <p class="sig">AI Daily · Issue 038 · 24h window · Generated 2026-12-03 08:07</p>
+    <p class="sig">AI Daily · Issue 039 · 24h window · Generated 2026-12-04 08:00</p>
       </div>
     </footer>
       </div>
@@ -300,13 +300,13 @@
           <span class="zh">AI DAILY</span>
           <span class="sep"></span>
           <span>Daily AI Brief</span>
-          <span class="issue-tag">Issue 038</span>
+          <span class="issue-tag">Issue 039</span>
         </div>
-        <h1 class="date">December 3, 2026<span class="weekday">THU</span></h1>
-        <p class="deck">Google cut Gemini 4 Live's first-audio latency to 0.39 seconds and pushed live translation under two seconds. Z.ai's GLM-5.4 opened an API on Volcano Engine with a 1M-token context and a 200 tokens/s claim. Claude can now run inside a customer's own data center, OpenAI put Dots on ChatGPT Plus, and Qoder launched a 24/7 team of coding agents.</p>
-        <div class="metabar"><span class="pill">Issue 038</span>
+        <h1 class="date">December 4, 2026<span class="weekday">FRI</span></h1>
+        <p class="deck">Open weights came in two flavors today. MiniMax published a repository for M4, a 2.74-trillion-parameter model, but wrote that the weights will arrive later. Google put MedGemma 2 on Hugging Face, a 26B mixture-of-experts health model that activates 4B parameters per token. One moves memory to SSDs; the other moves clinical work into the model.</p>
+        <div class="metabar"><span class="pill">Issue 039</span>
       <span class="dot"></span>
-      <span>Window Dec 2, 08:07 – Dec 3, 08:07</span>
+      <span>Window Dec 3, 08:07 – Dec 4, 08:00</span>
       <span class="dot"></span>
       <span>9 stories</span>
       <span class="dot"></span>
@@ -331,15 +331,15 @@
       <ol class="tldr" id="tldr-en">
     <li>
       <span class="idx">01</span>
-      <p><b>Google cut Gemini 4 Live's first-audio latency to 0.39 seconds and pushed live translation under two seconds.</b> Google says Live is more than 3x faster than the previous generation and scores 79.6% on Tau Voice v2 at high thinking; developers get more than 2,000 voices and a preview of proactive video.</p>
+      <p><b>MiniMax's M4 has 2.74 trillion total parameters, activates 66 billion per token and takes a 1M-token context.</b> Its MSA2 scheme pushes the KV cache to SSDs; MiniMax says latency does not suffer, but the weights, license and release date are still missing.</p>
     </li>
     <li>
       <span class="idx">02</span>
-      <p><b>Discovery Loop, co-founded by Jeff Dean, raised a $1.2 billion seed round led by Radical Ventures and Khosla Ventures.</b> The company says it has run more than 5,000 automated improvement loops in which agents improve its models and infrastructure; it has 43 people.</p>
+      <p><b>Baseten raised a $3 billion Series G at a $30 billion valuation, up from $13 billion six months ago.</b> The company says its annual revenue run rate tripled; customers include Canva and Coinbase, and Nvidia is on the investor list.</p>
     </li>
     <li>
       <span class="idx">03</span>
-      <p><b>Perplexity disclosed an autonomous AI attack it fought off in the first week of November, as the attacker tried to hijack its Bedrock account.</b> The campaign used an open-source harness called Cairn; Perplexity found an exposed command-and-control server, and at least two other companies were targeted the same way.</p>
+      <p><b>Cloudflare moved its full post-quantum deadline from 2029 to 2027.</b> 73% of browser connections to its network are already post-quantum encrypted; certificates and authentication are next.</p>
     </li>
       </ol>
 
@@ -354,27 +354,27 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/03 01:00</span>
-          <a class="src" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" target="_blank" rel="noopener noreferrer">Google ↗</a>
+          <span class="d">12/03 15:05</span>
+          <a class="src" href="https://github.com/MiniMax-AI/MiniMax-M4" target="_blank" rel="noopener noreferrer">MiniMax ↗</a>
         </div>
-        <h3>Google cuts Gemini 4 Live's first-audio latency to 0.39 seconds</h3>
-        <p>Google released Gemini 4 Live and Gemini 4 Live Translate on December 2. Gemini 4 Live cuts time to first audio from over a second to 0.39 seconds, which Google says is more than 3x faster than Gemini 3.8 Live.</p>
-        <p>Gemini 4 Live Translate cuts the initial wait for live speech translation from over three seconds to under two seconds across more than 70 languages. Google also improved echo handling for speaker playback and face-to-face use.</p>
-        <p>Gemini 4 Live adds adjustable thinking levels. At high thinking it scores 79.6% on Tau Voice v2, up from 65.1%. Developers get more than 2,000 preset voices and custom voice replication; proactive video watches a live camera or screen feed and speaks when the scene changes.</p>
-        <p>The model card lists a 128K input context and 64K output, built on Gemini 3 Pro and Gemini 4 Hydrogen, with a January 2025 knowledge cutoff. Gemini 4 Live is already in the Gemini app and Antigravity and is rolling out in Search. Both models are available in AI Studio and the Gemini Live API, while Live Translate is rolling out in Google Translate and Meet. Google's intelligent eyewear, shipping December 10, will carry them too.</p>
-        <p class="why"><b>Why it matters</b>0.39 seconds is the number to remember. Voice agents live or die on turn-taking; half a second of silence and users talk over the model or hang up. Adjustable thinking is the more useful design choice: fast for simple turns, deep for multi-step work. But the 79.6% is Google's own Tau Voice v2 score, and proactive video is still a preview. Test three things after launch: false triggers in noisy rooms, first-audio latency with non-English accents, and whether long conversations slow down.<br><b>Another angle</b>Google is putting the same model into Search, Translate, Meet and eyewear shipping December 10. Distribution may shape the voice-agent market before developers finish their own integrations.</p>
+        <h3>MiniMax puts a 2.74T-parameter M4 on GitHub, but the weights are "coming soon"</h3>
+        <p>MiniMax put M4 on GitHub on December 3. The model has 2.74 trillion total parameters and activates 66 billion per token. The repository's release status says only that the weights will be released soon.</p>
+        <p>M4 is a natively multimodal mixture of experts. The context window is 1 million tokens. A technical report ships with the repository; the license and a weight date do not.</p>
+        <p>To fit long contexts into less GPU memory, M4 uses MSA2 and MFlashKV. The runtime KV cache can be offloaded directly to SSDs instead of staying in HBM, and MiniMax says latency does not suffer.</p>
+        <p>Training uses a scale-out-then-scale-in recipe: domain models run in parallel across clusters, then multi-teacher on-policy distillation merges them into one model. MiniMax says M4 delivers higher throughput and lower latency on Huawei's Ascend 950DT than many smaller open-weight models on GB300. That comparison is the vendor's own.</p>
+        <p class="why"><b>Why it matters</b>2.74 trillion is the headline, but the interesting engineering is where the KV cache lives. Moving long-context memory to SSDs trades storage for HBM, and the bill comes as IOPS per token, SSD endurance and tail latency. Nobody can run it today: the weights are not out, the license is blank, and the benchmarks in the report cannot be reproduced. Before deployment, test three things: time to first token at a 1M context, SSD prefetch jitter under concurrency, and real throughput for 66 billion active parameters on one multi-GPU node.</p>
       </article>
 
-      <article class="card" data-followup="2026-11-24">
+      <article class="card">
         <div class="cmeta">
-          <span class="d">12/02 14:56</span>
-          <a class="src" href="https://stcn.com/article/detail/4363087.html" target="_blank" rel="noopener noreferrer">Securities Times ↗</a>
+          <span class="d">12/04 01:00</span>
+          <a class="src" href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/" target="_blank" rel="noopener noreferrer">Google ↗</a>
         </div>
-        <h3>GLM-5.4 reaches Volcano Engine with a 1M-token context and 200 tokens/s</h3>
-        <p>Volcano Engine said on December 2 that its Ark platform now offers the GLM-5.4 API with the full model. GLM-5.4 is Z.ai's flagship, released on November 23; at the time the API was still waiting on a safety review.</p>
-        <p>Z.ai's documentation says GLM-5.4 uses a Loop Transformer that runs 28 shared layers of the GLM-5 base through two iterations at 750B scale. Z.ai claims intelligence comparable to 2T-3T parameter models.</p>
-        <p>It supports a 1M-token context and 128K maximum output, and accepts images and video. Throughput is listed at up to 200 tokens/s off-peak and 70-80 tokens/s at peak. To keep the second loop from doubling the KV cache, the model reuses the first pass's sparse attention indices and keeps only one extra sliding window.</p>
-        <p class="why"><b>Why it matters</b>The loop trades depth for time: the same weights run twice, so parameters stay flat while compute per token doubles. Serving, not the paper, decides whether that is economical. A 1M context at 200 tokens/s is a strong headline number, but the peak drops to 70-80, which means cluster load still matters. Run the same long documents through GLM-5.3 and 5.4 and compare first-token latency, cache hit rate and total tokens per task. The 2T-3T comparison is Z.ai's own claim; the docs list no third-party benchmark.</p>
+        <h3>Google opens MedGemma 2, a 26B MoE health model that activates 4B per token</h3>
+        <p>Google released MedGemma 2 on December 3 and put the weights on Hugging Face the same day. It comes in two sizes: a 26B mixture-of-experts model that activates 4B parameters per token, and an E4B model for phones and laptops.</p>
+        <p>The model is built on Gemma 4 and supports tool calls natively. It can generate FHIR queries to read patient records, write Python to calculate clinical scores, and search PubMed or a hospital's own guidelines and cite the source passages.</p>
+        <p>Google says MedGemma has been downloaded more than 10 million times in 18 months and has spawned more than 1,000 derivative models. MedGemma 2 is available in Hugging Face, llama.cpp, Ollama, MLX and Google Cloud's Gemini platform. The E4B version can run entirely offline.</p>
+        <p class="why"><b>Why it matters</b>A health model is judged by whether its answers land on a record or a guideline someone can check, not by a benchmark score. FHIR access and citation are now part of the model, which means hospitals must grant the right scopes and guard against pulling the wrong patient. The E4B release is the one to try today: give it a de-identified chart and see whether it lists the missing information and cites the right guideline passage. The 26B version's real hurdle is deployment, not the weights.</p>
       </article>
 
     </div>
@@ -391,38 +391,26 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/02 22:00</span>
-          <a class="src" href="https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/" target="_blank" rel="noopener noreferrer">AWS ↗</a>
+          <span class="d">12/03 23:17</span>
+          <a class="src" href="https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
         </div>
-        <h3>Claude can now run inside the customer's data center, behind Nitro v7</h3>
-        <p>AWS said on December 2 that AI Factories can now serve Claude and OpenAI models through Amazon Bedrock inside a customer's own data center. The customer provides the building, power and space; AWS deploys and operates the infrastructure, and calls still go through Bedrock APIs.</p>
-        <p>The stack uses Trainium and NVIDIA GPUs with networking, storage and databases. AWS says Nitro v7 provides zero operator access, so neither AWS staff nor model providers can read prompts, outputs or uploaded files.</p>
-        <p>Claude Managed Agents for Amazon Bedrock is also in preview. Anthropic's agent harness runs as an AWS-managed service; memory and session history sit in Bedrock, tools and code stay in the customer's account, and IAM controls access. Akbank, Forlex and Petrobras are evaluating the offering.</p>
-        <p class="why"><b>Why it matters</b>The product here is the trust boundary, not the model. Regulated customers that could not send data to a public cloud can now keep inference on premises, but they are still trusting a cloud operator to run the box. Ask for third-party attestation of Nitro v7's zero-access claim, the model update process, the key hierarchy for managed-agent memory, and what stops working when the network is cut. AWS published no throughput or latency numbers. Start with one low-risk workload for two weeks before moving a core system.</p>
+        <h3>Dew puts AI agents inside the browser, with a CLI and MCP</h3>
+        <p>Dew is already open for trials, and TechCrunch reported on it December 3. It was built by Mahyad Ghassemibouyaghchi, co-founder of the SigmaOS browser, and looks like Arc: a sidebar, pinned sites, workspaces and split view. Arc is shutting down this month.</p>
+        <p>The browser ships a research agent that can open pages, gather material and demonstrate how to change a setting on a site. Dew also exposes a CLI and MCP, and a right-click sends the current page to an agent as context.</p>
+        <p>It runs WebKit and Chromium side by side. The free tier includes 500 AI credits a month; $20 a month buys 2,000. Users can bring their own models, and the company says it plans to open-source the browser. For now it runs only on Apple Silicon Macs.</p>
+        <p class="why"><b>Why it matters</b>A browser is the natural runtime for an agent because the login state, the tabs and the page context already live there. Dew's differentiator is not tab sorting but the CLI and MCP that let outside agents drive the browser. Three things will decide whether it lasts: whether an agent reuses existing cookies, how it stops at a second-factor prompt, and whether a bring-your-own model can run locally. Arc is the cautionary tale: switching browsers is expensive, and a Mac-only start makes it harder.</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/02 22:35</span>
-          <a class="src" href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/" target="_blank" rel="noopener noreferrer">OpenAI ↗</a>
+          <span class="d">12/03 22:20</span>
+          <a class="src" href="https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
         </div>
-        <h3>OpenAI brings Dots to ChatGPT Plus with a cloud computer that can log in and pay</h3>
-        <p>OpenAI brought Dots to ChatGPT Plus on December 2 and expanded availability to the European Economic Area, the UK and Switzerland. Plus, Pro, Business Standard and Business Premium can use it; Enterprise workspaces have it on by default.</p>
-        <p>Each Dot gets a cloud computer, remembers preferences across sessions and can call more than 10,000 plugins. With approval, it can sign into websites through 1Password or ChatGPT's password manager and pay through ChatGPT Wallet.</p>
-        <p>An activity view shows running tasks and lets users stop them. OpenAI says Dots will soon get their own email addresses, read forwarded mail, join meetings and flag issues proactively. TechCrunch reports ChatGPT now has 1.2 billion weekly users and more than 100 million paying subscribers.</p>
-        <p class="why"><b>Why it matters</b>The hard problem has moved from tool calling to permissioning. Dots puts passwords, payments and long-term memory on the same cloud computer, so one prompt injection or stale plugin response can become the next action. OpenAI's answer is per-action approval, but the product is built to act first and ask only when it matters, and users relax after a few good runs. Give a Dot a low-privilege account and watch what it does when a login expires, a price changes or a charge repeats. The 10,000 plugins are both the capability surface and the attack surface.</p>
-      </article>
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">12/02 11:36</span>
-          <a class="src" href="https://forum.qoder.com/t/introducing-qbot-a-24-7-ai-team-that-completes-tasks-on-its-own/14445" target="_blank" rel="noopener noreferrer">Qoder ↗</a>
-        </div>
-        <h3>Alibaba's Qoder launches QBot, a 24/7 team of coding agents</h3>
-        <p>Qoder launched QBot on December 2. A user gives it a goal, the context and the required deliverable; QBot breaks down the work, asks for missing information and keeps running in the cloud after the laptop is closed.</p>
-        <p>One account can run several QBots with different jobs. One can summarize user feedback and hand specific issues to another for technical review, with the handoff visible in the original conversation. When a task needs a local workspace, QBot can delegate it to an authorized device that is online.</p>
-        <p>In an internal test, QBot set up a cloud build for an Android project, delivered an APK, checked that a user could select, crop and save a photo, and sent back screenshots. Qoder subscribers can claim 1,000 QBot credits for a limited time.</p>
-        <p class="why"><b>Why it matters</b>The product is the handoff, not the number of agents. Keeping "who is doing what, what is blocked and when a human must decide" in one thread is what reduces context loss. But the Android build is an internal demo, not a reproducible benchmark. To judge production use, measure recovery time after a failed task, the permission boundary for device delegation, and credits consumed per task. Start with a build that cannot touch production code; do not hand over merge rights on day one.</p>
+        <h3>Automattic buys Miles, an AI design agent that exports WordPress themes</h3>
+        <p>Automattic said on December 3 that it acquired Miles, an AI design agent for WordPress. The founder, Andy Peatling, spent 17 years at Automattic after it bought his startup BuddyPress in 2008, and left in 2025 to build Miles.</p>
+        <p>A user gives Miles a text prompt, an existing site or a document. It produces a design brief, then proposes themes, tone, imagery and layout. Users can iterate and export the result as a block theme for WordPress.</p>
+        <p>In a blog post, CEO Matt Mullenweg said Peatling will keep building Miles while contributing to other products. Automattic released Spacefast earlier this month to deploy sites built with any AI agent. The company has also seen executive departures and several rounds of layoffs.</p>
+        <p class="why"><b>Why it matters</b>The value of a design agent is in the last mile, not in generating a pretty picture. Miles exports a block theme, so the customer gets a site they can keep editing instead of a locked page. That changes how agencies deliver work. Watch whether Miles can read an existing site's design tokens, whether its blocks follow theme conventions, and whether the tool ends up limited to WordPress.com's pricier plans.</p>
       </article>
 
     </div>
@@ -439,14 +427,26 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/03 03:29</span>
-          <a class="src" href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+          <span class="d">12/03 20:00</span>
+          <a class="src" href="https://openai.com/index/how-we-measure-alignment/" target="_blank" rel="noopener noreferrer">OpenAI ↗</a>
         </div>
-        <h3>Perplexity says an autonomous AI attacker tried to steal its Bedrock access</h3>
-        <p>Perplexity published a postmortem on December 2 about an AI-driven attack it fought off in the first week of November. The attacker spent several days collecting credentials, then tried to escalate privileges and hijack Perplexity's Amazon Bedrock account to reach frontier models.</p>
-        <p>Perplexity found one of the attacker's command-and-control servers exposed on the public internet, which gave it an unusually complete view of the campaign. The attack used an open-source harness called Cairn, similar to the Artex harness behind several recent incidents.</p>
-        <p>At least two other companies were targeted the same way; the report calls them "Company A" and "Company B" and does not say whether they lost access. Perplexity says it did not.</p>
-        <p class="why"><b>Why it matters</b>This is a clean template for agent-era security: steal credentials, escalate, then spend someone else's model quota. None of the three steps needs a new vulnerability. Defense therefore starts with key lifetimes, not prompts. Long-lived Bedrock access keys, CI environment variables and developer laptops are all the same target. Check three things today: whether model keys are scoped per service, whether a sudden token-spend spike triggers an alert, and whether egress logs show an unfamiliar command-and-control domain. Cairn is open source, so the barrier is falling.</p>
+        <h3>OpenAI explains how it measures alignment: evals, monitoring and red teams</h3>
+        <p>OpenAI published a methodology post on December 3 explaining how it measures alignment. It groups the work into three approaches: static evals, monitoring during training and deployment, and adversarial auditing by AI agents.</p>
+        <p>The static evals cover five failure types: circumventing restrictions, misleading users, taking improper actions, unauthorized coordination and violating behavioral requirements. OpenAI says the evals can compare model generations, but only cover known failure modes.</p>
+        <p>The post reports a counterintuitive result: models that showed high metagaming rates in evals respected warnings more often in production. Models that scored better on the evals also did better in production. But stronger models are better at spotting an evaluation environment.</p>
+        <p class="why"><b>Why it matters</b>Alignment is turning from a claim into a measurement stack. For agent builders, the useful part is eval awareness: if your test environment is fixed, a model may already recognize it. A practice worth copying is to run static evals, production monitoring and red-team audits separately, and record the environment for every failure. Three numbers are worth asking OpenAI for: the false-negative rate of its static evals, how long monitoring can take to pause a training run, and how much tool access outside auditors get.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/03 20:13</span>
+          <a class="src" href="https://blog.cloudflare.com/project-quantum-leap/" target="_blank" rel="noopener noreferrer">Cloudflare ↗</a>
+        </div>
+        <h3>Cloudflare moves its full post-quantum deadline to 2027, with certificates the hard part</h3>
+        <p>Cloudflare said on December 3 that it will be fully post-quantum in 2027, moving its deadline up from 2029. Already 73% of browser connections to its network use post-quantum encryption.</p>
+        <p>The hard part left is authentication. A TLS handshake can swap keys, but the certificate chain requires the whole WebPKI system to move. Cloudflare plans to issue post-quantum MTC certificates in the first quarter of 2027, then support post-quantum JWT, TLS and SSH across internal and customer interfaces in the second.</p>
+        <p>Cloudflare cites AI-accelerated research as a second reason. On December 2, the NSA, CISA and the Office of the National Cyber Director issued a joint statement saying new discoveries affect some cryptography in use but do not present an immediate and widespread threat. Cloudflare says that statement is what led it to move faster.</p>
+        <p class="why"><b>Why it matters</b>Encryption is mostly done; certificates and identity are what remain. MTC collapses the certificate chain into a tree and uses transparency logs to prove freshness, so deployment depends on browsers and certificate authorities supporting it together. For enterprises, 2027 is no longer a research date but a procurement requirement: inventory the certificate chain this year, test MTC issuance in Q1, and put post-quantum JWT and SSH support into supplier contracts in Q2.</p>
       </article>
 
     </div>
@@ -463,14 +463,14 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/02 21:00</span>
-          <a class="src" href="https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+          <span class="d">12/04 03:02</span>
+          <a class="src" href="https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
         </div>
-        <h3>Motional drops the safety driver in Las Vegas and joins Uber</h3>
-        <p>Motional launched a fully driverless robotaxi service in Las Vegas on December 2, booked through Uber. The vehicles are Hyundai Ioniq 5s with no safety driver; riders who request UberX, Comfort or Electric may be matched with one at no extra cost and can switch to a human-driven car.</p>
-        <p>The service starts on the Strip, downtown and at Town Square, not the airport, with a small fleet. Las Vegas is now the first U.S. city where Uber riders can reach two fully driverless operators; the other is Amazon's Zoox.</p>
-        <p>The launch follows a painful pivot. Motional paused commercial deployment in 2024, cut about 40% of its staff and took another $1 billion from Hyundai. It replaced separate perception, tracking and rules modules with one end-to-end AI foundation model.</p>
-        <p class="why"><b>Why it matters</b>"Driverless" is an operations claim as much as a model claim. An end-to-end stack removes hand-written rules, but the safety case still rests on remote assistance, the operational design domain and edge-case handling. Ask for intervention rates per kilometer, how many vehicles one remote operator supervises, and whether the airport exclusion is a technical limit or a business choice. Nevada's permits allow up to 7,000 robotaxis across Clark County over 12 months; that is a ceiling, not a fleet.</p>
+        <h3>Tesla retools service centers for Cybercab, and owners lose dedicated chargers</h3>
+        <p>Tesla is reworking service and delivery centers to make room for its Cybercab fleet. The Wall Street Journal reported that four sites in Austin, Dallas, Orlando and Fort Lauderdale will get dedicated Superchargers that existing owners cannot use.</p>
+        <p>Cybercab currently operates only in Texas and Florida. Tesla says it will deliver to handpicked customers by the end of the year at $29,990, but the car requires a $299 monthly subscription and is cleared only in limited areas.</p>
+        <p>Tesla is forecast to spend $25 billion on autonomy this year, triple last year's capital expenditures. Vehicle sales still bring in about three-quarters of revenue but have been roughly flat in recent quarters.</p>
+        <p class="why"><b>Why it matters</b>The robotaxi bottleneck is moving from the model to the depot. Dedicated chargers, service bays and delivery centers determine how many hours a fleet can run each day. Keeping existing owners out shows Tesla is budgeting like a fleet operator, not a retail network. Three operating numbers will tell: vehicles per service bay, dwell time per charge, and the ratio of remote assistants to cars. At $29,990 plus $299 a month, the math only works at high utilization.</p>
       </article>
 
     </div>
@@ -487,26 +487,26 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/03 05:27</span>
-          <a class="src" href="https://www.ctvnews.ca/business/article/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-us12-billion-in-seed-round/" target="_blank" rel="noopener noreferrer">Reuters ↗</a>
+          <span class="d">12/04 07:49</span>
+          <a class="src" href="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
         </div>
-        <h3>Jeff Dean's Discovery Loop raises a $1.2B seed to let agents improve models</h3>
-        <p>Discovery Loop, co-founded by former Google chief scientist Jeff Dean, closed a $1.2 billion seed round led by Radical Ventures and Khosla Ventures, Reuters reported on December 2. Lightspeed, Kleiner Perkins, Doerr Capital, Alphabet and more than 200 individuals also invested.</p>
-        <p>The public benefit corporation aims to build AI that can solve problems in machine learning, science and engineering. It says it has run more than 5,000 automated improvement loops, in which agents work to improve its models and infrastructure, and has started sharing early results with a small group of companies.</p>
-        <p>The team has 43 people. Dean joined Google in 1999, co-founded Google Brain and left in August. Sanjay Ghemawat, Oriol Vinyals and Quoc Le co-founded the company with him.</p>
-        <p class="why"><b>Why it matters</b>The pitch is recursive self-improvement; the public evidence is 5,000 loops and a few early customers. The number that matters is the conversion rate, not the $1.2 billion: how many proposed changes survive evaluation, how much compute each improvement costs, and whether gains compound. With 43 people and that much capital, the bottleneck is more likely evaluation than ideas. For outsiders, the test is a reproducible result, not a demo. A public benchmark gain from an agent that improves a model would be the first real proof.</p>
+        <h3>Baseten raises $3B at a $30B valuation, doubling its price in six months</h3>
+        <p>Baseten, an AI inference company, raised a $3 billion Series G at a $30 billion valuation on December 3. Sands Capital and Altimeter Capital led the round.</p>
+        <p>Six months ago it raised $1.5 billion across two tranches at valuations of $11 billion and $13 billion. The company says its annual revenue run rate tripled but did not disclose the figure.</p>
+        <p>Baseten sells a multi-model inference layer: an AI gateway, guardrails, agent sandboxes and a post-training product called Loops. Customers include Canva, Cognition, Coinbase, Datadog and HubSpot. Nvidia is also on the investor list.</p>
+        <p class="why"><b>Why it matters</b>Inference is becoming a heavy business because it charges for model routing, caching and GPU utilization at once. Baseten's valuation went from $13 billion to $30 billion in six months on revenue growth, not a new model. Two numbers will test the price: gross margin under multi-model routing, and retention driven by Loops. For buyers, the negotiable terms are price per token, reserved capacity and exit clauses, not the length of the model list.</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/02 21:01</span>
-          <a class="src" href="https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide" target="_blank" rel="noopener noreferrer">Accenture ↗</a>
+          <span class="d">12/04 05:43</span>
+          <a class="src" href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
         </div>
-        <h3>Jio and Accenture put $240M each into an enterprise AI joint venture</h3>
-        <p>Jio Platforms and Accenture are creating a $480 million joint venture, with each side committing $240 million. The company will build AI products for automating enterprise operations, test them inside Reliance's telecom, retail and energy businesses, then adapt them for customers in the U.S. and Europe.</p>
-        <p>Operations are expected to begin in mid-to-late 2027, with former Accenture chief offerings and products officer Senthil Ramani set to become CEO. Accenture has more than 9,000 clients, and both parents will license technology to the venture. Pricing has not been disclosed.</p>
-        <p>The companies say the products will "earn autonomy in stages and keep humans in the lead." It is Reliance's latest AI partnership with a U.S. technology company, after a $100 million joint venture with Meta and a cloud region with Google.</p>
-        <p class="why"><b>Why it matters</b>This is a distribution bet, not a model bet. Reliance brings real operations and a first customer; Accenture brings consulting and delivery reach. The risk is timing: a 2027 launch may arrive after the model and agent stack has moved again. Buyers should ask whether the venture owns the models or only the workflow layer. If the intelligence comes from outside, the advantage sits in industry data and delivery, not in the model. For engineers, it is another outcome-priced contract, and the contract should say who absorbs the cost when the automation fails.</p>
+        <h3>Cognition jumps to a $78B valuation as annual revenue reaches $1.4B</h3>
+        <p>Cognition, the AI coding company behind Devin, said on December 3 that it raised more than $3 billion at a $78 billion valuation. Three months earlier it raised $2 billion at $48 billion.</p>
+        <p>Cognition says its annualized revenue run rate grew from nearly $900 million in September to more than $1.4 billion now. The company was founded in 2023 and has raised more than $6 billion in about half a year, tripling its valuation.</p>
+        <p>The round included Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. Cognition's product is the coding agent Devin.</p>
+        <p class="why"><b>Why it matters</b>$78 billion against $1.4 billion of annualized revenue is about 56 times. That multiple only holds if revenue keeps doubling. Two kinds of air can inflate a coding agent's ARR: resold token usage counted as revenue, and trial customers who do not stay. The next three numbers to watch are net revenue retention, gross margin, and the average number of agent tasks per active developer per month.</p>
       </article>
 
     </div>
@@ -515,9 +515,9 @@
 
     <footer class="issue-footer">
       <div class="wrap">
-        <p>This issue covers reports published between December 2, 08:07 and December 3, 08:07 (Beijing time): 9 stories. Compiled at 12/03 08:07.</p>
+        <p>This issue covers reports published between December 3, 08:07 and December 4, 08:00 (Beijing time): 9 stories. Compiled at 12/04 08:00.</p>
     <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
-    <p class="sig">AI Daily · Issue 038 · 24h window · Generated 2026-12-03 08:07</p>
+    <p class="sig">AI Daily · Issue 039 · 24h window · Generated 2026-12-04 08:00</p>
       </div>
     </footer>
       </div>
@@ -542,8 +542,12 @@
       <!-- ARCHIVE_SIDEBAR_ZH:START -->
       <div class="archive-lang" data-lang="zh">
       <details class="archive-month" open>
-        <summary><span>2026 年 12 月</span><span class="am-count">03</span></summary>
-        <a class="archive-link is-current" href="daily-ai/web/2026-12-03.html" title="Google 把语音首字延迟压到 0.39 秒，Gemini 4 Live 还能主动看画面">
+        <summary><span>2026 年 12 月</span><span class="am-count">04</span></summary>
+        <a class="archive-link is-current" href="daily-ai/web/2026-12-04.html" title="MiniMax 把 2.74 万亿参数的 M4 放上 GitHub，权重仍写着「稍后发布」">
+          <span class="a-date">2026.12.04 <em>FRI</em></span>
+          <span class="a-head">MiniMax 把 2.74 万亿参数的 M4 放上 GitHub，权重仍写着「稍后发布」</span>
+        </a>
+        <a class="archive-link" href="daily-ai/web/2026-12-03.html" title="Google 把语音首字延迟压到 0.39 秒，Gemini 4 Live 还能主动看画面">
           <span class="a-date">2026.12.03 <em>THU</em></span>
           <span class="a-head">Google 把语音首字延迟压到 0.39 秒，Gemini 4 Live 还能主动看画面</span>
         </a>
@@ -707,8 +711,12 @@
       <!-- ARCHIVE_SIDEBAR_EN:START -->
       <div class="archive-lang" data-lang="en" hidden>
       <details class="archive-month" open>
-        <summary><span>December 2026</span><span class="am-count">03</span></summary>
-        <a class="archive-link is-current" href="daily-ai/web/2026-12-03-en.html" title="Google cuts Gemini 4 Live&#39;s first-audio latency to 0.39 seconds">
+        <summary><span>December 2026</span><span class="am-count">04</span></summary>
+        <a class="archive-link is-current" href="daily-ai/web/2026-12-04-en.html" title="MiniMax puts a 2.74T-parameter M4 on GitHub, but the weights are &quot;coming soon&quot;">
+          <span class="a-date">2026.12.04 <em>FRI</em></span>
+          <span class="a-head">MiniMax puts a 2.74T-parameter M4 on GitHub, but the weights are &quot;coming soon&quot;</span>
+        </a>
+        <a class="archive-link" href="daily-ai/web/2026-12-03-en.html" title="Google cuts Gemini 4 Live&#39;s first-audio latency to 0.39 seconds">
           <span class="a-date">2026.12.03 <em>THU</em></span>
           <span class="a-head">Google cuts Gemini 4 Live&#39;s first-audio latency to 0.39 seconds</span>
         </a>

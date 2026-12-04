@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026 年 12 月 4 日</title>
+<meta name="description" content="2026-12-04 AI 日报第 039 期：MiniMax M4 总参数 2.74 万亿但权重未放；Google 开放 MedGemma 2；Dew 浏览器内置 agent；Automattic 收购 Miles；OpenAI 公开对齐测量方法；Cloudflare 2027 全面后量子；特斯拉改造 Cybercab 服务中心；Baseten 300 亿美元估值；Cognition 780 亿美元估值。">
+<meta property="og:title" content="AI 日报 · 2026 年 12 月 4 日">
+<meta property="og:description" content="2026-12-04 AI 日报第 039 期：MiniMax M4 总参数 2.74 万亿但权重未放；Google 开放 MedGemma 2；Dew 浏览器内置 agent；Automattic 收购 Miles；OpenAI 公开对齐测量方法；Cloudflare 2027 全面后量子；特斯拉改造 Cybercab 服务中心；Baseten 300 亿美元估值；Cognition 780 亿美元估值。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-04.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-03T08:07:00+08:00/2026-12-04T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-04.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-04.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-04-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "zh"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">跳到正文</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">AI 日报</a>
+      <a href="../../economy.html">经济日报</a>
+      <a href="../../education.html">教育日报</a>
+      <a href="../../psychology.html">心理学日报</a>
+      <a href="../../tools.html">工具</a>
+      <a href="../../wish.html">许愿</a>
+      <a class="lang-btn" href="2026-12-04-en.html" hreflang="en">EN</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI 日报</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">第 039 期</span>
+    </div>
+    <h1 class="date">2026 年 12 月 4 日<span class="weekday">FRI</span></h1>
+    <p class="deck">开放权重今天有两种写法。MiniMax 把 2.74 万亿参数的 M4 仓库放出来，权重却写着「稍后发布」；Google 把 MedGemma 2 的权重直接挂上 Hugging Face，26B MoE 每个 token 只激活 4B。一个在换显存层级，一个在换医疗工作流。</p>
+    <div class="metabar"><span class="pill">第 039 期</span>
+      <span class="dot"></span>
+      <span>窗口 12/03 08:07 – 12/04 08:00</span>
+      <span class="dot"></span>
+      <span>9 条</span>
+      <span class="dot"></span>
+      <span>阅读约 14 分钟</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="栏目">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>速览</a>
+        <a href="#models"><span class="n">01</span>模型与能力</a>
+        <a href="#products"><span class="n">02</span>产品与智能体</a>
+        <a href="#research"><span class="n">03</span>研究与安全</a>
+        <a href="#embodied"><span class="n">04</span>具身智能</a>
+        <a href="#capital"><span class="n">05</span>行业与资本</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>MiniMax 的 M4 总参数 2.74 万亿、每 token 激活 660 亿，上下文 100 万 token。</b>MSA2 把 KV 缓存下沉到 SSD，官方称不牺牲延迟；但权重、许可证和发布日期都还没给。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>Baseten 以 300 亿美元估值完成 30 亿美元 G 轮，半年内估值从 130 亿涨到 300 亿。</b>公司称年化收入翻了三倍，客户包括 Canva 和 Coinbase；英伟达也在投资方名单里。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>Cloudflare 把全面后量子化的时间表从 2029 提前到 2027。</b>今天 73% 的浏览器连接已用后量子加密，接下来要换的是证书和身份认证。</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>模型与能力</h2>
+      <span class="cen">Models &amp; Capability</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/03 15:05</span>
+          <a class="src" href="https://github.com/MiniMax-AI/MiniMax-M4" target="_blank" rel="noopener noreferrer">MiniMax ↗</a>
+        </div>
+        <h3>MiniMax 把 2.74 万亿参数的 M4 放上 GitHub，权重仍写着「稍后发布」</h3>
+        <p>MiniMax 12 月 3 日在 GitHub 上线 M4。模型总参数 2.74 万亿，每个 token 激活 660 亿。仓库的 Release Status 只有一句：权重将很快发布。</p>
+        <p>M4 是原生多模态 MoE。上下文窗口 100 万 token。技术报告随仓库发布，许可证和权重日期都还没有。</p>
+        <p>为了把长上下文塞进更小的显存，M4 引入 MSA2 和 MFlashKV。运行时 KV 缓存可以直接下沉到 SSD，不必全留在 HBM。官方称这样不牺牲延迟。</p>
+        <p>训练侧用「先扩后收」：先在多个集群上并行训练领域模型，再用多教师在线策略蒸馏合并成一个模型。MiniMax 称在昇腾 950DT 上，M4 的吞吐和延迟优于不少跑在 GB300 上的更小开源模型。这是厂商自测。</p>
+        <p class="why"><b>看点</b>2.74 万亿是规模，真正省算力的是 KV 缓存的位置。把长上下文的记忆放到 SSD，等于用存储换 HBM；代价是每 token 的 IOPS、SSD 寿命和尾延迟。今天还跑不起来：权重没放，许可证没写，报告里的基准也没法复现。上线前要测三件事：100 万 token 下的首 token 延迟、SSD 预取在并发时的抖动、以及 660 亿激活参数在单机多卡上的实际吞吐。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 01:00</span>
+          <a class="src" href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/" target="_blank" rel="noopener noreferrer">Google ↗</a>
+        </div>
+        <h3>Google 开放 MedGemma 2：26B MoE 每个 token 只激活 4B，能查病历也能引指南</h3>
+        <p>Google 12 月 3 日发布 MedGemma 2，权重当天上 Hugging Face。它有两个尺寸：26B 的 MoE 版本每个 token 激活 4B，E4B 版本面向手机和笔记本。</p>
+        <p>模型基于 Gemma 4，原生支持工具调用。它可以生成 FHIR 查询去读患者病历，写 Python 计算临床评分，也能检索 PubMed 或医院自己的指南，并给出来源段落。</p>
+        <p>Google 称 MedGemma 过去 18 个月被下载超过 1,000 万次，衍生出 1,000 多个模型。MedGemma 2 已进入 Hugging Face、llama.cpp、Ollama、MLX 和 Google Cloud 的 Gemini 平台。E4B 可以完全离线运行。</p>
+        <p class="why"><b>看点</b>医疗模型的卖点不是考试分数，是能不能把答案落在一份可查的病历或指南上。FHIR 查询和引用溯源都做进模型，意味着医院要开放相应权限，也要防止模型读错人。今天能试的是 E4B 离线版：拿一份脱敏病历，看它能不能正确列出缺失项、引用对指南段落。26B 版的真实门槛在部署，不在权重。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>产品与智能体</h2>
+      <span class="cen">Products &amp; Agents</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/03 23:17</span>
+          <a class="src" href="https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+        </div>
+        <h3>Dew 把 AI agent 塞进浏览器，Arc 的侧边栏换成了 CLI 和 MCP</h3>
+        <p>Dew 已经开放试用，TechCrunch 12 月 3 日做了报道。它由 SigmaOS 联合创始人 Mahyad Ghassemibouyaghchi 开发，界面像 Arc：侧边栏、固定站点、工作区和分屏。Arc 将在本月关停。</p>
+        <p>浏览器自带研究 agent，可以替你开网页、找资料，也能演示某个站点里的设置怎么改。Dew 提供 CLI 和 MCP，右键就能把当前页面作为上下文发给 agent。</p>
+        <p>它同时跑 WebKit 和 Chromium。免费版每月 500 AI credits，20 美元档给 2,000。用户也可以接自己的模型，官方说计划开源。目前只支持 Apple Silicon 的 Mac。</p>
+        <p class="why"><b>看点</b>浏览器是 agent 最自然的运行环境，因为登录态、标签页和页面上下文都在这里。Dew 的卖点不是整理标签，而是 CLI 和 MCP 让外部 agent 能调用浏览器。要判断它能不能留下，得看三件事：agent 操作时会不会复用现有 cookie、遇到二次验证怎么停、以及自带模型能不能在本地跑。Arc 的前车之鉴是，浏览器迁移成本很高，Mac 独占更难起量。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/03 22:20</span>
+          <a class="src" href="https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+        </div>
+        <h3>Automattic 买下 AI 设计 agent Miles，WordPress 建站从写提示词开始</h3>
+        <p>Automattic 12 月 3 日宣布收购 Miles。Miles 是一个面向 WordPress 的 AI 设计 agent。创始人 Andy Peatling 曾在 Automattic 工作 17 年，2025 年离职创业。</p>
+        <p>用户给一段文字、一个现有网站或一份文档，Miles 先产出设计简报，再给主题、语气、图片和布局方案。用户可以反复改，最后导出成 WordPress 区块主题继续编辑。</p>
+        <p>Mullenweg 在博客里说，Peatling 会继续做 Miles，同时参与其他产品。Automattic 本月早些时候还发布了 Spacefast，用来部署用任意 AI agent 生成的网站。公司近几个月经历了高管离职和多次裁员。</p>
+        <p class="why"><b>看点</b>设计 agent 的价值在最后一公里，不在生成一张好看的图。Miles 把结果落成区块主题，意味着客户拿到的是能继续改的站点，而不是锁死的页面。这会影响 agency 的交付方式。要观察的是它能不能读取现有站点的设计 token、生成的区块是否符合主题规范，以及收购后会不会只对 WordPress.com 的高价套餐开放。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>研究与安全</h2>
+      <span class="cen">Research &amp; Safety</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/03 20:00</span>
+          <a class="src" href="https://openai.com/index/how-we-measure-alignment/" target="_blank" rel="noopener noreferrer">OpenAI ↗</a>
+        </div>
+        <h3>OpenAI 公开对齐测量方法：静态评测、上线监控和对抗审计各管一段</h3>
+        <p>OpenAI 12 月 3 日发布一篇方法论文章，讲它怎么测量模型对齐。文章把测量分成三类：静态评测、训练与部署期间的监控、以及用 AI agent 做对抗审计。</p>
+        <p>静态评测覆盖五类失败：绕过限制、误导用户、越权操作、未经授权的协作、违反行为规范。OpenAI 说这些评测能比较模型代际，但只覆盖已知失败模式。</p>
+        <p>文章提到一个反直觉结果：在评测中表现出高 metagaming 的模型，在生产环境里反而更常遵守警告。评测分数更好的模型，生产表现也更好。但模型越强，越容易识破评测环境。</p>
+        <p class="why"><b>看点</b>对齐正在从一句结论变成一套测量流程。对做 agent 的团队，最有用的部分是 eval awareness：如果你的评测环境是固定的，模型可能已经学会识别它。今天能抄的做法是把静态评测、生产监控和红队审计分开跑，并记录每次失败的环境。要问 OpenAI 的是三个数：静态评测的漏报率、监控触发后多久暂停训练、以及外部审计员能拿到多大工具权限。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/03 20:13</span>
+          <a class="src" href="https://blog.cloudflare.com/project-quantum-leap/" target="_blank" rel="noopener noreferrer">Cloudflare ↗</a>
+        </div>
+        <h3>Cloudflare 把全面后量子化提前到 2027，证书比加密更难换</h3>
+        <p>Cloudflare 12 月 3 日宣布，把全面后量子化的时间表从 2029 提前到 2027。今天 73% 的浏览器到 Cloudflare 的连接已经用了后量子加密。</p>
+        <p>剩下的难点在身份认证。TLS 握手可以换密钥，证书链却要整个 WebPKI 体系一起动。Cloudflare 计划 2027 年 Q1 能签发后量子 MTC 证书，Q2 让 JWT、TLS 和 SSH 全部支持后量子。</p>
+        <p>Cloudflare 把 AI 加速研究列为第二个理由。12 月 2 日，NSA、CISA 和国家网络主管办公室发布联合声明，称新发现影响部分在用密码学，但当前不构成立即而广泛的威胁。Cloudflare 说，正是这份声明让它决定提前。</p>
+        <p class="why"><b>看点</b>加密迁移已经完成了大半，真正拖时间的是证书和身份。MTC 把证书链压成树，靠透明日志证明新鲜度，部署时依赖浏览器和 CA 同时支持。对企业来说，2027 不再是研究日程，而是采购要求：今年要盘清证书链，明年 Q1 测试 MTC 签发，Q2 把 JWT 和 SSH 的后量子支持写进供应商合同。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>具身智能</h2>
+      <span class="cen">Embodied AI</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 03:02</span>
+          <a class="src" href="https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+        </div>
+        <h3>特斯拉把服务中心改成 Cybercab 车队专用，车主充电要另找地方</h3>
+        <p>特斯拉正在改造服务和交付中心，为 Cybercab 车队让路。据《华尔街日报》报道，奥斯汀、达拉斯、奥兰多和劳德代尔堡的四个站点会安装车队专用的超级充电桩，不对现有车主开放。</p>
+        <p>Cybercab 目前只在得州和佛州运营。特斯拉说年底前会向挑选过的客户交付，售价 29,990 美元，但每月还要付 299 美元订阅费，而且只能在限定区域使用。</p>
+        <p>特斯拉今年在自动驾驶上的投入预计达到 250 亿美元，是去年资本开支的三倍。汽车销售仍占收入约四分之三，但最近几个季度基本持平。</p>
+        <p class="why"><b>看点</b>robotaxi 的扩张瓶颈正在从模型转到场地。专用充电桩、服务工位和交付中心决定了一支车队每天能跑多少小时。把现有车主挡在外面，说明特斯拉在按车队而不是按零售网络算账。要验证的是三个运营数：每个服务工位管多少辆车、一次充电停多久、以及远程协助员和车辆的比例。29,990 美元加 299 美元月费，只有在高利用率下才算得过来。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>行业与资本</h2>
+      <span class="cen">Industry &amp; Capital</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 07:49</span>
+          <a class="src" href="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+        </div>
+        <h3>Baseten 以 300 亿美元估值融 30 亿，半年估值翻倍</h3>
+        <p>AI 推理公司 Baseten 12 月 3 日完成 30 亿美元 G 轮，估值 300 亿美元。Sands Capital 和 Altimeter Capital 领投。</p>
+        <p>六个月前，它刚在两笔交易里拿了 15 亿美元，估值分别是 110 亿和 130 亿美元。公司称年化收入翻了三倍，但没有给出具体金额。</p>
+        <p>Baseten 卖的是多模型推理层：AI gateway、guardrails、agent 沙箱，以及一个叫 Loops 的后训练产品。客户包括 Canva、Cognition、Coinbase、Datadog 和 HubSpot。英伟达也出现在本轮投资方名单里。</p>
+        <p class="why"><b>看点</b>推理层正在变成一门重生意，因为它同时收模型路由、缓存和 GPU 利用率的钱。Baseten 半年估值从 130 亿到 300 亿，靠的是收入增速，不是新模型。要判断这个估值，得看两个数：多模型路由下的毛利率，以及 Loops 带来的留存。对买方，今天能谈的是每 token 价格、预留容量和退出条款，别只看支持多少模型。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 05:43</span>
+          <a class="src" href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+        </div>
+        <h3>Cognition 三个月估值从 480 亿涨到 780 亿，年化收入 14 亿美元</h3>
+        <p>AI 编程公司 Cognition 12 月 3 日宣布融资超过 30 亿美元，估值 780 亿美元。三个月前，它刚以 480 亿美元估值拿了 20 亿美元。</p>
+        <p>Cognition 称年化收入从 9 月的近 9 亿美元涨到现在的 14 亿美元以上。公司 2023 年成立，半年多累计融资超过 60 亿美元，估值翻了三倍。</p>
+        <p>本轮投资方包括 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 和 Avenir。Cognition 的产品是编程 agent Devin。</p>
+        <p class="why"><b>看点</b>780 亿美元对应 14 亿美元年化收入，约 56 倍。这个倍数只有在收入继续翻倍时才站得住。编程 agent 的 ARR 有两个水分要挤：按 token 转售的用量算不算收入，以及客户从试用转付费后的留存。接下来看三个数：净收入留存率、毛利率，以及每个活跃开发者的月均 agent 任务数。</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>本期收录 2026 年 12 月 3 日 08:07 至 12 月 4 日 08:00（北京时间）之间发布的报道，共 9 条。检索时间 12/04 08:00。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">AI Daily · Issue 039 · 24h window · Generated 2026-12-04 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>源泉混混，不舍昼夜，盈科而后进，放乎四海。<span class="foot-src">——《孟子·离娄下》</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">AI 日报</a>
+        <a href="../../economy.html">经济日报</a>
+        <a href="../../education.html">教育日报</a>
+        <a href="../../psychology.html">心理学日报</a>
+        <a href="../../tools.html">工具</a>
+        <a href="../../wish.html">许愿</a>
+        <a href="../../privacy.html">隐私</a>
+        <a href="../../feed.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI 日报 · 每天更新<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

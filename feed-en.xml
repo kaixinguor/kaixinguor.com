@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 03 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 4, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-04-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-04-en.html</guid>
+      <pubDate>Fri, 04 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Open weights came in two flavors today. MiniMax published a repository for M4, a 2.74-trillion-parameter model, but wrote that the weights will arrive later. Google put MedGemma 2 on Hugging Face, a 26B mixture-of-experts health model that activates 4B parameters per token. One moves memory to SSDs; the other moves clinical work into the model. MiniMax puts a 2.74T-parameter M4 on GitHub, but the weights are &quot;coming soon&quot;</description>
+    </item>
     <item>
       <title>AI Daily · December 3, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-03-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-15-en.html</guid>
       <pubDate>Sun, 15 Nov 2026 01:00:00 GMT</pubDate>
       <description>Google used a team of agents that question each other to write the Weil conjectures into roughly 1.8 million lines of Lean. The same weekend, Cursor finished accounting for a supply-chain attack: a leaked key from an inference vendor travelled through an extension marketplace and reached 5,000 developers. On the product side, OpenAI now lets an agent pay for you, Meta lets one make your phone calls, and Cloudflare built one a browser without Chromium. Capability and cost moved at both ends: Tencent put tool calls inside real-time speech, llama.cpp set a version contract for local inference with 1.0.0, and XFusion arrived at the ChiNext gate with 43.5 billion yuan in revenue. After “it can do the work”, the next threshold is “who answers for what it does”. Google&#39;s Teamwork writes the Weil conjectures into 1.8 million lines of Lean across 28,800 sub-agent calls</description>
-    </item>
-    <item>
-      <title>AI Daily · November 13, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-13-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-13-en.html</guid>
-      <pubDate>Fri, 13 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Nvidia changed leaders in four days: Jensen Huang resigned as president, CEO and director, CFO Colette Kress is interim CEO, and the board has a chair for the first time. The same day, Google pulled decision-making out of text generation and shipped it as an API; Baidu squeezed search inference with sparse attention and video cost with tri-modal modelling; Volcano Engine pushed Seedance to 0.99 yuan a second. The cautionary tale sits on the safety side: 37,000 Grok-built apps left on “anyone with the link”. Compute, unit price and permissions — three defaults were reset at once. NVIDIA says Jensen Huang has resigned as CEO and director, effective immediately; CFO Kress steps in, board gets its first chair</description>
     </item>
   </channel>
 </rss>
