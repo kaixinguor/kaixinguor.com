@@ -6,7 +6,14 @@
     <description>A psychology daily: social and behavioural science, clinical care and the technology of the mind.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-psychology-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 03 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Psychology Daily · December 4, 2026</title>
+      <link>https://kaixinguor.com/daily-psychology/web/2026-12-04-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-12-04-en.html</guid>
+      <pubDate>Fri, 04 Dec 2026 01:00:00 GMT</pubDate>
+      <description>The interns with the heaviest depressive symptoms spent 12.3% of their time outside home and the hospital; those with the lightest burden spent 21.2%. In 1.43 million Israeli recruits, pre-service ADHD did not predict service-related PTSD. A six-week theta-burst stimulation trial in 60 patients with bipolar I depression did not separate from sham. And among 80 women veterans analysed, a tailored alcohol app was linked to 11.6 fewer units a week. In 410 interns, heavier depressive symptoms tracked with about 9 percentage points less time in third places</description>
+    </item>
     <item>
       <title>Psychology Daily · December 3, 2026</title>
       <link>https://kaixinguor.com/daily-psychology/web/2026-12-03-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-11-15-en.html</guid>
       <pubDate>Sun, 15 Nov 2026 01:00:00 GMT</pubDate>
       <description>Five items today collide on one question: has the thing we already do ever been put in a comparison group? Four classroom accommodations that schools hand to children with ADHD did nothing across a 255-child randomised trial. Guided self-help rebuilt for autistic adults did work, at d=0.47 over a year of follow-up in 266 patients. Chronic loneliness went with blunted cardiac vagal regulation, but that remains a correlation. WHO handed countries an instrument for counting child mental health services, not a verdict on them. And UCLA&#39;s gene activation worked only in cells carrying the mutation. On the same street: some of it has been tested, some of it has only been believed. 255 children with ADHD, randomised: extended time, frequent breaks, standing desks and quiet corners did not improve classroom behaviour or quiz scores</description>
-    </item>
-    <item>
-      <title>Psychology Daily · November 13, 2026</title>
-      <link>https://kaixinguor.com/daily-psychology/web/2026-11-13-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-11-13-en.html</guid>
-      <pubDate>Fri, 13 Nov 2026 01:00:00 GMT</pubDate>
-      <description>All four items today run into the same problem: telling a change in people apart from a change in the instrument. Sleep regularity is recalculated from an average of 154 days of ring data per person, and short observation windows shrink the association. Campus mental health improves for a third year, while 7% of students now take support from a chatbot. Reports of sexual harassment double in six years, and the authors themselves cannot say whether incidents rose or disclosure did. And the ninefold hospitalisation gap for parents with intellectual disability is probably need and detection working together. The bigger the number, the more it matters where it came from. About 23,000 adults with 154 days of wearable data each: less regular sleep-wake timing goes with worse depression and anxiety</description>
     </item>
   </channel>
 </rss>
