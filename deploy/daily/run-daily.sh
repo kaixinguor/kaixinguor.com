@@ -52,7 +52,7 @@ fi
 # （rsync 以 root 接收时保留发送端 uid），之后每份日报跑完都卡在 sync-site，白等十几分钟。
 TARGET_DIR="${TARGET_DIR:-/home/project/kaixinguor.com}"
 if [ ! -d "$TARGET_DIR" ] || [ ! -w "$TARGET_DIR" ]; then
-  echo "线上目录不可写：$TARGET_DIR（属主 $(stat -c '%U:%G' "$TARGET_DIR" 2>/dev/null || echo 未知)）" >&2
+  echo "线上目录不可写：${TARGET_DIR}（属主 $(stat -c '%U:%G' "$TARGET_DIR" 2>/dev/null || echo 未知)）" >&2
   "$NOTIFY" failure "${LABEL} ${DATE} 未启动：线上目录不可写，先执行 sudo chown -R kaixinguor:kaixinguor $TARGET_DIR" || true
   exit 6
 fi
@@ -128,13 +128,13 @@ if [ "$RC" -eq 0 ]; then
     if [ ! -s "$SOCIAL_DIR/manifest.json" ] || [ ! -s "$SOCIAL_DIR/wechat/01-cover.png" ]; then
       echo "==> 配图缺失，补跑 make-social" | tee -a "$LOG"
       node scripts/make-social.mjs "daily-ai/web/${DATE}.html" --force >>"$LOG" 2>&1 \
-        || echo "==> 警告：补跑配图失败（见 $LOG），日报照常发布" | tee -a "$LOG"
+        || echo "==> 警告：补跑配图失败（见 ${LOG}），日报照常发布" | tee -a "$LOG"
     fi
     if [ -s "$SOCIAL_DIR/wechat/01-cover.png" ]; then
       if bash deploy/daily/sync-site.sh --no-build >>"$LOG" 2>&1; then
         echo "==> 配图已重新同步到线上" | tee -a "$LOG"
       else
-        echo "==> 警告：配图同步失败（见 $LOG）" | tee -a "$LOG"
+        echo "==> 警告：配图同步失败（见 ${LOG}）" | tee -a "$LOG"
       fi
     fi
   fi
@@ -194,7 +194,7 @@ if [ "$RC" -eq 0 ]; then
   fi
 
   if [ -n "$PROBLEM" ]; then
-    "$NOTIFY" failure "${LABEL} ${DATE} 跑完但验收没过：${PROBLEM}（见 $LOG）" || true
+    "$NOTIFY" failure "${LABEL} ${DATE} 跑完但验收没过：${PROBLEM}（见 ${LOG}）" || true
     exit 5
   fi
 

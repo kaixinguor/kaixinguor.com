@@ -57,7 +57,7 @@ fi
 if [ "$DRY_RUN" -eq 0 ]; then
   HOST="${TARGET%%:*}"
   DEST="${TARGET#*:}"
-  echo "==> 修正属主为 kaixinguor（避免日报任务写不进 $DEST）"
+  echo "==> 修正属主为 kaixinguor（避免日报任务写不进 ${DEST}）"
   ssh "$HOST" "chown -R kaixinguor:kaixinguor '$DEST'"
 fi
 
