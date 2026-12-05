@@ -6,7 +6,14 @@
     <description>An economy daily: central banks, growth and the companies that book the profit.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-economy-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 04 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Economic Daily · December 5, 2026</title>
+      <link>https://kaixinguor.com/daily-economy/web/2026-12-05-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-05-en.html</guid>
+      <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
+      <description>U.S. payrolls fell by 6,000 in November, defying forecasts for a gain of about 90,000, while the unemployment rate dropped to 4.0%. Markets still fully price a quarter-point Fed hike next week. TSMC added $100 billion in Arizona, with President Trump citing a $365 billion total and the company insisting it is $265 billion. Bitcoin fell below $43,000, down more than 16% on the day. Xiamen will require completed-home sales on newly released land, with full escrow of presale proceeds; the logistics index held at 50.9 even as couriers’ profit index sat at 40.4. Payrolls fall by 6,000, but the Fed is still priced to hike</description>
+    </item>
     <item>
       <title>Economic Daily · December 4, 2026</title>
       <link>https://kaixinguor.com/daily-economy/web/2026-12-04-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-11-16-en.html</guid>
       <pubDate>Mon, 16 Nov 2026 01:00:00 GMT</pubDate>
       <description>Three ledgers closed over one weekend: a strait, an exchange, a courtroom. The Strait of Hormuz is still shut — two tankers struck mines on November 15, and the UN puts fertiliser prices about 30% above pre-war levels, with 45 million people at risk of acute food insecurity if another planting season is lost. In the same week the Beijing Stock Exchange turned five with 355 listed companies, roughly Rmb800bn of market value and daily turnover that has climbed from under Rmb1bn to almost Rmb20bn, while the securities regulator put market-stability mechanics, quant trading and share sales on its research list. And a Dutch court handed Wingtech a penalty ceiling of EUR300m, moving the fate of Nexperia from negotiation to litigation. Price, liquidity and control, each priced on its own terms. Hormuz stays shut: two tankers hit mines, and fertiliser prices are already about 30% above pre-war levels</description>
-    </item>
-    <item>
-      <title>Economic Daily · November 15, 2026</title>
-      <link>https://kaixinguor.com/daily-economy/web/2026-11-15-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-11-15-en.html</guid>
-      <pubDate>Sun, 15 Nov 2026 01:00:00 GMT</pubDate>
-      <description>This issue asks who is still borrowing. The central bank&#39;s October credit report opens the ledger: social financing rose Rmb28.61trn in ten months, Rmb2.29trn less than a year earlier, held up by Rmb11.49trn of net government bond issuance, while household loans fell Rmb1.46trn and household deposits rose Rmb8.47trn. The same day the PBoC trimmed its six-month outright reverse repo to Rmb200bn, draining a net Rmb300bn across both tenors in November, and US October PPI inflation of 6.5%, the highest since November 2022, made a December hike the consensus. Money is shrinking in quantity; its price is being re-marked in two directions at once. Social financing stock grows 7.2% and M2 7.1%, but ten-month issuance is Rmb2.29trn below last year</description>
     </item>
   </channel>
 </rss>
