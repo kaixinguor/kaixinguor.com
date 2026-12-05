@@ -6,7 +6,14 @@
     <description>A psychology daily: social and behavioural science, clinical care and the technology of the mind.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-psychology-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 04 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Psychology Daily · December 5, 2026</title>
+      <link>https://kaixinguor.com/daily-psychology/web/2026-12-05-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-12-05-en.html</guid>
+      <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
+      <description>At 988, the US suicide and crisis line, callers who wait longer are more likely to hang up before a counsellor answers. Model estimates put abandonment at about 6% after 10 seconds on hold, 10% at 30 seconds and 20% at one minute. In the same window, a meta-analysis of 13 randomised trials found cognitive behavioural therapy lifted ADHD quality of life by 0.18 standard deviations at treatment end, with the gap gone at follow-up. In one Pakistani hospital, 31.9% of perinatal mothers and 18.9% of fathers screened positive for moderate-to-severe depression. And 300 of 5,355 online surveys survived validation. Modelled estimates put 988 abandonment at about 6% after 10 seconds on hold and 20% at a minute</description>
+    </item>
     <item>
       <title>Psychology Daily · December 4, 2026</title>
       <link>https://kaixinguor.com/daily-psychology/web/2026-12-04-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-11-16-en.html</guid>
       <pubDate>Mon, 16 Nov 2026 01:00:00 GMT</pubDate>
       <description>Five items today keep returning to the same word: the average. In fMRI from 138 adults, autistic and non-autistic responses to film were nearly indistinguishable on average, with the difference living between individuals. In 102,684 users of a mental health chatbot, depression gains tracked how heavily people used it, while half of them opened it a few times and left. A 23-person pilot reports g = −1.42, a number far too large for a sample that small to honour. Resting-state scans from 186 people split insomnia-related mechanisms in bipolar and unipolar depression, leaving a dozen or so patients per subgroup. And 24 interviews in Nepal suggest heat breaks the water and the power first, and children&#39;s moods second. Averages point at a direction; getting to a person takes a different kind of evidence. Autistic and non-autistic adults watching the same films: group-level brain responses looked alike, while autistic participants differed more from one another — most visibly in the social brain</description>
-    </item>
-    <item>
-      <title>Psychology Daily · November 15, 2026</title>
-      <link>https://kaixinguor.com/daily-psychology/web/2026-11-15-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-11-15-en.html</guid>
-      <pubDate>Sun, 15 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Five items today collide on one question: has the thing we already do ever been put in a comparison group? Four classroom accommodations that schools hand to children with ADHD did nothing across a 255-child randomised trial. Guided self-help rebuilt for autistic adults did work, at d=0.47 over a year of follow-up in 266 patients. Chronic loneliness went with blunted cardiac vagal regulation, but that remains a correlation. WHO handed countries an instrument for counting child mental health services, not a verdict on them. And UCLA&#39;s gene activation worked only in cells carrying the mutation. On the same street: some of it has been tested, some of it has only been believed. 255 children with ADHD, randomised: extended time, frequent breaks, standing desks and quiet corners did not improve classroom behaviour or quiz scores</description>
     </item>
   </channel>
 </rss>
