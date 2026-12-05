@@ -36,7 +36,7 @@ const files = [
   "_redirects"
 ];
 
-const dirs = ["daily-ai", "daily-economy", "daily-education", "daily-psychology", "hark", "snipread", "assets"];
+const dirs = ["daily-ai", "daily-economy", "daily-education", "daily-psychology", "hark", "snipread", "library", "assets"];
 
 let count = 0;
 function copyFile(from, to) {
@@ -86,6 +86,26 @@ function fixPerms(dir) {
   }
 }
 fixPerms(DIST);
+
+// 电子书不上传：书房只部署代码、封面与书目。
+// 这里做最后一道硬检查，避免有人整目录拷贝时把 PDF / EPUB 带进产物。
+const EBOOK_RE = /\.(pdf|epub|mobi|azw3|djvu|fb2|cbz|cbr)$/i;
+function assertNoEbooks(dir) {
+  const found = [];
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const target = path.join(dir, entry.name);
+    if (entry.isDirectory()) found.push(...assertNoEbooks(target));
+    else if (EBOOK_RE.test(entry.name)) found.push(target);
+  }
+  return found;
+}
+const ebooks = assertNoEbooks(DIST);
+if (ebooks.length) {
+  console.error("✗ 部署产物里发现电子书文件，已中止：");
+  for (const file of ebooks) console.error(`  ${path.relative(DIST, file)}`);
+  console.error("  书房只上传代码、封面和书目，PDF / EPUB 必须留在本地。");
+  process.exit(1);
+}
 
 // GitHub Pages / 某些静态托管会跳过下划线开头的文件，放个标记
 fs.writeFileSync(path.join(DIST, ".nojekyll"), "");

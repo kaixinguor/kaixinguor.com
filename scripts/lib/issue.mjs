@@ -533,6 +533,7 @@ const LOCALES = {
     navEdu: "教育日报",
     navPsy: "心理学日报",
     navDaily: "日报",
+    navLibrary: "书屋",
     navTools: "工具",
     navWish: "许愿",
     themeToggle: "切换深浅色",
@@ -563,6 +564,7 @@ const LOCALES = {
     navEdu: "Education Daily",
     navPsy: "Psychology Daily",
     navDaily: "Daily",
+    navLibrary: "Library",
     navTools: "Tools",
     navWish: "Wish",
     themeToggle: "Toggle theme",
@@ -641,6 +643,7 @@ export function renderIssuePage(issue, opts = {}) {
     NAV_EDU: loc.navEdu,
     NAV_PSY: loc.navPsy,
     NAV_DAILY: loc.navDaily,
+    NAV_LIBRARY: loc.navLibrary,
     NAV_TOOLS: loc.navTools,
     NAV_WISH: loc.navWish,
     THEME_LABEL: loc.themeToggle,
@@ -681,7 +684,8 @@ export function renderIssuePage(issue, opts = {}) {
    不再区分「摘要」和「读完整份日报」。 */
 export function renderHomeIssue(issue, lang = "zh", opts = {}) {
   const loc = LOCALES[lang] || LOCALES.zh;
-  const suffix = `-${lang}`;
+  const idSuffix = opts.idSuffix || "";
+  const suffix = `-${lang}${idSuffix}`;
   const kicker = opts.kicker || loc.kicker;
   const kickerEn = opts.kickerEn || loc.kickerEn;
 
@@ -803,10 +807,11 @@ export function renderSitemap(issues, opts = {}) {
   const latest = issues[0] ? issues[0].dateISO : "2026-10-26";
   const staticPages = [
     ["/", "1.0", latest],
-    ["/economy.html", "1.0", latest],
-    ["/education.html", "1.0", latest],
-    ["/psychology.html", "1.0", latest],
+    ["/economy.html", "0.7", latest],
+    ["/education.html", "0.7", latest],
+    ["/psychology.html", "0.7", latest],
     ["/tools.html", "0.9", latest],
+    ["/library/", "0.8", "2026-12-05"],
     ["/hark/", "0.8", "2026-10-24"],
     ["/snipread/", "0.8", "2026-10-24"],
     ["/wish.html", "0.5", "2026-10-24"],

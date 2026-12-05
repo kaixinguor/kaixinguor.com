@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>拾页 · 我的书屋 | kaixinguor</title>
+  <meta name="description" content="拾页是 kaixinguor 的个人书屋：按主题漫游书架，搜索书名、作者与内容，阅读每本书的中文导读、核心观点与获取方式。电子书文件只保存在本地，本站不提供下载。">
+  <meta name="theme-color" content="#f6f1e7">
+  <meta name="color-scheme" content="light">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="拾页 · 我的书屋 | kaixinguor">
+  <meta property="og:description" content="一个关于学习、游戏与成长的书架：按主题漫游，搜索书名与内容，读一页中文导读。电子书文件不上传，也不提供下载。">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="preload" as="image" href="./assets/covers/understanding-kids-play.webp">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#/" data-scroll="top" aria-label="拾页书房，回到首页">
+        <span class="brand-mark" aria-hidden="true">拾</span>
+        <span class="brand-word">
+          <strong>拾页</strong>
+          <small>SHIYE LIBRARY</small>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="主导航">
+        <a class="site-back" href="../index.html">← 回主站</a>
+        <a href="#shelf" data-scroll="shelf">书架</a>
+        <a href="#topics" data-scroll="topics">主题</a>
+        <a href="#about" data-scroll="about">关于</a>
+      </nav>
+
+      <form class="header-search search-field" role="search" id="header-search-form">
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none">
+          <circle cx="10.8" cy="10.8" r="6.6" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M15.7 15.7 21 21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <label class="sr-only" for="header-search">搜索书名、作者或内容</label>
+        <input id="header-search" type="search" placeholder="搜索书房…" autocomplete="off" spellcheck="false" data-search-input>
+        <button class="search-clear" type="button" data-clear-search aria-label="清空搜索">×</button>
+        <kbd>/</kbd>
+      </form>
+
+      <button class="menu-button" type="button" aria-label="打开导航" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="移动导航">
+      <a class="site-back" href="../index.html">← 回 kaixinguor 主站</a>
+      <a href="#shelf" data-scroll="shelf">书架</a>
+      <a href="#topics" data-scroll="topics">主题</a>
+      <a href="#about" data-scroll="about">关于</a>
+      <button type="button" data-search-focus>搜索书房 <span>全文可搜</span></button>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div id="home-view" class="view">
+      <section class="hero" id="top">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> PERSONAL E-LIBRARY <span class="eyebrow-rule"></span> 2026</p>
+            <h1 class="hero-title">
+              我的
+              <span class="hero-title-line">电子书房<span class="title-seal" aria-hidden="true">藏</span></span>
+            </h1>
+            <p class="hero-lede">关于学习、游戏与成长的书架。这里收着 <span class="js-book-count">11</span> 本馆藏，每一本都有一页中文导读、核心观点和获取方式。电子书文件只保存在我的电脑上，这页只读书目，不提供下载。</p>
+
+            <form class="hero-search search-field" role="search" id="hero-search-form">
+              <svg class="icon search-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                <circle cx="10.8" cy="10.8" r="6.6" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M15.7 15.7 21 21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+              <label class="sr-only" for="hero-search">搜索书名、作者、摘要或笔记</label>
+              <input id="hero-search" type="search" placeholder="搜索书名、作者、摘要或主题…" autocomplete="off" spellcheck="false" data-search-input>
+              <button class="search-clear" type="button" data-clear-search aria-label="清空搜索">×</button>
+              <button class="search-submit" type="submit">检索</button>
+            </form>
+            <p class="search-hint">支持全文内容检索 · 多个关键词用空格分隔 · 快捷键 <kbd>/</kbd></p>
+
+            <div class="hero-stats">
+              <dl class="hero-stat-list" aria-label="书房统计">
+                <div>
+                  <dt>藏书</dt>
+                  <dd><span class="js-book-count">11</span><small>本</small></dd>
+                </div>
+                <div>
+                  <dt>主题</dt>
+                  <dd><span class="js-tag-count">28</span><small>个</small></dd>
+                </div>
+                <div>
+                  <dt>语言</dt>
+                  <dd><span class="js-language-count">2</span><small>种</small></dd>
+                </div>
+              </dl>
+              <p class="hero-stats-note">每一本，都值得<br>被重新翻开。</p>
+            </div>
+          </div>
+
+          <aside class="hero-stage" aria-label="馆藏推荐">
+            <div class="stage-arch" aria-hidden="true"></div>
+            <div class="stage-ring" aria-hidden="true"></div>
+            <div id="featured-slot" class="featured-slot"></div>
+            <p class="stage-motto" aria-hidden="true">读 书 是 一 场 漫 长 的 游 戏</p>
+            <div class="stage-meta" aria-hidden="true">
+              <span>EST. 2026</span>
+              <span>SHIYE / 拾页</span>
+            </div>
+          </aside>
+        </div>
+        <div class="hero-scroll" aria-hidden="true"><span></span>浏览书架</div>
+      </section>
+
+      <section class="collection-section" id="shelf" aria-labelledby="shelf-title">
+        <div class="wrap">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-dot"></span> THE COLLECTION</p>
+              <h2 id="shelf-title">书架<span class="heading-count" id="shelf-count">11</span></h2>
+            </div>
+            <p class="section-note">按主题漫游，或直接搜索一本书的内容。<br>书架上的每一本，都可以点开读一页。</p>
+          </div>
+
+          <div class="topic-index" id="topics">
+            <div class="topic-head">
+              <div>
+                <h3>主题索引</h3>
+                <p>可多选，匹配任一所选主题</p>
+              </div>
+              <button class="text-button" type="button" id="toggle-topics" aria-expanded="false">
+                <span class="toggle-label">展开全部</span>
+                <svg class="icon icon-sm" aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                  <path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+            <div class="topic-chips is-collapsed" id="topic-chips" aria-label="按主题筛选"></div>
+          </div>
+
+          <div class="results-bar">
+            <div class="results-summary">
+              <p id="result-count" aria-live="polite">共 11 本书</p>
+              <button class="clear-filters" id="clear-filters" type="button" hidden>清除筛选</button>
+            </div>
+            <div class="results-controls">
+              <label class="sort-control">
+                <span>排序</span>
+                <select id="sort-select">
+                  <option value="curated">书房顺序</option>
+                  <option value="year">出版年份</option>
+                  <option value="title">书名</option>
+                </select>
+                <svg class="icon icon-sm" aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                  <path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </label>
+              <div class="view-toggle" role="group" aria-label="切换显示方式">
+                <button type="button" data-view="shelf" aria-label="书架视图" title="书架视图">
+                  <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                    <rect x="3.5" y="4.5" width="6" height="15" rx=".5" stroke="currentColor" stroke-width="1.4"/>
+                    <rect x="10.8" y="4.5" width="6" height="11" rx=".5" stroke="currentColor" stroke-width="1.4"/>
+                    <path d="M18.8 5.5 21 16l-2.6.6-1.8-10.4 2.2-.7Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+                    <path d="M2.5 20h19" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                  </svg>
+                </button>
+                <button type="button" data-view="list" aria-label="列表视图" title="列表视图">
+                  <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                    <path d="M8 6h12M8 12h12M8 18h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    <circle cx="4" cy="6" r="1" fill="currentColor"/><circle cx="4" cy="12" r="1" fill="currentColor"/><circle cx="4" cy="18" r="1" fill="currentColor"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="active-filter-line" id="active-filter-line" hidden></div>
+
+          <div id="shelf-stage" class="shelf-stage"></div>
+          <div id="list-stage" class="list-stage" hidden></div>
+        </div>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <div class="wrap about-grid">
+          <div class="about-mark" aria-hidden="true">
+            <span class="seal-large">拾</span>
+            <span class="about-mark-line"></span>
+            <small>PAGE BY PAGE</small>
+          </div>
+          <div class="about-title-wrap">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> ABOUT THE LIBRARY</p>
+            <h2 id="about-title">不追求读完，<br>只记录遇见。</h2>
+          </div>
+          <div class="about-copy">
+            <p>拾页是 kaixinguor 的私人书屋。这里收着我关于学习、游戏、教学与成长的书，也收着它们如何改变我对“学习”这件事的理解。</p>
+            <p>每本书都整理了一页中文导读：它想解决什么问题、几条核心观点、适合谁读，以及可以继续前往的购买与延伸入口。书架按主题整理，全文可检索——希望它不只是一个书单，而是一张可以反复走进去的地图。电子书文件不上传、不提供下载，这里留下的只是书目、封面和一页页导读。</p>
+            <p class="about-signature"><span></span>拾页 · 用好奇心整理世界</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="detail-view" class="view detail-view" hidden></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <span class="brand-mark brand-mark-light" aria-hidden="true">拾</span>
+        <div>
+          <strong>拾页</strong>
+          <p>一间慢慢长大的电子书房。</p>
+        </div>
+      </div>
+      <p class="footer-quote">“The more that you read, the more things you will know.”<br><span>— Dr. Seuss</span></p>
+      <div class="footer-end">
+        <p>© 2026 SHIYE LIBRARY · kaixinguor.com</p>
+        <a href="../index.html">回 kaixinguor <span aria-hidden="true">→</span></a>
+        <a href="#top" data-scroll="top">回到顶部 <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">这间书房需要 JavaScript 才能筛选与打开书目。请开启 JavaScript 后重新载入。</div>
+  </noscript>
+
+  <script src="./assets/js/books.js"></script>
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>

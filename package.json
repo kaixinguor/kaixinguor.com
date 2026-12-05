@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "kaixinguor.com · 四份日报（AI / 经济 / 教育 / 心理学）+ 工具站",
+  "description": "kaixinguor.com · 四份日报（AI 主刊 + 经济 / 教育 / 心理学附属版块）+ 书屋 + 工具站",
   "scripts": {
     "build": "node scripts/build.mjs",
     "check": "node scripts/build.mjs --check",

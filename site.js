@@ -30,7 +30,7 @@
     }
 
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", mode === "dark" ? "#14110f" : "#f7f3ed");
+    if (meta) meta.setAttribute("content", mode === "dark" ? "#14110f" : "#f6f1e7");
   }
 
   function setTheme(mode, persist) {
@@ -197,5 +197,111 @@
     var initial = location.hash ? location.hash.slice(1) : "all";
     if (!tabs.some(function (t) { return t.getAttribute("data-filter") === initial; })) initial = "all";
     select(initial, false, false);
+  }
+
+  /* ---------- 5. 日报版块切换 ----------
+     四份日报收在首页：AI 日报是主刊，经济 / 教育 / 心理学在页内切换。
+     每个版块都有自己的往期列表，抽屉里只显示当前版块。 */
+  var dailySwitch = document.querySelector("[data-daily-switch]");
+  if (dailySwitch) {
+    var dailyTabs = Array.prototype.slice.call(dailySwitch.querySelectorAll("[data-daily-tab]"));
+    var dailyPanels = Array.prototype.slice.call(document.querySelectorAll("[data-daily-panel]"));
+    var archiveSections = Array.prototype.slice.call(document.querySelectorAll("[data-archive-section]"));
+    var archiveSecLabel = document.querySelector("[data-archive-sec]");
+    var archiveDrawerEl = document.querySelector("[data-archive-drawer]");
+    var DAILY_SECTIONS = {
+      ai: { zh: "AI 日报", en: "AI Daily" },
+      economy: { zh: "经济日报", en: "Economic Daily" },
+      education: { zh: "教育日报", en: "Education Daily" },
+      psychology: { zh: "心理学日报", en: "Psychology Daily" }
+    };
+    var currentDaily = "ai";
+
+    var dailyIsEn = function () {
+      return /^en\b/i.test(document.documentElement.lang || "");
+    };
+
+    var dailyScrollBehavior = function () {
+      return window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches
+        ? "auto"
+        : "smooth";
+    };
+
+    var sectionFromHash = function (hash) {
+      var direct = /^#daily-(ai|economy|education|psychology)$/.exec(hash || "");
+      if (direct) return direct[1];
+      var suffix = /-(ai|econ|edu|psy)$/.exec(hash || "");
+      if (!suffix) return null;
+      return { ai: "ai", econ: "economy", edu: "education", psy: "psychology" }[suffix[1]] || null;
+    };
+
+    var syncArchiveLabel = function () {
+      if (!archiveSecLabel) return;
+      var name = DAILY_SECTIONS[currentDaily] || DAILY_SECTIONS.ai;
+      archiveSecLabel.textContent = dailyIsEn() ? name.en : name.zh;
+    };
+
+    var setDailySection = function (section, options) {
+      options = options || {};
+      if (!DAILY_SECTIONS[section]) section = "ai";
+      currentDaily = section;
+
+      dailyTabs.forEach(function (tab) {
+        var on = tab.getAttribute("data-daily-tab") === section;
+        tab.classList.toggle("is-active", on);
+        if (on) tab.setAttribute("aria-current", "page");
+        else tab.removeAttribute("aria-current");
+      });
+
+      dailyPanels.forEach(function (panel) {
+        var on = panel.getAttribute("data-daily-panel") === section;
+        panel.hidden = !on;
+        panel.classList.toggle("is-active", on);
+      });
+
+      archiveSections.forEach(function (block) {
+        block.hidden = block.getAttribute("data-archive-section") !== section;
+      });
+
+      syncArchiveLabel();
+
+      if (options.closeDrawer && archiveDrawerEl && archiveDrawerEl.open) {
+        archiveDrawerEl.open = false;
+      }
+    };
+
+    dailyTabs.forEach(function (tab) {
+      tab.addEventListener("click", function (e) {
+        e.preventDefault();
+        var section = tab.getAttribute("data-daily-tab");
+        setDailySection(section, { closeDrawer: true });
+        if (history.replaceState) history.replaceState(null, "", "#daily-" + section);
+        var top = dailySwitch.getBoundingClientRect().top + (window.scrollY || window.pageYOffset || 0) - 8;
+        window.scrollTo({ top: top, behavior: dailyScrollBehavior() });
+      });
+    });
+
+    window.addEventListener("hashchange", function () {
+      var section = sectionFromHash(location.hash);
+      if (!section) return;
+      setDailySection(section, { closeDrawer: true });
+      var target = location.hash.indexOf("#daily-") !== 0
+        ? document.getElementById(location.hash.slice(1))
+        : null;
+      if (target) target.scrollIntoView({ behavior: dailyScrollBehavior(), block: "start" });
+    });
+
+    document.addEventListener("kaixinguor:lang", syncArchiveLabel);
+
+    var initialSection = sectionFromHash(location.hash) || "ai";
+    setDailySection(initialSection);
+    if (location.hash && location.hash.indexOf("#daily-") !== 0) {
+      var initialTarget = document.getElementById(location.hash.slice(1));
+      if (initialTarget && !initialTarget.hidden) {
+        window.setTimeout(function () {
+          initialTarget.scrollIntoView({ behavior: "auto", block: "start" });
+        }, 0);
+      }
+    }
   }
 })();

@@ -23,7 +23,8 @@ import {
   renderFeed,
   renderSitemap,
   applyMarkers,
-  writeIfChanged
+  writeIfChanged,
+  SECTIONS
 } from "./lib/issue.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -111,14 +112,90 @@ try {
 }
 const psyIssues = psy.issues || [];
 
-const block = (cls, lang, inner, hidden = false) => `      <div class="${cls}" data-lang="${lang}"${hidden ? " hidden" : ""}>
-${inner}
-      </div>`;
+/* 日报首页：四份日报收在同一页，AI 日报是主刊，其余三份用页内切换。
+   每份日报仍保留自己的独立版块页（economy.html / education.html / psychology.html）
+   作为直达链接与旧链接的落点；这里只负责首页的四个面板与四个往期列表。 */
+const sectionDefs = [
+  {
+    key: "ai",
+    dir: "daily-ai",
+    issues,
+    meta: SECTIONS.ai,
+    idSuffix: "-ai"
+  },
+  {
+    key: "economy",
+    dir: "daily-economy",
+    issues: econIssues,
+    meta: SECTIONS.economy,
+    idSuffix: "-econ"
+  },
+  {
+    key: "education",
+    dir: "daily-education",
+    issues: eduIssues,
+    meta: SECTIONS.education,
+    idSuffix: "-edu"
+  },
+  {
+    key: "psychology",
+    dir: "daily-psychology",
+    issues: psyIssues,
+    meta: SECTIONS.psychology,
+    idSuffix: "-psy"
+  }
+];
 
-const todayZh = block("today-lang", "zh", renderHomeIssue(latest, "zh"));
-const todayEn = block("today-lang", "en", renderHomeIssue(latest.en, "en"), true);
-const sidebarZh = block("archive-lang", "zh", renderArchiveSidebar(issues, "zh", { prefix: "daily-ai/web/" }));
-const sidebarEn = block("archive-lang", "en", renderArchiveSidebar(issues, "en", { prefix: "daily-ai/web/" }), true);
+function renderDailyPanel(section) {
+  const primary = section.key === "ai";
+  const latestIssue = section.issues[0];
+  if (!latestIssue) {
+    return `    <section class="daily-panel" id="daily-${section.key}" data-daily-panel="${section.key}"${primary ? "" : " hidden"}>
+      <div class="wrap"><p class="daily-empty">这一版还没有内容。</p></div>
+    </section>`;
+  }
+
+  const zh = renderHomeIssue(latestIssue, "zh", {
+    kicker: section.meta.kickerZh,
+    kickerEn: section.meta.subtitle,
+    idSuffix: section.idSuffix
+  });
+  const en = latestIssue.en
+    ? renderHomeIssue(latestIssue.en, "en", {
+        kicker: section.meta.kickerEn,
+        kickerEn: section.meta.subtitle,
+        idSuffix: section.idSuffix
+      })
+    : `    <div class="wrap"><p class="daily-empty">English edition is not available yet.</p></div>`;
+
+  return `    <section class="daily-panel${primary ? " is-active" : ""}" id="daily-${section.key}" data-daily-panel="${section.key}" aria-labelledby="daily-tab-${section.key}"${primary ? "" : " hidden"}>
+      <div class="today-lang" data-lang="zh">
+${zh}
+      </div>
+      <div class="today-lang" data-lang="en" hidden>
+${en}
+      </div>
+    </section>`;
+}
+
+function renderArchiveSection(section) {
+  const primary = section.key === "ai";
+  const prefix = `${section.dir}/web/`;
+  const zh = renderArchiveSidebar(section.issues, "zh", { prefix });
+  const en = renderArchiveSidebar(section.issues, "en", { prefix });
+
+  return `      <div class="archive-section" data-archive-section="${section.key}"${primary ? "" : " hidden"}>
+        <div class="archive-lang" data-lang="zh">
+${zh}
+        </div>
+        <div class="archive-lang" data-lang="en" hidden>
+${en}
+        </div>
+      </div>`;
+}
+
+const dailyPanels = sectionDefs.map(renderDailyPanel).join("\n\n");
+const archiveSections = sectionDefs.map(renderArchiveSection).join("\n\n");
 const feed = renderFeed(issues, "zh", { section: "ai" });
 const feedEn = renderFeed(issues, "en", { section: "ai" });
 const feedEcon = econIssues.length ? renderFeed(econIssues, "zh", { section: "economy" }) : null;
@@ -130,10 +207,8 @@ const feedPsyEn = psyIssues.length ? renderFeed(psyIssues, "en", { section: "psy
 const sitemap = renderSitemap(issues, { economy: econIssues, education: eduIssues, psychology: psyIssues });
 
 const indexHtml = applyMarkers(fs.readFileSync(INDEX, "utf8"), {
-  TODAY_ZH: todayZh,
-  TODAY_EN: todayEn,
-  ARCHIVE_SIDEBAR_ZH: sidebarZh,
-  ARCHIVE_SIDEBAR_EN: sidebarEn
+  DAILY_PANELS: dailyPanels,
+  ARCHIVE_SECTIONS: archiveSections
 });
 
 const outputs = [

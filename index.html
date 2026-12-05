@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-title-en="AI Daily · kaixinguor">
+<html lang="zh-CN" data-title-en="Daily · kaixinguor">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI 日报 · kaixinguor</title>
-<meta name="description" content="每天一份严格 24 小时窗口的中英双语 AI 日报。往期收在左侧抽屉里，工具在导航里。">
-<meta property="og:title" content="AI 日报 · kaixinguor">
-<meta property="og:description" content="每天一份严格 24 小时窗口的中英双语 AI 日报。往期收在左侧抽屉里，工具在导航里。">
+<title>日报 · kaixinguor</title>
+<meta name="description" content="四份中英双语日报：AI 日报为主刊，经济、教育、心理学作为附属版块收在同一页切换。每天更新，往期在左侧抽屉。">
+<meta property="og:title" content="日报 · kaixinguor">
+<meta property="og:description" content="四份中英双语日报：AI 日报为主刊，经济、教育、心理学作为附属版块收在同一页切换。每天更新，往期在左侧抽屉。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kaixinguor.com/">
 <meta name="theme-color" content="#14110f">
@@ -40,6 +40,7 @@
 })();
 </script>
 <style>html[data-pending] body{visibility:hidden!important}</style>
+<noscript><style>.daily-panel[hidden]{display:block!important}.daily-switch{position:static}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#main">跳到正文</a>
@@ -48,10 +49,8 @@
   <div class="wrap">
     <a class="brand" href="index.html">kaixinguor</a>
     <nav class="top">
-      <a href="index.html" aria-current="page" data-i18n="nav.ai">AI 日报</a>
-      <a href="economy.html" data-i18n="nav.econ">经济日报</a>
-      <a href="education.html" data-i18n="nav.edu">教育日报</a>
-      <a href="psychology.html" data-i18n="nav.psy">心理学日报</a>
+      <a href="index.html" aria-current="page" data-i18n="nav.daily">日报</a>
+      <a href="library/index.html" data-i18n="nav.library">书屋</a>
       <a href="tools.html" data-i18n="nav.tools">工具</a>
       <a href="wish.html" data-i18n="nav.wish">许愿</a>
       <button class="lang-btn" id="lang-toggle" onclick="toggleLang()">EN</button>
@@ -61,8 +60,22 @@
 </header>
 
 <main id="main">
-  <section class="today">
-    <!-- TODAY_ZH:START -->
+  <section class="today" id="daily">
+    <nav class="daily-switch" data-daily-switch aria-label="日报板块">
+      <div class="wrap daily-switch-inner">
+        <span class="ds-label" data-i18n="daily.switch">板块</span>
+        <a class="ds-tab is-active" href="#daily-ai" id="daily-tab-ai" data-daily-tab="ai" aria-current="page">
+          <span data-i18n="nav.ai">AI 日报</span><em class="ds-badge" data-i18n="daily.main">主刊</em>
+        </a>
+        <a class="ds-tab" href="#daily-economy" id="daily-tab-economy" data-daily-tab="economy"><span data-i18n="nav.econ">经济日报</span></a>
+        <a class="ds-tab" href="#daily-education" id="daily-tab-education" data-daily-tab="education"><span data-i18n="nav.edu">教育日报</span></a>
+        <a class="ds-tab" href="#daily-psychology" id="daily-tab-psychology" data-daily-tab="psychology"><span data-i18n="nav.psy">心理学日报</span></a>
+        <span class="ds-meta" data-i18n="daily.note">每天更新 · 中英双语</span>
+      </div>
+    </nav>
+
+    <!-- DAILY_PANELS:START -->
+    <section class="daily-panel is-active" id="daily-ai" data-daily-panel="ai" aria-labelledby="daily-tab-ai">
       <div class="today-lang" data-lang="zh">
     <header class="masthead">
       <div class="wrap">
@@ -87,18 +100,18 @@
     <nav class="toc" aria-label="栏目">
       <div class="wrap">
         <div class="toc-inner">
-          <a href="#tldr-zh"><span class="n">00</span>速览</a>
-        <a href="#models-zh"><span class="n">01</span>模型与能力</a>
-        <a href="#products-zh"><span class="n">02</span>产品与智能体</a>
-        <a href="#research-zh"><span class="n">03</span>研究与安全</a>
-        <a href="#embodied-zh"><span class="n">04</span>具身智能</a>
-        <a href="#capital-zh"><span class="n">05</span>行业与资本</a>
+          <a href="#tldr-zh-ai"><span class="n">00</span>速览</a>
+        <a href="#models-zh-ai"><span class="n">01</span>模型与能力</a>
+        <a href="#products-zh-ai"><span class="n">02</span>产品与智能体</a>
+        <a href="#research-zh-ai"><span class="n">03</span>研究与安全</a>
+        <a href="#embodied-zh-ai"><span class="n">04</span>具身智能</a>
+        <a href="#capital-zh-ai"><span class="n">05</span>行业与资本</a>
         </div>
       </div>
     </nav>
 
     <div class="wrap today-body">
-      <ol class="tldr" id="tldr-zh">
+      <ol class="tldr" id="tldr-zh-ai">
     <li>
       <span class="idx">01</span>
       <p><b>阿里把 Qwen4-35B-A3B 的权重放到 Apache 2.0 下：35B 总参数、3B 激活、100 万 token 上下文。</b>3-bit 量化后 18GB 显存加内存能跑。官方称它接近 125B 的 Qwen3.8-Flash-Next，第三方 Artificial Analysis 给 25 分。</p>
@@ -113,7 +126,7 @@
     </li>
       </ol>
 
-  <section class="chapter" id="models-zh" data-c="models">
+  <section class="chapter" id="models-zh-ai" data-c="models">
     <div class="chead">
       <span class="cnum">01</span>
       <h2>模型与能力</h2>
@@ -151,7 +164,7 @@
     </div>
   </section>
 
-  <section class="chapter" id="products-zh" data-c="products">
+  <section class="chapter" id="products-zh-ai" data-c="products">
     <div class="chead">
       <span class="cnum">02</span>
       <h2>产品与智能体</h2>
@@ -175,7 +188,7 @@
     </div>
   </section>
 
-  <section class="chapter" id="research-zh" data-c="research">
+  <section class="chapter" id="research-zh-ai" data-c="research">
     <div class="chead">
       <span class="cnum">03</span>
       <h2>研究与安全</h2>
@@ -212,7 +225,7 @@
     </div>
   </section>
 
-  <section class="chapter" id="embodied-zh" data-c="embodied">
+  <section class="chapter" id="embodied-zh-ai" data-c="embodied">
     <div class="chead">
       <span class="cnum">04</span>
       <h2>具身智能</h2>
@@ -236,7 +249,7 @@
     </div>
   </section>
 
-  <section class="chapter" id="capital-zh" data-c="capital">
+  <section class="chapter" id="capital-zh-ai" data-c="capital">
     <div class="chead">
       <span class="cnum">05</span>
       <h2>行业与资本</h2>
@@ -282,8 +295,6 @@
       </div>
     </footer>
       </div>
-<!-- TODAY_ZH:END -->
-    <!-- TODAY_EN:START -->
       <div class="today-lang" data-lang="en" hidden>
     <header class="masthead">
       <div class="wrap">
@@ -308,18 +319,18 @@
     <nav class="toc" aria-label="Sections">
       <div class="wrap">
         <div class="toc-inner">
-          <a href="#tldr-en"><span class="n">00</span>At a glance</a>
-        <a href="#models-en"><span class="n">01</span>Models &amp; Capability</a>
-        <a href="#products-en"><span class="n">02</span>Products &amp; Agents</a>
-        <a href="#research-en"><span class="n">03</span>Research &amp; Safety</a>
-        <a href="#embodied-en"><span class="n">04</span>Embodied AI</a>
-        <a href="#capital-en"><span class="n">05</span>Industry &amp; Capital</a>
+          <a href="#tldr-en-ai"><span class="n">00</span>At a glance</a>
+        <a href="#models-en-ai"><span class="n">01</span>Models &amp; Capability</a>
+        <a href="#products-en-ai"><span class="n">02</span>Products &amp; Agents</a>
+        <a href="#research-en-ai"><span class="n">03</span>Research &amp; Safety</a>
+        <a href="#embodied-en-ai"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital-en-ai"><span class="n">05</span>Industry &amp; Capital</a>
         </div>
       </div>
     </nav>
 
     <div class="wrap today-body">
-      <ol class="tldr" id="tldr-en">
+      <ol class="tldr" id="tldr-en-ai">
     <li>
       <span class="idx">01</span>
       <p><b>Alibaba put Qwen4-35B-A3B under Apache 2.0: 35B total parameters, 3B active, a 1M-token context.</b> A 3-bit quant runs in 18GB of combined VRAM and RAM. The company says it comes close to the 125B Qwen3.8-Flash-Next; Artificial Analysis scores it 25.</p>
@@ -334,7 +345,7 @@
     </li>
       </ol>
 
-  <section class="chapter" id="models-en" data-c="models">
+  <section class="chapter" id="models-en-ai" data-c="models">
     <div class="chead">
       <span class="cnum">01</span>
       <h2>Models &amp; Capability</h2>
@@ -372,7 +383,7 @@
     </div>
   </section>
 
-  <section class="chapter" id="products-en" data-c="products">
+  <section class="chapter" id="products-en-ai" data-c="products">
     <div class="chead">
       <span class="cnum">02</span>
       <h2>Products &amp; Agents</h2>
@@ -396,7 +407,7 @@
     </div>
   </section>
 
-  <section class="chapter" id="research-en" data-c="research">
+  <section class="chapter" id="research-en-ai" data-c="research">
     <div class="chead">
       <span class="cnum">03</span>
       <h2>Research &amp; Safety</h2>
@@ -433,7 +444,7 @@
     </div>
   </section>
 
-  <section class="chapter" id="embodied-en" data-c="embodied">
+  <section class="chapter" id="embodied-en-ai" data-c="embodied">
     <div class="chead">
       <span class="cnum">04</span>
       <h2>Embodied AI</h2>
@@ -457,7 +468,7 @@
     </div>
   </section>
 
-  <section class="chapter" id="capital-en" data-c="capital">
+  <section class="chapter" id="capital-en-ai" data-c="capital">
     <div class="chead">
       <span class="cnum">05</span>
       <h2>Industry &amp; Capital</h2>
@@ -503,7 +514,1077 @@
       </div>
     </footer>
       </div>
-<!-- TODAY_EN:END -->
+    </section>
+
+    <section class="daily-panel" id="daily-economy" data-daily-panel="economy" aria-labelledby="daily-tab-economy" hidden>
+      <div class="today-lang" data-lang="zh">
+    <header class="masthead">
+      <div class="wrap">
+        <div class="kicker">
+          <span class="zh">经济日报</span>
+          <span class="sep"></span>
+          <span>Daily Economy Brief</span>
+          <span class="issue-tag">第 036 期</span>
+        </div>
+        <h1 class="date">2026 年 12 月 5 日<span class="weekday">SAT</span></h1>
+        <p class="deck">美国11月非农就业减少6000人，市场原本预期增加9万人，失业率却降到4.0%。市场仍完全押注美联储下周加息25个基点。台积电在亚利桑那追加1000亿美元，特朗普说总投资3650亿美元，公司澄清仍是2650亿美元。比特币跌破43000美元，日内跌超16%。厦门把新出让宅地推向现房销售，预售资金全额监管；11月物流业景气指数50.9，快递业务量高增、利润指数只有40.4%。</p>
+        <div class="metabar"><span class="pill">第 036 期</span>
+      <span class="dot"></span>
+      <span>窗口 12/04 08:21 – 12/05 08:15</span>
+      <span class="dot"></span>
+      <span>7 条</span>
+      <span class="dot"></span>
+      <span>阅读约 9 分钟</span></div>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="栏目">
+      <div class="wrap">
+        <div class="toc-inner">
+          <a href="#tldr-zh-econ"><span class="n">00</span>速览</a>
+        <a href="#macro-zh-econ"><span class="n">01</span>货币与政策</a>
+        <a href="#growth-zh-econ"><span class="n">02</span>增长与结构</a>
+        <a href="#industry-zh-econ"><span class="n">03</span>产业与公司</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="wrap today-body">
+      <ol class="tldr" id="tldr-zh-econ">
+    <li>
+      <span class="idx">01</span>
+      <p><b>美国11月非农就业减少6000人，失业率降到4.0%，市场仍完全押注美联储下周加息25个基点。</b>9月和10月数据合计下修7.8万人；10年期美债收益率跌6个基点至5.01%，明年7月前的累计加息预期从88个基点降到80个基点。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>台积电在亚利桑那追加1000亿美元投资，总投资出现3650亿与2650亿美元两个版本。</b>特朗普在动工仪式上说总数是3650亿美元；台积电随后澄清，仍是2650亿美元。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>比特币跌破43000美元，日内跌超16%，创2024年2月以来新低。</b>美国国家安全局12月2日敦促加快向后量子密码迁移；过去24小时全网爆仓24.56亿美元，加密市场总市值两年来首次跌破2万亿美元。</p>
+    </li>
+      </ol>
+
+  <section class="chapter" id="macro-zh-econ" data-c="macro">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>货币与政策</h2>
+      <span class="cen">Monetary Policy</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 22:00</span>
+          <a class="src" href="https://www.cnfin.com/yw-lb/detail/20261204/4504883_1.html" target="_blank" rel="noopener noreferrer">新华财经 ↗</a>
+        </div>
+        <h3>11月非农减少6000人，市场仍押注美联储下周加息</h3>
+        <p>美国劳工统计局12月4日公布，11月非农就业减少6000人。10月修正后为增加14.4万人，市场原本预期11月增加9万人。</p>
+        <p>9月和10月数据合计下修7.8万人。11月私营部门只增加6000人；医疗增加1.7万人，制造业增加1.3万人，运输仓储减少1.3万人。</p>
+        <p>失业率降到4.0%，低于10月的4.1%，为2025年1月以来最低；失业人数降到690万。平均时薪环比涨0.2%，同比涨3.0%。</p>
+        <p>数据公布后，10年期美债收益率跌6个基点至5.01%，2年期收益率盘中下挫8个基点。市场仍完全计入12月8日至9日加息25个基点。据<a href="https://qhweb.eastmoney.com/news/202612043947978688.html" target="_blank" rel="noopener noreferrer">财联社</a>，明年7月前的累计加息预期从88个基点降到80个基点。</p>
+        <p class="why"><b>看点</b>就业减少和加息押注同时成立，因为美联储盯的是通胀，不是单月就业。9月新增被下修到只有3000人，劳动力市场的真实斜率比此前公布的更平；失业率下降来自住户调查，和机构调查口径再次背离。对家庭，工资同比3.0%，增速在放慢；对企业，融资成本还要往上。若11月核心CPI环比仍在0.3%附近，明年1月再加息的门槛会更低；若失业率升破4.2%，按兵不动的概率才会重新上升。看两条：12月8日至9日会议后的点阵图，以及下一期非农的修正值。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 20:36</span>
+          <a class="src" href="https://www.cnfin.com/yw-lb/detail/20261204/4504815_1.html" target="_blank" rel="noopener noreferrer">中国证券报 ↗</a>
+        </div>
+        <h3>多家银行下调存款利率，江苏银行三年期降到1.6%</h3>
+        <p>12月4日起，江苏银行下调部分人民币存款利率。三年期整存整取最高利率从1.75%降到1.6%，五年期从1.6%降到1.5%。</p>
+        <p>起存金额从5万元降到1万元。该行北京地区理财经理称，利率1.7%的三年期大额存单已没有额度，预计明年1月增加。</p>
+        <p>辽宁振兴银行同日起调整。三个月、半年期各降20个基点，分别到1.05%和1.20%。一年期降5个基点至1.45%；二年期、三年期、五年期统一为1.55%。</p>
+        <p>近期，昌吉国民村镇银行、南京浦口靖发村镇银行、上海松江富明村镇银行也下调了存款利率，幅度在5到15个基点。</p>
+        <p class="why"><b>看点</b>10万元存三年，利率从1.75%降到1.6%，三年利息少450元。对银行，负债成本下降能缓冲净息差；对居民，存款、理财和国债之间的比价要重新排。江苏银行把起存门槛从5万元降到1万元，是想用低门槛留住小额储户，同时把长期限的利率压下来。若明年1月大额存单额度恢复、利率更低，存款搬家可能加快。看两条：12月MLF利率是否调整，以及1月银行开门红的存款定价。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 17:52</span>
+          <a class="src" href="https://www.csrc.gov.cn/csrc/c101981/c7675016/content.shtml" target="_blank" rel="noopener noreferrer">中国证监会 ↗</a>
+        </div>
+        <h3>证监会首次为“老鼠仓”定裁量尺，2亿元以上从重处罚</h3>
+        <p>证监会12月4日就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见。反馈截止2027年1月4日。</p>
+        <p>规则共24条，首次把“老鼠仓”的认定标准和裁量尺度写成专门规则。趋同交易成交金额不足5000万元的，适用从轻档。5000万元以上不足2亿元的，适用一般档。2亿元以上的，适用从重档。</p>
+        <p>违法行为持续3年以上，或涉及证券150只以上，可以升一档处罚。程序化交易的因子模型参数、算法交易逻辑、风控阈值，被列入“未公开信息”。</p>
+        <p>据<a href="https://api3.cls.cn/share/article/2553348?os=web&amp;sv=698" target="_blank" rel="noopener noreferrer">财联社</a>统计，2021年至2025年，证监会共对42起“老鼠仓”案件立案调查，向公安移送17起。2025年以来至少开出13张相关罚单。</p>
+        <p class="why"><b>看点</b>2亿元是一条硬线，处罚从“看情节”变成“先看金额、再调节情节”。对量化机构，因子参数和风控阈值被纳入未公开信息，合规边界从“谁下单”扩到“模型怎么定”。对从业人员，泄露和明示暗示他人交易也单独设了裁量档。真正的约束力在认定趋同交易之后；若证据标准不清，金额档位只会增加争议。看两条：正式稿是否保留三档金额线，以及首例适用新规的案件怎么认定“趋同”。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="growth-zh-econ" data-c="growth">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>增长与结构</h2>
+      <span class="cen">Growth &amp; Structure</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 17:34</span>
+          <a class="src" href="https://szjj.xm.gov.cn/zwgk/zfxxgk/gknr/zcwj/zcjd/202612/t20261204_3029312.htm" target="_blank" rel="noopener noreferrer">厦门市住房和建设局 ↗</a>
+        </div>
+        <h3>厦门新出让宅地推行现房销售，预售资金全额监管</h3>
+        <p>厦门市住建局、资源规划局和金融监管总局厦门监管局12月4日联合发布实施意见。文件落实住建部等三部门8月28日的商品住房销售制度改革。</p>
+        <p>2026年8月28日后新发布出让公告的宅地，申请预售时单体建筑须完成主体结构封顶。预售资金实行全额全过程监管，直到竣工验收备案、水电气具备交付条件才解除。</p>
+        <p>新项目可按现房销售。取得施工许可并报备后，开发企业可收取不超过总房价5%的定金，定金全额监管。个人按揭贷款须在项目完成竣工验收备案后发放。</p>
+        <p>土地价款首付最迟在出让合同签订后30日内缴纳，比例不低于50%；余款经程序可延长至两年内缴清，不计利息。</p>
+        <p class="why"><b>看点</b>现房销售把开发商的回款时点往后推，预售资金全额监管又把项目现金流锁在账上。对开发商，同样的地要垫更多自有资金、背更长的久期；对银行，按揭发放推迟到竣工，开发贷和按揭的期限错配更明显；对购房者，交付风险下降，但可选房源和价格折扣可能减少。厦门把适用范围限定在8月28日后新出让的地块，存量项目留了过渡期。看两条：12月厦门宅地成交的溢价率，以及首批现房销售项目的定价。</p>
+      </article>
+
+      <article class="card" data-followup="2026-11-04">
+        <div class="cmeta">
+          <span class="d">12/04 16:23</span>
+          <a class="src" href="https://www.chinawuliu.com.cn/lhhzq/202612/04/670121.shtml" target="_blank" rel="noopener noreferrer">中国物流与采购联合会 ↗</a>
+        </div>
+        <h3>11月物流业景气指数50.9，快递业务增收不增利</h3>
+        <p>中国物流与采购联合会12月4日发布，11月物流业景气指数50.9%，比10月回落0.3个百分点。该指数连续7个月扩张。</p>
+        <p>新订单指数50.3%，回落1.2个百分点。主营业务成本指数52.8%，连续多月在52%以上；物流服务价格指数51.5%，价格涨幅覆盖不了成本。</p>
+        <p>邮政快递业业务总量指数68.2%，连续5个月在65%以上。新订单59.7%，设备利用率61.4%，但主营业务利润指数只有40.4%。</p>
+        <p>航空运输业业务总量指数49.8%，连续两个月低于50%。水上运输业业务总量和新订单分别为45.7%和44.3%。固定资产投资完成额指数54.0%，从业人员指数51.6%，业务活动预期52.8%。</p>
+        <p class="why"><b>看点</b>业务量在扩张，利润指数却在收缩，说明快递和物流的价格战还没停。快递业务总量68.2%对应利润40.4%，增量被单票价格和人力成本吃掉。对平台和电商，低价快递还能维持；对加盟商和司机，件量增长不等于收入增长。若12月年货节备货推高业务量，利润指数能否回到50以上，取决于单票价格是否止跌。看两条：12月快递业务量增速和单票收入。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="industry-zh-econ" data-c="industry">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>产业与公司</h2>
+      <span class="cen">Industry &amp; Companies</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/05 05:21</span>
+          <a class="src" href="https://api3.cls.cn/share/article/2553708?os=web&amp;sv=889&amp;app=&amp;source=&amp;selected=" target="_blank" rel="noopener noreferrer">财联社 ↗</a>
+        </div>
+        <h3>台积电追加1000亿美元，投资总额出现两个版本</h3>
+        <p>台积电12月4日在亚利桑那州凤凰城举行第五座晶圆厂动工仪式，宣布在美国追加1000亿美元投资。</p>
+        <p>财联社报道称，追加后美国投资承诺升至3650亿美元。台积电首席执行官魏哲家称，公司在美总投资为2650亿美元。据<a href="https://dev.taisounds.news/news/content/84/313606" target="_blank" rel="noopener noreferrer">太报</a>报道，台积电随后澄清，仍是2650亿美元。</p>
+        <p>园区规划包括12座晶圆制造与封装设施和1座研发中心。第二座晶圆厂预计2027年第三季度量产；台积电目前所有先进封装仍在亚洲。</p>
+        <p>魏哲家称，扩园将新增1.8万个技术员和工程师岗位，并带动2万个间接岗位。苹果首席执行官库克称，2026年亚利桑那工厂将为苹果生产超过1亿颗芯片。</p>
+        <p class="why"><b>看点</b>1000亿美元是新增承诺，2650亿和3650亿的差别是口径。两个数字相差1000亿美元，正好是这次追加的金额；公司没有解释差额怎么来的。对台积电，美国厂的建设成本和运营成本都高于台湾，政府补贴和客户预付款决定回报；对美国，产能落地不等于供应链脱台，先进封装仍在亚洲。若得州厂落地，资本开支的久期会再拉长。看两条：亚利桑那第三座厂的量产时间，以及《芯片法案》补贴的到账进度。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/05 08:11</span>
+          <a class="src" href="https://www.sfccn.com/2026/12-5/4MMDE1MjBfMjMyODM4MA.html" target="_blank" rel="noopener noreferrer">21财经 ↗</a>
+        </div>
+        <h3>比特币跌破43000美元，日内跌超16%</h3>
+        <p>12月5日凌晨，比特币跌破43000美元，日内跌超16%，创2024年2月以来新低。</p>
+        <p>触发因素是量子计算对加密安全的担忧。美国国家安全局12月2日敦促国家安全系统加快向后量子密码迁移。谷歌、微软、亚马逊、Anthropic、OpenAI等八家科技公司同日联署支持。</p>
+        <p>Coinbase宣布启动内部“红色警报”，加快部署后量子防护。比特币依靠数字签名授权交易，量子计算机目前还破解不了，但市场担心“量子末日”的时间表在提前。</p>
+        <p>据<a href="https://qhweb.eastmoney.com/news/202612043947717361.html" target="_blank" rel="noopener noreferrer">券商中国</a>，过去24小时全网加密货币爆仓24.56亿美元，超30万人爆仓。加密市场总市值两年来首次跌破2万亿美元。Strategy股价周四跌约15%，Coinbase和Robinhood同步走低。</p>
+        <p class="why"><b>看点</b>这次跌的不是某条链的漏洞，而是“加密资产的安全性”本身被重新定价。比特币的持有者结构里，约720万枚BTC放在公钥已暴露的地址，占流通量近三分之一；量子威胁越具体，这部分资产的折价越大。对矿工和交易所，安全升级是成本；对持有者，托管方式和地址类型变成估值的一部分。若后量子迁移到2027年还没有明确时间表，风险溢价会留在价格里。看两条：Coinbase等托管机构的迁移进度，以及比特币能否守住4万美元。</p>
+      </article>
+
+    </div>
+  </section>
+    </div>
+
+    <footer class="issue-footer">
+      <div class="wrap">
+        <p>本期收录 2026 年 12 月 4 日 08:21 至 12 月 5 日 08:15（北京时间）之间发布的报道，共 7 条。检索时间 12/05 08:15。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">Economy Daily · Issue 036 · 24h window · Generated 2026-12-05 08:15</p>
+      </div>
+    </footer>
+      </div>
+      <div class="today-lang" data-lang="en" hidden>
+    <header class="masthead">
+      <div class="wrap">
+        <div class="kicker">
+          <span class="zh">ECONOMY DAILY</span>
+          <span class="sep"></span>
+          <span>Daily Economy Brief</span>
+          <span class="issue-tag">Issue 036</span>
+        </div>
+        <h1 class="date">December 5, 2026<span class="weekday">SAT</span></h1>
+        <p class="deck">U.S. payrolls fell by 6,000 in November, defying forecasts for a gain of about 90,000, while the unemployment rate dropped to 4.0%. Markets still fully price a quarter-point Fed hike next week. TSMC added $100 billion in Arizona, with President Trump citing a $365 billion total and the company insisting it is $265 billion. Bitcoin fell below $43,000, down more than 16% on the day. Xiamen will require completed-home sales on newly released land, with full escrow of presale proceeds; the logistics index held at 50.9 even as couriers’ profit index sat at 40.4.</p>
+        <div class="metabar"><span class="pill">Issue 036</span>
+      <span class="dot"></span>
+      <span>Window Dec 4, 08:21 – Dec 5, 08:15</span>
+      <span class="dot"></span>
+      <span>7 stories</span>
+      <span class="dot"></span>
+      <span>9 min read</span></div>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Sections">
+      <div class="wrap">
+        <div class="toc-inner">
+          <a href="#tldr-en-econ"><span class="n">00</span>At a glance</a>
+        <a href="#macro-en-econ"><span class="n">01</span>Monetary Policy</a>
+        <a href="#growth-en-econ"><span class="n">02</span>Growth &amp; Structure</a>
+        <a href="#industry-en-econ"><span class="n">03</span>Industry &amp; Companies</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="wrap today-body">
+      <ol class="tldr" id="tldr-en-econ">
+    <li>
+      <span class="idx">01</span>
+      <p><b>U.S. payrolls fell by 6,000 in November and unemployment dropped to 4.0%, yet markets still fully price a quarter-point Fed hike next week.</b>September and October were revised down by a combined 78,000; the 10-year Treasury yield fell 6 basis points to 5.01%, and expected cumulative hikes through July slipped to 80 basis points from 88.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>TSMC will add $100 billion in Arizona, but the total comes in two versions: $365 billion and $265 billion.</b>President Trump cited $365 billion at the groundbreaking; TSMC later said the total remains $265 billion.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>Bitcoin fell below $43,000, down more than 16% and the lowest since February 2024.</b>The NSA urged a faster shift to post-quantum cryptography on December 2; $2.456 billion of crypto positions were liquidated in 24 hours and the market’s value dropped below $2 trillion for the first time in two years.</p>
+    </li>
+      </ol>
+
+  <section class="chapter" id="macro-en-econ" data-c="macro">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Monetary Policy</h2>
+      <span class="cen">货币与政策</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 22:00</span>
+          <a class="src" href="https://www.cnfin.com/yw-lb/detail/20261204/4504883_1.html" target="_blank" rel="noopener noreferrer">Xinhua Finance ↗</a>
+        </div>
+        <h3>Payrolls fall by 6,000, but the Fed is still priced to hike</h3>
+        <p>U.S. nonfarm payrolls fell by 6,000 in November, the Bureau of Labor Statistics said on December 4. October was revised to a gain of 144,000, and economists had expected November to add about 90,000.</p>
+        <p>September and October were revised down by a combined 78,000. Private payrolls rose by just 6,000; health care added 17,000, manufacturing 13,000, and transportation and warehousing lost 13,000.</p>
+        <p>The unemployment rate fell to 4.0% from 4.1%, the lowest since January 2025, and the number of unemployed dropped to 6.9 million. Average hourly earnings rose 0.2% on the month and 3.0% from a year earlier.</p>
+        <p>After the release, the 10-year Treasury yield fell 6 basis points to 5.01% and the two-year yield dropped 8 basis points intraday. Markets still fully price a quarter-point hike at the December 8-9 meeting; <a href="https://qhweb.eastmoney.com/news/202612043947978688.html" target="_blank" rel="noopener noreferrer">Cailianshe</a> said the expected cumulative increase through July slipped to 80 basis points from 88.</p>
+        <p class="why"><b>What to watch</b>A weaker labor market and a near-certain hike can coexist because the Fed is watching inflation, not one month of hiring. September’s gain was revised down to just 3,000, which makes the labor market’s underlying slope flatter than previously reported. The unemployment rate comes from the household survey and the payroll figure from the establishment survey; the two have diverged again. For households, 3.0% wage growth is still firm but slowing. For companies, financing costs are still rising. If core CPI holds near 0.3% month on month in November, the bar for another hike in January gets lower; if unemployment rises above 4.2%, the case for a pause returns. Two tests: the projections after the December 8-9 meeting and the next payroll revision.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 20:36</span>
+          <a class="src" href="https://www.cnfin.com/yw-lb/detail/20261204/4504815_1.html" target="_blank" rel="noopener noreferrer">China Securities Journal ↗</a>
+        </div>
+        <h3>Chinese banks cut deposit rates; Jiangsu Bank’s three-year rate falls to 1.6%</h3>
+        <p>Jiangsu Bank cut some yuan deposit rates from December 4, lowering the maximum three-year rate to 1.6% from 1.75% and the five-year rate to 1.5% from 1.6%.</p>
+        <p>The minimum deposit fell to 10,000 yuan from 50,000 yuan. A Beijing-based manager at the bank said the 1.7% three-year large-denomination certificate had sold out and new quota was expected in January.</p>
+        <p>Liaoning Zhenxing Bank also cut rates the same day: three-month and six-month rates fell 20 basis points to 1.05% and 1.20%, the one-year rate dropped 5 basis points to 1.45%, and two-, three- and five-year rates were set at 1.55%.</p>
+        <p>Several smaller banks, including Changji Guomin Village Bank and Nanjing Pukou Jingfa Village Bank, have cut deposit rates by 5 to 15 basis points in recent weeks.</p>
+        <p class="why"><b>What to watch</b>A 100,000 yuan three-year deposit now earns 450 yuan less in interest over the term. For banks, cheaper deposits cushion the net interest margin. For households, the comparison among deposits, wealth products and government bonds has to be repriced. Jiangsu Bank lowered the entry threshold to 10,000 yuan while cutting the long-end rate, a way to keep small savers without paying up for duration. If large-denomination quotas return in January at lower rates, the shift out of deposits could accelerate. Two tests: whether the MLF rate changes in December and how banks price deposits in the January lending season.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 17:52</span>
+          <a class="src" href="https://www.csrc.gov.cn/csrc/c101981/c7675016/content.shtml" target="_blank" rel="noopener noreferrer">China Securities Regulatory Commission ↗</a>
+        </div>
+        <h3>China’s securities regulator sets its first penalty scale for front-running</h3>
+        <p>The China Securities Regulatory Commission on December 4 opened a consultation on draft rules for penalizing trades on non-public information, with feedback due by January 4, 2027.</p>
+        <p>The draft has 24 articles and sets the first dedicated framework for “rat trading,” or front-running by insiders. Convergent trades below 50 million yuan fall into the light tier; 50 million to 200 million yuan into the standard tier; above 200 million yuan into the heavy tier.</p>
+        <p>Violations lasting more than three years, or covering more than 150 securities, can move up one tier. The draft also treats a quantitative fund’s factor-model parameters, algorithm logic and risk thresholds as non-public information.</p>
+        <p><a href="https://api3.cls.cn/share/article/2553348?os=web&amp;sv=698" target="_blank" rel="noopener noreferrer">Cailianshe</a> reported that the CSRC investigated 42 front-running cases and referred 17 to police between 2021 and 2025; at least 13 penalties have been issued since 2025.</p>
+        <p class="why"><b>What to watch</b>The 200 million yuan line turns the penalty from a judgment about circumstances into a two-step process: first the amount, then the aggravating or mitigating factors. For quant funds, the compliance boundary now runs from who places the order to how the model is built, because factor parameters and risk thresholds are covered. For individuals, leaking information or tipping others has its own scale. The binding constraint remains proving convergent trading; without clear evidence standards, the amount tiers will only create more disputes. Two tests: whether the final rules keep the three thresholds and how the first case defines “convergence.”</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="growth-en-econ" data-c="growth">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Growth &amp; Structure</h2>
+      <span class="cen">增长与结构</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 17:34</span>
+          <a class="src" href="https://szjj.xm.gov.cn/zwgk/zfxxgk/gknr/zcwj/zcjd/202612/t20261204_3029312.htm" target="_blank" rel="noopener noreferrer">Xiamen Housing and Construction Bureau ↗</a>
+        </div>
+        <h3>Xiamen pushes new land sales toward completed homes, with full escrow</h3>
+        <p>Xiamen’s housing, planning and financial regulators jointly issued rules on December 4 to implement the national reform of commodity housing sales announced on August 28.</p>
+        <p>For residential land announced after August 28, 2026, presales will require the building’s main structure to be topped out. Presale proceeds will be held in full escrow until completion acceptance and utility connections are in place.</p>
+        <p>Projects may instead sell completed homes. After obtaining a construction permit and filing with the housing bureau, a developer can collect a deposit of no more than 5% of the price, held in escrow. Mortgages can only be disbursed after completion acceptance.</p>
+        <p>Land payments must be at least 50% within 30 days of the contract, with the remainder payable over up to two years without interest under an approved procedure.</p>
+        <p class="why"><b>What to watch</b>Selling completed homes pushes the developer’s cash collection later, while full escrow locks project cash in the account. Developers will need more equity and longer duration for the same plot; banks will face a wider mismatch because mortgages are disbursed only after completion; buyers get less delivery risk but may see fewer units and smaller discounts. Xiamen limits the new rules to land sold after August 28, leaving existing projects a transition period. Two tests: the premium on Xiamen land sales in December and the pricing of the first completed-home projects.</p>
+      </article>
+
+      <article class="card" data-followup="2026-11-04">
+        <div class="cmeta">
+          <span class="d">12/04 16:23</span>
+          <a class="src" href="https://www.chinawuliu.com.cn/lhhzq/202612/04/670121.shtml" target="_blank" rel="noopener noreferrer">China Federation of Logistics and Purchasing ↗</a>
+        </div>
+        <h3>Logistics index holds at 50.9, but couriers grow volume without profit</h3>
+        <p>The China Federation of Logistics and Purchasing said on December 4 that its logistics activity index was 50.9% in November, down 0.3 percentage point from October and above the 50 mark for a seventh month.</p>
+        <p>The new-orders index was 50.3%, down 1.2 points. The cost index was 52.8%, above 52% for several months, while the price index was 51.5%, not enough to cover cost increases.</p>
+        <p>In express delivery, the volume index was 68.2%, above 65% for five months; new orders were 59.7% and capacity utilization 61.4%, but the profit index was only 40.4%.</p>
+        <p>Air transport’s volume index was 49.8%, below 50 for a second month; water transport’s volume and new-order indexes were 45.7% and 44.3%. Fixed-asset investment was 54.0%, employment 51.6% and business expectations 52.8%.</p>
+        <p class="why"><b>What to watch</b>Volume is expanding while profit is contracting, a sign that the price war in parcels and logistics has not ended. Express volume at 68.2% against a profit index of 40.4% means per-parcel prices and labor costs are eating the incremental revenue. Platforms and e-commerce companies can still rely on cheap delivery; franchisees and drivers cannot convert more parcels into more income. If pre-holiday stocking lifts volume in December, whether the profit index returns above 50 depends on per-parcel prices. Two tests: December parcel volume growth and revenue per parcel.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="industry-en-econ" data-c="industry">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Industry &amp; Companies</h2>
+      <span class="cen">产业与公司</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/05 05:21</span>
+          <a class="src" href="https://api3.cls.cn/share/article/2553708?os=web&amp;sv=889&amp;app=&amp;source=&amp;selected=" target="_blank" rel="noopener noreferrer">Cailianshe ↗</a>
+        </div>
+        <h3>TSMC adds $100 billion in Arizona, with two totals for the same pledge</h3>
+        <p>TSMC broke ground on its fifth Arizona fab in Phoenix on December 4 and announced an additional $100 billion investment in the United States.</p>
+        <p>Cailianshe reported that the pledge would lift TSMC’s total U.S. investment to $365 billion. Chief Executive C.C. Wei said at the same event that the total is $265 billion; <a href="https://dev.taisounds.news/news/content/84/313606" target="_blank" rel="noopener noreferrer">TaiSounds</a> reported that TSMC later clarified the figure remains $265 billion.</p>
+        <p>The campus is planned to include 12 wafer fabrication and packaging facilities and one R&amp;D center. The second fab is expected to start production in the third quarter of 2027; TSMC’s advanced packaging still takes place in Asia.</p>
+        <p>Wei said the expansion will add 18,000 technician and engineering jobs and support 20,000 indirect jobs. Apple CEO Tim Cook said the Arizona plant will make more than 100 million chips for Apple products in 2026.</p>
+        <p class="why"><b>What to watch</b>The $100 billion is new money; the gap between $265 billion and $365 billion is a definition. The two numbers differ by exactly the amount announced, and the company has not explained the discrepancy. For TSMC, building and operating in Arizona costs more than in Taiwan, so subsidies and customer prepayments will determine the return. For the United States, locating capacity onshore does not end dependence on Taiwan’s supply chain while advanced packaging remains in Asia. If a Texas fab follows, the duration of the capex commitment lengthens again. Two tests: the start date for the third Arizona fab and the pace of CHIPS Act disbursements.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/05 08:11</span>
+          <a class="src" href="https://www.sfccn.com/2026/12-5/4MMDE1MjBfMjMyODM4MA.html" target="_blank" rel="noopener noreferrer">21st Century Business Herald ↗</a>
+        </div>
+        <h3>Bitcoin falls below $43,000 as quantum-security fears spread</h3>
+        <p>Bitcoin fell below $43,000 in the early hours of December 5, down more than 16% on the day and the lowest since February 2024.</p>
+        <p>The trigger was concern that quantum computing could break current encryption. The U.S. National Security Agency urged national security systems on December 2 to move faster to post-quantum cryptography; eight technology companies, including Google, Microsoft, Amazon, Anthropic and OpenAI, endorsed the call the same day.</p>
+        <p>Coinbase declared an internal “red alert” and accelerated its post-quantum defenses. Bitcoin relies on digital signatures to authorize transactions; quantum computers cannot break them today, but the market is worried that the “Q-day” timeline is moving forward.</p>
+        <p>According to <a href="https://qhweb.eastmoney.com/news/202612043947717361.html" target="_blank" rel="noopener noreferrer">Brokerage China</a>, $2.456 billion of crypto positions were liquidated in 24 hours, with more than 300,000 traders wiped out; the market’s total value fell below $2 trillion for the first time in two years. Strategy fell about 15% on Thursday, while Coinbase and Robinhood also dropped.</p>
+        <p class="why"><b>What to watch</b>This is not a vulnerability in one chain but a repricing of crypto’s security itself. About 7.2 million bitcoin, nearly a third of the circulating supply, sit in addresses whose public keys are already exposed; the more concrete the quantum threat, the larger the discount on those coins. For miners and exchanges, security upgrades are a cost; for holders, custody and address type become part of valuation. If there is no clear timetable for post-quantum migration by 2027, the risk premium stays in the price. Two tests: how quickly custodians such as Coinbase migrate, and whether bitcoin holds $40,000.</p>
+      </article>
+
+    </div>
+  </section>
+    </div>
+
+    <footer class="issue-footer">
+      <div class="wrap">
+        <p>This issue covers reports published between December 4, 08:21 and December 5, 08:15 (Beijing time): 7 stories. Compiled at 12/05 08:15.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">Economy Daily · Issue 036 · 24h window · Generated 2026-12-05 08:15</p>
+      </div>
+    </footer>
+      </div>
+    </section>
+
+    <section class="daily-panel" id="daily-education" data-daily-panel="education" aria-labelledby="daily-tab-education" hidden>
+      <div class="today-lang" data-lang="zh">
+    <header class="masthead">
+      <div class="wrap">
+        <div class="kicker">
+          <span class="zh">教育日报</span>
+          <span class="sep"></span>
+          <span>Daily Education Brief</span>
+          <span class="issue-tag">第 032 期</span>
+        </div>
+        <h1 class="date">2026 年 12 月 5 日<span class="weekday">SAT</span></h1>
+        <p class="deck">2029 年秋天读高一的学生，可能赶上高中阶段入学人数最高的一年。12 月 4 日，教育部解读《关于深入推进基础教育高质量发展的意见》，部署 5 个方面 17 项任务，把“普通高中学位供给持续增加”写进 2030 年目标。浙江宣布投入 12.3 亿元、配备 560.5 万套午休装备，并推行小学每周一天“无作业日”。北京秋招 200 余家单位供岗近 1.5 万个。钟睒睒把市值约 100 亿元的农夫山泉股票捐给钱塘教育基金会。</p>
+        <div class="metabar"><span class="pill">第 032 期</span>
+      <span class="dot"></span>
+      <span>窗口 12/04 08:28 – 12/05 08:28</span>
+      <span class="dot"></span>
+      <span>6 条</span>
+      <span class="dot"></span>
+      <span>阅读约 7 分钟</span></div>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="栏目">
+      <div class="wrap">
+        <div class="toc-inner">
+          <a href="#tldr-zh-edu"><span class="n">00</span>速览</a>
+        <a href="#policy-zh-edu"><span class="n">01</span>政策与监管</a>
+        <a href="#career-zh-edu"><span class="n">02</span>职教与就业</a>
+        <a href="#tech-zh-edu"><span class="n">03</span>技术与产品</a>
+        <a href="#capital-zh-edu"><span class="n">04</span>行业与资本</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="wrap today-body">
+      <ol class="tldr" id="tldr-zh-edu">
+    <li>
+      <span class="idx">01</span>
+      <p><b>基础教育文件部署 5 个方面 17 项任务，高中适龄人口预计 2029 年达峰。</b>普通高中学位要继续增加，渡峰时期可适当放宽学校规模和班额标准；现行标准班额为小学 45 人、初中和高中 50 人。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>浙江投入 12.3 亿元、配备 560.5 万套午休装备，义务教育学校实现“躺睡”全覆盖。</b>小学每周设一天“无作业日”，提倡中学生“晚十点不作业”，并推行“作业熔断”。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>钟睒睒把 2.51 亿股农夫山泉 H 股捐给钱塘教育基金会，市值约 116.85 亿港元。</b>股份用于钱塘大学（暂名）建设和运营，基金会六个月内不减持，投票权委托给钟睒睒。</p>
+    </li>
+      </ol>
+
+  <section class="chapter" id="policy-zh-edu" data-c="policy">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>政策与监管</h2>
+      <span class="cen">Policy &amp; Regulation</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card" data-followup="2026-12-03">
+        <div class="cmeta">
+          <span class="d">12/04 18:22</span>
+          <a class="src" href="https://education.news.cn/20261204/ab4b3e007a0049a194895fd63c78d652/c.html" target="_blank" rel="noopener noreferrer">新华网 ↗</a>
+        </div>
+        <h3>高中适龄人口 2029 年达峰，基础教育 17 项任务先补学位</h3>
+        <p>2029 年秋天读高一的学生，可能赶上高中阶段入学人数最高的一年。12 月 4 日，教育部在新闻发布会上解读《关于深入推进基础教育高质量发展的意见》。未来一段时期高中适龄人口持续增长，预计 2029 年达到峰值。各地不同程度存在学位缺口。</p>
+        <p>文件部署 5 个方面 17 项重点任务。到 2030 年，九年义务教育优质均衡水平显著提升，<a href="http://zqb.cyol.com/pc/content/202612/05/content_433804.html" target="_blank" rel="noopener noreferrer">免费教育范围稳步扩大</a>，普通高中学位供给持续增加。到 2035 年，基础教育普及水平和质量稳居世界前列。</p>
+        <p>补学位的办法分两头。人口流入地和教育基础薄弱地区继续新建普通高中；现有校舍要用起来，渡峰时期可适当放宽学校规模和班额标准。教育部负责人还提到，加大完全中学、十二年一贯制学校建设力度，扩大公办学位供给。</p>
+        <p>班额标准有了对照。我国现行标准是小学 45 人、初中和高中 50 人；OECD 国家平均为小学 21 人、初中 23 人，欧盟为 19 人、21 人。文件要求“结合实际有序推进小班化教学”。教育部同时强调，小班化不等于小班额，核心是教学方式改革。</p>
+        <p>底数也给了。目前全国有中小学幼儿园 <a href="http://zqb.cyol.com/pc/content/202612/05/content_433804.html" target="_blank" rel="noopener noreferrer">43 万所</a>、在校生 2.2 亿人、教师 1577 万人。2025 年底，572 个区县通过义务教育优质均衡发展评估认定；教育部预计今年年底增加到 1100 个左右。</p>
+        <p class="why"><b>看点</b>2029 年的高峰不是一句预测，它会先落在县中的教室和教师编制上。新建学校要三到五年，渡峰只能先靠现有校舍和班额弹性；班额一放宽，小班化的目标就要往后排。可观察的指标是 2027 至 2029 年各省普通高中招生计划、完全中学改扩建项目数，以及县中教师招聘与编制缺口。<br><b>另一个视角</b>高中扩容的钱由谁出，决定这轮扩容能走多远。东部人口流入地靠土地和财政，中西部县中更依赖转移支付。若教师工资和校舍建设不同步，学位增加了，班额仍会反弹。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 13:51</span>
+          <a class="src" href="https://app.xinhuanet.com/news/article.html?articleId=20261204db0a9ec4bf744de6adf50286f302874f" target="_blank" rel="noopener noreferrer">新华网 ↗</a>
+        </div>
+        <h3>浙江投 12.3 亿元让学生躺着午休，推行“晚十点不作业”</h3>
+        <p>浙江的小学生，每周会有一天不带书面作业回家。12 月 4 日，浙江省教育厅厅长陈春雷在教育部新闻发布会上说，浙江将推行小学每周一天“无作业日”。参加课后服务的小学生，不带书面作业回家。参加晚自习的初中生，则倡导不带书面家庭作业回家。</p>
+        <p>睡眠先从中午补。浙江在全省义务教育阶段学校推“午休躺睡”，累计投入 12.3 亿元，配备午休装备 560.5 万套，已实现全覆盖。陈春雷说，有条件的学校配躺椅，教室空间小的用躺垫，让学生“躺下来”睡，而不是趴在桌上。</p>
+        <p>作业管理还有三条。鼓励初中每周设置一天“半小时作业日”或“单科零作业日”。推行“作业熔断”，提倡中学生“晚十点不作业”。教师布置作业要“精选、先做、全批”，减少机械重复，推行分层弹性作业。</p>
+        <p>作息时间也要管。浙江将分学段明确学生到校、放学或晚自习结束时间，寄宿制学校的起床、熄灯时间也有相应的时点要求。</p>
+        <p class="why"><b>看点</b>12.3 亿元买的是躺睡装备，不是睡眠时间。学生能不能睡够，取决于到校时间、晚自习结束时间和第二天作业量，这三项都不在设备采购里。可观察的指标是秋季学期各校作息表、周三书面作业是否真为零、家长自行加作业的比例，以及躺睡装备的日均使用率。设备折旧和清洗消毒的费用，也要看落在公用经费还是家长身上。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="career-zh-edu" data-c="career">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>职教与就业</h2>
+      <span class="cen">Vocational &amp; Careers</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04</span>
+          <a class="src" href="https://chinajob.mohrss.gov.cn/h5/c/2026-12-04/653782.shtml" target="_blank" rel="noopener noreferrer">中国就业网（人社部） ↗</a>
+        </div>
+        <h3>北京秋招走进 5 所高校：200 余家单位供岗近 1.5 万个</h3>
+        <p>2027 届毕业生秋招进入收尾，北京给出的岗位数近 1.5 万个。北京市人社局 12 月 4 日通报，9 月 14 日以来，北京组织“京英荟萃 职通未来”秋季系列招聘。活动由市人社局、团市委、市总工会联合举办。招聘会先后走进中国人民大学、北京大学、北京航空航天大学、北京理工大学、清华大学。</p>
+        <p>200 余家用人单位参加，提供岗位近 1.5 万个。其中百余家央国企提供岗位 9800 余个，占岗位总量近七成。北方华创、北汽集团、北控集团等到场。华为、字节跳动、阿里巴巴、小米、京东等企业也参加。</p>
+        <p>岗位按学校学科匹配。清华专场覆盖人工智能、生物医药、航空航天、城市规划。北大、人大专场偏金融财务、法务、人力资源、市场营销。北理工专场聚焦集成电路与电子工程、机械与电气自动化、轨道交通、土木建筑。</p>
+        <p>各专场还设政策咨询和职业指导专区，提供“一对一”求职指导和权益保障咨询。北京市人社局说，后续还会走进更多高校。</p>
+        <p class="why"><b>看点</b>近七成岗位来自央国企，说明这轮秋招的稳定器仍是公共部门和大企业。对 2027 届毕业生，真正要看的不是岗位总数，而是专业匹配度和签约转化率。可观察的指标是清华、北理工等专场的人工智能、集成电路岗位有多少进入面试，以及明年春季补录时，未签约学生流向哪些行业。北京以外的毕业生，还要看这些岗位是否限定本地院校。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 14:51</span>
+          <a class="src" href="https://zhb.hebccw.cn/system/2026/12/04/102250769.shtml" target="_blank" rel="noopener noreferrer">长城网 ↗</a>
+        </div>
+        <h3>光储氢产教融合共同体成立：25 个省份 80 多家单位，晶澳、上海交大牵头</h3>
+        <p>新能源的岗位在增加，学校教的专业却还按单条产业链分。12 月 3 日，全国光储氢智一体化行业产教融合共同体在北京成立。牵头单位是晶澳太阳能、上海交通大学、邢台新能源职业学院。成员来自全国 25 个省份的 80 多家企业、高校和科研机构。</p>
+        <p>共同体由高校毕业生就业协会、河北省教育厅指导。成立会放在 2026 中国电子高峰论坛期间，乌兹别克斯坦、越南等国的代表也到场。</p>
+        <p>它要解决的是光伏、储能、氢能、智能技术各自成链，人才却按单一专业培养的问题。光伏解决电从哪里来，储能解决电稳不稳，氢能解决能存多久、送多远，智能技术解决系统怎么调。储能电站运维、氢能工程转化等岗位，培养体系还不普及。</p>
+        <p>三年工作安排已经审议通过。共同体提出“三个对接”：专业链对接产业链，课程内容对接职业标准，教学过程对接生产过程。它还要共建课程教材、实训基地和“双师型”教师队伍。</p>
+        <p class="why"><b>看点</b>共同体最容易停在挂牌和开会。能不能落地，要看企业是否把真实项目、岗位和工程师放进培养方案，而不只是出设备。可观察的指标是 2027 级订单班人数、企业承担的课时比例、双导师数量，以及首届毕业生进入储能、氢能岗位的比例。牵头学校由晶澳投资举办，“校企一体”能降低协调成本，也要防止课程被一家企业的技术路线锁死。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="tech-zh-edu" data-c="tech">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>技术与产品</h2>
+      <span class="cen">Technology &amp; Products</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 16:05</span>
+          <a class="src" href="https://stcn.com/article/detail/4367223.html" target="_blank" rel="noopener noreferrer">证券时报 ↗</a>
+        </div>
+        <h3>火山引擎把拍题答疑装进机器人，启元 Q1、T1 将通过 OTA 升级</h3>
+        <p>家庭里的学习硬件，正从平板往机器人身上挪。12 月 4 日，证券时报报道，火山引擎旗下“联网问答 Agent”教育行业版本接入启元机器人。它的能力与“豆包爱学”同款：拍题答疑、作业批改。</p>
+        <p>这些功能会通过 OTA 空中升级，陆续落到启元 Q1 和启元 T1。升级后，机器人可以拍照搜题、讲解思路、批改作业。</p>
+        <p>发布会在上海举行，同场启动“启元星生态计划”和机器人 IP 创作大赛。火山引擎提供内容与问答能力，启元负责硬件和家庭场景。</p>
+        <p>教育硬件的竞争点随之变化。过去比屏幕、比题库，现在比谁能把题目识别、讲解和批改串成一次对话，还要控制错误率。</p>
+        <p class="why"><b>看点</b>拍题答疑进机器人，卖点从“有屏幕”变成“能对话”，但家长的决策点没变：讲得对不对、会不会让孩子直接抄答案。可观察的指标是 OTA 实际推送日期、覆盖学科和题型、批改准确率，以及单台售价和后续内容订阅费。学校采购还要多一道题：学生语音和作业照片存在哪里，谁能调取。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital-zh-edu" data-c="capital">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>行业与资本</h2>
+      <span class="cen">Industry &amp; Capital</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 21:53</span>
+          <a class="src" href="https://dahecube.com/article/294913.html" target="_blank" rel="noopener noreferrer">大河财立方 ↗</a>
+        </div>
+        <h3>钟睒睒捐 2.51 亿股农夫山泉 H 股，市值约 100 亿元建钱塘大学</h3>
+        <p>一所还在筹建中的大学，先拿到了约 100 亿元的股票。12 月 4 日晚，农夫山泉在港交所公告，控股股东养生堂将持有的 2.50635 亿股 H 股捐赠给杭州市钱塘教育基金会。股份用于资助钱塘大学（暂名）的建设和运营。</p>
+        <p>按签署协议前一个交易日 H 股收盘价 46.62 港元计算，捐赠股份市值约 116.85 亿港元。按当日人民币汇率中间价 1 港元兑 0.85583 元折算，约合人民币 100 亿元。</p>
+        <p>基金会承诺，获赠后六个月内不减持，持有期间把全部投票权不可撤销地委托给钟睒睒行使。捐赠完成后，养生堂直接持股从约 66.91% 降到 64.68%。钟睒睒直接和间接持股从约 84.07% 降到 81.84%，仍是控股股东。</p>
+        <p>钱塘大学定位研究型、小而精，方向包括理学、工学、生命健康、智能制造、新材料、信息技术。2024 年 12 月，杭州提出推动筹办。2025 年 1 月，钟睒睒说计划十年捐 400 亿元办一所“中国没有的新型大学”。2026 年 1 月，“支持钱塘大学筹建”写入浙江省政府工作报告。</p>
+        <p class="why"><b>看点</b>用股票而不是现金办学，大学拿到的是分红和资产增值，不是一笔可以马上花的预算。农夫山泉 <a href="https://www.chnfund.com/article/AR9995b822-c576-fb9f-24f7-3a2553b319e8" target="_blank" rel="noopener noreferrer">2025 年度末期股息为每股 0.99 元</a>，这笔钱先覆盖日常运营，校园建设和人才引进仍要靠资产增值或追加捐赠。可观察的指标是校园一期交付时间、首批教师招聘人数、是否在 2027 年招生，以及基金会每年的支出比例。投票权委托保住了控制权，也让大学的资金来源和一家上市公司绑得更紧。</p>
+      </article>
+
+    </div>
+  </section>
+    </div>
+
+    <footer class="issue-footer">
+      <div class="wrap">
+        <p>本期收录 2026 年 12 月 4 日 08:28 至 12 月 5 日 08:28（北京时间）之间发布的报道，共 6 条。检索时间 12/05 08:28。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">Education Daily · Issue 032 · 24h window · Generated 2026-12-05 08:28</p>
+      </div>
+    </footer>
+      </div>
+      <div class="today-lang" data-lang="en" hidden>
+    <header class="masthead">
+      <div class="wrap">
+        <div class="kicker">
+          <span class="zh">EDUCATION DAILY</span>
+          <span class="sep"></span>
+          <span>Daily Education Brief</span>
+          <span class="issue-tag">Issue 032</span>
+        </div>
+        <h1 class="date">December 5, 2026<span class="weekday">SAT</span></h1>
+        <p class="deck">A pupil who enters senior high school in autumn 2029 may join the largest cohort China has seen. On December 4, the Ministry of Education unpacked a 17-task plan that makes more public high-school places a 2030 target. Zhejiang will spend RMB 1.23 billion on lie-down nap equipment and give primary pupils one homework-free day a week. Beijing's autumn fairs drew 200 employers and nearly 15,000 openings. Zhong Shanshan donated Nongfu Spring shares worth about RMB 10 billion to a foundation building a new university.</p>
+        <div class="metabar"><span class="pill">Issue 032</span>
+      <span class="dot"></span>
+      <span>Window Dec 4, 08:28 – Dec 5, 08:28</span>
+      <span class="dot"></span>
+      <span>6 stories</span>
+      <span class="dot"></span>
+      <span>7 min read</span></div>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Sections">
+      <div class="wrap">
+        <div class="toc-inner">
+          <a href="#tldr-en-edu"><span class="n">00</span>At a glance</a>
+        <a href="#policy-en-edu"><span class="n">01</span>Policy &amp; Regulation</a>
+        <a href="#career-en-edu"><span class="n">02</span>Vocational &amp; Careers</a>
+        <a href="#tech-en-edu"><span class="n">03</span>Technology &amp; Products</a>
+        <a href="#capital-en-edu"><span class="n">04</span>Industry &amp; Capital</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="wrap today-body">
+      <ol class="tldr" id="tldr-en-edu">
+    <li>
+      <span class="idx">01</span>
+      <p><b>China's basic-education plan sets 17 tasks across five areas, with the high-school-age population expected to peak in 2029.</b> Public senior-high places should keep rising, and class-size limits may be relaxed during the peak. The current standard is 45 pupils in primary and 50 in junior and senior high.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>Zhejiang has spent RMB 1.23 billion on 5.605 million lie-down nap sets, covering every compulsory school.</b> Primary pupils get one homework-free day a week; junior-high pupils are urged to stop homework at 10pm under a "circuit-breaker".</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>Zhong Shanshan has given 250.635 million Nongfu Spring H shares to the Qiantang Education Foundation, worth about HK$11.685 billion.</b> The shares will fund Qiantang University, a working name. The foundation will not sell for six months and has entrusted the voting rights to Zhong.</p>
+    </li>
+      </ol>
+
+  <section class="chapter" id="policy-en-edu" data-c="policy">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Policy &amp; Regulation</h2>
+      <span class="cen">政策与监管</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card" data-followup="2026-12-03">
+        <div class="cmeta">
+          <span class="d">12/04 18:22</span>
+          <a class="src" href="https://education.news.cn/20261204/ab4b3e007a0049a194895fd63c78d652/c.html" target="_blank" rel="noopener noreferrer">Xinhua ↗</a>
+        </div>
+        <h3>High-school enrolment is set to peak in 2029. The plan's first job is more places.</h3>
+        <p>A pupil who starts senior high school in autumn 2029 may enter the largest cohort China has seen. On December 4, the Ministry of Education briefed reporters on the central plan for basic education. The school-age population for senior high is still growing and is expected to peak in 2029. Place shortages vary in size across the country.</p>
+        <p>The document sets out 17 tasks in five areas. By 2030, nine-year compulsory education should be more balanced and of higher quality, <a href="http://zqb.cyol.com/pc/content/202612/05/content_433804.html" target="_blank" rel="noopener noreferrer">free education should cover more pupils</a>, and public senior-high places should keep rising. By 2035, China wants its basic-education coverage and quality among the world's best.</p>
+        <p>Places will come from two directions. Districts that receive migrants and those with weak schools will build more senior high schools. Existing buildings will be used harder, and class-size limits may be relaxed during the peak. The ministry also wants more combined junior-senior schools and 12-year schools to add public places.</p>
+        <p>The class-size benchmark is stark. China's standard is 45 pupils in primary and 50 in junior and senior high. The OECD average is 21 and 23; the EU average is 19 and 21. The plan calls for smaller classes "in line with local conditions". The ministry says smaller classes are not just smaller numbers; teaching has to change too.</p>
+        <p>The baseline is large. China has <a href="http://zqb.cyol.com/pc/content/202612/05/content_433804.html" target="_blank" rel="noopener noreferrer">430,000 schools and kindergartens</a>, 220 million pupils and 15.77 million teachers. By the end of 2025, 572 districts had passed the quality-and-balance assessment for compulsory education. The ministry expects about 1,100 by the end of this year.</p>
+        <p class="why"><b>Look</b>The 2029 peak is not an abstraction. It will land first in county high schools, their classrooms and their teacher quotas. New schools take three to five years, so the first response is to use existing buildings and relax class sizes. That pushes smaller classes down the queue. Watch provincial senior-high admission plans for 2027-2029, the number of combined-school expansion projects, and teacher recruitment gaps in county schools. <b>Another angle</b>Who pays for the expansion will decide how far it goes. Eastern migrant-receiving cities can draw on land revenue and local budgets; county schools in central and western China depend more on transfers. If teacher pay and buildings do not keep pace, places will rise and class sizes will drift back up.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 13:51</span>
+          <a class="src" href="https://app.xinhuanet.com/news/article.html?articleId=20261204db0a9ec4bf744de6adf50286f302874f" target="_blank" rel="noopener noreferrer">Xinhua ↗</a>
+        </div>
+        <h3>Zhejiang spends RMB 1.23bn on lie-down naps and a 10pm homework cut-off</h3>
+        <p>Primary pupils in Zhejiang will get one day a week with no written homework. Chen Chunlei, the province's education chief, told a Ministry of Education briefing on December 4 that the province will designate one homework-free day a week. Pupils who stay for after-school care will not take written work home. Junior-high pupils on evening study are encouraged not to either.</p>
+        <p>Sleep starts at midday. Zhejiang has spent RMB 1.23 billion on lie-down nap equipment for all compulsory schools, with 5.605 million sets. Chen said schools with space use reclining chairs; those with smaller rooms use mats, so pupils can lie down instead of sleeping on their desks.</p>
+        <p>Homework rules go further. Junior highs are encouraged to set one day a week with half an hour of homework, or one subject-free day. A "homework circuit-breaker" will let pupils stop at 10pm. Teachers are told to select, pre-do and fully mark assignments, and to use tiered tasks instead of repetitive drills.</p>
+        <p>The province will also set arrival, dismissal and evening-study end times by stage. Boarding schools will also get set times for waking and lights-out.</p>
+        <p class="why"><b>Look</b>The RMB 1.23 billion buys nap equipment, not sleep. Whether pupils sleep enough depends on arrival time, when evening study ends and how much homework they get the next day. None of that is in the procurement contract. Watch each school's timetable, whether the weekly homework-free day is genuinely free of written work, how often parents add their own assignments, and how much the equipment is used. Depreciation and cleaning costs will show up either in school budgets or in parents' pockets.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="career-en-edu" data-c="career">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Vocational &amp; Careers</h2>
+      <span class="cen">职教与就业</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04</span>
+          <a class="src" href="https://chinajob.mohrss.gov.cn/h5/c/2026-12-04/653782.shtml" target="_blank" rel="noopener noreferrer">China Job (MOHRSS) ↗</a>
+        </div>
+        <h3>Beijing's autumn fairs bring 200 employers and nearly 15,000 jobs to five campuses</h3>
+        <p>Beijing's autumn recruitment round is closing with nearly 15,000 openings. The city's human-resources bureau said on December 4 that since September 14 it has run the "Jingying Huicui" job fair series with the Communist Youth League and the trade union federation. The fairs went to Renmin University, Peking University, Beihang, Beijing Institute of Technology and Tsinghua.</p>
+        <p>More than 200 employers offered nearly 15,000 jobs. About 100 state-owned enterprises provided 9,800 places, nearly 70% of the total. Northern Huachuang, BAIC and Beijing Enterprises attended, along with Huawei, ByteDance, Alibaba, Xiaomi and JD.com.</p>
+        <p>Roles were matched to each campus. Tsinghua's fair covered AI, biotech, aerospace and urban planning. Peking and Renmin focused on finance, law, HR and marketing. BIT focused on integrated circuits and electronic engineering, mechanical and electrical automation, rail and civil engineering.</p>
+        <p>Each fair also had desks for policy advice and career coaching, including one-to-one help and information on employment rights. The bureau says more campuses will follow.</p>
+        <p class="why"><b>Look</b>With nearly 70% of places from state-owned employers, the public sector and large firms are still the stabilisers of this hiring season. For 2027 graduates, the number of openings matters less than fit and conversion into contracts. Watch how many AI and chip roles at Tsinghua and BIT reach interviews, and where unsigned graduates go in the spring round. Graduates outside Beijing should check whether these roles are restricted to local campuses.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 14:51</span>
+          <a class="src" href="https://zhb.hebccw.cn/system/2026/12/04/102250769.shtml" target="_blank" rel="noopener noreferrer">Great Wall Network ↗</a>
+        </div>
+        <h3>A solar-storage-hydrogen training alliance starts with 80 members across 25 provinces</h3>
+        <p>Renewable-energy jobs are growing, but many vocational programmes still follow a single slice of the supply chain. On December 3, a national training alliance for solar, storage, hydrogen and smart systems was launched in Beijing. Its leads are JA Solar, Shanghai Jiao Tong University and Xingtai New Energy Vocational College. Members come from more than 80 companies, universities and research institutes in 25 provinces.</p>
+        <p>The alliance is guided by the graduate employment association and Hebei's education department. The launch took place during the China Electronics Summit, with representatives from Uzbekistan and Vietnam present.</p>
+        <p>The problem is that solar, storage, hydrogen and smart controls have merged into one system, while training is still organised by single specialism. Solar answers where the power comes from; storage answers whether it is stable; hydrogen answers how long and how far it can be stored and moved; smart controls answer how the system is balanced. Roles such as storage-plant operations and hydrogen engineering are not yet widely taught.</p>
+        <p>A three-year work plan has been approved. The alliance wants course chains to match industry chains, course content to match job standards, and teaching to match production. It also plans joint textbooks, training bases and dual-qualified teachers.</p>
+        <p class="why"><b>Look</b>Alliances like this often stop at a plaque and a launch meeting. The test is whether companies put real projects, jobs and engineers into the curriculum, not just equipment. Watch the size of the 2027 order-form classes, the share of teaching hours contributed by companies, the number of dual mentors, and how many graduates enter storage or hydrogen roles. The lead college is owned by JA Solar, which lowers coordination costs but also risks locking the curriculum to one company's technology.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="tech-en-edu" data-c="tech">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Technology &amp; Products</h2>
+      <span class="cen">技术与产品</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 16:05</span>
+          <a class="src" href="https://stcn.com/article/detail/4367223.html" target="_blank" rel="noopener noreferrer">Securities Times ↗</a>
+        </div>
+        <h3>Volcano Engine puts homework help inside a robot, with OTA updates for Q1 and T1</h3>
+        <p>Learning hardware at home is moving from tablets to robots. On December 4, Securities Times reported that Volcano Engine's web-connected Q&amp;A agent for education has joined Qiyuan Robotics. It offers the same photo-based question answering and homework marking as Doubao Aixue.</p>
+        <p>The features will arrive by over-the-air update on Qiyuan Q1 and T1. After the update, the robot can photograph a question, explain it and mark homework.</p>
+        <p>The launch was held in Shanghai, alongside a Qiyuan partner programme and a robot IP competition. Volcano Engine supplies the content and Q&amp;A layer; Qiyuan supplies the hardware and the home setting.</p>
+        <p>The competitive ground is shifting. Hardware makers used to compare screens and question banks. Now they compare whether a device can string recognition, explanation and marking into one conversation, and how often it gets the answer wrong.</p>
+        <p class="why"><b>Look</b>Putting homework help in a robot changes the pitch from "it has a screen" to "it can talk". It does not change what parents want to know: is the explanation right, and will the child just copy the answer? Watch the actual OTA date, which subjects and question types are covered, marking accuracy, the unit price and any content subscription. School buyers have one more question: where pupil voice recordings and homework photos are stored, and who can access them.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital-en-edu" data-c="capital">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 21:53</span>
+          <a class="src" href="https://dahecube.com/article/294913.html" target="_blank" rel="noopener noreferrer">Dahe Cube ↗</a>
+        </div>
+        <h3>Zhong Shanshan gives 250.6 million shares, worth about RMB 10bn, to a new university</h3>
+        <p>A university that is still being planned has received about RMB 10 billion in stock. On the evening of December 4, Nongfu Spring told the Hong Kong exchange that its controlling shareholder, Yangshengtang, had donated 250.635 million H shares to the Hangzhou Qiantang Education Foundation. The shares will fund the construction and operation of Qiantang University, a working name.</p>
+        <p>At HK$46.62, the previous trading day's close, the shares are worth about HK$11.685 billion. At the same day's central parity rate of HK$1 to RMB 0.85583, that is about RMB 10 billion.</p>
+        <p>The foundation has promised not to sell for six months and to entrust all voting rights attached to the shares irrevocably to Zhong Shanshan. After the donation, Yangshengtang's direct stake falls from about 66.91% to 64.68%. Zhong's direct and indirect stake falls from about 84.07% to 81.84%, leaving him in control.</p>
+        <p>Qiantang University is intended to be research-led and small. Its fields include science, engineering, life sciences, intelligent manufacturing, new materials and information technology. Hangzhou first proposed the project in December 2024. In January 2025, Zhong said he would give RMB 40 billion over ten years to build "a university China does not yet have". In January 2026, support for the project entered Zhejiang's government work report.</p>
+        <p class="why"><b>Look</b>Giving stock rather than cash means the university gets dividends and asset growth, not a budget it can spend immediately. Nongfu Spring's <a href="https://www.chnfund.com/article/AR9995b822-c576-fb9f-24f7-3a2553b319e8" target="_blank" rel="noopener noreferrer">final dividend for 2025 was RMB 0.99 a share</a>. That money can cover running costs at first; campus construction and senior hiring will need asset gains or more donations. Watch the first campus delivery date, the size of the founding faculty, whether enrolment starts in 2027, and the foundation's annual payout ratio. The voting arrangement keeps control with Zhong, but it also ties the university's finances more tightly to one listed company.</p>
+      </article>
+
+    </div>
+  </section>
+    </div>
+
+    <footer class="issue-footer">
+      <div class="wrap">
+        <p>This issue covers reports published between December 4, 08:28 and December 5, 08:28 (Beijing time): 6 stories. Compiled at 12/05 08:28.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">Education Daily · Issue 032 · 24h window · Generated 2026-12-05 08:28</p>
+      </div>
+    </footer>
+      </div>
+    </section>
+
+    <section class="daily-panel" id="daily-psychology" data-daily-panel="psychology" aria-labelledby="daily-tab-psychology" hidden>
+      <div class="today-lang" data-lang="zh">
+    <header class="masthead">
+      <div class="wrap">
+        <div class="kicker">
+          <span class="zh">心理学日报</span>
+          <span class="sep"></span>
+          <span>Daily Psychology Brief</span>
+          <span class="issue-tag">第 026 期</span>
+        </div>
+        <h1 class="date">2026 年 12 月 5 日<span class="weekday">SAT</span></h1>
+        <p class="deck">美国 988 心理援助热线在 2023 年至 2025 年的州级数据显示，来电者等得越久，接通前挂断的比例越高。按模型估算，平均等 10 秒时约 6% 的来电会挂断，等满 1 分钟升到 20%。同一窗口里，13 项随机对照试验的元分析把 CBT 对 ADHD 生活质量的效应定在 0.18 个标准差，随访时几乎归零；巴基斯坦一家医院里，31.9% 的围产期母亲和 18.9% 的父亲筛查出中重度抑郁症状；一项线上调查收到 5,355 份问卷，最终只有 300 份通过验证。</p>
+        <div class="metabar"><span class="pill">第 026 期</span>
+      <span class="dot"></span>
+      <span>窗口 12/04 08:41 – 12/05 08:34</span>
+      <span class="dot"></span>
+      <span>5 条</span>
+      <span class="dot"></span>
+      <span>阅读约 9 分钟</span></div>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="栏目">
+      <div class="wrap">
+        <div class="toc-inner">
+          <a href="#tldr-zh-psy"><span class="n">00</span>速览</a>
+        <a href="#society-zh-psy"><span class="n">01</span>社会与行为</a>
+        <a href="#clinic-zh-psy"><span class="n">02</span>临床与服务</a>
+        <a href="#industry-zh-psy"><span class="n">03</span>技术与产业</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="wrap today-body">
+      <ol class="tldr" id="tldr-zh-psy">
+    <li>
+      <span class="idx">01</span>
+      <p><b>美国 988 心理援助热线 2023 年至 2025 年的州级数据显示，来电者平均等待时间越长，接通前挂断的比例越高。模型估算，平均等 10 秒时约 6% 的来电会挂断，30 秒时约 10%，1 分钟时约 20%。</b>这是州级汇总数据上的关联，不能直接推算出缩短等待能挽回多少通电话。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>13 项随机对照试验的元分析显示，CBT 在治疗结束时把 ADHD 患者的生活质量提高 0.18 个标准差（95% CI 0.07–0.29）；到随访时，合并效应为 0.01 个标准差，置信区间跨零。</b>作者把治疗结束时的证据确定性评为低，随访时评为极低。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>一项面向迈阿密-戴德县 LGBTQ 成人的线上健康调查收到 5,355 份问卷，经过两轮验证后只有 300 份（5.6%）留下。</b>常规机器人检测不够用，研究团队最后靠社区联络员逐份识别异常回答。</p>
+    </li>
+      </ol>
+
+  <section class="chapter" id="society-zh-psy" data-c="society">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>社会与行为</h2>
+      <span class="cen">Society &amp; Behaviour</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04</span>
+          <a class="src" href="https://www.miragenews.com/longer-988-lifeline-waits-linked-to-more-hang-1788898/" target="_blank" rel="noopener noreferrer">NYU 全球公共卫生学院（Mirage News 转载） ↗</a>
+        </div>
+        <h3>模型估算 988 热线等 10 秒约 6% 的来电挂断，等满 1 分钟升到 20%</h3>
+        <p>美国 988 自杀与危机生命线接起电话之前，来电者可能已经挂断。纽约大学与约翰斯·霍普金斯大学的研究者用 2023 年 1 月至 2025 年 12 月的州级通话数据，估计平均等待时间与挂断率的关系。</p>
+        <p>按模型估算，平均等待 10 秒时约 6% 的来电会挂断，30 秒时约 10%，1 分钟时约 20%。各州差异很大；调整通话量和州级筹资方式后，等待时间越长、挂断率越高的方向仍然成立。</p>
+        <p>988 于 2022 年 7 月启用，电话占全部联系量的 70%。研究用的是州级汇总数据，不是逐通电话的记录，因此只能看到州与州之间的关联。研究由美国国家心理健康研究所（NIMH）资助。</p>
+        <p>资深作者、纽约大学全球公共卫生学院教授 Jonathan Purtle 说，研究回答的是“等得久会不会让人挂断”，答案是会。州级平均等待时间无法区分来电类型，也无法排除需求越大的州同时等待更久、挂断更多。</p>
+        <p class="why"><b>看点</b>这项研究能说的是，在州一级，等待时间与挂断率同向变化，模型估算的挂断比例在 1 分钟时达到五分之一。它不能说的是缩短等待一定能让这些人留下来：数据是生态学的，缺少个人层面信息，也没有随机分配。对热线运营方，接通率是可以用排班和预算改变的变量。对州政府，等待时间把需求压力和资金不足暴露在同一张表上。下一步需要把通话级别的等待时长与挂断行为配对，才能算出增加一名咨询员能挽回多少通电话。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04</span>
+          <a class="src" href="https://bmcpsychology.biomedcentral.com/articles/10.1186/s40359-026-06024-w" target="_blank" rel="noopener noreferrer">BMC Psychology（接收稿） ↗</a>
+        </div>
+        <h3>韩国 1,088 名年轻人里，孤独的强度与问题性游戏筛查阳性相关，频率没有</h3>
+        <p>孤独常被当成“多久孤独一次”来测量，但让人难受的可能是“孤独有多重”。韩国 2021 年全国心理健康调查同时问了频率和强度，给区分两者提供了机会。</p>
+        <p>《BMC Psychology》12 月 4 日在线刊出接收稿。研究分析 19 至 34 岁成年人 1,088 人，结构方程模型的完整案例为 1,064 人。问题性游戏（PGU）用筛查工具判定，孤独分成频率与强度两个维度，心理韧性作为潜变量。</p>
+        <p>控制孤独频率后，孤独强度仍与 PGU 筛查阳性相关（b=0.430，p=0.005）；频率的路径不显著（p=0.739）。孤独频率（b=−0.198）和强度（b=−0.143）都与心理韧性负相关，韧性也与 PGU 负相关（b=−0.194，p=0.027）。</p>
+        <p>但韧性作为中介的间接路径没有达到统计显著：频率的间接效应为 0.038（95% CI −0.005 至 0.082），强度为 0.028（−0.003 至 0.059）。把孤独开始的时间纳入敏感性模型后，强度与 PGU 的关联仍在（b=0.395，p=0.018）。</p>
+        <p>这是横断面二次分析，不能判断先后。PGU 是筛查阳性，不是临床诊断；模型没有覆盖游戏类型、游戏时长和共病。</p>
+        <p class="why"><b>看点</b>这项研究能说的是，在韩国年轻人里，孤独的主观强度比发生频率更能区分问题性游戏筛查阳性。它不能说的是孤独导致游戏问题，或韧性训练能预防 PGU，中介路径没有跑通。对筛查，只问“你多久孤独一次”可能漏掉最难受的那部分人。对干预，先把孤独的强度降下来，比增加社交接触次数更值得试。下一步需要纵向数据，看强度是先于游戏问题，还是游戏问题加重了孤独。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="clinic-zh-psy" data-c="clinic">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>临床与服务</h2>
+      <span class="cen">Clinical &amp; Services</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04</span>
+          <a class="src" href="https://www.nature.com/articles/s41398-026-04598-y" target="_blank" rel="noopener noreferrer">Translational Psychiatry（接收稿） ↗</a>
+        </div>
+        <h3>13 项 RCT 的元分析里，CBT 把 ADHD 患者的生活质量提高 0.18 个标准差，随访时这点差距消失</h3>
+        <p>认知行为疗法（CBT）常被用来改善 ADHD 患者的日常生活，但它对生活质量的作用有多大、能不能维持，一直缺少合并估计。</p>
+        <p>《Translational Psychiatry》12 月 4 日在线刊出接收稿，报告一项系统综述与元分析。研究纳入 13 项随机对照试验，其中 11 项提供治疗结束时的数据，7 项提供随访数据。检索截止到 2026 年 8 月 6 日。</p>
+        <p>治疗结束时，CBT 组的生活质量比对照组高 0.18 个标准差（95% CI 0.07–0.29，p=0.001）。0.18 大约相当于在人群中从第 50 百分位挪到第 57 百分位。</p>
+        <p>到随访时，合并效应为 0.01 个标准差（95% CI −0.28 至 0.31，p=0.92），置信区间跨零。作者把治疗结束时的证据确定性评为低，随访时评为极低。探索性剂量反应分析提示，中等总剂量可能与更大改善相关，但作者明确说这不具确证性。</p>
+        <p class="why"><b>看点</b>这项元分析能说的是，CBT 在治疗结束时对生活质量有一个很小但统计上可辨的改善。它不能说的是这点改善能维持，或能替代药物与行为管理。0.18 个标准差落在患者自己能感觉到的边缘，随访归零则提示效果可能依赖治疗仍在进行。对临床，CBT 仍可作为改善生活质量的选项，但不应把“提升生活质量”当作主要卖点。下一步需要个体参与者数据，才能分清是剂量、病程还是共病在起作用。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04</span>
+          <a class="src" href="https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-026-30537-z" target="_blank" rel="noopener noreferrer">BMC Public Health（接收稿） ↗</a>
+        </div>
+        <h3>巴基斯坦一家医院里，31.9% 的围产期母亲和 18.9% 的父亲筛查出中重度抑郁症状</h3>
+        <p>围产期抑郁常被当作母亲的问题，父亲的数据很少。巴基斯坦海得拉巴一家医院的妇产科做了 6 个月横断面调查，把父母双方都纳入。</p>
+        <p>《BMC Public Health》12 月 4 日在线刊出接收稿。655 名处于孕期或产后的参与者完成 PHQ-9 和 PSS-4，其中母亲 370 人、父亲 285 人。PHQ-9 不低于 10 分的比例，母亲为 31.9%，父亲为 18.9%。</p>
+        <p>母亲的平均 PHQ-9 为 8.7 分，父亲为 6.2 分；感知压力（PSS-4）分别为 7.4 分和 6.6 分。多变量回归里，感知压力是两组最强的预测因素。</p>
+        <p>母亲的其他风险因素包括剖宫产、缺少产前检查、多胎和低教育程度；父亲的风险因素为低教育程度和城市居住。研究采用非概率连续抽样，排除了既往有心理障碍或近期经历创伤的人。</p>
+        <p>作者列出几条限制：横断面设计不能推断因果，PHQ-9 是筛查工具不是诊断，问卷没有在当地做完整的心理测量学验证，单家医院的结果不能代表全国。</p>
+        <p class="why"><b>看点</b>这项研究能说的是，在这家医院的样本里，父亲也有近五分之一筛查阳性，围产期抑郁不只是母亲的问题。它不能说的是巴基斯坦全国的患病率，也不能用 PHQ-9 的分数给任何个人下诊断。对产科服务，如果只筛母亲，会漏掉一批正在经历压力的父亲。对政策，父亲的心理健康目前几乎没有常规入口。下一步需要纵向、多中心、用本地验证过的工具，并配合临床访谈。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="industry-zh-psy" data-c="industry">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>技术与产业</h2>
+      <span class="cen">Technology &amp; Industry</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04</span>
+          <a class="src" href="https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001875" target="_blank" rel="noopener noreferrer">PLOS Digital Health（论文） ↗</a>
+        </div>
+        <h3>5,355 份线上问卷只留下 300 份，机器人把心理调查变成了数据清洗</h3>
+        <p>一项面向迈阿密-戴德县 LGBTQ 成人的社区健康调查，在 Qualtrics 上收到 5,355 份问卷。最终通过全部验证的只有 300 份，占 5.6%。</p>
+        <p>第一轮按完成时间、地理位置、验证题和 Qualtrics 机器人检测剔除 3,415 份（64%）。其中完成时间少于 15 分钟的有 1,207 份，被机器人检测标记的有 1,097 份，打开但没填数据的有 798 份。</p>
+        <p>第二轮用补充指标再剔除 1,640 份（31%）。这些指标包括集中在异常高产的日期提交、与另一份有效问卷的时间戳只差几秒、电话号码与同期样本相似。任意一条不足以剔除，出现两条及以上才剔除。</p>
+        <p>研究团队把社区联络员纳入验证过程。这些联络员来自当地 LGBTQ 社区，负责识别不符合社区语境的回答。研究者说，整个清洗过程耗时数月、数百小时。调查由迈阿密大学、佛罗里达大学与社区组织 Urban Health Partnerships 合作完成。</p>
+        <p>作者强调，这不是一项严谨的患病率研究，而是一个关于线上数据收集风险的案例。问卷提供补偿，欺诈者也有经济激励。</p>
+        <p class="why"><b>看点</b>这篇案例能说的是，付费线上问卷的欺诈比例可以高到让样本几乎换了一批人，常规机器人检测不够。它不能说的是所有线上心理调查都这样，或 5.6% 就是普遍的有效率。对做心理测评和 App 筛查的团队，“回收了五千份”不等于“有五千个受访者”。对研究伦理，排除欺诈样本的同时还要避免把真实但边缘的社群成员一并清掉。下一步需要可复用的验证协议，并把社区成员的角色写进方法，而不是留在附录。</p>
+      </article>
+
+    </div>
+  </section>
+    </div>
+
+    <footer class="issue-footer">
+      <div class="wrap">
+        <p>本期收录 2026 年 12 月 4 日 08:41 至 12 月 5 日 08:34（北京时间）之间发布的报道，共 5 条。检索时间 12/05 08:34。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">Psychology Daily · Issue 026 · 24h window · Generated 2026-12-05 08:34</p>
+      </div>
+    </footer>
+      </div>
+      <div class="today-lang" data-lang="en" hidden>
+    <header class="masthead">
+      <div class="wrap">
+        <div class="kicker">
+          <span class="zh">PSYCHOLOGY DAILY</span>
+          <span class="sep"></span>
+          <span>Daily Psychology Brief</span>
+          <span class="issue-tag">Issue 026</span>
+        </div>
+        <h1 class="date">December 5, 2026<span class="weekday">SAT</span></h1>
+        <p class="deck">At 988, the US suicide and crisis line, callers who wait longer are more likely to hang up before a counsellor answers. Model estimates put abandonment at about 6% after 10 seconds on hold, 10% at 30 seconds and 20% at one minute. In the same window, a meta-analysis of 13 randomised trials found cognitive behavioural therapy lifted ADHD quality of life by 0.18 standard deviations at treatment end, with the gap gone at follow-up. In one Pakistani hospital, 31.9% of perinatal mothers and 18.9% of fathers screened positive for moderate-to-severe depression. And 300 of 5,355 online surveys survived validation.</p>
+        <div class="metabar"><span class="pill">Issue 026</span>
+      <span class="dot"></span>
+      <span>Window Dec 4, 08:41 – Dec 5, 08:34</span>
+      <span class="dot"></span>
+      <span>5 stories</span>
+      <span class="dot"></span>
+      <span>9 min read</span></div>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Sections">
+      <div class="wrap">
+        <div class="toc-inner">
+          <a href="#tldr-en-psy"><span class="n">00</span>At a glance</a>
+        <a href="#society-en-psy"><span class="n">01</span>Society &amp; Behaviour</a>
+        <a href="#clinic-en-psy"><span class="n">02</span>Clinical &amp; Services</a>
+        <a href="#industry-en-psy"><span class="n">03</span>Technology &amp; Industry</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="wrap today-body">
+      <ol class="tldr" id="tldr-en-psy">
+    <li>
+      <span class="idx">01</span>
+      <p><b>State-level data from the US 988 Suicide and Crisis Lifeline show that longer average waits go with more callers hanging up before a counsellor answers. Model estimates put abandonment at about 6% after 10 seconds, 10% after 30 seconds and 20% after a minute. </b>The data are ecological, so the estimates cannot say how many calls a shorter wait would save.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>A meta-analysis of 13 randomised trials found CBT raised quality of life in ADHD by 0.18 standard deviations at the end of treatment (95% CI 0.07–0.29); at follow-up the pooled effect was 0.01, with a confidence interval spanning zero. </b>The authors rated certainty low at treatment end and very low at follow-up.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>An online health survey of LGBTQ adults in Miami-Dade County received 5,355 responses; after two rounds of validation, 300, or 5.6%, remained. </b>Standard bot detection was not enough, and community liaisons reviewed the data response by response.</p>
+    </li>
+      </ol>
+
+  <section class="chapter" id="society-en-psy" data-c="society">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Society &amp; Behaviour</h2>
+      <span class="cen">社会与行为</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04</span>
+          <a class="src" href="https://www.miragenews.com/longer-988-lifeline-waits-linked-to-more-hang-1788898/" target="_blank" rel="noopener noreferrer">NYU School of Global Public Health (via Mirage News) ↗</a>
+        </div>
+        <h3>Modelled estimates put 988 abandonment at about 6% after 10 seconds on hold and 20% at a minute</h3>
+        <p>Callers to the US 988 Suicide and Crisis Lifeline may hang up before anyone answers. Researchers at NYU and Johns Hopkins used state-level call data from January 2023 to December 2025 to estimate how average wait times related to abandonment.</p>
+        <p>Their model puts abandonment at roughly 6% when the average wait is 10 seconds, 10% at 30 seconds and 20% at one minute. States varied widely. The direction held after adjusting for call volume and how states finance their call centres.</p>
+        <p>988 launched in July 2022; calls make up 70% of contacts. The analysis uses state aggregates, not call-level records, so it can only show an association across states. The work was funded by the National Institute of Mental Health.</p>
+        <p>Jonathan Purtle, a professor of public health policy and management at NYU and the senior author, said the study answered whether longer waits translate into more hang-ups. The answer, he said, is yes. A state's average wait cannot distinguish types of caller, and it cannot rule out that states with greater demand have both longer waits and more abandonment.</p>
+        <p class="why"><b>Why it matters</b>The study can say that, across states, longer waits and higher abandonment moved together, with the modelled share reaching one in five at a minute. It cannot say that cutting waits would keep those callers: the data are ecological, lack individual detail and come from no randomised assignment. For crisis centres, answer rate is a variable that staffing and budget can move. For state funders, wait time puts demand pressure and thin capacity on the same table. The next step is linking call-level wait times to hang-ups, which would show how many calls one extra counsellor could save.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04</span>
+          <a class="src" href="https://bmcpsychology.biomedcentral.com/articles/10.1186/s40359-026-06024-w" target="_blank" rel="noopener noreferrer">BMC Psychology (accepted manuscript) ↗</a>
+        </div>
+        <h3>Among 1,088 young Koreans, the intensity of loneliness tracked with problematic gaming; its frequency did not</h3>
+        <p>Loneliness is often measured as how often it happens, but the sharper signal may be how bad it feels. Korea’s 2021 national mental health survey asked both.</p>
+        <p><i>BMC Psychology</i> published the accepted manuscript on December 4. The analysis covered 1,088 adults aged 19 to 34, with 1,064 complete cases in the structural model. Problematic game use (PGU) was a screening outcome; loneliness was split into frequency and intensity; resilience was modelled as a latent variable.</p>
+        <p>With frequency held constant, intensity was still associated with a positive PGU screen (b=0.430, p=0.005); the frequency path was not (p=0.739). Both dimensions were negatively associated with resilience (b=−0.198 and −0.143), and resilience was negatively associated with PGU (b=−0.194, p=0.027).</p>
+        <p>The indirect paths through resilience did not reach significance: 0.038 for frequency (95% CI −0.005 to 0.082) and 0.028 for intensity (−0.003 to 0.059). The intensity–PGU association survived adjustment for time since loneliness onset (b=0.395, p=0.018).</p>
+        <p>The design is a cross-sectional secondary analysis, so order cannot be established. PGU is a screening result, not a diagnosis, and the model did not cover game genre, hours played or comorbidity.</p>
+        <p class="why"><b>Why it matters</b>The study can say that, in this national sample, how distressing loneliness felt separated young adults with a positive PGU screen better than how often it occurred. It cannot say loneliness caused the gaming, or that resilience training would prevent it: the mediation paths did not hold. For screening, asking only how often someone feels lonely may miss the people who are struggling most. For intervention, reducing the intensity of loneliness is a more promising target than adding social contacts. Longitudinal data are needed to see which came first.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="clinic-en-psy" data-c="clinic">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Clinical &amp; Services</h2>
+      <span class="cen">临床与服务</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04</span>
+          <a class="src" href="https://www.nature.com/articles/s41398-026-04598-y" target="_blank" rel="noopener noreferrer">Translational Psychiatry (accepted manuscript) ↗</a>
+        </div>
+        <h3>Across 13 RCTs, CBT lifted ADHD quality of life by 0.18 SD, and the gain disappeared at follow-up</h3>
+        <p>Cognitive behavioural therapy is often used to improve daily life in ADHD, but how large the effect on quality of life is, and whether it lasts, has been unclear.</p>
+        <p><i>Translational Psychiatry</i> published the accepted manuscript on December 4. The systematic review and meta-analysis included 13 randomised trials; 11 contributed end-of-treatment data and seven contributed follow-up data. The search ran to August 6, 2026.</p>
+        <p>At the end of treatment, quality of life was 0.18 standard deviations higher with CBT (95% CI 0.07–0.29, p=0.001). That is roughly a move from the 50th to the 57th percentile.</p>
+        <p>At follow-up the pooled effect was 0.01 (95% CI −0.28 to 0.31, p=0.92), with the interval crossing zero. The authors rated certainty low at treatment end and very low at follow-up. An exploratory dose–response analysis suggested a moderate total dose might do better, but the authors called that non-confirmatory.</p>
+        <p class="why"><b>Why it matters</b>The meta-analysis can say that CBT produced a small, statistically detectable gain in quality of life when treatment ended. It cannot say the gain persists, or that therapy can replace medication and behavioural management. An effect of 0.18 SD sits at the edge of what patients notice, and a return to zero at follow-up suggests the benefit may depend on treatment continuing. For clinicians, CBT remains an option for daily functioning, but quality-of-life gains should not be the main selling point. Individual participant data are needed to separate dose, illness course and comorbidity.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04</span>
+          <a class="src" href="https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-026-30537-z" target="_blank" rel="noopener noreferrer">BMC Public Health (accepted manuscript) ↗</a>
+        </div>
+        <h3>In one Pakistani hospital, 31.9% of perinatal mothers and 18.9% of fathers screened positive for moderate-to-severe depression</h3>
+        <p>Perinatal depression is usually treated as a maternal problem; fathers are rarely counted. A hospital in Hyderabad, Pakistan, spent six months surveying both.</p>
+        <p><i>BMC Public Health</i> published the accepted manuscript on December 4. The cross-sectional study enrolled 655 people who were pregnant or postpartum: 370 mothers and 285 fathers. All completed the PHQ-9 and the PSS-4.</p>
+        <p>A PHQ-9 of 10 or higher was found in 31.9% of mothers and 18.9% of fathers. Mean PHQ-9 scores were 8.7 for mothers and 6.2 for fathers; perceived stress on the PSS-4 averaged 7.4 and 6.6. In multivariable regression, perceived stress was the strongest predictor in both groups.</p>
+        <p>For mothers, additional risk factors included caesarean delivery, no prenatal care, multiple births and low education. For fathers, low education and urban residence were significant. Sampling was non-probability and consecutive; people with a prior psychological disorder or recent trauma were excluded.</p>
+        <p>The authors list the limits: a cross-sectional design cannot establish causation; the PHQ-9 screens rather than diagnoses; the instruments were not fully validated locally; and one hospital cannot represent the country.</p>
+        <p class="why"><b>Why it matters</b>The study can say that, in this hospital sample, nearly one in five fathers screened positive and perinatal depression is not only a maternal condition. It cannot say what the national prevalence is, or diagnose any individual from a PHQ-9 score. For obstetric services, screening mothers alone would miss a group of fathers under pressure. For policy, fathers have almost no routine mental health entry point. The next step is a longitudinal, multicentre study with locally validated tools and clinical interviews.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="industry-en-psy" data-c="industry">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Technology &amp; Industry</h2>
+      <span class="cen">技术与产业</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04</span>
+          <a class="src" href="https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001875" target="_blank" rel="noopener noreferrer">PLOS Digital Health (paper) ↗</a>
+        </div>
+        <h3>5,355 online surveys yielded 300 valid responses, as bots turned a health study into a cleanup job</h3>
+        <p>A community health survey of LGBTQ adults in Miami-Dade County, Florida, collected 5,355 responses through Qualtrics. After two rounds of validation, 300 remained, or 5.6%.</p>
+        <p>The first round removed 3,415 responses (64%) on completion time, location, validation questions and Qualtrics bot detection. Of those, 1,207 finished in under 15 minutes, 1,097 were flagged by bot detection and 798 opened the survey but entered no data.</p>
+        <p>A second round removed another 1,640 (31%) using supplemental flags: submission on unusually high-volume days, timestamps within seconds of another valid response, and phone numbers similar to others collected at the same time. Any single flag was not enough; two or more were required.</p>
+        <p>Community liaisons from the local LGBTQ community took part in validation, flagging answers that did not fit community context. The team said the cleanup took months and hundreds of hours. The project was run by the University of Miami, the University of Florida and Urban Health Partnerships, a community organisation.</p>
+        <p>The authors describe the paper as a cautionary case about online data collection, not a rigorous prevalence study. The survey offered compensation, giving fraudsters a reason to respond.</p>
+        <p class="why"><b>Why it matters</b>The case can say that paid online surveys can be fraudulent enough to replace almost the whole sample, and that standard bot detection is not sufficient. It cannot say every online mental health survey faces this rate, or that 5.6% is typical. For teams running digital assessments or app-based screening, 5,000 responses do not mean 5,000 respondents. For research ethics, removing fraud without erasing real members of a marginalised community is part of the problem. Reusable validation protocols, with community reviewers written into the methods, are the next step.</p>
+      </article>
+
+    </div>
+  </section>
+    </div>
+
+    <footer class="issue-footer">
+      <div class="wrap">
+        <p>This issue covers reports published between December 4, 08:41 and December 5, 08:34 (Beijing time): 5 stories. Compiled at 12/05 08:34.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">Psychology Daily · Issue 026 · 24h window · Generated 2026-12-05 08:34</p>
+      </div>
+    </footer>
+      </div>
+    </section>
+<!-- DAILY_PANELS:END -->
   </section>
 </main>
 
@@ -519,10 +1600,12 @@
         <span class="sep"></span>
         <span data-i18n="archive.label">往期</span>
       </span>
+      <span class="archive-sec" data-archive-sec>AI 日报</span>
     </div>
     <div class="archive-panel-body">
-      <!-- ARCHIVE_SIDEBAR_ZH:START -->
-      <div class="archive-lang" data-lang="zh">
+      <!-- ARCHIVE_SECTIONS:START -->
+      <div class="archive-section" data-archive-section="ai">
+        <div class="archive-lang" data-lang="zh">
       <details class="archive-month" open>
         <summary><span>2026 年 12 月</span><span class="am-count">05</span></summary>
         <a class="archive-link is-current" href="daily-ai/web/2026-12-05.html" title="Qwen4 放出 35B 权重，3B 激活、100 万上下文">
@@ -692,10 +1775,8 @@
           <span class="a-head">谷歌开源 Harness²：不动权重，让智能体自己改自己的“外壳”</span>
         </a>
       </details>
-      </div>
-<!-- ARCHIVE_SIDEBAR_ZH:END -->
-      <!-- ARCHIVE_SIDEBAR_EN:START -->
-      <div class="archive-lang" data-lang="en" hidden>
+        </div>
+        <div class="archive-lang" data-lang="en" hidden>
       <details class="archive-month" open>
         <summary><span>December 2026</span><span class="am-count">05</span></summary>
         <a class="archive-link is-current" href="daily-ai/web/2026-12-05-en.html" title="Qwen4 opens 35B weights: 3B active, 1M context">
@@ -865,8 +1946,824 @@
           <span class="a-head">Google open-sources Harness²: leave the weights alone and let agents rewrite their own “shell”</span>
         </a>
       </details>
+        </div>
       </div>
-<!-- ARCHIVE_SIDEBAR_EN:END -->
+
+      <div class="archive-section" data-archive-section="economy" hidden>
+        <div class="archive-lang" data-lang="zh">
+      <details class="archive-month" open>
+        <summary><span>2026 年 12 月</span><span class="am-count">05</span></summary>
+        <a class="archive-link is-current" href="daily-economy/web/2026-12-05.html" title="11月非农减少6000人，市场仍押注美联储下周加息">
+          <span class="a-date">2026.12.05 <em>SAT</em></span>
+          <span class="a-head">11月非农减少6000人，市场仍押注美联储下周加息</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-12-04.html" title="央行12月4日投放8000亿元买断式逆回购，净投放3000亿元">
+          <span class="a-date">2026.12.04 <em>FRI</em></span>
+          <span class="a-head">央行12月4日投放8000亿元买断式逆回购，净投放3000亿元</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-12-03.html" title="10年期美债收益率回到5.06%，掉期市场押注明年底前至少加息三次">
+          <span class="a-date">2026.12.03 <em>THU</em></span>
+          <span class="a-head">10年期美债收益率回到5.06%，掉期市场押注明年底前至少加息三次</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-12-02.html" title="欧元区 11 月通胀降到 3.7%，核心 2.4% 回到 2 月水平">
+          <span class="a-date">2026.12.02 <em>WED</em></span>
+          <span class="a-head">欧元区 11 月通胀降到 3.7%，核心 2.4% 回到 2 月水平</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-12-01.html" title="植田和男：政策利率 1.25%，12 月会议继续判断加息">
+          <span class="a-date">2026.12.01 <em>TUE</em></span>
+          <span class="a-head">植田和男：政策利率 1.25%，12 月会议继续判断加息</span>
+        </a>
+      </details>
+      <details class="archive-month">
+        <summary><span>2026 年 11 月</span><span class="am-count">29</span></summary>
+        <a class="archive-link" href="daily-economy/web/2026-11-30.html" title="韩国 10.76 万亿韩元稳市基金启动催缴，触发线仍停在 KOSPI 1,500 点">
+          <span class="a-date">2026.11.30 <em>MON</em></span>
+          <span class="a-head">韩国 10.76 万亿韩元稳市基金启动催缴，触发线仍停在 KOSPI 1,500 点</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-29.html" title="标普下调法国评级展望至“负面”，2026 年赤字率 5.5%、2027 年 5.3%">
+          <span class="a-date">2026.11.29 <em>SUN</em></span>
+          <span class="a-head">标普下调法国评级展望至“负面”，2026 年赤字率 5.5%、2027 年 5.3%</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-28.html" title="国常会首提“国家队”稳市，A 股成交 2.02 万亿元、创业板指涨 11.61%">
+          <span class="a-date">2026.11.28 <em>SAT</em></span>
+          <span class="a-head">国常会首提“国家队”稳市，A 股成交 2.02 万亿元、创业板指涨 11.61%</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-27.html" title="英国央行再降银行资本要求 30 个基点，称可释放约 1000 亿英镑放贷能力">
+          <span class="a-date">2026.11.27 <em>FRI</em></span>
+          <span class="a-head">英国央行再降银行资本要求 30 个基点，称可释放约 1000 亿英镑放贷能力</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-26.html" title="美国 10 月核心 PCE 同比 3.3%、创 2023 年 11 月以来新高，市场把 12 月加息买成定局">
+          <span class="a-date">2026.11.26 <em>THU</em></span>
+          <span class="a-head">美国 10 月核心 PCE 同比 3.3%、创 2023 年 11 月以来新高，市场把 12 月加息买成定局</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-25.html" title="央行 11 月 25 日投放 5000 亿元 7 天期逆回购与 8000 亿元 MLF，中长期净回笼 2000 亿元">
+          <span class="a-date">2026.11.25 <em>WED</em></span>
+          <span class="a-head">央行 11 月 25 日投放 5000 亿元 7 天期逆回购与 8000 亿元 MLF，中长期净回笼 2000 亿元</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-24.html" title="三季度末险资运用余额 41.63 万亿元，债券占比升至 51.5%、单季增持逾 8000 亿元">
+          <span class="a-date">2026.11.24 <em>TUE</em></span>
+          <span class="a-head">三季度末险资运用余额 41.63 万亿元，债券占比升至 51.5%、单季增持逾 8000 亿元</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-23.html" title="融资保证金比例下限调回 80%、11 月 30 日施行，同日创业板做市商征求意见、沪深交易所新增降费 27.58 亿元">
+          <span class="a-date">2026.11.23 <em>MON</em></span>
+          <span class="a-head">融资保证金比例下限调回 80%、11 月 30 日施行，同日创业板做市商征求意见、沪深交易所新增降费 27.58 亿元</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-22.html" title="现货黄金贴近 3500 美元、创近 14 个月新低，国内品牌金饰单克较年内高点回落超 600 元">
+          <span class="a-date">2026.11.22 <em>SUN</em></span>
+          <span class="a-head">现货黄金贴近 3500 美元、创近 14 个月新低，国内品牌金饰单克较年内高点回落超 600 元</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-21.html" title="纳指跌 5.28%、英伟达跌约 14%，道指与标普 500 较近期高点回落逾 10% 进入回调区间">
+          <span class="a-date">2026.11.21 <em>SAT</em></span>
+          <span class="a-head">纳指跌 5.28%、英伟达跌约 14%，道指与标普 500 较近期高点回落逾 10% 进入回调区间</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-20.html" title="11 月 LPR 连续第 18 个月不变：1 年期 3.0%、5 年期以上 3.5%，隔夜操作利率仍是 1.25%">
+          <span class="a-date">2026.11.20 <em>FRI</em></span>
+          <span class="a-head">11 月 LPR 连续第 18 个月不变：1 年期 3.0%、5 年期以上 3.5%，隔夜操作利率仍是 1.25%</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-19.html" title="美联储 10 月会议纪要：几乎所有与会者认为未来数月仍需加息，两名与会者提出 12 月可考虑超过 25 个基点">
+          <span class="a-date">2026.11.19 <em>THU</em></span>
+          <span class="a-head">美联储 10 月会议纪要：几乎所有与会者认为未来数月仍需加息，两名与会者提出 12 月可考虑超过 25 个基点</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-18.html" title="央行投放 7002 亿元隔夜逆回购、利率 1.25%，对冲 7140 亿元到期后净回笼 138 亿元">
+          <span class="a-date">2026.11.18 <em>WED</em></span>
+          <span class="a-head">央行投放 7002 亿元隔夜逆回购、利率 1.25%，对冲 7140 亿元到期后净回笼 138 亿元</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-17.html" title="10 月规上工业增加值增 4.8%、固定资产投资同比降 8.1%，PPI 涨 5.7% 而 CPI 只涨 0.7%">
+          <span class="a-date">2026.11.17 <em>TUE</em></span>
+          <span class="a-head">10 月规上工业增加值增 4.8%、固定资产投资同比降 8.1%，PPI 涨 5.7% 而 CPI 只涨 0.7%</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-16.html" title="霍尔木兹海峡封锁未解：两艘油轮触雷起火，全球化肥价格已比冲突前高约 30%">
+          <span class="a-date">2026.11.16 <em>MON</em></span>
+          <span class="a-head">霍尔木兹海峡封锁未解：两艘油轮触雷起火，全球化肥价格已比冲突前高约 30%</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-15.html" title="10 月末社融存量同比增 7.2%、M2 增 7.1%，前 10 个月社融增量比去年同期少 2.29 万亿元">
+          <span class="a-date">2026.11.15 <em>SUN</em></span>
+          <span class="a-head">10 月末社融存量同比增 7.2%、M2 增 7.1%，前 10 个月社融增量比去年同期少 2.29 万亿元</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-13.html" title="证监会副主席：第三批互换便利已操作 1000 亿元，中长期资金年初以来净买入 A 股超 6000 亿元">
+          <span class="a-date">2026.11.13 <em>FRI</em></span>
+          <span class="a-head">证监会副主席：第三批互换便利已操作 1000 亿元，中长期资金年初以来净买入 A 股超 6000 亿元</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-12.html" title="央行三季度报告：贷款定价基准要从单一参考 LPR 转向多元，DR001 前三季度均值 1.34%">
+          <span class="a-date">2026.11.12 <em>THU</em></span>
+          <span class="a-head">央行三季度报告：贷款定价基准要从单一参考 LPR 转向多元，DR001 前三季度均值 1.34%</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-11.html" title="美国 10 月 CPI 环比涨 0.4% 超预期：市场把 12 月加息定价到 100%">
+          <span class="a-date">2026.11.11 <em>WED</em></span>
+          <span class="a-head">美国 10 月 CPI 环比涨 0.4% 超预期：市场把 12 月加息定价到 100%</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-10.html" title="央行隔夜逆回购连续净回笼：11 月 10 日投放 1,900 亿元，11 月 MLF 与买断式合计到期 1.8 万亿元">
+          <span class="a-date">2026.11.10 <em>TUE</em></span>
+          <span class="a-head">央行隔夜逆回购连续净回笼：11 月 10 日投放 1,900 亿元，11 月 MLF 与买断式合计到期 1.8 万亿元</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-09.html" title="10 月 CPI 同比涨 0.7%、PPI 同比涨 5.7%，剪刀差 5 个百分点">
+          <span class="a-date">2026.11.09 <em>MON</em></span>
+          <span class="a-head">10 月 CPI 同比涨 0.7%、PPI 同比涨 5.7%，剪刀差 5 个百分点</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-08.html" title="两部门集中整治网上金融「黑灰产」，点名反催收、代理退保、征信修复三类账号">
+          <span class="a-date">2026.11.08 <em>SUN</em></span>
+          <span class="a-head">两部门集中整治网上金融「黑灰产」，点名反催收、代理退保、征信修复三类账号</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-07.html" title="美国 10 月非农新增 16.5 万、失业率 4.1%，12 月加息概率升到 76.8%">
+          <span class="a-date">2026.11.07 <em>SAT</em></span>
+          <span class="a-head">美国 10 月非农新增 16.5 万、失业率 4.1%，12 月加息概率升到 76.8%</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-06.html" title="美股 11 月 5 日暴跌：纳指跌 5.52%，道指跌 1833 点">
+          <span class="a-date">2026.11.06 <em>FRI</em></span>
+          <span class="a-head">美股 11 月 5 日暴跌：纳指跌 5.52%，道指跌 1833 点</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-05.html" title="民主党夺回参众两院：NBC 预测众议院 258 席，参议院夺下 7 个共和党席位">
+          <span class="a-date">2026.11.05 <em>THU</em></span>
+          <span class="a-head">民主党夺回参众两院：NBC 预测众议院 258 席，参议院夺下 7 个共和党席位</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-04.html" title="澳联储加息 25 个基点至 4.85%，6 比 3 通过、通胀峰值上修至 4.5%">
+          <span class="a-date">2026.11.04 <em>WED</em></span>
+          <span class="a-head">澳联储加息 25 个基点至 4.85%，6 比 3 通过、通胀峰值上修至 4.5%</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-03.html" title="央行上调外汇存款准备金率 2 个百分点：4% 到 6%，11 月 15 日起实施">
+          <span class="a-date">2026.11.03 <em>TUE</em></span>
+          <span class="a-head">央行上调外汇存款准备金率 2 个百分点：4% 到 6%，11 月 15 日起实施</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-02.html" title="财政部提前下达 2027 年部分新增地方债限额：上限 60%，1 月即可发债">
+          <span class="a-date">2026.11.02 <em>MON</em></span>
+          <span class="a-head">财政部提前下达 2027 年部分新增地方债限额：上限 60%，1 月即可发债</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-01.html" title="10 月 PMI 49.3%：生产与新订单同时回落，价格指数仍在扩张区间">
+          <span class="a-date">2026.11.01 <em>SUN</em></span>
+          <span class="a-head">10 月 PMI 49.3%：生产与新订单同时回落，价格指数仍在扩张区间</span>
+        </a>
+      </details>
+      <details class="archive-month">
+        <summary><span>2026 年 10 月</span><span class="am-count">02</span></summary>
+        <a class="archive-link" href="daily-economy/web/2026-10-31.html" title="央行把政策利率锚在隔夜：11 月 2 日起每日招标 1.25% 逆回购">
+          <span class="a-date">2026.10.31 <em>SAT</em></span>
+          <span class="a-head">央行把政策利率锚在隔夜：11 月 2 日起每日招标 1.25% 逆回购</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-10-30.html" title="月末的 1 万亿：央行用隔夜工具补缺口，而不是降准">
+          <span class="a-date">2026.10.30 <em>FRI</em></span>
+          <span class="a-head">月末的 1 万亿：央行用隔夜工具补缺口，而不是降准</span>
+        </a>
+      </details>
+        </div>
+        <div class="archive-lang" data-lang="en" hidden>
+      <details class="archive-month" open>
+        <summary><span>December 2026</span><span class="am-count">05</span></summary>
+        <a class="archive-link is-current" href="daily-economy/web/2026-12-05-en.html" title="Payrolls fall by 6,000, but the Fed is still priced to hike">
+          <span class="a-date">2026.12.05 <em>SAT</em></span>
+          <span class="a-head">Payrolls fall by 6,000, but the Fed is still priced to hike</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-12-04-en.html" title="PBoC to conduct 800 billion yuan of three-month repos, adding 300 billion net">
+          <span class="a-date">2026.12.04 <em>FRI</em></span>
+          <span class="a-head">PBoC to conduct 800 billion yuan of three-month repos, adding 300 billion net</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-12-03-en.html" title="Ten-year Treasury yield climbs back to 5.06% as swaps price three hikes">
+          <span class="a-date">2026.12.03 <em>THU</em></span>
+          <span class="a-head">Ten-year Treasury yield climbs back to 5.06% as swaps price three hikes</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-12-02-en.html" title="Euro-area inflation falls to 3.7% as energy costs retreat">
+          <span class="a-date">2026.12.02 <em>WED</em></span>
+          <span class="a-head">Euro-area inflation falls to 3.7% as energy costs retreat</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-12-01-en.html" title="Ueda keeps the BOJ on a hiking path, with the policy rate at 1.25%">
+          <span class="a-date">2026.12.01 <em>TUE</em></span>
+          <span class="a-head">Ueda keeps the BOJ on a hiking path, with the policy rate at 1.25%</span>
+        </a>
+      </details>
+      <details class="archive-month">
+        <summary><span>November 2026</span><span class="am-count">29</span></summary>
+        <a class="archive-link" href="daily-economy/web/2026-11-30-en.html" title="Korea calls in KRW10.76tn for its stock backstop, with the trigger still at KOSPI 1,500">
+          <span class="a-date">2026.11.30 <em>MON</em></span>
+          <span class="a-head">Korea calls in KRW10.76tn for its stock backstop, with the trigger still at KOSPI 1,500</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-29-en.html" title="S&amp;P cuts France’s outlook to negative, with the deficit at 5.5% this year and 5.3% in 2027">
+          <span class="a-date">2026.11.29 <em>SUN</em></span>
+          <span class="a-head">S&amp;P cuts France’s outlook to negative, with the deficit at 5.5% this year and 5.3% in 2027</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-28-en.html" title="Beijing deploys the “national team” to put a floor under A-shares; ChiNext jumps 11.61% on Rmb2.02tn turnover">
+          <span class="a-date">2026.11.28 <em>SAT</em></span>
+          <span class="a-head">Beijing deploys the “national team” to put a floor under A-shares; ChiNext jumps 11.61% on Rmb2.02tn turnover</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-27-en.html" title="Bank of England cuts bank capital requirements by 30bp and says it can free about £100bn for lending">
+          <span class="a-date">2026.11.27 <em>FRI</em></span>
+          <span class="a-head">Bank of England cuts bank capital requirements by 30bp and says it can free about £100bn for lending</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-26-en.html" title="US core PCE rises to 3.3% in October, a near three-year high, as markets price a December hike">
+          <span class="a-date">2026.11.26 <em>THU</em></span>
+          <span class="a-head">US core PCE rises to 3.3% in October, a near three-year high, as markets price a December hike</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-25-en.html" title="PBOC to inject Rmb500bn of seven-day repos and Rmb800bn of MLF on November 25, draining Rmb200bn of long-term liquidity">
+          <span class="a-date">2026.11.25 <em>WED</em></span>
+          <span class="a-head">PBOC to inject Rmb500bn of seven-day repos and Rmb800bn of MLF on November 25, draining Rmb200bn of long-term liquidity</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-24-en.html" title="Insurers&#39; investable assets reach Rmb41.63tn, with bonds at 51.5% and a Rmb800bn quarterly build">
+          <span class="a-date">2026.11.24 <em>TUE</em></span>
+          <span class="a-head">Insurers&#39; investable assets reach Rmb41.63tn, with bonds at 51.5% and a Rmb800bn quarterly build</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-23-en.html" title="Margin ratio cut back to 80% from November 30, with ChiNext market makers floated and Rmb2.758bn of new fee cuts">
+          <span class="a-date">2026.11.23 <em>MON</em></span>
+          <span class="a-head">Margin ratio cut back to 80% from November 30, with ChiNext market makers floated and Rmb2.758bn of new fee cuts</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-22-en.html" title="Spot gold slides to about $3,500, a 14-month low, as Chinese jewellery tags fall just over Rmb600 a gram from the peak">
+          <span class="a-date">2026.11.22 <em>SUN</em></span>
+          <span class="a-head">Spot gold slides to about $3,500, a 14-month low, as Chinese jewellery tags fall just over Rmb600 a gram from the peak</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-21-en.html" title="Nasdaq falls 5.28% and Nvidia about 14%, leaving the Dow and S&amp;P 500 more than 10% below their recent highs">
+          <span class="a-date">2026.11.21 <em>SAT</em></span>
+          <span class="a-head">Nasdaq falls 5.28% and Nvidia about 14%, leaving the Dow and S&amp;P 500 more than 10% below their recent highs</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-20-en.html" title="China leaves the LPR unchanged for an 18th month at 3.0% and 3.5%, with overnight repo still at 1.25%">
+          <span class="a-date">2026.11.20 <em>FRI</em></span>
+          <span class="a-head">China leaves the LPR unchanged for an 18th month at 3.0% and 3.5%, with overnight repo still at 1.25%</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-19-en.html" title="Fed minutes: almost every official saw further hikes ahead, and two floated more than 25 basis points in December">
+          <span class="a-date">2026.11.19 <em>THU</em></span>
+          <span class="a-head">Fed minutes: almost every official saw further hikes ahead, and two floated more than 25 basis points in December</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-18-en.html" title="PBOC injects Rmb700.2bn of overnight cash at 1.25% and drains Rmb13.8bn net against Rmb714bn of maturities">
+          <span class="a-date">2026.11.18 <em>WED</em></span>
+          <span class="a-head">PBOC injects Rmb700.2bn of overnight cash at 1.25% and drains Rmb13.8bn net against Rmb714bn of maturities</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-17-en.html" title="October industrial output grows 4.8% while fixed investment falls 8.1%, and producer prices outrun consumer prices by five points">
+          <span class="a-date">2026.11.17 <em>TUE</em></span>
+          <span class="a-head">October industrial output grows 4.8% while fixed investment falls 8.1%, and producer prices outrun consumer prices by five points</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-16-en.html" title="Hormuz stays shut: two tankers hit mines, and fertiliser prices are already about 30% above pre-war levels">
+          <span class="a-date">2026.11.16 <em>MON</em></span>
+          <span class="a-head">Hormuz stays shut: two tankers hit mines, and fertiliser prices are already about 30% above pre-war levels</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-15-en.html" title="Social financing stock grows 7.2% and M2 7.1%, but ten-month issuance is Rmb2.29trn below last year">
+          <span class="a-date">2026.11.15 <em>SUN</em></span>
+          <span class="a-head">Social financing stock grows 7.2% and M2 7.1%, but ten-month issuance is Rmb2.29trn below last year</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-13-en.html" title="CSRC: Rmb100bn of the third swap facility is deployed as long-term money buys over Rmb600bn of A-shares">
+          <span class="a-date">2026.11.13 <em>FRI</em></span>
+          <span class="a-head">CSRC: Rmb100bn of the third swap facility is deployed as long-term money buys over Rmb600bn of A-shares</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-12-en.html" title="PBOC Q3 report: loan pricing to move beyond a single LPR reference as DR001 averages 1.34%">
+          <span class="a-date">2026.11.12 <em>THU</em></span>
+          <span class="a-head">PBOC Q3 report: loan pricing to move beyond a single LPR reference as DR001 averages 1.34%</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-11-en.html" title="US October CPI rises 0.4% m/m, above forecasts: markets price a December hike at 100%">
+          <span class="a-date">2026.11.11 <em>WED</em></span>
+          <span class="a-head">US October CPI rises 0.4% m/m, above forecasts: markets price a December hike at 100%</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-10-en.html" title="Overnight reverse repos keep draining: RMB 190bn lent on November 10, with RMB 1.8tn of MLF and outright repos maturing in November">
+          <span class="a-date">2026.11.10 <em>TUE</em></span>
+          <span class="a-head">Overnight reverse repos keep draining: RMB 190bn lent on November 10, with RMB 1.8tn of MLF and outright repos maturing in November</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-09-en.html" title="China&#39;s October CPI rises 0.7% y/y and PPI 5.7%, a five-point scissors gap">
+          <span class="a-date">2026.11.09 <em>MON</em></span>
+          <span class="a-head">China&#39;s October CPI rises 0.7% y/y and PPI 5.7%, a five-point scissors gap</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-08-en.html" title="Two regulators target online financial black markets, naming debt-avoidance, insurance-refund and credit-repair accounts">
+          <span class="a-date">2026.11.08 <em>SUN</em></span>
+          <span class="a-head">Two regulators target online financial black markets, naming debt-avoidance, insurance-refund and credit-repair accounts</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-07-en.html" title="US payrolls add 165,000 in October, unemployment falls to 4.1% and December hike odds reach 76.8%">
+          <span class="a-date">2026.11.07 <em>SAT</em></span>
+          <span class="a-head">US payrolls add 165,000 in October, unemployment falls to 4.1% and December hike odds reach 76.8%</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-06-en.html" title="US stocks crash on November 5: Nasdaq down 5.52%, Dow down 1,833 points">
+          <span class="a-date">2026.11.06 <em>FRI</em></span>
+          <span class="a-head">US stocks crash on November 5: Nasdaq down 5.52%, Dow down 1,833 points</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-05-en.html" title="Democrats win both chambers of Congress: 258 House seats projected, at least seven Senate seats flipped">
+          <span class="a-date">2026.11.05 <em>THU</em></span>
+          <span class="a-head">Democrats win both chambers of Congress: 258 House seats projected, at least seven Senate seats flipped</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-04-en.html" title="RBA raises the cash rate to 4.85% on a 6-3 vote and lifts its inflation peak to 4.5%">
+          <span class="a-date">2026.11.04 <em>WED</em></span>
+          <span class="a-head">RBA raises the cash rate to 4.85% on a 6-3 vote and lifts its inflation peak to 4.5%</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-03-en.html" title="The PBOC lifts the FX deposit reserve ratio to 6% from 4%, effective November 15">
+          <span class="a-date">2026.11.03 <em>TUE</em></span>
+          <span class="a-head">The PBOC lifts the FX deposit reserve ratio to 6% from 4%, effective November 15</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-02-en.html" title="Beijing brings the 2027 local-bond quota forward: 60% cap, issuance from January">
+          <span class="a-date">2026.11.02 <em>MON</em></span>
+          <span class="a-head">Beijing brings the 2027 local-bond quota forward: 60% cap, issuance from January</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-11-01-en.html" title="October PMI at 49.3: output and orders both fall, while prices stay in expansion">
+          <span class="a-date">2026.11.01 <em>SUN</em></span>
+          <span class="a-head">October PMI at 49.3: output and orders both fall, while prices stay in expansion</span>
+        </a>
+      </details>
+      <details class="archive-month">
+        <summary><span>October 2026</span><span class="am-count">02</span></summary>
+        <a class="archive-link" href="daily-economy/web/2026-10-31-en.html" title="The PBoC re-anchors policy at overnight: 1.25% reverse repos, every working day from November 2">
+          <span class="a-date">2026.10.31 <em>SAT</em></span>
+          <span class="a-head">The PBoC re-anchors policy at overnight: 1.25% reverse repos, every working day from November 2</span>
+        </a>
+        <a class="archive-link" href="daily-economy/web/2026-10-30-en.html" title="RMB 1 trillion overnight: the PBoC bridges month-end without cutting rates">
+          <span class="a-date">2026.10.30 <em>FRI</em></span>
+          <span class="a-head">RMB 1 trillion overnight: the PBoC bridges month-end without cutting rates</span>
+        </a>
+      </details>
+        </div>
+      </div>
+
+      <div class="archive-section" data-archive-section="education" hidden>
+        <div class="archive-lang" data-lang="zh">
+      <details class="archive-month" open>
+        <summary><span>2026 年 12 月</span><span class="am-count">05</span></summary>
+        <a class="archive-link is-current" href="daily-education/web/2026-12-05.html" title="高中适龄人口 2029 年达峰，基础教育 17 项任务先补学位">
+          <span class="a-date">2026.12.05 <em>SAT</em></span>
+          <span class="a-head">高中适龄人口 2029 年达峰，基础教育 17 项任务先补学位</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-12-04.html" title="英国国际生源减少 15%，高校收入缺口约 10 亿英镑">
+          <span class="a-date">2026.12.04 <em>FRI</em></span>
+          <span class="a-head">英国国际生源减少 15%，高校收入缺口约 10 亿英镑</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-12-03.html" title="中办国办印发基础教育意见，中小学每天一节体育课">
+          <span class="a-date">2026.12.03 <em>THU</em></span>
+          <span class="a-head">中办国办印发基础教育意见，中小学每天一节体育课</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-12-02.html" title="济南多所学校推出“无作业日”，山东把它写进省级改革文件">
+          <span class="a-date">2026.12.02 <em>WED</em></span>
+          <span class="a-head">济南多所学校推出“无作业日”，山东把它写进省级改革文件</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-12-01.html" title="中小学生 AI 素养有了 12 项指标，教育部要求纳入综合素质评价">
+          <span class="a-date">2026.12.01 <em>TUE</em></span>
+          <span class="a-head">中小学生 AI 素养有了 12 项指标，教育部要求纳入综合素质评价</span>
+        </a>
+      </details>
+      <details class="archive-month">
+        <summary><span>2026 年 11 月</span><span class="am-count">27</span></summary>
+        <a class="archive-link" href="daily-education/web/2026-11-30.html" title="吉水把 8 个义务教育集团办到乡镇，168 所村小撤并、800 余名孩子受益">
+          <span class="a-date">2026.11.30 <em>MON</em></span>
+          <span class="a-head">吉水把 8 个义务教育集团办到乡镇，168 所村小撤并、800 余名孩子受益</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-29.html" title="兴平民办小学“卖惨”募捐被查，86 名学生已分流，5 名相关负责人被立案">
+          <span class="a-date">2026.11.29 <em>SUN</em></span>
+          <span class="a-head">兴平民办小学“卖惨”募捐被查，86 名学生已分流，5 名相关负责人被立案</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-28.html" title="内蒙古下达约 5.16 亿元边境基础教育资金，国门学校建设占 5473 万元">
+          <span class="a-date">2026.11.28 <em>SAT</em></span>
+          <span class="a-head">内蒙古下达约 5.16 亿元边境基础教育资金，国门学校建设占 5473 万元</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-27.html" title="五部门印发技工教育意见，十五五培养 200 万高技能人才、毕业去向落实率 97% 以上">
+          <span class="a-date">2026.11.27 <em>FRI</em></span>
+          <span class="a-head">五部门印发技工教育意见，十五五培养 200 万高技能人才、毕业去向落实率 97% 以上</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-26.html" title="山东公布 22 条基础教育综合改革意见：2030 年高中阶段完成率 92%，指标到校不低于 70%，逐步取消普高录取最低控制线">
+          <span class="a-date">2026.11.26 <em>THU</em></span>
+          <span class="a-head">山东公布 22 条基础教育综合改革意见：2030 年高中阶段完成率 92%，指标到校不低于 70%，逐步取消普高录取最低控制线</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-25.html" title="中英教育部长磋商会时隔九年重启：设三个工作组，签署覆盖九大领域的教育合作协议">
+          <span class="a-date">2026.11.25 <em>WED</em></span>
+          <span class="a-head">中英教育部长磋商会时隔九年重启：设三个工作组，签署覆盖九大领域的教育合作协议</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-24.html" title="教育部就《教材管理条例（征求意见稿）》公开征求意见：8 章 67 条，教材首次纳入专门行政法规">
+          <span class="a-date">2026.11.24 <em>TUE</em></span>
+          <span class="a-head">教育部就《教材管理条例（征求意见稿）》公开征求意见：8 章 67 条，教材首次纳入专门行政法规</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-23.html" title="湖南五部门印发「人工智能＋教育」实施方案：18 项任务，2030 年建成贯通各学段的体系">
+          <span class="a-date">2026.11.23 <em>MON</em></span>
+          <span class="a-head">湖南五部门印发「人工智能＋教育」实施方案：18 项任务，2030 年建成贯通各学段的体系</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-22.html" title="福建学前教育报告：6470 所幼儿园、101.5 万在园幼儿，普惠性幼儿园覆盖率 95.19%">
+          <span class="a-date">2026.11.22 <em>SUN</em></span>
+          <span class="a-head">福建学前教育报告：6470 所幼儿园、101.5 万在园幼儿，普惠性幼儿园覆盖率 95.19%</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-21.html" title="国开行完成 2026 年度助学贷款发放：753 万名学生拿到 1163 亿元">
+          <span class="a-date">2026.11.21 <em>SAT</em></span>
+          <span class="a-head">国开行完成 2026 年度助学贷款发放：753 万名学生拿到 1163 亿元</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-20.html" title="2027 届高校毕业生规模预计 1299 万人：五方联合开会，部署五项举措">
+          <span class="a-date">2026.11.20 <em>FRI</em></span>
+          <span class="a-head">2027 届高校毕业生规模预计 1299 万人：五方联合开会，部署五项举措</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-19.html" title="天津大学三个「博士+硕士」双学位项目获批：每项首批约 5 人，校内二次遴选">
+          <span class="a-date">2026.11.19 <em>THU</em></span>
+          <span class="a-head">天津大学三个「博士+硕士」双学位项目获批：每项首批约 5 人，校内二次遴选</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-18.html" title="美国联邦法官整体撤销「固定停留期」规章：留学生 D/S 保留，转学与读第二学位不受限">
+          <span class="a-date">2026.11.18 <em>WED</em></span>
+          <span class="a-head">美国联邦法官整体撤销「固定停留期」规章：留学生 D/S 保留，转学与读第二学位不受限</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-17.html" title="四部门给每所中小学、幼儿园配健康副校（园）长：不坐班不占编，一学期到校至少 4 次">
+          <span class="a-date">2026.11.17 <em>TUE</em></span>
+          <span class="a-head">四部门给每所中小学、幼儿园配健康副校（园）长：不坐班不占编，一学期到校至少 4 次</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-16.html" title="河南把公办学校食堂收回自营：1.2 万所学校统一采购，食材成本降 31.5%">
+          <span class="a-date">2026.11.16 <em>MON</em></span>
+          <span class="a-head">河南把公办学校食堂收回自营：1.2 万所学校统一采购，食材成本降 31.5%</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-15.html" title="2027 年研考报名 347 万人：12 月 19 日至 20 日考试，教育部部署命题安全与考场安防">
+          <span class="a-date">2026.11.15 <em>SUN</em></span>
+          <span class="a-head">2027 年研考报名 347 万人：12 月 19 日至 20 日考试，教育部部署命题安全与考场安防</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-13.html" title="人社部就《技能人才评价条例》公开征求意见：7 章 63 条，技能等级扩至 8 级，12 月 12 日截止">
+          <span class="a-date">2026.11.13 <em>FRI</em></span>
+          <span class="a-head">人社部就《技能人才评价条例》公开征求意见：7 章 63 条，技能等级扩至 8 级，12 月 12 日截止</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-12.html" title="人社部等 7 部门印发《工程技术人员继续教育规定》：6 章 29 条，学时全国有效，2027 年 1 月 1 日施行">
+          <span class="a-date">2026.11.12 <em>THU</em></span>
+          <span class="a-head">人社部等 7 部门印发《工程技术人员继续教育规定》：6 章 29 条，学时全国有效，2027 年 1 月 1 日施行</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-11.html" title="发改委：幼儿园、小学、初中学龄人口已过峰，普通高中和高等教育学位要跟着人走">
+          <span class="a-date">2026.11.11 <em>WED</em></span>
+          <span class="a-head">发改委：幼儿园、小学、初中学龄人口已过峰，普通高中和高等教育学位要跟着人走</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-10.html" title="乡村振兴高校招生专项落定：160 个国家帮扶县加 390 个省级，2030 年招生起执行">
+          <span class="a-date">2026.11.10 <em>TUE</em></span>
+          <span class="a-head">乡村振兴高校招生专项落定：160 个国家帮扶县加 390 个省级，2030 年招生起执行</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-09.html" title="义乌用「潮汐学校」接住学位排浪：已新增 7,650 个学位，未来 5 年再落 14 所">
+          <span class="a-date">2026.11.09 <em>MON</em></span>
+          <span class="a-head">义乌用「潮汐学校」接住学位排浪：已新增 7,650 个学位，未来 5 年再落 14 所</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-08.html" title="多地中小学延迟到校、取消早读：江阴高中 7:20 到校，成都一小学 8:40，重庆低年级第一节课 9:45">
+          <span class="a-date">2026.11.08 <em>SUN</em></span>
+          <span class="a-head">多地中小学延迟到校、取消早读：江阴高中 7:20 到校，成都一小学 8:40，重庆低年级第一节课 9:45</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-07.html" title="中国社会科学院大学成立全国首个冷门绝学学院，牵头 80 余家单位组建联盟">
+          <span class="a-date">2026.11.07 <em>SAT</em></span>
+          <span class="a-head">中国社会科学院大学成立全国首个冷门绝学学院，牵头 80 余家单位组建联盟</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-06.html" title="四川印发中小学教辅管理细则：一科一辅、12 月 5 日施行">
+          <span class="a-date">2026.11.06 <em>FRI</em></span>
+          <span class="a-head">四川印发中小学教辅管理细则：一科一辅、12 月 5 日施行</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-05.html" title="教育部发布 2027 年高考报名防骗预警：四类高发骗局，只认省级考试院一个入口">
+          <span class="a-date">2026.11.05 <em>THU</em></span>
+          <span class="a-head">教育部发布 2027 年高考报名防骗预警：四类高发骗局，只认省级考试院一个入口</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-04.html" title="江苏公示 2026 年学士学位授予权增列名单：3 个单位、17 个专业，职业本科占 12 个">
+          <span class="a-date">2026.11.04 <em>WED</em></span>
+          <span class="a-head">江苏公示 2026 年学士学位授予权增列名单：3 个单位、17 个专业，职业本科占 12 个</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-03.html" title="教育部「扶光计划」在广西启动：14 个市、20 个县、60 所学校">
+          <span class="a-date">2026.11.03 <em>TUE</em></span>
+          <span class="a-head">教育部「扶光计划」在广西启动：14 个市、20 个县、60 所学校</span>
+        </a>
+      </details>
+        </div>
+        <div class="archive-lang" data-lang="en" hidden>
+      <details class="archive-month" open>
+        <summary><span>December 2026</span><span class="am-count">05</span></summary>
+        <a class="archive-link is-current" href="daily-education/web/2026-12-05-en.html" title="High-school enrolment is set to peak in 2029. The plan&#39;s first job is more places.">
+          <span class="a-date">2026.12.05 <em>SAT</em></span>
+          <span class="a-head">High-school enrolment is set to peak in 2029. The plan&#39;s first job is more places.</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-12-04-en.html" title="UK international recruitment falls 15%, leaving a £1bn hole in university income">
+          <span class="a-date">2026.12.04 <em>FRI</em></span>
+          <span class="a-head">UK international recruitment falls 15%, leaving a £1bn hole in university income</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-12-03-en.html" title="Beijing orders a daily PE lesson as it rewrites basic-education rules">
+          <span class="a-date">2026.12.03 <em>THU</em></span>
+          <span class="a-head">Beijing orders a daily PE lesson as it rewrites basic-education rules</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-12-02-en.html" title="Jinan schools try a homework-free day as Shandong writes it into a reform plan">
+          <span class="a-date">2026.12.02 <em>WED</em></span>
+          <span class="a-head">Jinan schools try a homework-free day as Shandong writes it into a reform plan</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-12-01-en.html" title="China sets 12 AI-literacy benchmarks for schools and adds them to student evaluation">
+          <span class="a-date">2026.12.01 <em>TUE</em></span>
+          <span class="a-head">China sets 12 AI-literacy benchmarks for schools and adds them to student evaluation</span>
+        </a>
+      </details>
+      <details class="archive-month">
+        <summary><span>November 2026</span><span class="am-count">27</span></summary>
+        <a class="archive-link" href="daily-education/web/2026-11-30-en.html" title="Jishui takes eight school groups into its townships, with 168 village schools merged and 800 children benefiting">
+          <span class="a-date">2026.11.30 <em>MON</em></span>
+          <span class="a-head">Jishui takes eight school groups into its townships, with 168 village schools merged and 800 children benefiting</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-29-en.html" title="A private primary school in Xingping faked hardship to raise money. 86 pupils were moved and five officials face investigation">
+          <span class="a-date">2026.11.29 <em>SUN</em></span>
+          <span class="a-head">A private primary school in Xingping faked hardship to raise money. 86 pupils were moved and five officials face investigation</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-28-en.html" title="Inner Mongolia sends about RMB 516 million to border schools, with RMB 54.73 million for gate schools">
+          <span class="a-date">2026.11.28 <em>SAT</em></span>
+          <span class="a-head">Inner Mongolia sends about RMB 516 million to border schools, with RMB 54.73 million for gate schools</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-27-en.html" title="Five ministries set a 2 million high-skilled target for technical schools and a 97% placement rate">
+          <span class="a-date">2026.11.27 <em>FRI</em></span>
+          <span class="a-head">Five ministries set a 2 million high-skilled target for technical schools and a 97% placement rate</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-26-en.html" title="Shandong publishes 22 measures for basic education: 92% upper-secondary completion by 2030, 70% of places by quota, and the high-school cut-off phased out">
+          <span class="a-date">2026.11.26 <em>THU</em></span>
+          <span class="a-head">Shandong publishes 22 measures for basic education: 92% upper-secondary completion by 2030, 70% of places by quota, and the high-school cut-off phased out</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-25-en.html" title="London and Beijing restart education talks after nine years, with three working groups and a nine-area pact">
+          <span class="a-date">2026.11.25 <em>WED</em></span>
+          <span class="a-head">London and Beijing restart education talks after nine years, with three working groups and a nine-area pact</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-24-en.html" title="Beijing publishes a draft textbook regulation: eight chapters, 67 articles, and a legal regime for the book in every classroom">
+          <span class="a-date">2026.11.24 <em>TUE</em></span>
+          <span class="a-head">Beijing publishes a draft textbook regulation: eight chapters, 67 articles, and a legal regime for the book in every classroom</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-23-en.html" title="Hunan&#39;s five departments issue an AI-in-education plan: 18 tasks, and a system spanning every stage by 2030">
+          <span class="a-date">2026.11.23 <em>MON</em></span>
+          <span class="a-head">Hunan&#39;s five departments issue an AI-in-education plan: 18 tasks, and a system spanning every stage by 2030</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-22-en.html" title="Fujian&#39;s preschool report: 6,470 kindergartens, 1.015 million children, 95.19% affordable coverage">
+          <span class="a-date">2026.11.22 <em>SUN</em></span>
+          <span class="a-head">Fujian&#39;s preschool report: 6,470 kindergartens, 1.015 million children, 95.19% affordable coverage</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-21-en.html" title="China Development Bank finishes 2026 student loans: 7.53 million borrowers, RMB 116.3 billion">
+          <span class="a-date">2026.11.21 <em>SAT</em></span>
+          <span class="a-head">China Development Bank finishes 2026 student loans: 7.53 million borrowers, RMB 116.3 billion</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-20-en.html" title="China expects 12.99 million graduates in 2027 as five central bodies set out a five-part jobs plan">
+          <span class="a-date">2026.11.20 <em>FRI</em></span>
+          <span class="a-head">China expects 12.99 million graduates in 2027 as five central bodies set out a five-part jobs plan</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-19-en.html" title="Tianjin University wins three &quot;PhD plus master&#39;s&quot; dual degrees: about five students each, picked internally">
+          <span class="a-date">2026.11.19 <em>THU</em></span>
+          <span class="a-head">Tianjin University wins three &quot;PhD plus master&#39;s&quot; dual degrees: about five students each, picked internally</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-18-en.html" title="A federal judge vacates the fixed-term visa rule outright: D/S survives, and transfer or a second degree is no longer barred">
+          <span class="a-date">2026.11.18 <em>WED</em></span>
+          <span class="a-head">A federal judge vacates the fixed-term visa rule outright: D/S survives, and transfer or a second degree is no longer barred</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-17-en.html" title="Every school and kindergarten gets a health vice-principal: no office hours, no new post, four visits a term minimum">
+          <span class="a-date">2026.11.17 <em>TUE</em></span>
+          <span class="a-head">Every school and kindergarten gets a health vice-principal: no office hours, no new post, four visits a term minimum</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-16-en.html" title="Henan takes public school canteens back in-house: 12,000 schools on one buying platform, ingredient costs down 31.5%">
+          <span class="a-date">2026.11.16 <em>MON</em></span>
+          <span class="a-head">Henan takes public school canteens back in-house: 12,000 schools on one buying platform, ingredient costs down 31.5%</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-15-en.html" title="3.47 million sign up for China&#39;s 2027 postgraduate exam, sat on December 19 and 20">
+          <span class="a-date">2026.11.15 <em>SUN</em></span>
+          <span class="a-head">3.47 million sign up for China&#39;s 2027 postgraduate exam, sat on December 19 and 20</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-13-en.html" title="China consults on a skills-evaluation regulation: seven chapters, 63 articles and eight grade levels">
+          <span class="a-date">2026.11.13 <em>FRI</em></span>
+          <span class="a-head">China consults on a skills-evaluation regulation: seven chapters, 63 articles and eight grade levels</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-12-en.html" title="Seven ministries set continuing-education rules for engineers: six chapters, 29 articles, hours valid nationwide from January 1, 2027">
+          <span class="a-date">2026.11.12 <em>THU</em></span>
+          <span class="a-head">Seven ministries set continuing-education rules for engineers: six chapters, 29 articles, hours valid nationwide from January 1, 2027</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-11-en.html" title="NDRC: school-age numbers have peaked for kindergartens and compulsory schooling, and senior-high places must follow the children">
+          <span class="a-date">2026.11.11 <em>WED</em></span>
+          <span class="a-head">NDRC: school-age numbers have peaked for kindergartens and compulsory schooling, and senior-high places must follow the children</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-10-en.html" title="Rural-revitalisation admissions track confirmed: 160 national plus 390 provincial counties, applied from 2030">
+          <span class="a-date">2026.11.10 <em>TUE</em></span>
+          <span class="a-head">Rural-revitalisation admissions track confirmed: 160 national plus 390 provincial counties, applied from 2030</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-09-en.html" title="Yiwu&#39;s tidal schools absorb enrolment waves: 7,650 places added, 14 more schools in five years">
+          <span class="a-date">2026.11.09 <em>MON</em></span>
+          <span class="a-head">Yiwu&#39;s tidal schools absorb enrolment waves: 7,650 places added, 14 more schools in five years</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-08-en.html" title="Schools push back arrival and scrap morning reading: Jiangyin high schools at 7:20, a Chengdu primary at 8:40, Chongqing&#39;s youngest at 9:45 for first period">
+          <span class="a-date">2026.11.08 <em>SUN</em></span>
+          <span class="a-head">Schools push back arrival and scrap morning reading: Jiangyin high schools at 7:20, a Chengdu primary at 8:40, Chongqing&#39;s youngest at 9:45 for first period</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-07-en.html" title="UCASS opens the first college for endangered disciplines, with 80-plus institutions in its alliance">
+          <span class="a-date">2026.11.07 <em>SAT</em></span>
+          <span class="a-head">UCASS opens the first college for endangered disciplines, with 80-plus institutions in its alliance</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-06-en.html" title="Sichuan issues school-supplement rules: one set per subject, effective December 5">
+          <span class="a-date">2026.11.06 <em>FRI</em></span>
+          <span class="a-head">Sichuan issues school-supplement rules: one set per subject, effective December 5</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-05-en.html" title="Ministry warns 2027 gaokao applicants: four scam types, one official channel">
+          <span class="a-date">2026.11.05 <em>THU</em></span>
+          <span class="a-head">Ministry warns 2027 gaokao applicants: four scam types, one official channel</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-04-en.html" title="Jiangsu proposes three new degree-granting institutions and 17 majors, most of them vocational">
+          <span class="a-date">2026.11.04 <em>WED</em></span>
+          <span class="a-head">Jiangsu proposes three new degree-granting institutions and 17 majors, most of them vocational</span>
+        </a>
+        <a class="archive-link" href="daily-education/web/2026-11-03-en.html" title="Ministry of Education’s Fujiang programme launches in Guangxi: 14 cities, 20 counties, 60 schools">
+          <span class="a-date">2026.11.03 <em>TUE</em></span>
+          <span class="a-head">Ministry of Education’s Fujiang programme launches in Guangxi: 14 cities, 20 counties, 60 schools</span>
+        </a>
+      </details>
+        </div>
+      </div>
+
+      <div class="archive-section" data-archive-section="psychology" hidden>
+        <div class="archive-lang" data-lang="zh">
+      <details class="archive-month" open>
+        <summary><span>2026 年 12 月</span><span class="am-count">05</span></summary>
+        <a class="archive-link is-current" href="daily-psychology/web/2026-12-05.html" title="模型估算 988 热线等 10 秒约 6% 的来电挂断，等满 1 分钟升到 20%">
+          <span class="a-date">2026.12.05 <em>SAT</em></span>
+          <span class="a-head">模型估算 988 热线等 10 秒约 6% 的来电挂断，等满 1 分钟升到 20%</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-12-04.html" title="410 名住院医师的定位数据里，抑郁症状更重的人第三空间时间少约 9 个百分点">
+          <span class="a-date">2026.12.04 <em>FRI</em></span>
+          <span class="a-head">410 名住院医师的定位数据里，抑郁症状更重的人第三空间时间少约 9 个百分点</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-12-03.html" title="8,427 名中国老人里，只走线下社交的一组，是唯一抑郁症状偏高的一组">
+          <span class="a-date">2026.12.03 <em>THU</em></span>
+          <span class="a-head">8,427 名中国老人里，只走线下社交的一组，是唯一抑郁症状偏高的一组</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-12-02.html" title="64 份报告、60 个研究集群：演奏焦虑与演奏者自评变差相关，旁观者评分几乎看不出">
+          <span class="a-date">2026.12.02 <em>WED</em></span>
+          <span class="a-head">64 份报告、60 个研究集群：演奏焦虑与演奏者自评变差相关，旁观者评分几乎看不出</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-12-01.html" title="30 项研究、14168 名寻求庇护者：营地与集体安置的 PTSD 合并患病率 68.2%">
+          <span class="a-date">2026.12.01 <em>TUE</em></span>
+          <span class="a-head">30 项研究、14168 名寻求庇护者：营地与集体安置的 PTSD 合并患病率 68.2%</span>
+        </a>
+      </details>
+      <details class="archive-month">
+        <summary><span>2026 年 11 月</span><span class="am-count">21</span></summary>
+        <a class="archive-link" href="daily-psychology/web/2026-11-30.html" title="15 项综述覆盖 365 项原始研究：问题性运动与心理病理相关，但没有一条关联达到有说服力">
+          <span class="a-date">2026.11.30 <em>MON</em></span>
+          <span class="a-head">15 项综述覆盖 365 项原始研究：问题性运动与心理病理相关，但没有一条关联达到有说服力</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-29.html" title="1.59 万澳大利亚人里，住房或钱的帮助需求与精神障碍比值比 10.76 相关">
+          <span class="a-date">2026.11.29 <em>SUN</em></span>
+          <span class="a-head">1.59 万澳大利亚人里，住房或钱的帮助需求与精神障碍比值比 10.76 相关</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-28.html" title="5.2 万份伦敦女性病历里，非英国出生与更常经急诊进入精神科相关">
+          <span class="a-date">2026.11.28 <em>SAT</em></span>
+          <span class="a-head">5.2 万份伦敦女性病历里，非英国出生与更常经急诊进入精神科相关</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-27.html" title="23 部门印发心理健康“十五五”规划，2030 年精神卫生专业医师 11 万名、95% 区县有社区康复">
+          <span class="a-date">2026.11.27 <em>FRI</em></span>
+          <span class="a-head">23 部门印发心理健康“十五五”规划，2030 年精神卫生专业医师 11 万名、95% 区县有社区康复</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-26.html" title="1,044 万美国父母过去一年符合 DSM-5 物质使用障碍，只有 16.0% 接受过治疗">
+          <span class="a-date">2026.11.26 <em>THU</em></span>
+          <span class="a-head">1,044 万美国父母过去一年符合 DSM-5 物质使用障碍，只有 16.0% 接受过治疗</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-25.html" title="4,375 名美国大学生：6% 过去一年在线赌球，配对后只剩「酒精后果更多」一项差异">
+          <span class="a-date">2026.11.25 <em>WED</em></span>
+          <span class="a-head">4,375 名美国大学生：6% 过去一年在线赌球，配对后只剩「酒精后果更多」一项差异</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-24.html" title="10,048 名中国青少年三年随访：同时「刷得久」和「停不下」的每多一年，自杀未遂风险高 63%">
+          <span class="a-date">2026.11.24 <em>TUE</em></span>
+          <span class="a-head">10,048 名中国青少年三年随访：同时「刷得久」和「停不下」的每多一年，自杀未遂风险高 63%</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-23.html" title="美国 10–24 岁自杀率 2000–2019 年上升 33.6%：3,079 个县里 3,055 个在涨，2019 年最高的 10 个县有 7 个在阿拉斯加">
+          <span class="a-date">2026.11.23 <em>MON</em></span>
+          <span class="a-head">美国 10–24 岁自杀率 2000–2019 年上升 33.6%：3,079 个县里 3,055 个在涨，2019 年最高的 10 个县有 7 个在阿拉斯加</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-22.html" title="11 万余份问卷里约 11% 的中小学生需要特别关注；10 省 329 所学校的项目培训了 3,730 名同伴支持者，转介 306 人">
+          <span class="a-date">2026.11.22 <em>SUN</em></span>
+          <span class="a-head">11 万余份问卷里约 11% 的中小学生需要特别关注；10 省 329 所学校的项目培训了 3,730 名同伴支持者，转介 306 人</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-21.html" title="中期选举后六周，认为选举自由公正的美国人从 49% 回到 66%：民主党 93%、独立选民 66%，共和党反而从 54% 降到 46%">
+          <span class="a-date">2026.11.21 <em>SAT</em></span>
+          <span class="a-head">中期选举后六周，认为选举自由公正的美国人从 49% 回到 66%：民主党 93%、独立选民 66%，共和党反而从 54% 降到 46%</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-20.html" title="5,200 名德国女性、最长 14 年追踪：激素避孕对幸福感既没有平均影响，个体差异也比想象的小">
+          <span class="a-date">2026.11.20 <em>FRI</em></span>
+          <span class="a-head">5,200 名德国女性、最长 14 年追踪：激素避孕对幸福感既没有平均影响，个体差异也比想象的小</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-19.html" title="138 项研究、35,296 名美加大学生：「不容忍不确定性」每年升 0.65 分，2012 年后升速快了三倍">
+          <span class="a-date">2026.11.19 <em>THU</em></span>
+          <span class="a-head">138 项研究、35,296 名美加大学生：「不容忍不确定性」每年升 0.65 分，2012 年后升速快了三倍</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-18.html" title="3,777 名法国老人、30 年随访：只有长期孤独把痴呆风险推高 38%，偶发孤独没有关联">
+          <span class="a-date">2026.11.18 <em>WED</em></span>
+          <span class="a-head">3,777 名法国老人、30 年随访：只有长期孤独把痴呆风险推高 38%，偶发孤独没有关联</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-17.html" title="10 项研究、3 万余名罪犯的数据：被认为出于道德动机的犯罪，对惩罚的反应更弱">
+          <span class="a-date">2026.11.17 <em>TUE</em></span>
+          <span class="a-head">10 项研究、3 万余名罪犯的数据：被认为出于道德动机的犯罪，对惩罚的反应更弱</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-16.html" title="自闭症与非自闭症成人看同一批电影：组平均的脑反应几乎一样，自闭症参与者彼此之间差得更多，社会脑系统上最明显">
+          <span class="a-date">2026.11.16 <em>MON</em></span>
+          <span class="a-head">自闭症与非自闭症成人看同一批电影：组平均的脑反应几乎一样，自闭症参与者彼此之间差得更多，社会脑系统上最明显</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-15.html" title="255 名 ADHD 儿童的随机试验：延长答题时间、频繁休息、站着上课、低干扰环境，四项便利措施都没改善课堂行为或测验成绩">
+          <span class="a-date">2026.11.15 <em>SUN</em></span>
+          <span class="a-head">255 名 ADHD 儿童的随机试验：延长答题时间、频繁休息、站着上课、低干扰环境，四项便利措施都没改善课堂行为或测验成绩</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-13.html" title="约 2.3 万名成年人、平均 154 天智能戒指数据：睡眠时间越不规律，抑郁与焦虑症状越重">
+          <span class="a-date">2026.11.13 <em>FRI</em></span>
+          <span class="a-head">约 2.3 万名成年人、平均 154 天智能戒指数据：睡眠时间越不规律，抑郁与焦虑症状越重</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-12.html" title="3,816 名中国青少年、相隔五个月两次随访：手机「用出问题」与后来的情绪调节困难相关">
+          <span class="a-date">2026.11.12 <em>THU</em></span>
+          <span class="a-head">3,816 名中国青少年、相隔五个月两次随访：手机「用出问题」与后来的情绪调节困难相关</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-11.html" title="埃塞俄比亚 1,651 名青少年：性别规范与心理困扰之间，直接通路大多没跑通">
+          <span class="a-date">2026.11.11 <em>WED</em></span>
+          <span class="a-head">埃塞俄比亚 1,651 名青少年：性别规范与心理困扰之间，直接通路大多没跑通</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-10.html" title="夏令时少睡一小时，11,000 名员工的模拟钓鱼邮件点击率从 15.56% 升到 17.76%">
+          <span class="a-date">2026.11.10 <em>TUE</em></span>
+          <span class="a-head">夏令时少睡一小时，11,000 名员工的模拟钓鱼邮件点击率从 15.56% 升到 17.76%</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-09.html" title="92 国 5.38 万人调查：心理健康的低点集中在年轻人与高收入国家">
+          <span class="a-date">2026.11.09 <em>MON</em></span>
+          <span class="a-head">92 国 5.38 万人调查：心理健康的低点集中在年轻人与高收入国家</span>
+        </a>
+      </details>
+        </div>
+        <div class="archive-lang" data-lang="en" hidden>
+      <details class="archive-month" open>
+        <summary><span>December 2026</span><span class="am-count">05</span></summary>
+        <a class="archive-link is-current" href="daily-psychology/web/2026-12-05-en.html" title="Modelled estimates put 988 abandonment at about 6% after 10 seconds on hold and 20% at a minute">
+          <span class="a-date">2026.12.05 <em>SAT</em></span>
+          <span class="a-head">Modelled estimates put 988 abandonment at about 6% after 10 seconds on hold and 20% at a minute</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-12-04-en.html" title="In 410 interns, heavier depressive symptoms tracked with about 9 percentage points less time in third places">
+          <span class="a-date">2026.12.04 <em>FRI</em></span>
+          <span class="a-head">In 410 interns, heavier depressive symptoms tracked with about 9 percentage points less time in third places</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-12-03-en.html" title="Among 8,427 older Chinese adults, the offline-only group was the only one with elevated depressive symptoms">
+          <span class="a-date">2026.12.03 <em>THU</em></span>
+          <span class="a-head">Among 8,427 older Chinese adults, the offline-only group was the only one with elevated depressive symptoms</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-12-02-en.html" title="Across 64 reports and 60 clusters, performance anxiety tracks musicians&#39; self-ratings, while observers barely see it">
+          <span class="a-date">2026.12.02 <em>WED</em></span>
+          <span class="a-head">Across 64 reports and 60 clusters, performance anxiety tracks musicians&#39; self-ratings, while observers barely see it</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-12-01-en.html" title="In 30 studies and 14,168 asylum seekers, pooled PTSD prevalence in camps reaches 68.2%">
+          <span class="a-date">2026.12.01 <em>TUE</em></span>
+          <span class="a-head">In 30 studies and 14,168 asylum seekers, pooled PTSD prevalence in camps reaches 68.2%</span>
+        </a>
+      </details>
+      <details class="archive-month">
+        <summary><span>November 2026</span><span class="am-count">21</span></summary>
+        <a class="archive-link" href="daily-psychology/web/2026-11-30-en.html" title="Fifteen reviews, 365 studies: problematic exercise tracks psychopathology, but no association is convincing">
+          <span class="a-date">2026.11.30 <em>MON</em></span>
+          <span class="a-head">Fifteen reviews, 365 studies: problematic exercise tracks psychopathology, but no association is convincing</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-29-en.html" title="In 15,893 Australians, a perceived need for help with housing or money tracks 10.76 times the odds of a past-year mental disorder">
+          <span class="a-date">2026.11.29 <em>SUN</em></span>
+          <span class="a-head">In 15,893 Australians, a perceived need for help with housing or money tracks 10.76 times the odds of a past-year mental disorder</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-28-en.html" title="In 52,536 London records, non-UK birth is linked to more emergency entries into psychiatric care">
+          <span class="a-date">2026.11.28 <em>SAT</em></span>
+          <span class="a-head">In 52,536 London records, non-UK birth is linked to more emergency entries into psychiatric care</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-27-en.html" title="Twenty-three departments set a 2030 target of 110,000 mental health physicians and community rehabilitation in 95 per cent of counties">
+          <span class="a-date">2026.11.27 <em>FRI</em></span>
+          <span class="a-head">Twenty-three departments set a 2030 target of 110,000 mental health physicians and community rehabilitation in 95 per cent of counties</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-26-en.html" title="Ten million US parents met criteria for a substance use disorder last year, and only 16 per cent were treated">
+          <span class="a-date">2026.11.26 <em>THU</em></span>
+          <span class="a-head">Ten million US parents met criteria for a substance use disorder last year, and only 16 per cent were treated</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-25-en.html" title="4,375 US undergraduates: 6 per cent bet on sports online last year, and matching leaves only heavier alcohol consequences">
+          <span class="a-date">2026.11.25 <em>WED</em></span>
+          <span class="a-head">4,375 US undergraduates: 6 per cent bet on sports online last year, and matching leaves only heavier alcohol consequences</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-24-en.html" title="Three years, 10,048 Chinese adolescents: every extra year of both heavy viewing and compulsive use raises the risk of a suicide attempt by 63 per cent">
+          <span class="a-date">2026.11.24 <em>TUE</em></span>
+          <span class="a-head">Three years, 10,048 Chinese adolescents: every extra year of both heavy viewing and compulsive use raises the risk of a suicide attempt by 63 per cent</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-23-en.html" title="Suicide among Americans aged 10 to 24 rose 33.6 per cent from 2000 to 2019, and rates climbed in 3,055 of 3,079 counties">
+          <span class="a-date">2026.11.23 <em>MON</em></span>
+          <span class="a-head">Suicide among Americans aged 10 to 24 rose 33.6 per cent from 2000 to 2019, and rates climbed in 3,055 of 3,079 counties</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-22-en.html" title="About 11 per cent of 110,000-plus schoolchildren warrant particular attention, and the programme trained 3,730 peer supporters, who referred 306 students">
+          <span class="a-date">2026.11.22 <em>SUN</em></span>
+          <span class="a-head">About 11 per cent of 110,000-plus schoolchildren warrant particular attention, and the programme trained 3,730 peer supporters, who referred 306 students</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-21-en.html" title="Six weeks after the midterms, confidence that US elections are free and fair jumps from 49 to 66 per cent — Democrats 93, independents 66, Republicans down from 54 to 46">
+          <span class="a-date">2026.11.21 <em>SAT</em></span>
+          <span class="a-head">Six weeks after the midterms, confidence that US elections are free and fair jumps from 49 to 66 per cent — Democrats 93, independents 66, Republicans down from 54 to 46</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-20-en.html" title="5,200 German women followed for up to 14 years: hormonal contraception shows no average effect on well-being, and less variation between women than assumed">
+          <span class="a-date">2026.11.20 <em>FRI</em></span>
+          <span class="a-head">5,200 German women followed for up to 14 years: hormonal contraception shows no average effect on well-being, and less variation between women than assumed</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-19-en.html" title="138 studies, 35,296 students: intolerance of uncertainty has climbed 0.65 points a year since 1992, and three times faster since 2012">
+          <span class="a-date">2026.11.19 <em>THU</em></span>
+          <span class="a-head">138 studies, 35,296 students: intolerance of uncertainty has climbed 0.65 points a year since 1992, and three times faster since 2012</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-18-en.html" title="30 years, 3,777 older adults: only chronic loneliness raised dementia risk, by 38%, while occasional loneliness showed no link">
+          <span class="a-date">2026.11.18 <em>WED</em></span>
+          <span class="a-head">30 years, 3,777 older adults: only chronic loneliness raised dementia risk, by 38%, while occasional loneliness showed no link</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-17-en.html" title="Ten studies and 30,000 offenders: crimes seen as morally motivated respond less to punishment">
+          <span class="a-date">2026.11.17 <em>TUE</em></span>
+          <span class="a-head">Ten studies and 30,000 offenders: crimes seen as morally motivated respond less to punishment</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-16-en.html" title="Autistic and non-autistic adults watching the same films: group-level brain responses looked alike, while autistic participants differed more from one another — most visibly in the social brain">
+          <span class="a-date">2026.11.16 <em>MON</em></span>
+          <span class="a-head">Autistic and non-autistic adults watching the same films: group-level brain responses looked alike, while autistic participants differed more from one another — most visibly in the social brain</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-15-en.html" title="255 children with ADHD, randomised: extended time, frequent breaks, standing desks and quiet corners did not improve classroom behaviour or quiz scores">
+          <span class="a-date">2026.11.15 <em>SUN</em></span>
+          <span class="a-head">255 children with ADHD, randomised: extended time, frequent breaks, standing desks and quiet corners did not improve classroom behaviour or quiz scores</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-13-en.html" title="About 23,000 adults with 154 days of wearable data each: less regular sleep-wake timing goes with worse depression and anxiety">
+          <span class="a-date">2026.11.13 <em>FRI</em></span>
+          <span class="a-head">About 23,000 adults with 154 days of wearable data each: less regular sleep-wake timing goes with worse depression and anxiety</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-12-en.html" title="3,816 Chinese adolescents, two waves five months apart: phone-related impairment tracks later emotion-regulation difficulty">
+          <span class="a-date">2026.11.12 <em>THU</em></span>
+          <span class="a-head">3,816 Chinese adolescents, two waves five months apart: phone-related impairment tracks later emotion-regulation difficulty</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-11-en.html" title="1,651 Ethiopian adolescents: most direct paths from gender norms to distress did not hold">
+          <span class="a-date">2026.11.11 <em>WED</em></span>
+          <span class="a-head">1,651 Ethiopian adolescents: most direct paths from gender norms to distress did not hold</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-10-en.html" title="One hour less sleep moved simulated phishing clicks from 15.56% to 17.76%">
+          <span class="a-date">2026.11.10 <em>TUE</em></span>
+          <span class="a-head">One hour less sleep moved simulated phishing clicks from 15.56% to 17.76%</span>
+        </a>
+        <a class="archive-link" href="daily-psychology/web/2026-11-09-en.html" title="A 92-country survey of 53,799 people: mental wealth is lowest among the young and in richer countries">
+          <span class="a-date">2026.11.09 <em>MON</em></span>
+          <span class="a-head">A 92-country survey of 53,799 people: mental wealth is lowest among the young and in richer countries</span>
+        </a>
+      </details>
+        </div>
+      </div>
+<!-- ARCHIVE_SECTIONS:END -->
     </div>
   </div>
 </details>
@@ -879,15 +2776,15 @@
         <p data-i18n="footer.tagline">源泉混混，不舍昼夜，盈科而后进，放乎四海。<span class="foot-src">——《孟子·离娄下》</span></p>
       </div>
       <div class="foot-links">
-        <a href="index.html" data-i18n="nav.ai">AI 日报</a>
-        <a href="economy.html" data-i18n="nav.econ">经济日报</a>
+        <a href="index.html" data-i18n="nav.daily">日报</a>
+        <a href="library/index.html" data-i18n="nav.library">书屋</a>
         <a href="tools.html" data-i18n="nav.tools">工具</a>
         <a href="wish.html" data-i18n="nav.wish">许愿</a>
         <a href="privacy.html" data-i18n="footer.privacy">隐私</a>
         <a href="feed.xml" data-lang="zh">RSS</a>
         <a href="feed-en.xml" data-lang="en">RSS</a>
       </div>
-      <div class="foot-meta">© 2026 kaixinguor<br><span data-i18n="footer.daily">AI 日报 · 每天更新</span><br><a class="beian" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+      <div class="foot-meta">© 2026 kaixinguor<br><span data-i18n="footer.daily">日报 · 每天更新</span><br><a class="beian" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
     </div>
   </div>
 </footer>
