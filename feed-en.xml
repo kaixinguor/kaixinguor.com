@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 04 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 5, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-05-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-05-en.html</guid>
+      <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
+      <description>The most usable release today is a set of weights. Qwen4-35B-A3B puts 35B total parameters, 3B active and a 1M-token context under Apache 2.0; a 3-bit quant runs in 18GB of combined VRAM and RAM. The other story is the compute ledger. Nvidia told the SEC it has material weaknesses in internal control, will delay its 10-Q, and is re-checking controlled shipments to Taiwan. Qwen4 opens 35B weights: 3B active, 1M context</description>
+    </item>
     <item>
       <title>AI Daily · December 4, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-04-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-16-en.html</guid>
       <pubDate>Mon, 16 Nov 2026 01:00:00 GMT</pubDate>
       <description>In one weekend, two Chinese companies put “domestic accelerators plus long context” on the table: Meituan open-sourced the 1.6-trillion-parameter LongCat-2.5, with a sample deployment spread across 194 Ascend chips, while Huawei Cloud put openPangu-2.1-Pro, a 512K-context model, on MaaS with cache-hit input at 0.016 yuan per million tokens. Elsewhere, Washington turned Nvidia’s governance crisis into an export-compliance problem, and OpenAI opened a science blog with a 123-page lattice paper. Models are getting cheaper, compute is switching tracks, and regulators are tightening — all in the same week. Meituan opens the weights of LongCat-2.5: a 1.6T-parameter MoE that runs its sample deployment on 194 Ascend chips</description>
-    </item>
-    <item>
-      <title>AI Daily · November 15, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-15-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-15-en.html</guid>
-      <pubDate>Sun, 15 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Google used a team of agents that question each other to write the Weil conjectures into roughly 1.8 million lines of Lean. The same weekend, Cursor finished accounting for a supply-chain attack: a leaked key from an inference vendor travelled through an extension marketplace and reached 5,000 developers. On the product side, OpenAI now lets an agent pay for you, Meta lets one make your phone calls, and Cloudflare built one a browser without Chromium. Capability and cost moved at both ends: Tencent put tool calls inside real-time speech, llama.cpp set a version contract for local inference with 1.0.0, and XFusion arrived at the ChiNext gate with 43.5 billion yuan in revenue. After “it can do the work”, the next threshold is “who answers for what it does”. Google&#39;s Teamwork writes the Weil conjectures into 1.8 million lines of Lean across 28,800 sub-agent calls</description>
     </item>
   </channel>
 </rss>

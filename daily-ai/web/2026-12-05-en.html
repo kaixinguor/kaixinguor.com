@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · December 5, 2026</title>
+<meta name="description" content="AI Daily Issue 040, December 5, 2026: Qwen4-35B-A3B opens its weights; OpenEuroLLM ships Prelude 9B; Daiichi Life deploys Claude Mythos; DoorDash confirms an AI-assisted breach; Bill Gates gives Congress seven AI priorities; France backs Tesla&#39;s assisted driving; OpenAI revenue misses its internal forecast; Nvidia admits material weaknesses and delays its 10-Q.">
+<meta property="og:title" content="AI Daily · December 5, 2026">
+<meta property="og:description" content="AI Daily Issue 040, December 5, 2026: Qwen4-35B-A3B opens its weights; OpenEuroLLM ships Prelude 9B; Daiichi Life deploys Claude Mythos; DoorDash confirms an AI-assisted breach; Bill Gates gives Congress seven AI priorities; France backs Tesla&#39;s assisted driving; OpenAI revenue misses its internal forecast; Nvidia admits material weaknesses and delays its 10-Q.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-05-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-04T08:00:00+08:00/2026-12-05T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-05-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-05.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-05-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">AI Daily</a>
+      <a href="../../economy.html">Economic Daily</a>
+      <a href="../../education.html">Education Daily</a>
+      <a href="../../psychology.html">Psychology Daily</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2026-12-05.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 040</span>
+    </div>
+    <h1 class="date">December 5, 2026<span class="weekday">SAT</span></h1>
+    <p class="deck">The most usable release today is a set of weights. Qwen4-35B-A3B puts 35B total parameters, 3B active and a 1M-token context under Apache 2.0; a 3-bit quant runs in 18GB of combined VRAM and RAM. The other story is the compute ledger. Nvidia told the SEC it has material weaknesses in internal control, will delay its 10-Q, and is re-checking controlled shipments to Taiwan.</p>
+    <div class="metabar"><span class="pill">Issue 040</span>
+      <span class="dot"></span>
+      <span>Window Dec 4, 08:00 – Dec 5, 08:00</span>
+      <span class="dot"></span>
+      <span>8 stories</span>
+      <span class="dot"></span>
+      <span>13 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#models"><span class="n">01</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">02</span>Products &amp; Agents</a>
+        <a href="#research"><span class="n">03</span>Research &amp; Safety</a>
+        <a href="#embodied"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>Alibaba put Qwen4-35B-A3B under Apache 2.0: 35B total parameters, 3B active, a 1M-token context.</b> A 3-bit quant runs in 18GB of combined VRAM and RAM. The company says it comes close to the 125B Qwen3.8-Flash-Next; Artificial Analysis scores it 25.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>Nvidia told the SEC on December 4 that it has material weaknesses in internal control and cannot file its Q3 10-Q on time; it will use a five-day extension.</b> It is also re-checking controlled shipments to Taiwan. The stock fell 8%, erasing about $330 billion in market value.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>DoorDash said attackers used automated AI tools to exploit a vulnerability and read names, emails, phones and delivery addresses in four countries.</b> Passwords and payment cards were not exposed. The window ran from October 22 to November 25.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 11:53</span>
+          <a class="src" href="https://github.com/QwenLM/Qwen4" target="_blank" rel="noopener noreferrer">Qwen ↗</a>
+        </div>
+        <h3>Qwen4 opens 35B weights: 3B active, 1M context</h3>
+        <p>Alibaba's Qwen team released Qwen4-35B-A3B on December 4 under Apache 2.0. It is a natively multimodal mixture of experts with 35B total parameters and 3B active per token.</p>
+        <p>The native context is 1 million tokens. Qwen says it beats the dense Qwen3.8-27B and comes close to the 125B Qwen3.8-Flash-Next at about one-third the size.</p>
+        <p><a href="https://gigazine.net/gsc_news/en/20261204-qwen4-35b-a3b/" target="_blank" rel="noopener noreferrer">GIGAZINE</a> reported that Artificial Analysis gives it an Intelligence Index score of 25, above GPT-5.6 Luna. Unsloth released a 3-bit GGUF the same day; it runs with 18GB of combined VRAM and RAM.</p>
+        <p>The weights are on Hugging Face and ModelScope, and vLLM, SGLang and Ollama can load them.</p>
+        <p class="why"><b>Why it matters</b>The point of 35B/3B is the deployment bill. Activating 3B puts decode cost in small-model territory, while the 1M context fits long documents and agent traces into one window. What you can test today is factual consistency and tool use in the 18GB quant. What is missing is KV-cache behavior at long context and instruction following after quantization. Before deployment, measure three things: time to first token at 1M, tool-call success at 3-bit, and peak memory at eight concurrent requests.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 13:53</span>
+          <a class="src" href="https://openeurollm.eu/blog/prelude-announcement" target="_blank" rel="noopener noreferrer">OpenEuroLLM ↗</a>
+        </div>
+        <h3>Europe's OpenEuroLLM ships its first model: 9B dense, 35 languages, full training stack</h3>
+        <p>OpenEuroLLM released Prelude 9B on December 4, the first official model from the EU-funded consortium. It is a 9B dense model that follows the Qwen3 architecture: 36 layers, untied embeddings, RoPE and WSD.</p>
+        <p>Training ran on the Leonardo supercomputer at CINECA in Italy on 1,024 GPUs and about 10 trillion tokens. The data covers 35 languages: 80% English, math and code, with the remaining 20% spread across the other languages.</p>
+        <p>The release includes the base model, pre- and post-anneal checkpoints, intermediate checkpoints, training data, configuration, code, W&amp;B logs and evaluations. All of it is Apache 2.0, and the context was extended from 4K to 256K.</p>
+        <p>It has no instruction tuning, alignment or safety filtering, so it cannot serve as a chatbot. The consortium says a post-trained version will follow in a few weeks.</p>
+        <p class="why"><b>Why it matters</b>The scarce part is not a 9B score but a reproducible training stack. The data catalogue, checkpoints and logs are all there, so a team can continue pre-training or run alignment experiments for European languages. What is usable today is the base model and the data catalogue; what is missing is an instruct version and safety filtering. Three things to verify: whether 256K works in vLLM, token efficiency in low-resource languages, and the compliance cost of derivatives under Apache 2.0.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/05 02:57</span>
+          <a class="src" href="https://www.thenews.com.pk/latest/1426407-japans-daiichi-life-to-deploy-anthropics-mythos-for-cyber-defence-what-to-know" target="_blank" rel="noopener noreferrer">The News ↗</a>
+        </div>
+        <h3>Daiichi Life puts Claude Mythos inside its policy systems, starting with vulnerability scans</h3>
+        <p>Nikkei reported on December 4 that Japan's Daiichi Life Group will start using Anthropic's Claude Mythos as early as February 2027. The model will run on systems that handle policyholder data for about 36.5 million customers in Japan.</p>
+        <p>The job is to find vulnerabilities before data leaks. Nikkei said Daiichi is the first Japanese insurer approved to use Mythos. Publicly reported cyber incidents in Japan hit a monthly record of 233 in October.</p>
+        <p>The report did not give the contract value, the scope of deployment or where the model will run. Mythos is Anthropic's security-focused model, not a general chatbot.</p>
+        <p class="why"><b>Why it matters</b>The value for an insurer is not better conversation but putting a model inside core systems with heavy compliance and personal data. Mythos has to prove its false-positive rate, its coverage of legacy systems, and whether it can run without leaving the internal network. The process worth copying is read-only scanning first, patch suggestions second, and configuration changes last. Watch three numbers: scan coverage, false positives, and median days from discovery to patch.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 14:22</span>
+          <a class="src" href="https://www.medianama.com/2026/12/223-ai-cyber-attack-doordash-personal-data-four-countries/" target="_blank" rel="noopener noreferrer">MediaNama ↗</a>
+        </div>
+        <h3>DoorDash hit by an AI-assisted breach in four countries</h3>
+        <p>MediaNama reported that DoorDash notified users on December 3. Between October 22 and November 25, attackers used automated AI tools to exploit a security vulnerability. The data read included names, emails, phone numbers and delivery addresses for some users in the US, Canada, Australia and New Zealand.</p>
+        <p>Some Dashers also had delivery counts, first-delivery dates and referral bonus information exposed. The company said passwords, payment card numbers and full bank accounts were not accessed, and it has no evidence the data was used to cause harm.</p>
+        <p>DoorDash patched the vulnerability, notified law enforcement and hired an independent security firm. It did not disclose how many people were affected. Deliveroo and Wolt were not involved.</p>
+        <p class="why"><b>Why it matters</b>DoorDash calls this an AI-assisted attack; it does not say AI ran the attack on its own. The company has not named the model, the vulnerability or AI's role in reconnaissance versus data extraction. For defenders, the levers are a shorter exposure window, limits on bulk-read endpoints, and rate and correlation analysis on unusual queries. Watch three numbers: affected accounts, days from discovery to notification, and whether regulators open a case.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/05 04:06</span>
+          <a class="src" href="https://efe.com/ciencia-y-tecnologia/2026-12-04/bill-gates-siete-propuestas-regular-ia-inteligencia-artificial-riesgos/" target="_blank" rel="noopener noreferrer">EFE ↗</a>
+        </div>
+        <h3>Bill Gates gives the new Congress seven AI priorities, starting with its own offices</h3>
+        <p>EFE reported that Bill Gates sent a letter to the 120th Congress on December 4 with seven AI policy priorities. He said Congress should make AI its highest priority. He also warned of AI-driven attacks on banks and hospitals, mass job losses and fragmented federal oversight.</p>
+        <p>The list starts with Congress using AI to summarize bills, compare versions and analyze budgets. It also calls for funded public-service pilots deployable in six to 12 months, a cross-agency body with real authority, and better labor statistics, retraining money and tax incentives that favor human employment.</p>
+        <p>The remaining three items would require frontier developers to disclose pre-release evaluations of bio, cyber and loss-of-control risk, set federal baselines for AI companions used by minors, and strengthen biosecurity and cybersecurity. Gates also proposed replacing fragile human-written code with secure AI-generated code and building a global AI early-warning system.</p>
+        <p>The letter sets no legislative timetable. Gates writes that addressing AI should be Congress's top priority because the stakes are too high.</p>
+        <p class="why"><b>Why it matters</b>The two items that hit engineers first are safety disclosure and cyber defense. Pre-release evaluations, incident reporting and secure-code replacement will turn into compliance interfaces and procurement terms. What can be prepared today is an auditable package of model cards, red-team reports and incident logs, rather than waiting for a federal standard. Watch whether the cross-agency body makes it into an appropriations bill, and whether disclosure covers open-weight models.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 20:09</span>
+          <a class="src" href="https://www.automobile-magazine.fr/article/54114-lacher-le-volant-en-ville-en-tesla-la-france-donne-enfin-son-feu-vert-a-l-ex-fsd" target="_blank" rel="noopener noreferrer">L&#39;Automobile Magazine ↗</a>
+        </div>
+        <h3>France backs Tesla's assisted driving: hands off in town, responsibility stays with the driver</h3>
+        <p>L'Automobile Magazine reported that France's transport ministry announced a decision on December 4. It will vote in favor of approving Tesla's assisted-driving system, now called Tesla Conduite Assistée, at the EU technical committee on December 15. The support clears a political hurdle before a European vote.</p>
+        <p>France had UTAC test two vehicles in August and September. Tesla made four changes at France's request: speed-limit handling, driver-attention monitoring, recognition of bus and taxi lanes, traffic lights and stop signs, and map data. France says the system now meets current safety requirements.</p>
+        <p>The ministry stressed that this remains Level 2 driver assistance, not autonomy. Hands-free driving is allowed in town, but the driver must take over at any moment and remains criminally responsible. If the vote wins a qualified majority, the Dutch RDW issues final approval and French cars activate the feature over the air.</p>
+        <p class="why"><b>Why it matters</b>What France approved is Level 2 hands-free driving in town, not a robotaxi. For end-to-end driving teams, the four fixes are Europe's minimum validation set: speed limits, attention, right-of-way signs and map freshness. What can be tested today is how the same model behaves at bus lanes, red lights and stop signs in France. What is missing is takeover rate and false-positive rate, not a demo video. Watch three numbers: the OTA date, takeovers per 1,000 km, and the first liability cases.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/05 06:40</span>
+          <a class="src" href="https://www.digitaltoday.co.kr/en/view/135385/openai-may-miss-q4-revenue-target-fears-hit-nasdaq-futures" target="_blank" rel="noopener noreferrer">DigitalToday ↗</a>
+        </div>
+        <h3>OpenAI's November revenue ran about 20% below its internal forecast, and AI stocks sold off</h3>
+        <p>The Wall Street Journal reported on December 4 that OpenAI's fourth-quarter revenue is below its internal target, with November nearly 20% under the internal quarterly forecast. CNBC said Nasdaq futures fell, led by semiconductors and neocloud stocks.</p>
+        <p>Nvidia fell more than 4% premarket, with Broadcom, AMD and Micron following. OpenAI told <a href="https://www.cnstock.com/commonDetail/838419" target="_blank" rel="noopener noreferrer">Shanghai Securities News</a> that the economic potential of the industry is still early. The report did not give an absolute revenue figure.</p>
+        <p>The worry is that revenue growth will not cover spending. The report supplied only the size of the shortfall, not absolute revenue, and OpenAI did not address the specific numbers.</p>
+        <p class="why"><b>Why it matters</b>For engineers, this affects inference demand and the financing pace, not model capability. When customer budgets tighten, reserved capacity and token prices move before model quality does. Watch three numbers: actual Q4 revenue, whether 2027 compute contracts are renegotiated, and whether API prices keep falling.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/05 06:33</span>
+          <a class="src" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm" target="_blank" rel="noopener noreferrer">SEC ↗</a>
+        </div>
+        <h3>Nvidia reports internal-control failures and delays its 10-Q</h3>
+        <p>Nvidia filed an NT 10-Q with the SEC on December 4, saying it cannot file its quarterly report for the period ended October 25 on time and will use a five-day extension. The company also admitted material weaknesses in its internal control over financial reporting.</p>
+        <p>The filing says the board opened an independent investigation on November 8 into CEO Jensen Huang's relationship with a former Megaspeed executive. The probe widened to relationship disclosures and export-control compliance. Management did not set an appropriate tone at the top and did not report relationships as required; controls over hotline escalation also failed.</p>
+        <p>Nvidia said management's conclusion on internal-control effectiveness in its fiscal 2026 10-K, and the related PwC report, can no longer be relied upon. So can disclosure-control conclusions for the first two quarters of fiscal 2027. The company is also re-evaluating controlled product shipments to Taiwan.</p>
+        <p><a href="https://www.cnbctv18.com/market/nvidia-loses-330-billion-in-market-value-after-report-on-delayed-10-q-filing-20048698.htm" target="_blank" rel="noopener noreferrer">CNBC TV18</a> reported that the stock fell 8% that day, erasing about $330 billion in market value. The Nasdaq 100 fell 2.5%; AMD dropped 7%, Micron and Broadcom 5% each, and CoreWeave 9%.</p>
+        <p class="why"><b>Why it matters</b>This hits the certainty of compute supply. A delayed 10-Q does not change GPU shipments, but material weaknesses and a Taiwan review force customers, banks and export licensors to reprice contract risk. For cluster teams, the three questions are whether delivery schedules for signed GPU orders have changed, which SKUs the controlled-product review covers, and whether the 10-Q lands within the five-day extension. The same day brought the OpenAI revenue report, so AI valuations are now being marked on growth and internal control at once.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between December 4, 08:00 and December 5, 08:00 (Beijing time): 8 stories. Compiled at 12/05 08:00.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 040 · 24h window · Generated 2026-12-05 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">AI Daily</a>
+        <a href="../../economy.html">Economic Daily</a>
+        <a href="../../education.html">Education Daily</a>
+        <a href="../../psychology.html">Psychology Daily</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

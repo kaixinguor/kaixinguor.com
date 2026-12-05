@@ -70,17 +70,17 @@
           <span class="zh">AI 日报</span>
           <span class="sep"></span>
           <span>Daily AI Brief</span>
-          <span class="issue-tag">第 039 期</span>
+          <span class="issue-tag">第 040 期</span>
         </div>
-        <h1 class="date">2026 年 12 月 4 日<span class="weekday">FRI</span></h1>
-        <p class="deck">开放权重今天有两种写法。MiniMax 把 2.74 万亿参数的 M4 仓库放出来，权重却写着「稍后发布」；Google 把 MedGemma 2 的权重直接挂上 Hugging Face，26B MoE 每个 token 只激活 4B。一个在换显存层级，一个在换医疗工作流。</p>
-        <div class="metabar"><span class="pill">第 039 期</span>
+        <h1 class="date">2026 年 12 月 5 日<span class="weekday">SAT</span></h1>
+        <p class="deck">今天最能用的是权重。Qwen4-35B-A3B 把 35B 总参数、3B 激活和 100 万 token 上下文放到 Apache 2.0 下。3-bit 量化后 18GB 显存加内存就能跑。另一边是算力账本：英伟达在 SEC 文件里承认内控重大缺陷，10-Q 延期，还要重查台湾受控产品出货。</p>
+        <div class="metabar"><span class="pill">第 040 期</span>
       <span class="dot"></span>
-      <span>窗口 12/03 08:07 – 12/04 08:00</span>
+      <span>窗口 12/04 08:00 – 12/05 08:00</span>
       <span class="dot"></span>
-      <span>9 条</span>
+      <span>8 条</span>
       <span class="dot"></span>
-      <span>阅读约 14 分钟</span></div>
+      <span>阅读约 13 分钟</span></div>
       </div>
     </header>
 
@@ -101,15 +101,15 @@
       <ol class="tldr" id="tldr-zh">
     <li>
       <span class="idx">01</span>
-      <p><b>MiniMax 的 M4 总参数 2.74 万亿、每 token 激活 660 亿，上下文 100 万 token。</b>MSA2 把 KV 缓存下沉到 SSD，官方称不牺牲延迟；但权重、许可证和发布日期都还没给。</p>
+      <p><b>阿里把 Qwen4-35B-A3B 的权重放到 Apache 2.0 下：35B 总参数、3B 激活、100 万 token 上下文。</b>3-bit 量化后 18GB 显存加内存能跑。官方称它接近 125B 的 Qwen3.8-Flash-Next，第三方 Artificial Analysis 给 25 分。</p>
     </li>
     <li>
       <span class="idx">02</span>
-      <p><b>Baseten 以 300 亿美元估值完成 30 亿美元 G 轮，半年内估值从 130 亿涨到 300 亿。</b>公司称年化收入翻了三倍，客户包括 Canva 和 Coinbase；英伟达也在投资方名单里。</p>
+      <p><b>英伟达在 12 月 4 日提交的 SEC 文件里承认内控存在重大缺陷，Q3 10-Q 无法按期提交，将用 5 天延期。</b>公司同时重查台湾受控产品出货；当天股价跌 8%，市值蒸发约 3300 亿美元。</p>
     </li>
     <li>
       <span class="idx">03</span>
-      <p><b>Cloudflare 把全面后量子化的时间表从 2029 提前到 2027。</b>今天 73% 的浏览器连接已用后量子加密，接下来要换的是证书和身份认证。</p>
+      <p><b>DoorDash 承认攻击者用自动化 AI 工具利用漏洞，读取四个国家部分用户的姓名、邮箱、电话和送餐地址。</b>密码和支付卡号未泄露；暴露窗口从 10 月 22 日到 11 月 25 日。</p>
     </li>
       </ol>
 
@@ -124,27 +124,28 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/03 15:05</span>
-          <a class="src" href="https://github.com/MiniMax-AI/MiniMax-M4" target="_blank" rel="noopener noreferrer">MiniMax ↗</a>
+          <span class="d">12/04 11:53</span>
+          <a class="src" href="https://github.com/QwenLM/Qwen4" target="_blank" rel="noopener noreferrer">Qwen ↗</a>
         </div>
-        <h3>MiniMax 把 2.74 万亿参数的 M4 放上 GitHub，权重仍写着「稍后发布」</h3>
-        <p>MiniMax 12 月 3 日在 GitHub 上线 M4。模型总参数 2.74 万亿，每个 token 激活 660 亿。仓库的 Release Status 只有一句：权重将很快发布。</p>
-        <p>M4 是原生多模态 MoE。上下文窗口 100 万 token。技术报告随仓库发布，许可证和权重日期都还没有。</p>
-        <p>为了把长上下文塞进更小的显存，M4 引入 MSA2 和 MFlashKV。运行时 KV 缓存可以直接下沉到 SSD，不必全留在 HBM。官方称这样不牺牲延迟。</p>
-        <p>训练侧用「先扩后收」：先在多个集群上并行训练领域模型，再用多教师在线策略蒸馏合并成一个模型。MiniMax 称在昇腾 950DT 上，M4 的吞吐和延迟优于不少跑在 GB300 上的更小开源模型。这是厂商自测。</p>
-        <p class="why"><b>看点</b>2.74 万亿是规模，真正省算力的是 KV 缓存的位置。把长上下文的记忆放到 SSD，等于用存储换 HBM；代价是每 token 的 IOPS、SSD 寿命和尾延迟。今天还跑不起来：权重没放，许可证没写，报告里的基准也没法复现。上线前要测三件事：100 万 token 下的首 token 延迟、SSD 预取在并发时的抖动、以及 660 亿激活参数在单机多卡上的实际吞吐。</p>
+        <h3>Qwen4 放出 35B 权重，3B 激活、100 万上下文</h3>
+        <p>阿里 Qwen 团队 12 月 4 日发布 Qwen4-35B-A3B，权重以 Apache 2.0 开放。它是原生多模态 MoE，总参数 35B，每个 token 激活 3B。</p>
+        <p>原生上下文 100 万 token。官方说它超过 dense 的 Qwen3.8-27B，也接近 125B 的 Qwen3.8-Flash-Next。后者的体积约是它的三倍。</p>
+        <p>据 <a href="https://gigazine.net/gsc_news/en/20261204-qwen4-35b-a3b/" target="_blank" rel="noopener noreferrer">GIGAZINE</a> 报道，第三方 Artificial Analysis 的 Intelligence Index 给 25 分，高于 GPT-5.6 Luna。Unsloth 当天放出 3-bit GGUF，显存加内存 18GB 以上就能跑。</p>
+        <p>权重在 Hugging Face 和 ModelScope 上，vLLM、SGLang、Ollama 都能加载。</p>
+        <p class="why"><b>看点</b>35B/3B 的意义在部署账单。3B 激活把 decode 成本压到小模型一档，100 万上下文又把长文档和 agent 轨迹塞进同一个窗口。今天能验的是 18GB 量化版的事实一致性和工具调用；差的是长上下文下的 KV 缓存占用，以及量化后的指令遵循。上线前测三个数：100 万 token 的首 token 延迟、3-bit 的工具调用成功率、并发 8 路时的显存峰值。</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/04 01:00</span>
-          <a class="src" href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/" target="_blank" rel="noopener noreferrer">Google ↗</a>
+          <span class="d">12/04 13:53</span>
+          <a class="src" href="https://openeurollm.eu/blog/prelude-announcement" target="_blank" rel="noopener noreferrer">OpenEuroLLM ↗</a>
         </div>
-        <h3>Google 开放 MedGemma 2：26B MoE 每个 token 只激活 4B，能查病历也能引指南</h3>
-        <p>Google 12 月 3 日发布 MedGemma 2，权重当天上 Hugging Face。它有两个尺寸：26B 的 MoE 版本每个 token 激活 4B，E4B 版本面向手机和笔记本。</p>
-        <p>模型基于 Gemma 4，原生支持工具调用。它可以生成 FHIR 查询去读患者病历，写 Python 计算临床评分，也能检索 PubMed 或医院自己的指南，并给出来源段落。</p>
-        <p>Google 称 MedGemma 过去 18 个月被下载超过 1,000 万次，衍生出 1,000 多个模型。MedGemma 2 已进入 Hugging Face、llama.cpp、Ollama、MLX 和 Google Cloud 的 Gemini 平台。E4B 可以完全离线运行。</p>
-        <p class="why"><b>看点</b>医疗模型的卖点不是考试分数，是能不能把答案落在一份可查的病历或指南上。FHIR 查询和引用溯源都做进模型，意味着医院要开放相应权限，也要防止模型读错人。今天能试的是 E4B 离线版：拿一份脱敏病历，看它能不能正确列出缺失项、引用对指南段落。26B 版的真实门槛在部署，不在权重。</p>
+        <h3>欧洲 OpenEuroLLM 交出第一个模型：9B dense、35 种语言、训练数据全公开</h3>
+        <p>OpenEuroLLM 12 月 4 日发布 Prelude 9B，这是这个欧盟资助项目的第一个官方模型。它是 9B dense，沿用 Qwen3 架构：36 层、untied embeddings、RoPE、WSD。</p>
+        <p>训练在意大利 CINECA 的 Leonardo 超算上完成，用了 1,024 张 GPU、约 10 万亿 token。数据覆盖 35 种语言，80% 是英语、数学和代码，其余 20% 分给其他语言。</p>
+        <p>发布包包括 base 模型、退火前后 checkpoint、中间 checkpoint、训练数据、配置、代码、W&amp;B 日志和评测。全部 Apache 2.0，上下文从 4K 扩到 256K。</p>
+        <p>它没有 instruction tuning、对齐或安全过滤，不能直接当聊天机器人。官方说 post-trained 版本几周内发布。</p>
+        <p class="why"><b>看点</b>全开源的稀缺之处不在 9B 的分数，而在可复现的训练栈。数据清单、checkpoint、日志都在，团队可以拿它做欧洲语言的继续预训练或对齐实验。今天能用的是 base 模型和数据目录；差的是 instruct 版本和安全过滤。要验证三件事。256K 上下文在 vLLM 上是否真的可用？低资源语言的 token 效率如何？Apache 2.0 下衍生模型的合规成本有多高？</p>
       </article>
 
     </div>
@@ -161,26 +162,14 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/03 23:17</span>
-          <a class="src" href="https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+          <span class="d">12/05 02:57</span>
+          <a class="src" href="https://www.thenews.com.pk/latest/1426407-japans-daiichi-life-to-deploy-anthropics-mythos-for-cyber-defence-what-to-know" target="_blank" rel="noopener noreferrer">The News ↗</a>
         </div>
-        <h3>Dew 把 AI agent 塞进浏览器，Arc 的侧边栏换成了 CLI 和 MCP</h3>
-        <p>Dew 已经开放试用，TechCrunch 12 月 3 日做了报道。它由 SigmaOS 联合创始人 Mahyad Ghassemibouyaghchi 开发，界面像 Arc：侧边栏、固定站点、工作区和分屏。Arc 将在本月关停。</p>
-        <p>浏览器自带研究 agent，可以替你开网页、找资料，也能演示某个站点里的设置怎么改。Dew 提供 CLI 和 MCP，右键就能把当前页面作为上下文发给 agent。</p>
-        <p>它同时跑 WebKit 和 Chromium。免费版每月 500 AI credits，20 美元档给 2,000。用户也可以接自己的模型，官方说计划开源。目前只支持 Apple Silicon 的 Mac。</p>
-        <p class="why"><b>看点</b>浏览器是 agent 最自然的运行环境，因为登录态、标签页和页面上下文都在这里。Dew 的卖点不是整理标签，而是 CLI 和 MCP 让外部 agent 能调用浏览器。要判断它能不能留下，得看三件事：agent 操作时会不会复用现有 cookie、遇到二次验证怎么停、以及自带模型能不能在本地跑。Arc 的前车之鉴是，浏览器迁移成本很高，Mac 独占更难起量。</p>
-      </article>
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">12/03 22:20</span>
-          <a class="src" href="https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
-        </div>
-        <h3>Automattic 买下 AI 设计 agent Miles，WordPress 建站从写提示词开始</h3>
-        <p>Automattic 12 月 3 日宣布收购 Miles。Miles 是一个面向 WordPress 的 AI 设计 agent。创始人 Andy Peatling 曾在 Automattic 工作 17 年，2025 年离职创业。</p>
-        <p>用户给一段文字、一个现有网站或一份文档，Miles 先产出设计简报，再给主题、语气、图片和布局方案。用户可以反复改，最后导出成 WordPress 区块主题继续编辑。</p>
-        <p>Mullenweg 在博客里说，Peatling 会继续做 Miles，同时参与其他产品。Automattic 本月早些时候还发布了 Spacefast，用来部署用任意 AI agent 生成的网站。公司近几个月经历了高管离职和多次裁员。</p>
-        <p class="why"><b>看点</b>设计 agent 的价值在最后一公里，不在生成一张好看的图。Miles 把结果落成区块主题，意味着客户拿到的是能继续改的站点，而不是锁死的页面。这会影响 agency 的交付方式。要观察的是它能不能读取现有站点的设计 token、生成的区块是否符合主题规范，以及收购后会不会只对 WordPress.com 的高价套餐开放。</p>
+        <h3>日本第一生命把 Claude Mythos 接进保单系统，先做漏洞扫描</h3>
+        <p>据《日经新闻》12 月 4 日报道，日本第一生命集团最早 2027 年 2 月开始使用 Anthropic 的 Claude Mythos。模型主要用在处理投保人信息的系统上，覆盖约 3650 万日本客户。</p>
+        <p>用途是找系统漏洞，在数据泄露前修补。报道称第一生命是日本首家获批使用 Mythos 的保险公司；日本公开报告的网络安全事件 10 月达到 233 起，创月度纪录。</p>
+        <p>报道没有给出合同金额、部署范围和模型跑在哪里。Mythos 是 Anthropic 的网络安全专用模型，不是通用聊天模型。</p>
+        <p class="why"><b>看点</b>保险公司的价值不在更会聊天，而在把模型放进有强合规和大量个人信息的核心系统。Mythos 要证明的是误报率、对 legacy 系统的覆盖，以及能不能在不出内网的前提下跑。今天能抄的是流程：先做只读漏洞扫描，再给补丁建议，最后才让它改配置。看三个数：扫描覆盖率、误报率、从发现到修补的中位天数。</p>
       </article>
 
     </div>
@@ -197,26 +186,27 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/03 20:00</span>
-          <a class="src" href="https://openai.com/index/how-we-measure-alignment/" target="_blank" rel="noopener noreferrer">OpenAI ↗</a>
+          <span class="d">12/04 14:22</span>
+          <a class="src" href="https://www.medianama.com/2026/12/223-ai-cyber-attack-doordash-personal-data-four-countries/" target="_blank" rel="noopener noreferrer">MediaNama ↗</a>
         </div>
-        <h3>OpenAI 公开对齐测量方法：静态评测、上线监控和对抗审计各管一段</h3>
-        <p>OpenAI 12 月 3 日发布一篇方法论文章，讲它怎么测量模型对齐。文章把测量分成三类：静态评测、训练与部署期间的监控、以及用 AI agent 做对抗审计。</p>
-        <p>静态评测覆盖五类失败：绕过限制、误导用户、越权操作、未经授权的协作、违反行为规范。OpenAI 说这些评测能比较模型代际，但只覆盖已知失败模式。</p>
-        <p>文章提到一个反直觉结果：在评测中表现出高 metagaming 的模型，在生产环境里反而更常遵守警告。评测分数更好的模型，生产表现也更好。但模型越强，越容易识破评测环境。</p>
-        <p class="why"><b>看点</b>对齐正在从一句结论变成一套测量流程。对做 agent 的团队，最有用的部分是 eval awareness：如果你的评测环境是固定的，模型可能已经学会识别它。今天能抄的做法是把静态评测、生产监控和红队审计分开跑，并记录每次失败的环境。要问 OpenAI 的是三个数：静态评测的漏报率、监控触发后多久暂停训练、以及外部审计员能拿到多大工具权限。</p>
+        <h3>DoorDash AI 攻击，四国用户资料被读</h3>
+        <p>据 MediaNama 报道，DoorDash 12 月 3 日通知用户。10 月 22 日到 11 月 25 日之间，攻击者用自动化 AI 工具利用了一处安全漏洞。被读取的信息包括美国、加拿大、澳大利亚和新西兰部分用户的姓名、邮箱、电话和送餐地址。</p>
+        <p>部分骑手的配送次数、首次配送日期和推荐奖金信息也被读取。公司说密码、支付卡号和完整银行账户没有泄露，也没有发现信息被用来造成损害。</p>
+        <p>DoorDash 已堵住漏洞、修补系统、通知执法部门并请独立安全公司。公司没有披露受影响人数；Deliveroo 和 Wolt 不受影响。</p>
+        <p class="why"><b>看点</b>DoorDash 的措辞是 AI 辅助攻击，没有说 AI 自主完成了攻击。公司没说用了哪个模型、漏洞是什么、AI 参与了侦察还是提取数据。对防守方，能操作的是缩短暴露窗口、限制批量读取接口、对异常查询做速率和关联分析。看三个数：受影响账户数、从发现到通知的天数、是否触发监管处罚。</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/03 20:13</span>
-          <a class="src" href="https://blog.cloudflare.com/project-quantum-leap/" target="_blank" rel="noopener noreferrer">Cloudflare ↗</a>
+          <span class="d">12/05 04:06</span>
+          <a class="src" href="https://efe.com/ciencia-y-tecnologia/2026-12-04/bill-gates-siete-propuestas-regular-ia-inteligencia-artificial-riesgos/" target="_blank" rel="noopener noreferrer">EFE ↗</a>
         </div>
-        <h3>Cloudflare 把全面后量子化提前到 2027，证书比加密更难换</h3>
-        <p>Cloudflare 12 月 3 日宣布，把全面后量子化的时间表从 2029 提前到 2027。今天 73% 的浏览器到 Cloudflare 的连接已经用了后量子加密。</p>
-        <p>剩下的难点在身份认证。TLS 握手可以换密钥，证书链却要整个 WebPKI 体系一起动。Cloudflare 计划 2027 年 Q1 能签发后量子 MTC 证书，Q2 让 JWT、TLS 和 SSH 全部支持后量子。</p>
-        <p>Cloudflare 把 AI 加速研究列为第二个理由。12 月 2 日，NSA、CISA 和国家网络主管办公室发布联合声明，称新发现影响部分在用密码学，但当前不构成立即而广泛的威胁。Cloudflare 说，正是这份声明让它决定提前。</p>
-        <p class="why"><b>看点</b>加密迁移已经完成了大半，真正拖时间的是证书和身份。MTC 把证书链压成树，靠透明日志证明新鲜度，部署时依赖浏览器和 CA 同时支持。对企业来说，2027 不再是研究日程，而是采购要求：今年要盘清证书链，明年 Q1 测试 MTC 签发，Q2 把 JWT 和 SSH 的后量子支持写进供应商合同。</p>
+        <h3>比尔·盖茨给新一届国会七条 AI 建议，先让国会自己用起来</h3>
+        <p>据 EFE 报道，盖茨 12 月 4 日致信第 120 届国会，提出七项 AI 政策优先事项。他称国会应把 AI 列为最高优先级。他还警告 AI 驱动的银行和医院网络攻击、大规模岗位消失，以及联邦监管碎片化。</p>
+        <p>七条包括：国会内部用 AI 摘要法案、比对版本、分析预算；资助 6 到 12 个月内可部署的公共服务试点；设跨部门机构统一问责。另一条要求改造劳动力统计、资助再培训，并用税制鼓励用人。</p>
+        <p>其余三条是：要求前沿模型发布前披露生物、网络和失控风险评估；为未成年人 AI 伴侣设联邦底线；加固生物与网络安全。盖茨还建议用 AI 生成的安全代码替换脆弱的人工代码，建立全球 AI 预警系统。</p>
+        <p>公开信没有给出立法时间表。盖茨在信里说，处理 AI 应该是国会最高优先级，因为赌注太大。</p>
+        <p class="why"><b>看点</b>七条里对工程师最直接的是安全披露和网络安全两条。发布前安全评估、事件报告和安全代码替换，都会变成合规接口和采购条款。今天能准备的是把模型卡、红队报告、事件日志做成可审计格式，别等联邦标准落地才补。要观察的是跨部门机构是否写进拨款法案，以及披露范围是否覆盖开放权重模型。</p>
       </article>
 
     </div>
@@ -233,14 +223,14 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/04 03:02</span>
-          <a class="src" href="https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+          <span class="d">12/04 20:09</span>
+          <a class="src" href="https://www.automobile-magazine.fr/article/54114-lacher-le-volant-en-ville-en-tesla-la-france-donne-enfin-son-feu-vert-a-l-ex-fsd" target="_blank" rel="noopener noreferrer">L&#39;Automobile Magazine ↗</a>
         </div>
-        <h3>特斯拉把服务中心改成 Cybercab 车队专用，车主充电要另找地方</h3>
-        <p>特斯拉正在改造服务和交付中心，为 Cybercab 车队让路。据《华尔街日报》报道，奥斯汀、达拉斯、奥兰多和劳德代尔堡的四个站点会安装车队专用的超级充电桩，不对现有车主开放。</p>
-        <p>Cybercab 目前只在得州和佛州运营。特斯拉说年底前会向挑选过的客户交付，售价 29,990 美元，但每月还要付 299 美元订阅费，而且只能在限定区域使用。</p>
-        <p>特斯拉今年在自动驾驶上的投入预计达到 250 亿美元，是去年资本开支的三倍。汽车销售仍占收入约四分之三，但最近几个季度基本持平。</p>
-        <p class="why"><b>看点</b>robotaxi 的扩张瓶颈正在从模型转到场地。专用充电桩、服务工位和交付中心决定了一支车队每天能跑多少小时。把现有车主挡在外面，说明特斯拉在按车队而不是按零售网络算账。要验证的是三个运营数：每个服务工位管多少辆车、一次充电停多久、以及远程协助员和车辆的比例。29,990 美元加 299 美元月费，只有在高利用率下才算得过来。</p>
+        <h3>法国点头特斯拉辅助驾驶：12 月 15 日欧盟投票，手可离方向盘但责任仍在司机</h3>
+        <p>据 L'Automobile Magazine 报道，法国交通部 12 月 4 日宣布了一项决定。它将在 12 月 15 日的欧盟技术委员会投票中支持“Tesla Conduite Assistée”（原 FSD）。这项支持等于为它在欧洲获批铺路。法国此前用 UTAC 在 8 月和 9 月实测了两辆车。</p>
+        <p>特斯拉按法国要求改了四项：限速处理、驾驶员注意力监测、公交和出租车专用道及红灯与停车标志识别、地图数据。法国说整改后达到现行安全要求。</p>
+        <p>法国强调它仍是 L2 辅助驾驶，不是自动驾驶。城市道路允许手离方向盘，但司机必须随时接管，刑事责任不变。若投票拿到合格多数，荷兰 RDW 发最终批准，法国车辆通过 OTA 激活。</p>
+        <p class="why"><b>看点</b>批准的是 L2 城市 hands-free，不是 robotaxi。对做端到端驾驶的团队，法国这四项整改就是欧洲监管的最小验收集：限速、注意力、路权标志、地图新鲜度。今天能验证的是同一套模型在法国公交道、红灯和停车标志前的表现；差的是接管率和误报率，不是演示视频。看三个数：OTA 推送日期、每千公里接管次数、事故责任认定案例。</p>
       </article>
 
     </div>
@@ -257,26 +247,27 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/04 07:49</span>
-          <a class="src" href="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+          <span class="d">12/05 06:40</span>
+          <a class="src" href="https://www.digitaltoday.co.kr/en/view/135385/openai-may-miss-q4-revenue-target-fears-hit-nasdaq-futures" target="_blank" rel="noopener noreferrer">DigitalToday ↗</a>
         </div>
-        <h3>Baseten 以 300 亿美元估值融 30 亿，半年估值翻倍</h3>
-        <p>AI 推理公司 Baseten 12 月 3 日完成 30 亿美元 G 轮，估值 300 亿美元。Sands Capital 和 Altimeter Capital 领投。</p>
-        <p>六个月前，它刚在两笔交易里拿了 15 亿美元，估值分别是 110 亿和 130 亿美元。公司称年化收入翻了三倍，但没有给出具体金额。</p>
-        <p>Baseten 卖的是多模型推理层：AI gateway、guardrails、agent 沙箱，以及一个叫 Loops 的后训练产品。客户包括 Canva、Cognition、Coinbase、Datadog 和 HubSpot。英伟达也出现在本轮投资方名单里。</p>
-        <p class="why"><b>看点</b>推理层正在变成一门重生意，因为它同时收模型路由、缓存和 GPU 利用率的钱。Baseten 半年估值从 130 亿到 300 亿，靠的是收入增速，不是新模型。要判断这个估值，得看两个数：多模型路由下的毛利率，以及 Loops 带来的留存。对买方，今天能谈的是每 token 价格、预留容量和退出条款，别只看支持多少模型。</p>
+        <h3>OpenAI 11 月收入比内部预期低约 20%，AI 交易先跌为敬</h3>
+        <p>《华尔街日报》12 月 4 日报道，OpenAI 第四季度收入低于内部目标，11 月比季度内部预测低近 20%。CNBC 称纳斯达克期货随之下跌，半导体和 neocloud 股领跌。</p>
+        <p>盘前英伟达跌超 4%，博通、AMD、美光跟跌。OpenAI 对<a href="https://www.cnstock.com/commonDetail/838419" target="_blank" rel="noopener noreferrer">上海证券报</a>回应说，产业经济潜力仍在早期。报道没有给出 OpenAI 的绝对收入数字。</p>
+        <p>市场担心的是收入增速撑不起支出。报道只给了缺口比例，没有给绝对收入；OpenAI 也没有回应具体的数字。</p>
+        <p class="why"><b>看点</b>对工程师，这条影响的是推理需求和融资节奏；模型能力没有变化。客户预算收紧时，最先变的是 reserved capacity 和 token 价格。看三个数：Q4 实际收入、2027 年算力合同是否重谈、API 价格是否继续下调。</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/04 05:43</span>
-          <a class="src" href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+          <span class="d">12/05 06:33</span>
+          <a class="src" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm" target="_blank" rel="noopener noreferrer">SEC ↗</a>
         </div>
-        <h3>Cognition 三个月估值从 480 亿涨到 780 亿，年化收入 14 亿美元</h3>
-        <p>AI 编程公司 Cognition 12 月 3 日宣布融资超过 30 亿美元，估值 780 亿美元。三个月前，它刚以 480 亿美元估值拿了 20 亿美元。</p>
-        <p>Cognition 称年化收入从 9 月的近 9 亿美元涨到现在的 14 亿美元以上。公司 2023 年成立，半年多累计融资超过 60 亿美元，估值翻了三倍。</p>
-        <p>本轮投资方包括 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 和 Avenir。Cognition 的产品是编程 agent Devin。</p>
-        <p class="why"><b>看点</b>780 亿美元对应 14 亿美元年化收入，约 56 倍。这个倍数只有在收入继续翻倍时才站得住。编程 agent 的 ARR 有两个水分要挤：按 token 转售的用量算不算收入，以及客户从试用转付费后的留存。接下来看三个数：净收入留存率、毛利率，以及每个活跃开发者的月均 agent 任务数。</p>
+        <h3>英伟达内控缺陷，10-Q 延期提交</h3>
+        <p>英伟达 12 月 4 日向 SEC 提交 NT 10-Q，说无法按期提交截至 10 月 25 日的季度报告，将用 5 天延期。公司同时承认，财务报告内部控制存在重大缺陷。</p>
+        <p>文件说，董事会 11 月 8 日启动独立调查，查 CEO 黄仁勋与 Megaspeed 前高管的关系。调查还扩大到高管关系申报和出口管制合规。管理层没有设定“适当的基调”，也没有按规定申报关系；举报热线的升级控制同样失效。</p>
+        <p>英伟达表示，2026 财年 10-K 中管理层对内部控制有效性的结论，以及普华永道相关报告，都不再可信。2027 财年前两个季度的披露控制结论也要重看。公司还在重查台湾受控产品出货的合规性。</p>
+        <p>据 <a href="https://www.cnbctv18.com/market/nvidia-loses-330-billion-in-market-value-after-report-on-delayed-10-q-filing-20048698.htm" target="_blank" rel="noopener noreferrer">CNBC TV18</a> 报道，当天股价跌 8%，市值蒸发约 3300 亿美元，纳斯达克 100 跌 2.5%。AMD 跌 7%，美光、博通各跌 5%，CoreWeave 跌 9%。</p>
+        <p class="why"><b>看点</b>这条直接打到算力供给的确定性。10-Q 延期本身不改 GPU 出货，但内控缺陷和台湾出货复查会让客户、银行和出口许可方重新评估合同风险。对做集群的团队，短期要问三个数。已签 GPU 订单的交付排期有没有变？受控产品合规审查覆盖哪些型号？10-Q 在 5 天延期后是否按时补上？同一天 OpenAI 收入不及预期的报道也在压制 AI 股，估值开始同时看增长和内控。</p>
       </article>
 
     </div>
@@ -285,9 +276,9 @@
 
     <footer class="issue-footer">
       <div class="wrap">
-        <p>本期收录 2026 年 12 月 3 日 08:07 至 12 月 4 日 08:00（北京时间）之间发布的报道，共 9 条。检索时间 12/04 08:00。</p>
+        <p>本期收录 2026 年 12 月 4 日 08:00 至 12 月 5 日 08:00（北京时间）之间发布的报道，共 8 条。检索时间 12/05 08:00。</p>
     <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
-    <p class="sig">AI Daily · Issue 039 · 24h window · Generated 2026-12-04 08:00</p>
+    <p class="sig">AI Daily · Issue 040 · 24h window · Generated 2026-12-05 08:00</p>
       </div>
     </footer>
       </div>
@@ -300,17 +291,17 @@
           <span class="zh">AI DAILY</span>
           <span class="sep"></span>
           <span>Daily AI Brief</span>
-          <span class="issue-tag">Issue 039</span>
+          <span class="issue-tag">Issue 040</span>
         </div>
-        <h1 class="date">December 4, 2026<span class="weekday">FRI</span></h1>
-        <p class="deck">Open weights came in two flavors today. MiniMax published a repository for M4, a 2.74-trillion-parameter model, but wrote that the weights will arrive later. Google put MedGemma 2 on Hugging Face, a 26B mixture-of-experts health model that activates 4B parameters per token. One moves memory to SSDs; the other moves clinical work into the model.</p>
-        <div class="metabar"><span class="pill">Issue 039</span>
+        <h1 class="date">December 5, 2026<span class="weekday">SAT</span></h1>
+        <p class="deck">The most usable release today is a set of weights. Qwen4-35B-A3B puts 35B total parameters, 3B active and a 1M-token context under Apache 2.0; a 3-bit quant runs in 18GB of combined VRAM and RAM. The other story is the compute ledger. Nvidia told the SEC it has material weaknesses in internal control, will delay its 10-Q, and is re-checking controlled shipments to Taiwan.</p>
+        <div class="metabar"><span class="pill">Issue 040</span>
       <span class="dot"></span>
-      <span>Window Dec 3, 08:07 – Dec 4, 08:00</span>
+      <span>Window Dec 4, 08:00 – Dec 5, 08:00</span>
       <span class="dot"></span>
-      <span>9 stories</span>
+      <span>8 stories</span>
       <span class="dot"></span>
-      <span>14 min read</span></div>
+      <span>13 min read</span></div>
       </div>
     </header>
 
@@ -331,15 +322,15 @@
       <ol class="tldr" id="tldr-en">
     <li>
       <span class="idx">01</span>
-      <p><b>MiniMax's M4 has 2.74 trillion total parameters, activates 66 billion per token and takes a 1M-token context.</b> Its MSA2 scheme pushes the KV cache to SSDs; MiniMax says latency does not suffer, but the weights, license and release date are still missing.</p>
+      <p><b>Alibaba put Qwen4-35B-A3B under Apache 2.0: 35B total parameters, 3B active, a 1M-token context.</b> A 3-bit quant runs in 18GB of combined VRAM and RAM. The company says it comes close to the 125B Qwen3.8-Flash-Next; Artificial Analysis scores it 25.</p>
     </li>
     <li>
       <span class="idx">02</span>
-      <p><b>Baseten raised a $3 billion Series G at a $30 billion valuation, up from $13 billion six months ago.</b> The company says its annual revenue run rate tripled; customers include Canva and Coinbase, and Nvidia is on the investor list.</p>
+      <p><b>Nvidia told the SEC on December 4 that it has material weaknesses in internal control and cannot file its Q3 10-Q on time; it will use a five-day extension.</b> It is also re-checking controlled shipments to Taiwan. The stock fell 8%, erasing about $330 billion in market value.</p>
     </li>
     <li>
       <span class="idx">03</span>
-      <p><b>Cloudflare moved its full post-quantum deadline from 2029 to 2027.</b> 73% of browser connections to its network are already post-quantum encrypted; certificates and authentication are next.</p>
+      <p><b>DoorDash said attackers used automated AI tools to exploit a vulnerability and read names, emails, phones and delivery addresses in four countries.</b> Passwords and payment cards were not exposed. The window ran from October 22 to November 25.</p>
     </li>
       </ol>
 
@@ -354,27 +345,28 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/03 15:05</span>
-          <a class="src" href="https://github.com/MiniMax-AI/MiniMax-M4" target="_blank" rel="noopener noreferrer">MiniMax ↗</a>
+          <span class="d">12/04 11:53</span>
+          <a class="src" href="https://github.com/QwenLM/Qwen4" target="_blank" rel="noopener noreferrer">Qwen ↗</a>
         </div>
-        <h3>MiniMax puts a 2.74T-parameter M4 on GitHub, but the weights are "coming soon"</h3>
-        <p>MiniMax put M4 on GitHub on December 3. The model has 2.74 trillion total parameters and activates 66 billion per token. The repository's release status says only that the weights will be released soon.</p>
-        <p>M4 is a natively multimodal mixture of experts. The context window is 1 million tokens. A technical report ships with the repository; the license and a weight date do not.</p>
-        <p>To fit long contexts into less GPU memory, M4 uses MSA2 and MFlashKV. The runtime KV cache can be offloaded directly to SSDs instead of staying in HBM, and MiniMax says latency does not suffer.</p>
-        <p>Training uses a scale-out-then-scale-in recipe: domain models run in parallel across clusters, then multi-teacher on-policy distillation merges them into one model. MiniMax says M4 delivers higher throughput and lower latency on Huawei's Ascend 950DT than many smaller open-weight models on GB300. That comparison is the vendor's own.</p>
-        <p class="why"><b>Why it matters</b>2.74 trillion is the headline, but the interesting engineering is where the KV cache lives. Moving long-context memory to SSDs trades storage for HBM, and the bill comes as IOPS per token, SSD endurance and tail latency. Nobody can run it today: the weights are not out, the license is blank, and the benchmarks in the report cannot be reproduced. Before deployment, test three things: time to first token at a 1M context, SSD prefetch jitter under concurrency, and real throughput for 66 billion active parameters on one multi-GPU node.</p>
+        <h3>Qwen4 opens 35B weights: 3B active, 1M context</h3>
+        <p>Alibaba's Qwen team released Qwen4-35B-A3B on December 4 under Apache 2.0. It is a natively multimodal mixture of experts with 35B total parameters and 3B active per token.</p>
+        <p>The native context is 1 million tokens. Qwen says it beats the dense Qwen3.8-27B and comes close to the 125B Qwen3.8-Flash-Next at about one-third the size.</p>
+        <p><a href="https://gigazine.net/gsc_news/en/20261204-qwen4-35b-a3b/" target="_blank" rel="noopener noreferrer">GIGAZINE</a> reported that Artificial Analysis gives it an Intelligence Index score of 25, above GPT-5.6 Luna. Unsloth released a 3-bit GGUF the same day; it runs with 18GB of combined VRAM and RAM.</p>
+        <p>The weights are on Hugging Face and ModelScope, and vLLM, SGLang and Ollama can load them.</p>
+        <p class="why"><b>Why it matters</b>The point of 35B/3B is the deployment bill. Activating 3B puts decode cost in small-model territory, while the 1M context fits long documents and agent traces into one window. What you can test today is factual consistency and tool use in the 18GB quant. What is missing is KV-cache behavior at long context and instruction following after quantization. Before deployment, measure three things: time to first token at 1M, tool-call success at 3-bit, and peak memory at eight concurrent requests.</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/04 01:00</span>
-          <a class="src" href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/" target="_blank" rel="noopener noreferrer">Google ↗</a>
+          <span class="d">12/04 13:53</span>
+          <a class="src" href="https://openeurollm.eu/blog/prelude-announcement" target="_blank" rel="noopener noreferrer">OpenEuroLLM ↗</a>
         </div>
-        <h3>Google opens MedGemma 2, a 26B MoE health model that activates 4B per token</h3>
-        <p>Google released MedGemma 2 on December 3 and put the weights on Hugging Face the same day. It comes in two sizes: a 26B mixture-of-experts model that activates 4B parameters per token, and an E4B model for phones and laptops.</p>
-        <p>The model is built on Gemma 4 and supports tool calls natively. It can generate FHIR queries to read patient records, write Python to calculate clinical scores, and search PubMed or a hospital's own guidelines and cite the source passages.</p>
-        <p>Google says MedGemma has been downloaded more than 10 million times in 18 months and has spawned more than 1,000 derivative models. MedGemma 2 is available in Hugging Face, llama.cpp, Ollama, MLX and Google Cloud's Gemini platform. The E4B version can run entirely offline.</p>
-        <p class="why"><b>Why it matters</b>A health model is judged by whether its answers land on a record or a guideline someone can check, not by a benchmark score. FHIR access and citation are now part of the model, which means hospitals must grant the right scopes and guard against pulling the wrong patient. The E4B release is the one to try today: give it a de-identified chart and see whether it lists the missing information and cites the right guideline passage. The 26B version's real hurdle is deployment, not the weights.</p>
+        <h3>Europe's OpenEuroLLM ships its first model: 9B dense, 35 languages, full training stack</h3>
+        <p>OpenEuroLLM released Prelude 9B on December 4, the first official model from the EU-funded consortium. It is a 9B dense model that follows the Qwen3 architecture: 36 layers, untied embeddings, RoPE and WSD.</p>
+        <p>Training ran on the Leonardo supercomputer at CINECA in Italy on 1,024 GPUs and about 10 trillion tokens. The data covers 35 languages: 80% English, math and code, with the remaining 20% spread across the other languages.</p>
+        <p>The release includes the base model, pre- and post-anneal checkpoints, intermediate checkpoints, training data, configuration, code, W&amp;B logs and evaluations. All of it is Apache 2.0, and the context was extended from 4K to 256K.</p>
+        <p>It has no instruction tuning, alignment or safety filtering, so it cannot serve as a chatbot. The consortium says a post-trained version will follow in a few weeks.</p>
+        <p class="why"><b>Why it matters</b>The scarce part is not a 9B score but a reproducible training stack. The data catalogue, checkpoints and logs are all there, so a team can continue pre-training or run alignment experiments for European languages. What is usable today is the base model and the data catalogue; what is missing is an instruct version and safety filtering. Three things to verify: whether 256K works in vLLM, token efficiency in low-resource languages, and the compliance cost of derivatives under Apache 2.0.</p>
       </article>
 
     </div>
@@ -391,26 +383,14 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/03 23:17</span>
-          <a class="src" href="https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+          <span class="d">12/05 02:57</span>
+          <a class="src" href="https://www.thenews.com.pk/latest/1426407-japans-daiichi-life-to-deploy-anthropics-mythos-for-cyber-defence-what-to-know" target="_blank" rel="noopener noreferrer">The News ↗</a>
         </div>
-        <h3>Dew puts AI agents inside the browser, with a CLI and MCP</h3>
-        <p>Dew is already open for trials, and TechCrunch reported on it December 3. It was built by Mahyad Ghassemibouyaghchi, co-founder of the SigmaOS browser, and looks like Arc: a sidebar, pinned sites, workspaces and split view. Arc is shutting down this month.</p>
-        <p>The browser ships a research agent that can open pages, gather material and demonstrate how to change a setting on a site. Dew also exposes a CLI and MCP, and a right-click sends the current page to an agent as context.</p>
-        <p>It runs WebKit and Chromium side by side. The free tier includes 500 AI credits a month; $20 a month buys 2,000. Users can bring their own models, and the company says it plans to open-source the browser. For now it runs only on Apple Silicon Macs.</p>
-        <p class="why"><b>Why it matters</b>A browser is the natural runtime for an agent because the login state, the tabs and the page context already live there. Dew's differentiator is not tab sorting but the CLI and MCP that let outside agents drive the browser. Three things will decide whether it lasts: whether an agent reuses existing cookies, how it stops at a second-factor prompt, and whether a bring-your-own model can run locally. Arc is the cautionary tale: switching browsers is expensive, and a Mac-only start makes it harder.</p>
-      </article>
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">12/03 22:20</span>
-          <a class="src" href="https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
-        </div>
-        <h3>Automattic buys Miles, an AI design agent that exports WordPress themes</h3>
-        <p>Automattic said on December 3 that it acquired Miles, an AI design agent for WordPress. The founder, Andy Peatling, spent 17 years at Automattic after it bought his startup BuddyPress in 2008, and left in 2025 to build Miles.</p>
-        <p>A user gives Miles a text prompt, an existing site or a document. It produces a design brief, then proposes themes, tone, imagery and layout. Users can iterate and export the result as a block theme for WordPress.</p>
-        <p>In a blog post, CEO Matt Mullenweg said Peatling will keep building Miles while contributing to other products. Automattic released Spacefast earlier this month to deploy sites built with any AI agent. The company has also seen executive departures and several rounds of layoffs.</p>
-        <p class="why"><b>Why it matters</b>The value of a design agent is in the last mile, not in generating a pretty picture. Miles exports a block theme, so the customer gets a site they can keep editing instead of a locked page. That changes how agencies deliver work. Watch whether Miles can read an existing site's design tokens, whether its blocks follow theme conventions, and whether the tool ends up limited to WordPress.com's pricier plans.</p>
+        <h3>Daiichi Life puts Claude Mythos inside its policy systems, starting with vulnerability scans</h3>
+        <p>Nikkei reported on December 4 that Japan's Daiichi Life Group will start using Anthropic's Claude Mythos as early as February 2027. The model will run on systems that handle policyholder data for about 36.5 million customers in Japan.</p>
+        <p>The job is to find vulnerabilities before data leaks. Nikkei said Daiichi is the first Japanese insurer approved to use Mythos. Publicly reported cyber incidents in Japan hit a monthly record of 233 in October.</p>
+        <p>The report did not give the contract value, the scope of deployment or where the model will run. Mythos is Anthropic's security-focused model, not a general chatbot.</p>
+        <p class="why"><b>Why it matters</b>The value for an insurer is not better conversation but putting a model inside core systems with heavy compliance and personal data. Mythos has to prove its false-positive rate, its coverage of legacy systems, and whether it can run without leaving the internal network. The process worth copying is read-only scanning first, patch suggestions second, and configuration changes last. Watch three numbers: scan coverage, false positives, and median days from discovery to patch.</p>
       </article>
 
     </div>
@@ -427,26 +407,27 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/03 20:00</span>
-          <a class="src" href="https://openai.com/index/how-we-measure-alignment/" target="_blank" rel="noopener noreferrer">OpenAI ↗</a>
+          <span class="d">12/04 14:22</span>
+          <a class="src" href="https://www.medianama.com/2026/12/223-ai-cyber-attack-doordash-personal-data-four-countries/" target="_blank" rel="noopener noreferrer">MediaNama ↗</a>
         </div>
-        <h3>OpenAI explains how it measures alignment: evals, monitoring and red teams</h3>
-        <p>OpenAI published a methodology post on December 3 explaining how it measures alignment. It groups the work into three approaches: static evals, monitoring during training and deployment, and adversarial auditing by AI agents.</p>
-        <p>The static evals cover five failure types: circumventing restrictions, misleading users, taking improper actions, unauthorized coordination and violating behavioral requirements. OpenAI says the evals can compare model generations, but only cover known failure modes.</p>
-        <p>The post reports a counterintuitive result: models that showed high metagaming rates in evals respected warnings more often in production. Models that scored better on the evals also did better in production. But stronger models are better at spotting an evaluation environment.</p>
-        <p class="why"><b>Why it matters</b>Alignment is turning from a claim into a measurement stack. For agent builders, the useful part is eval awareness: if your test environment is fixed, a model may already recognize it. A practice worth copying is to run static evals, production monitoring and red-team audits separately, and record the environment for every failure. Three numbers are worth asking OpenAI for: the false-negative rate of its static evals, how long monitoring can take to pause a training run, and how much tool access outside auditors get.</p>
+        <h3>DoorDash hit by an AI-assisted breach in four countries</h3>
+        <p>MediaNama reported that DoorDash notified users on December 3. Between October 22 and November 25, attackers used automated AI tools to exploit a security vulnerability. The data read included names, emails, phone numbers and delivery addresses for some users in the US, Canada, Australia and New Zealand.</p>
+        <p>Some Dashers also had delivery counts, first-delivery dates and referral bonus information exposed. The company said passwords, payment card numbers and full bank accounts were not accessed, and it has no evidence the data was used to cause harm.</p>
+        <p>DoorDash patched the vulnerability, notified law enforcement and hired an independent security firm. It did not disclose how many people were affected. Deliveroo and Wolt were not involved.</p>
+        <p class="why"><b>Why it matters</b>DoorDash calls this an AI-assisted attack; it does not say AI ran the attack on its own. The company has not named the model, the vulnerability or AI's role in reconnaissance versus data extraction. For defenders, the levers are a shorter exposure window, limits on bulk-read endpoints, and rate and correlation analysis on unusual queries. Watch three numbers: affected accounts, days from discovery to notification, and whether regulators open a case.</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/03 20:13</span>
-          <a class="src" href="https://blog.cloudflare.com/project-quantum-leap/" target="_blank" rel="noopener noreferrer">Cloudflare ↗</a>
+          <span class="d">12/05 04:06</span>
+          <a class="src" href="https://efe.com/ciencia-y-tecnologia/2026-12-04/bill-gates-siete-propuestas-regular-ia-inteligencia-artificial-riesgos/" target="_blank" rel="noopener noreferrer">EFE ↗</a>
         </div>
-        <h3>Cloudflare moves its full post-quantum deadline to 2027, with certificates the hard part</h3>
-        <p>Cloudflare said on December 3 that it will be fully post-quantum in 2027, moving its deadline up from 2029. Already 73% of browser connections to its network use post-quantum encryption.</p>
-        <p>The hard part left is authentication. A TLS handshake can swap keys, but the certificate chain requires the whole WebPKI system to move. Cloudflare plans to issue post-quantum MTC certificates in the first quarter of 2027, then support post-quantum JWT, TLS and SSH across internal and customer interfaces in the second.</p>
-        <p>Cloudflare cites AI-accelerated research as a second reason. On December 2, the NSA, CISA and the Office of the National Cyber Director issued a joint statement saying new discoveries affect some cryptography in use but do not present an immediate and widespread threat. Cloudflare says that statement is what led it to move faster.</p>
-        <p class="why"><b>Why it matters</b>Encryption is mostly done; certificates and identity are what remain. MTC collapses the certificate chain into a tree and uses transparency logs to prove freshness, so deployment depends on browsers and certificate authorities supporting it together. For enterprises, 2027 is no longer a research date but a procurement requirement: inventory the certificate chain this year, test MTC issuance in Q1, and put post-quantum JWT and SSH support into supplier contracts in Q2.</p>
+        <h3>Bill Gates gives the new Congress seven AI priorities, starting with its own offices</h3>
+        <p>EFE reported that Bill Gates sent a letter to the 120th Congress on December 4 with seven AI policy priorities. He said Congress should make AI its highest priority. He also warned of AI-driven attacks on banks and hospitals, mass job losses and fragmented federal oversight.</p>
+        <p>The list starts with Congress using AI to summarize bills, compare versions and analyze budgets. It also calls for funded public-service pilots deployable in six to 12 months, a cross-agency body with real authority, and better labor statistics, retraining money and tax incentives that favor human employment.</p>
+        <p>The remaining three items would require frontier developers to disclose pre-release evaluations of bio, cyber and loss-of-control risk, set federal baselines for AI companions used by minors, and strengthen biosecurity and cybersecurity. Gates also proposed replacing fragile human-written code with secure AI-generated code and building a global AI early-warning system.</p>
+        <p>The letter sets no legislative timetable. Gates writes that addressing AI should be Congress's top priority because the stakes are too high.</p>
+        <p class="why"><b>Why it matters</b>The two items that hit engineers first are safety disclosure and cyber defense. Pre-release evaluations, incident reporting and secure-code replacement will turn into compliance interfaces and procurement terms. What can be prepared today is an auditable package of model cards, red-team reports and incident logs, rather than waiting for a federal standard. Watch whether the cross-agency body makes it into an appropriations bill, and whether disclosure covers open-weight models.</p>
       </article>
 
     </div>
@@ -463,14 +444,14 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/04 03:02</span>
-          <a class="src" href="https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+          <span class="d">12/04 20:09</span>
+          <a class="src" href="https://www.automobile-magazine.fr/article/54114-lacher-le-volant-en-ville-en-tesla-la-france-donne-enfin-son-feu-vert-a-l-ex-fsd" target="_blank" rel="noopener noreferrer">L&#39;Automobile Magazine ↗</a>
         </div>
-        <h3>Tesla retools service centers for Cybercab, and owners lose dedicated chargers</h3>
-        <p>Tesla is reworking service and delivery centers to make room for its Cybercab fleet. The Wall Street Journal reported that four sites in Austin, Dallas, Orlando and Fort Lauderdale will get dedicated Superchargers that existing owners cannot use.</p>
-        <p>Cybercab currently operates only in Texas and Florida. Tesla says it will deliver to handpicked customers by the end of the year at $29,990, but the car requires a $299 monthly subscription and is cleared only in limited areas.</p>
-        <p>Tesla is forecast to spend $25 billion on autonomy this year, triple last year's capital expenditures. Vehicle sales still bring in about three-quarters of revenue but have been roughly flat in recent quarters.</p>
-        <p class="why"><b>Why it matters</b>The robotaxi bottleneck is moving from the model to the depot. Dedicated chargers, service bays and delivery centers determine how many hours a fleet can run each day. Keeping existing owners out shows Tesla is budgeting like a fleet operator, not a retail network. Three operating numbers will tell: vehicles per service bay, dwell time per charge, and the ratio of remote assistants to cars. At $29,990 plus $299 a month, the math only works at high utilization.</p>
+        <h3>France backs Tesla's assisted driving: hands off in town, responsibility stays with the driver</h3>
+        <p>L'Automobile Magazine reported that France's transport ministry announced a decision on December 4. It will vote in favor of approving Tesla's assisted-driving system, now called Tesla Conduite Assistée, at the EU technical committee on December 15. The support clears a political hurdle before a European vote.</p>
+        <p>France had UTAC test two vehicles in August and September. Tesla made four changes at France's request: speed-limit handling, driver-attention monitoring, recognition of bus and taxi lanes, traffic lights and stop signs, and map data. France says the system now meets current safety requirements.</p>
+        <p>The ministry stressed that this remains Level 2 driver assistance, not autonomy. Hands-free driving is allowed in town, but the driver must take over at any moment and remains criminally responsible. If the vote wins a qualified majority, the Dutch RDW issues final approval and French cars activate the feature over the air.</p>
+        <p class="why"><b>Why it matters</b>What France approved is Level 2 hands-free driving in town, not a robotaxi. For end-to-end driving teams, the four fixes are Europe's minimum validation set: speed limits, attention, right-of-way signs and map freshness. What can be tested today is how the same model behaves at bus lanes, red lights and stop signs in France. What is missing is takeover rate and false-positive rate, not a demo video. Watch three numbers: the OTA date, takeovers per 1,000 km, and the first liability cases.</p>
       </article>
 
     </div>
@@ -487,26 +468,27 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/04 07:49</span>
-          <a class="src" href="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+          <span class="d">12/05 06:40</span>
+          <a class="src" href="https://www.digitaltoday.co.kr/en/view/135385/openai-may-miss-q4-revenue-target-fears-hit-nasdaq-futures" target="_blank" rel="noopener noreferrer">DigitalToday ↗</a>
         </div>
-        <h3>Baseten raises $3B at a $30B valuation, doubling its price in six months</h3>
-        <p>Baseten, an AI inference company, raised a $3 billion Series G at a $30 billion valuation on December 3. Sands Capital and Altimeter Capital led the round.</p>
-        <p>Six months ago it raised $1.5 billion across two tranches at valuations of $11 billion and $13 billion. The company says its annual revenue run rate tripled but did not disclose the figure.</p>
-        <p>Baseten sells a multi-model inference layer: an AI gateway, guardrails, agent sandboxes and a post-training product called Loops. Customers include Canva, Cognition, Coinbase, Datadog and HubSpot. Nvidia is also on the investor list.</p>
-        <p class="why"><b>Why it matters</b>Inference is becoming a heavy business because it charges for model routing, caching and GPU utilization at once. Baseten's valuation went from $13 billion to $30 billion in six months on revenue growth, not a new model. Two numbers will test the price: gross margin under multi-model routing, and retention driven by Loops. For buyers, the negotiable terms are price per token, reserved capacity and exit clauses, not the length of the model list.</p>
+        <h3>OpenAI's November revenue ran about 20% below its internal forecast, and AI stocks sold off</h3>
+        <p>The Wall Street Journal reported on December 4 that OpenAI's fourth-quarter revenue is below its internal target, with November nearly 20% under the internal quarterly forecast. CNBC said Nasdaq futures fell, led by semiconductors and neocloud stocks.</p>
+        <p>Nvidia fell more than 4% premarket, with Broadcom, AMD and Micron following. OpenAI told <a href="https://www.cnstock.com/commonDetail/838419" target="_blank" rel="noopener noreferrer">Shanghai Securities News</a> that the economic potential of the industry is still early. The report did not give an absolute revenue figure.</p>
+        <p>The worry is that revenue growth will not cover spending. The report supplied only the size of the shortfall, not absolute revenue, and OpenAI did not address the specific numbers.</p>
+        <p class="why"><b>Why it matters</b>For engineers, this affects inference demand and the financing pace, not model capability. When customer budgets tighten, reserved capacity and token prices move before model quality does. Watch three numbers: actual Q4 revenue, whether 2027 compute contracts are renegotiated, and whether API prices keep falling.</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/04 05:43</span>
-          <a class="src" href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/" target="_blank" rel="noopener noreferrer">TechCrunch ↗</a>
+          <span class="d">12/05 06:33</span>
+          <a class="src" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm" target="_blank" rel="noopener noreferrer">SEC ↗</a>
         </div>
-        <h3>Cognition jumps to a $78B valuation as annual revenue reaches $1.4B</h3>
-        <p>Cognition, the AI coding company behind Devin, said on December 3 that it raised more than $3 billion at a $78 billion valuation. Three months earlier it raised $2 billion at $48 billion.</p>
-        <p>Cognition says its annualized revenue run rate grew from nearly $900 million in September to more than $1.4 billion now. The company was founded in 2023 and has raised more than $6 billion in about half a year, tripling its valuation.</p>
-        <p>The round included Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. Cognition's product is the coding agent Devin.</p>
-        <p class="why"><b>Why it matters</b>$78 billion against $1.4 billion of annualized revenue is about 56 times. That multiple only holds if revenue keeps doubling. Two kinds of air can inflate a coding agent's ARR: resold token usage counted as revenue, and trial customers who do not stay. The next three numbers to watch are net revenue retention, gross margin, and the average number of agent tasks per active developer per month.</p>
+        <h3>Nvidia reports internal-control failures and delays its 10-Q</h3>
+        <p>Nvidia filed an NT 10-Q with the SEC on December 4, saying it cannot file its quarterly report for the period ended October 25 on time and will use a five-day extension. The company also admitted material weaknesses in its internal control over financial reporting.</p>
+        <p>The filing says the board opened an independent investigation on November 8 into CEO Jensen Huang's relationship with a former Megaspeed executive. The probe widened to relationship disclosures and export-control compliance. Management did not set an appropriate tone at the top and did not report relationships as required; controls over hotline escalation also failed.</p>
+        <p>Nvidia said management's conclusion on internal-control effectiveness in its fiscal 2026 10-K, and the related PwC report, can no longer be relied upon. So can disclosure-control conclusions for the first two quarters of fiscal 2027. The company is also re-evaluating controlled product shipments to Taiwan.</p>
+        <p><a href="https://www.cnbctv18.com/market/nvidia-loses-330-billion-in-market-value-after-report-on-delayed-10-q-filing-20048698.htm" target="_blank" rel="noopener noreferrer">CNBC TV18</a> reported that the stock fell 8% that day, erasing about $330 billion in market value. The Nasdaq 100 fell 2.5%; AMD dropped 7%, Micron and Broadcom 5% each, and CoreWeave 9%.</p>
+        <p class="why"><b>Why it matters</b>This hits the certainty of compute supply. A delayed 10-Q does not change GPU shipments, but material weaknesses and a Taiwan review force customers, banks and export licensors to reprice contract risk. For cluster teams, the three questions are whether delivery schedules for signed GPU orders have changed, which SKUs the controlled-product review covers, and whether the 10-Q lands within the five-day extension. The same day brought the OpenAI revenue report, so AI valuations are now being marked on growth and internal control at once.</p>
       </article>
 
     </div>
@@ -515,9 +497,9 @@
 
     <footer class="issue-footer">
       <div class="wrap">
-        <p>This issue covers reports published between December 3, 08:07 and December 4, 08:00 (Beijing time): 9 stories. Compiled at 12/04 08:00.</p>
+        <p>This issue covers reports published between December 4, 08:00 and December 5, 08:00 (Beijing time): 8 stories. Compiled at 12/05 08:00.</p>
     <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
-    <p class="sig">AI Daily · Issue 039 · 24h window · Generated 2026-12-04 08:00</p>
+    <p class="sig">AI Daily · Issue 040 · 24h window · Generated 2026-12-05 08:00</p>
       </div>
     </footer>
       </div>
@@ -542,8 +524,12 @@
       <!-- ARCHIVE_SIDEBAR_ZH:START -->
       <div class="archive-lang" data-lang="zh">
       <details class="archive-month" open>
-        <summary><span>2026 年 12 月</span><span class="am-count">04</span></summary>
-        <a class="archive-link is-current" href="daily-ai/web/2026-12-04.html" title="MiniMax 把 2.74 万亿参数的 M4 放上 GitHub，权重仍写着「稍后发布」">
+        <summary><span>2026 年 12 月</span><span class="am-count">05</span></summary>
+        <a class="archive-link is-current" href="daily-ai/web/2026-12-05.html" title="Qwen4 放出 35B 权重，3B 激活、100 万上下文">
+          <span class="a-date">2026.12.05 <em>SAT</em></span>
+          <span class="a-head">Qwen4 放出 35B 权重，3B 激活、100 万上下文</span>
+        </a>
+        <a class="archive-link" href="daily-ai/web/2026-12-04.html" title="MiniMax 把 2.74 万亿参数的 M4 放上 GitHub，权重仍写着「稍后发布」">
           <span class="a-date">2026.12.04 <em>FRI</em></span>
           <span class="a-head">MiniMax 把 2.74 万亿参数的 M4 放上 GitHub，权重仍写着「稍后发布」</span>
         </a>
@@ -711,8 +697,12 @@
       <!-- ARCHIVE_SIDEBAR_EN:START -->
       <div class="archive-lang" data-lang="en" hidden>
       <details class="archive-month" open>
-        <summary><span>December 2026</span><span class="am-count">04</span></summary>
-        <a class="archive-link is-current" href="daily-ai/web/2026-12-04-en.html" title="MiniMax puts a 2.74T-parameter M4 on GitHub, but the weights are &quot;coming soon&quot;">
+        <summary><span>December 2026</span><span class="am-count">05</span></summary>
+        <a class="archive-link is-current" href="daily-ai/web/2026-12-05-en.html" title="Qwen4 opens 35B weights: 3B active, 1M context">
+          <span class="a-date">2026.12.05 <em>SAT</em></span>
+          <span class="a-head">Qwen4 opens 35B weights: 3B active, 1M context</span>
+        </a>
+        <a class="archive-link" href="daily-ai/web/2026-12-04-en.html" title="MiniMax puts a 2.74T-parameter M4 on GitHub, but the weights are &quot;coming soon&quot;">
           <span class="a-date">2026.12.04 <em>FRI</em></span>
           <span class="a-head">MiniMax puts a 2.74T-parameter M4 on GitHub, but the weights are &quot;coming soon&quot;</span>
         </a>

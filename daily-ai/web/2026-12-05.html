@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026 年 12 月 5 日</title>
+<meta name="description" content="2026-12-05 AI 日报第 040 期：Qwen4-35B-A3B 开放权重；OpenEuroLLM Prelude 9B；第一生命部署 Claude Mythos；DoorDash 遭 AI 辅助攻击；盖茨七条 AI 建议；法国支持特斯拉辅助驾驶；OpenAI 收入不及预期；英伟达承认内控重大缺陷并推迟 10-Q。">
+<meta property="og:title" content="AI 日报 · 2026 年 12 月 5 日">
+<meta property="og:description" content="2026-12-05 AI 日报第 040 期：Qwen4-35B-A3B 开放权重；OpenEuroLLM Prelude 9B；第一生命部署 Claude Mythos；DoorDash 遭 AI 辅助攻击；盖茨七条 AI 建议；法国支持特斯拉辅助驾驶；OpenAI 收入不及预期；英伟达承认内控重大缺陷并推迟 10-Q。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-05.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-04T08:00:00+08:00/2026-12-05T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-05.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-05.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-05-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "zh"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">跳到正文</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">AI 日报</a>
+      <a href="../../economy.html">经济日报</a>
+      <a href="../../education.html">教育日报</a>
+      <a href="../../psychology.html">心理学日报</a>
+      <a href="../../tools.html">工具</a>
+      <a href="../../wish.html">许愿</a>
+      <a class="lang-btn" href="2026-12-05-en.html" hreflang="en">EN</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI 日报</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">第 040 期</span>
+    </div>
+    <h1 class="date">2026 年 12 月 5 日<span class="weekday">SAT</span></h1>
+    <p class="deck">今天最能用的是权重。Qwen4-35B-A3B 把 35B 总参数、3B 激活和 100 万 token 上下文放到 Apache 2.0 下。3-bit 量化后 18GB 显存加内存就能跑。另一边是算力账本：英伟达在 SEC 文件里承认内控重大缺陷，10-Q 延期，还要重查台湾受控产品出货。</p>
+    <div class="metabar"><span class="pill">第 040 期</span>
+      <span class="dot"></span>
+      <span>窗口 12/04 08:00 – 12/05 08:00</span>
+      <span class="dot"></span>
+      <span>8 条</span>
+      <span class="dot"></span>
+      <span>阅读约 13 分钟</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="栏目">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>速览</a>
+        <a href="#models"><span class="n">01</span>模型与能力</a>
+        <a href="#products"><span class="n">02</span>产品与智能体</a>
+        <a href="#research"><span class="n">03</span>研究与安全</a>
+        <a href="#embodied"><span class="n">04</span>具身智能</a>
+        <a href="#capital"><span class="n">05</span>行业与资本</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>阿里把 Qwen4-35B-A3B 的权重放到 Apache 2.0 下：35B 总参数、3B 激活、100 万 token 上下文。</b>3-bit 量化后 18GB 显存加内存能跑。官方称它接近 125B 的 Qwen3.8-Flash-Next，第三方 Artificial Analysis 给 25 分。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>英伟达在 12 月 4 日提交的 SEC 文件里承认内控存在重大缺陷，Q3 10-Q 无法按期提交，将用 5 天延期。</b>公司同时重查台湾受控产品出货；当天股价跌 8%，市值蒸发约 3300 亿美元。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>DoorDash 承认攻击者用自动化 AI 工具利用漏洞，读取四个国家部分用户的姓名、邮箱、电话和送餐地址。</b>密码和支付卡号未泄露；暴露窗口从 10 月 22 日到 11 月 25 日。</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>模型与能力</h2>
+      <span class="cen">Models &amp; Capability</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 11:53</span>
+          <a class="src" href="https://github.com/QwenLM/Qwen4" target="_blank" rel="noopener noreferrer">Qwen ↗</a>
+        </div>
+        <h3>Qwen4 放出 35B 权重，3B 激活、100 万上下文</h3>
+        <p>阿里 Qwen 团队 12 月 4 日发布 Qwen4-35B-A3B，权重以 Apache 2.0 开放。它是原生多模态 MoE，总参数 35B，每个 token 激活 3B。</p>
+        <p>原生上下文 100 万 token。官方说它超过 dense 的 Qwen3.8-27B，也接近 125B 的 Qwen3.8-Flash-Next。后者的体积约是它的三倍。</p>
+        <p>据 <a href="https://gigazine.net/gsc_news/en/20261204-qwen4-35b-a3b/" target="_blank" rel="noopener noreferrer">GIGAZINE</a> 报道，第三方 Artificial Analysis 的 Intelligence Index 给 25 分，高于 GPT-5.6 Luna。Unsloth 当天放出 3-bit GGUF，显存加内存 18GB 以上就能跑。</p>
+        <p>权重在 Hugging Face 和 ModelScope 上，vLLM、SGLang、Ollama 都能加载。</p>
+        <p class="why"><b>看点</b>35B/3B 的意义在部署账单。3B 激活把 decode 成本压到小模型一档，100 万上下文又把长文档和 agent 轨迹塞进同一个窗口。今天能验的是 18GB 量化版的事实一致性和工具调用；差的是长上下文下的 KV 缓存占用，以及量化后的指令遵循。上线前测三个数：100 万 token 的首 token 延迟、3-bit 的工具调用成功率、并发 8 路时的显存峰值。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 13:53</span>
+          <a class="src" href="https://openeurollm.eu/blog/prelude-announcement" target="_blank" rel="noopener noreferrer">OpenEuroLLM ↗</a>
+        </div>
+        <h3>欧洲 OpenEuroLLM 交出第一个模型：9B dense、35 种语言、训练数据全公开</h3>
+        <p>OpenEuroLLM 12 月 4 日发布 Prelude 9B，这是这个欧盟资助项目的第一个官方模型。它是 9B dense，沿用 Qwen3 架构：36 层、untied embeddings、RoPE、WSD。</p>
+        <p>训练在意大利 CINECA 的 Leonardo 超算上完成，用了 1,024 张 GPU、约 10 万亿 token。数据覆盖 35 种语言，80% 是英语、数学和代码，其余 20% 分给其他语言。</p>
+        <p>发布包包括 base 模型、退火前后 checkpoint、中间 checkpoint、训练数据、配置、代码、W&amp;B 日志和评测。全部 Apache 2.0，上下文从 4K 扩到 256K。</p>
+        <p>它没有 instruction tuning、对齐或安全过滤，不能直接当聊天机器人。官方说 post-trained 版本几周内发布。</p>
+        <p class="why"><b>看点</b>全开源的稀缺之处不在 9B 的分数，而在可复现的训练栈。数据清单、checkpoint、日志都在，团队可以拿它做欧洲语言的继续预训练或对齐实验。今天能用的是 base 模型和数据目录；差的是 instruct 版本和安全过滤。要验证三件事。256K 上下文在 vLLM 上是否真的可用？低资源语言的 token 效率如何？Apache 2.0 下衍生模型的合规成本有多高？</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>产品与智能体</h2>
+      <span class="cen">Products &amp; Agents</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/05 02:57</span>
+          <a class="src" href="https://www.thenews.com.pk/latest/1426407-japans-daiichi-life-to-deploy-anthropics-mythos-for-cyber-defence-what-to-know" target="_blank" rel="noopener noreferrer">The News ↗</a>
+        </div>
+        <h3>日本第一生命把 Claude Mythos 接进保单系统，先做漏洞扫描</h3>
+        <p>据《日经新闻》12 月 4 日报道，日本第一生命集团最早 2027 年 2 月开始使用 Anthropic 的 Claude Mythos。模型主要用在处理投保人信息的系统上，覆盖约 3650 万日本客户。</p>
+        <p>用途是找系统漏洞，在数据泄露前修补。报道称第一生命是日本首家获批使用 Mythos 的保险公司；日本公开报告的网络安全事件 10 月达到 233 起，创月度纪录。</p>
+        <p>报道没有给出合同金额、部署范围和模型跑在哪里。Mythos 是 Anthropic 的网络安全专用模型，不是通用聊天模型。</p>
+        <p class="why"><b>看点</b>保险公司的价值不在更会聊天，而在把模型放进有强合规和大量个人信息的核心系统。Mythos 要证明的是误报率、对 legacy 系统的覆盖，以及能不能在不出内网的前提下跑。今天能抄的是流程：先做只读漏洞扫描，再给补丁建议，最后才让它改配置。看三个数：扫描覆盖率、误报率、从发现到修补的中位天数。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>研究与安全</h2>
+      <span class="cen">Research &amp; Safety</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 14:22</span>
+          <a class="src" href="https://www.medianama.com/2026/12/223-ai-cyber-attack-doordash-personal-data-four-countries/" target="_blank" rel="noopener noreferrer">MediaNama ↗</a>
+        </div>
+        <h3>DoorDash AI 攻击，四国用户资料被读</h3>
+        <p>据 MediaNama 报道，DoorDash 12 月 3 日通知用户。10 月 22 日到 11 月 25 日之间，攻击者用自动化 AI 工具利用了一处安全漏洞。被读取的信息包括美国、加拿大、澳大利亚和新西兰部分用户的姓名、邮箱、电话和送餐地址。</p>
+        <p>部分骑手的配送次数、首次配送日期和推荐奖金信息也被读取。公司说密码、支付卡号和完整银行账户没有泄露，也没有发现信息被用来造成损害。</p>
+        <p>DoorDash 已堵住漏洞、修补系统、通知执法部门并请独立安全公司。公司没有披露受影响人数；Deliveroo 和 Wolt 不受影响。</p>
+        <p class="why"><b>看点</b>DoorDash 的措辞是 AI 辅助攻击，没有说 AI 自主完成了攻击。公司没说用了哪个模型、漏洞是什么、AI 参与了侦察还是提取数据。对防守方，能操作的是缩短暴露窗口、限制批量读取接口、对异常查询做速率和关联分析。看三个数：受影响账户数、从发现到通知的天数、是否触发监管处罚。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/05 04:06</span>
+          <a class="src" href="https://efe.com/ciencia-y-tecnologia/2026-12-04/bill-gates-siete-propuestas-regular-ia-inteligencia-artificial-riesgos/" target="_blank" rel="noopener noreferrer">EFE ↗</a>
+        </div>
+        <h3>比尔·盖茨给新一届国会七条 AI 建议，先让国会自己用起来</h3>
+        <p>据 EFE 报道，盖茨 12 月 4 日致信第 120 届国会，提出七项 AI 政策优先事项。他称国会应把 AI 列为最高优先级。他还警告 AI 驱动的银行和医院网络攻击、大规模岗位消失，以及联邦监管碎片化。</p>
+        <p>七条包括：国会内部用 AI 摘要法案、比对版本、分析预算；资助 6 到 12 个月内可部署的公共服务试点；设跨部门机构统一问责。另一条要求改造劳动力统计、资助再培训，并用税制鼓励用人。</p>
+        <p>其余三条是：要求前沿模型发布前披露生物、网络和失控风险评估；为未成年人 AI 伴侣设联邦底线；加固生物与网络安全。盖茨还建议用 AI 生成的安全代码替换脆弱的人工代码，建立全球 AI 预警系统。</p>
+        <p>公开信没有给出立法时间表。盖茨在信里说，处理 AI 应该是国会最高优先级，因为赌注太大。</p>
+        <p class="why"><b>看点</b>七条里对工程师最直接的是安全披露和网络安全两条。发布前安全评估、事件报告和安全代码替换，都会变成合规接口和采购条款。今天能准备的是把模型卡、红队报告、事件日志做成可审计格式，别等联邦标准落地才补。要观察的是跨部门机构是否写进拨款法案，以及披露范围是否覆盖开放权重模型。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>具身智能</h2>
+      <span class="cen">Embodied AI</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/04 20:09</span>
+          <a class="src" href="https://www.automobile-magazine.fr/article/54114-lacher-le-volant-en-ville-en-tesla-la-france-donne-enfin-son-feu-vert-a-l-ex-fsd" target="_blank" rel="noopener noreferrer">L&#39;Automobile Magazine ↗</a>
+        </div>
+        <h3>法国点头特斯拉辅助驾驶：12 月 15 日欧盟投票，手可离方向盘但责任仍在司机</h3>
+        <p>据 L'Automobile Magazine 报道，法国交通部 12 月 4 日宣布了一项决定。它将在 12 月 15 日的欧盟技术委员会投票中支持“Tesla Conduite Assistée”（原 FSD）。这项支持等于为它在欧洲获批铺路。法国此前用 UTAC 在 8 月和 9 月实测了两辆车。</p>
+        <p>特斯拉按法国要求改了四项：限速处理、驾驶员注意力监测、公交和出租车专用道及红灯与停车标志识别、地图数据。法国说整改后达到现行安全要求。</p>
+        <p>法国强调它仍是 L2 辅助驾驶，不是自动驾驶。城市道路允许手离方向盘，但司机必须随时接管，刑事责任不变。若投票拿到合格多数，荷兰 RDW 发最终批准，法国车辆通过 OTA 激活。</p>
+        <p class="why"><b>看点</b>批准的是 L2 城市 hands-free，不是 robotaxi。对做端到端驾驶的团队，法国这四项整改就是欧洲监管的最小验收集：限速、注意力、路权标志、地图新鲜度。今天能验证的是同一套模型在法国公交道、红灯和停车标志前的表现；差的是接管率和误报率，不是演示视频。看三个数：OTA 推送日期、每千公里接管次数、事故责任认定案例。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>行业与资本</h2>
+      <span class="cen">Industry &amp; Capital</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/05 06:40</span>
+          <a class="src" href="https://www.digitaltoday.co.kr/en/view/135385/openai-may-miss-q4-revenue-target-fears-hit-nasdaq-futures" target="_blank" rel="noopener noreferrer">DigitalToday ↗</a>
+        </div>
+        <h3>OpenAI 11 月收入比内部预期低约 20%，AI 交易先跌为敬</h3>
+        <p>《华尔街日报》12 月 4 日报道，OpenAI 第四季度收入低于内部目标，11 月比季度内部预测低近 20%。CNBC 称纳斯达克期货随之下跌，半导体和 neocloud 股领跌。</p>
+        <p>盘前英伟达跌超 4%，博通、AMD、美光跟跌。OpenAI 对<a href="https://www.cnstock.com/commonDetail/838419" target="_blank" rel="noopener noreferrer">上海证券报</a>回应说，产业经济潜力仍在早期。报道没有给出 OpenAI 的绝对收入数字。</p>
+        <p>市场担心的是收入增速撑不起支出。报道只给了缺口比例，没有给绝对收入；OpenAI 也没有回应具体的数字。</p>
+        <p class="why"><b>看点</b>对工程师，这条影响的是推理需求和融资节奏；模型能力没有变化。客户预算收紧时，最先变的是 reserved capacity 和 token 价格。看三个数：Q4 实际收入、2027 年算力合同是否重谈、API 价格是否继续下调。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/05 06:33</span>
+          <a class="src" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm" target="_blank" rel="noopener noreferrer">SEC ↗</a>
+        </div>
+        <h3>英伟达内控缺陷，10-Q 延期提交</h3>
+        <p>英伟达 12 月 4 日向 SEC 提交 NT 10-Q，说无法按期提交截至 10 月 25 日的季度报告，将用 5 天延期。公司同时承认，财务报告内部控制存在重大缺陷。</p>
+        <p>文件说，董事会 11 月 8 日启动独立调查，查 CEO 黄仁勋与 Megaspeed 前高管的关系。调查还扩大到高管关系申报和出口管制合规。管理层没有设定“适当的基调”，也没有按规定申报关系；举报热线的升级控制同样失效。</p>
+        <p>英伟达表示，2026 财年 10-K 中管理层对内部控制有效性的结论，以及普华永道相关报告，都不再可信。2027 财年前两个季度的披露控制结论也要重看。公司还在重查台湾受控产品出货的合规性。</p>
+        <p>据 <a href="https://www.cnbctv18.com/market/nvidia-loses-330-billion-in-market-value-after-report-on-delayed-10-q-filing-20048698.htm" target="_blank" rel="noopener noreferrer">CNBC TV18</a> 报道，当天股价跌 8%，市值蒸发约 3300 亿美元，纳斯达克 100 跌 2.5%。AMD 跌 7%，美光、博通各跌 5%，CoreWeave 跌 9%。</p>
+        <p class="why"><b>看点</b>这条直接打到算力供给的确定性。10-Q 延期本身不改 GPU 出货，但内控缺陷和台湾出货复查会让客户、银行和出口许可方重新评估合同风险。对做集群的团队，短期要问三个数。已签 GPU 订单的交付排期有没有变？受控产品合规审查覆盖哪些型号？10-Q 在 5 天延期后是否按时补上？同一天 OpenAI 收入不及预期的报道也在压制 AI 股，估值开始同时看增长和内控。</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>本期收录 2026 年 12 月 4 日 08:00 至 12 月 5 日 08:00（北京时间）之间发布的报道，共 8 条。检索时间 12/05 08:00。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">AI Daily · Issue 040 · 24h window · Generated 2026-12-05 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>源泉混混，不舍昼夜，盈科而后进，放乎四海。<span class="foot-src">——《孟子·离娄下》</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">AI 日报</a>
+        <a href="../../economy.html">经济日报</a>
+        <a href="../../education.html">教育日报</a>
+        <a href="../../psychology.html">心理学日报</a>
+        <a href="../../tools.html">工具</a>
+        <a href="../../wish.html">许愿</a>
+        <a href="../../privacy.html">隐私</a>
+        <a href="../../feed.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI 日报 · 每天更新<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>
