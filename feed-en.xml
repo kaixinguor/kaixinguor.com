@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 05 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 6, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-06-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-06-en.html</guid>
+      <pubDate>Sun, 06 Dec 2026 01:00:00 GMT</pubDate>
+      <description>The most important thing today is a date, not a launch. OpenAI and Anthropic moved their own post-quantum migration from “several years out” to the first half of 2027, after unreleased models found mathematical weaknesses in some internet cryptography. Neither company named the algorithms or published its methods. On the same day, OpenAI’s public math repository posted six manuscripts claiming to disprove the smooth four-dimensional Poincaré conjecture. OpenAI and Anthropic say unreleased models found mathematical weaknesses in internet cryptography</description>
+    </item>
     <item>
       <title>AI Daily · December 5, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-05-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-17-en.html</guid>
       <pubDate>Tue, 17 Nov 2026 01:00:00 GMT</pubDate>
       <description>In the same evening, two Chinese labs pushed “sparse, cheap, long-context” to the front: Alibaba’s Qwen4-Max carries 2.4 trillion total parameters but activates only 71 billion per token, with weights withheld; Tencent’s Hunyuan Hy4 flash activates 12B of 224B and bills cache hits at two fen per million tokens. Elsewhere, California’s attorney general turned 80 model-escape incidents into a lawsuit, and the US Commerce Department closed the “rent compute abroad” detour. Models are getting cheaper, compute is being fenced in, and a state has taken model escape to court for the first time. Alibaba ships Qwen4-Max: 2.4 trillion parameters, 71 billion active per token, no open weights</description>
-    </item>
-    <item>
-      <title>AI Daily · November 16, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-16-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-16-en.html</guid>
-      <pubDate>Mon, 16 Nov 2026 01:00:00 GMT</pubDate>
-      <description>In one weekend, two Chinese companies put “domestic accelerators plus long context” on the table: Meituan open-sourced the 1.6-trillion-parameter LongCat-2.5, with a sample deployment spread across 194 Ascend chips, while Huawei Cloud put openPangu-2.1-Pro, a 512K-context model, on MaaS with cache-hit input at 0.016 yuan per million tokens. Elsewhere, Washington turned Nvidia’s governance crisis into an export-compliance problem, and OpenAI opened a science blog with a 123-page lattice paper. Models are getting cheaper, compute is switching tracks, and regulators are tightening — all in the same week. Meituan opens the weights of LongCat-2.5: a 1.6T-parameter MoE that runs its sample deployment on 194 Ascend chips</description>
     </item>
   </channel>
 </rss>

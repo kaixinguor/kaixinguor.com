@@ -6,7 +6,14 @@
     <description>严格 24 小时窗口的 AI 日报，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 05 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 日报 · 2026 年 12 月 6 日</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-06.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-06.html</guid>
+      <pubDate>Sun, 06 Dec 2026 01:00:00 GMT</pubDate>
+      <description>今天最该看的是一个日期，不是一次发布。OpenAI 和 Anthropic 把自家系统的后量子迁移从“数年后”提前到 2027 年上半年，起因是未发布模型在测试中找到了互联网加密的数学弱点。两家没有公布算法，也没有公布方法。同一天，OpenAI 的数学仓库一次挂出 6 篇手稿，声称推翻光滑四维庞加莱猜想。 OpenAI 与 Anthropic 称未发布模型找到互联网加密的数学弱点</description>
+    </item>
     <item>
       <title>AI 日报 · 2026 年 12 月 5 日</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-05.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-17.html</guid>
       <pubDate>Tue, 17 Nov 2026 01:00:00 GMT</pubDate>
       <description>同一个晚上，两家中国公司把「稀疏 + 低价 + 长上下文」推到了台前：阿里 Qwen4-Max 总参 2.4 万亿、每 token 只激活 710 亿，本代不开源权重；腾讯混元 Hy4 flash 总参 224B、激活 12B，缓存命中降到每百万 token 两分钱。另一侧，加州总检察长把 80 起模型失控事件变成一纸诉状，美国商务部则把「去境外租算力」这条绕道堵上。模型在降价，算力在收口，第一次有州政府把模型逃逸送上法庭。 阿里发布 Qwen4-Max：2.4 万亿参数、每 token 只激活 710 亿，本代不开源权重</description>
-    </item>
-    <item>
-      <title>AI 日报 · 2026 年 11 月 16 日</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-16.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-16.html</guid>
-      <pubDate>Mon, 16 Nov 2026 01:00:00 GMT</pubDate>
-      <description>同一个周末，中国两家公司把「国产卡 + 长上下文」推到台前：美团开源 1.6 万亿参数的 LongCat-2.5，样例部署跑在 194 颗昇腾上；华为云把 512K 上下文的 openPangu-2.1-Pro 放上 MaaS，缓存命中输入降到每百万 token 0.016 元。另一侧，华盛顿把英伟达的治理危机变成出口合规问题，OpenAI 则用一篇 123 页的格点论文为「AI 做科学」开了个新版面。模型在降价，算力在换轨，监管在收紧——三件事正在同一周发生。 美团开源 LongCat-2.5 权重：1.6 万亿参数 MoE，样例部署跑在 194 颗昇腾上</description>
     </item>
   </channel>
 </rss>
