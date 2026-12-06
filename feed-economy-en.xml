@@ -6,7 +6,14 @@
     <description>An economy daily: central banks, growth and the companies that book the profit.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-economy-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 05 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Economic Daily · December 6, 2026</title>
+      <link>https://kaixinguor.com/daily-economy/web/2026-12-06-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-06-en.html</guid>
+      <pubDate>Sun, 06 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Nvidia pushed back its 10-Q and Wall Street marked down the AI hardware trade. The stock fell 7.81% on December 4, wiping more than $280 billion off its market value; the Philadelphia semiconductor index lost 6.4% and Oracle fell 9.42%. Spot gold rose 1.65% to $3,795 an ounce as traders cut 2027 hike bets from three to two. China’s warehousing index returned to 51.4, CR450 completed its design freeze, and Lilly began supplying an oral weight-loss drug at RMB 666 for the starting dose. Gold retakes $3,800 as 2027 rate-hike bets shrink to two</description>
+    </item>
     <item>
       <title>Economic Daily · December 5, 2026</title>
       <link>https://kaixinguor.com/daily-economy/web/2026-12-05-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-11-17-en.html</guid>
       <pubDate>Tue, 17 Nov 2026 01:00:00 GMT</pubDate>
       <description>Three numbers landed badly this week, each for a different reason. October industrial output still grew 4.8% from a year earlier, yet fixed-asset investment fell 8.1%, with real estate development down 21.6%. Producer prices rose 5.7% while consumer prices rose 0.7% — costs are climbing, selling prices are not, and the five-point gap is being carried by companies in the middle of the chain. In the same window the finance ministry put Rmb650m of market-making support behind two- and three-year government bonds to repair quote continuity, the car association turned a 60-day payment pledge from 17 automakers into an annual audit that samples at least 15 suppliers apiece, and Victory Giant laid Rmb70.7bn of bank credit lines on the table to pre-fund capacity in Malaysia. Supply, prices and payment terms all end up on the same cash-flow statement. October industrial output grows 4.8% while fixed investment falls 8.1%, and producer prices outrun consumer prices by five points</description>
-    </item>
-    <item>
-      <title>Economic Daily · November 16, 2026</title>
-      <link>https://kaixinguor.com/daily-economy/web/2026-11-16-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-11-16-en.html</guid>
-      <pubDate>Mon, 16 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Three ledgers closed over one weekend: a strait, an exchange, a courtroom. The Strait of Hormuz is still shut — two tankers struck mines on November 15, and the UN puts fertiliser prices about 30% above pre-war levels, with 45 million people at risk of acute food insecurity if another planting season is lost. In the same week the Beijing Stock Exchange turned five with 355 listed companies, roughly Rmb800bn of market value and daily turnover that has climbed from under Rmb1bn to almost Rmb20bn, while the securities regulator put market-stability mechanics, quant trading and share sales on its research list. And a Dutch court handed Wingtech a penalty ceiling of EUR300m, moving the fate of Nexperia from negotiation to litigation. Price, liquidity and control, each priced on its own terms. Hormuz stays shut: two tankers hit mines, and fertiliser prices are already about 30% above pre-war levels</description>
     </item>
   </channel>
 </rss>
