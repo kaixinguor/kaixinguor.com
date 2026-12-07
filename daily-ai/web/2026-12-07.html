@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026 年 12 月 7 日</title>
+<meta name="description" content="2026-12-07 AI 日报第 042 期：路透社称 NSA 拟要求 AI 密码学研究持安全许可，谷歌、OpenAI、Anthropic 已暂停；中国电信 285B 模型在昇腾超节点跑通；摩尔线程交付 2 万卡集群；NVIDIA 让编码智能体为每个样本写 3D 视觉程序，16 项基准赢 15 项。">
+<meta property="og:title" content="AI 日报 · 2026 年 12 月 7 日">
+<meta property="og:description" content="2026-12-07 AI 日报第 042 期：路透社称 NSA 拟要求 AI 密码学研究持安全许可，谷歌、OpenAI、Anthropic 已暂停；中国电信 285B 模型在昇腾超节点跑通；摩尔线程交付 2 万卡集群；NVIDIA 让编码智能体为每个样本写 3D 视觉程序，16 项基准赢 15 项。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-07.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-06T08:00:00+08:00/2026-12-07T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-07.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-07.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-07-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "zh"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">跳到正文</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">日报</a>
+      <a href="../../library/index.html">书屋</a>
+      <a href="../../tools.html">工具</a>
+      <a href="../../wish.html">许愿</a>
+      <a class="lang-btn" href="2026-12-07-en.html" hreflang="en">EN</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI 日报</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">第 042 期</span>
+    </div>
+    <h1 class="date">2026 年 12 月 7 日<span class="weekday">MON</span></h1>
+    <p class="deck">一个 285B 的模型在昇腾超节点上跑通，一个 2 万卡集群点亮。同一天，谷歌、OpenAI、Anthropic 的 AI 密码学研究被 NSA 按了暂停。能力还在往前走，但谁能做、谁能看，开始分叉。</p>
+    <div class="metabar"><span class="pill">第 042 期</span>
+      <span class="dot"></span>
+      <span>窗口 12/06 08:00 – 12/07 08:00</span>
+      <span class="dot"></span>
+      <span>9 条</span>
+      <span class="dot"></span>
+      <span>阅读约 12 分钟</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="栏目">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>速览</a>
+        <a href="#research"><span class="n">01</span>研究与安全</a>
+        <a href="#models"><span class="n">02</span>模型与能力</a>
+        <a href="#products"><span class="n">03</span>产品与智能体</a>
+        <a href="#embodied"><span class="n">04</span>具身智能</a>
+        <a href="#capital"><span class="n">05</span>行业与资本</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>路透社称，NSA 正考虑要求 AI 密码学研究持安全许可，重大发现先交其审阅。</b>谷歌 11 月、Anthropic 10 月起已暂停相关工作，OpenAI 也已停手。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>摩尔线程 12 月 6 日披露，MTT S5000 完成 2 万卡单体集群交付并点亮，用于大模型训练。</b>这是其最大规模单集群交付。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>NVIDIA 等让编码智能体为每个样本写 3D 视觉程序。</b>在 16 个基准设置中，15 个超过最强现有方法，最高提升 5.8 倍。</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>研究与安全</h2>
+      <span class="cen">Research &amp; Safety</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card" data-followup="2026-12-06">
+        <div class="cmeta">
+          <span class="d">12/07 06:56</span>
+          <a class="src" href="https://www.ithome.com/1/037/798.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>NSA 拟给 AI 密码学研究设许可门槛，三家实验室已暂停</h3>
+        <p>据路透社当地时间 12 月 6 日报道，两名知情人士称，美国国家安全局正考虑对 AI 企业的密码学研究推出大范围限制。</p>
+        <p>拟议规则包括：从事敏感密码学工作须持美国政府核发的安全许可；限制商用 AI 用户搜寻加密漏洞；所有 AI 取得的重大密码破解发现，须先交 NSA 审阅。</p>
+        <p>谷歌、OpenAI、Anthropic 已应 NSA 要求暂停相关研究。谷歌在 11 月停手，Anthropic 从 10 月起搁置。路透社无法确认这些方案是否会成为正式强制要求，也不清楚由谁执行。</p>
+        <p>独立安全专家 Christopher Soghoian 说，数学层面的发现不可能被垄断。海外实验室不受这套规则约束，美国实验室停手，只会让研究先出现在别处。</p>
+        <p class="why"><b>看点</b>对工程师，这条限制的不是算力，是许可。发现不能公开、方法不能复现，外部就无法验证，PQC 迁移的排期反而更硬。今天能做的是盘点 TLS、签名和长期存档的加密依赖；不能做的是判断哪个算法真被破。看三个数：正式规则发布时间、拿到许可的实验室数量、被暂停的项目何时恢复。<br><b>另一个视角</b>：有估算认为，中国模型距美国同行约 90 天。若美国实验室停手，这个差距会先缩小，再被许可制度重新拉开。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/06 15:39</span>
+          <a class="src" href="https://www.ithome.com/1/037/692.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>公安部检查已备案大模型，超六成企业训练数据环节不合规</h3>
+        <p>公安部网安局 12 月 6 日发文，通报 2026 年对已备案人工智能大模型和服务的监督检查情况。</p>
+        <p>通报说，信息安全、网络安全、数据安全三条线都存在短板。多数运营主体把防护资源放在“让模型少说错话”，对输出内容和数据流转缺乏可验证的管控。</p>
+        <p>超六成企业在训练数据来源、标注、使用环节存在问题。某头部厂商的外包标注人员资质和培训由供应商自管，厂商完全不清楚、不管理。</p>
+        <p>另有 200 余款 AI 服务未落实网络安全等级保护制度，没有测评、定级和备案证明。部分应用层企业认为，底层模型已备案，自己通过 API 封装产品就不必再登记。</p>
+        <p class="why"><b>看点</b>这是一份合规清单，也是工程清单。应用层调用 API 对外服务，自己就是服务提供者，要独立登记和评估。训练数据要能还原到人、到合同、到标注批次，否则出事时无法举证。今天能改的是提示注入防护、输出脱敏、接口鉴权和调用频控；不能靠一纸备案替代。看三个数：问题企业占比、未等保服务数量、复检结果。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>模型与能力</h2>
+      <span class="cen">Models &amp; Capability</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/07 07:17</span>
+          <a class="src" href="https://www.ithome.com/1/037/804.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>中国电信 285B 模型在昇腾超节点跑通，激活 17B、上下文 1M</h3>
+        <p>据 IT之家 12 月 7 日报道，华为计算宣布，中国电信 12 月 4 日发布的 Xing4.1-Preview 基于昇腾 A3 超节点万卡级集群训练。</p>
+        <p>模型总参数 285B，推理时激活 17B，原生支持 100 万 token 上下文。它用 MoE、MLA 和 DSA 组合，网络做成 45 层宽浅结构，共 256 个路由专家，每次激活 8 个。</p>
+        <p>华为说，宽浅结构让训练吞吐提升约 10%。针对智能体和代码场景定制词表后，同样任务消耗的 token 分别减少 16% 和 23%。端到端吞吐提升 15% 到 30%。</p>
+        <p>模型已在 ModelScope 和 HuggingFace 开源。华为称，这标志着中电信以昇腾万卡级集群训练千亿参数模型的全链路跑通。</p>
+        <p class="why"><b>看点</b>关键数字是 17B 激活加 100 万上下文。它把长上下文的 KV 缓存和稀疏注意力压在国产互联上，减少对 HBM 的依赖。10% 的吞吐来自网络宽度、深度与昇腾 Cube/Vector 比例的匹配，换芯片未必成立。今天能用的是权重；不能复现的是万卡训练的工具链和长周期稳定性。看三个数：长上下文首 token 延迟、MFU、集群连续运行天数。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/06 17:03</span>
+          <a class="src" href="https://arxiv.org/abs/2612.06322" target="_blank" rel="noopener noreferrer">arXiv ↗</a>
+        </div>
+        <h3>编码智能体为每个样本写 3D 视觉程序，16 项基准赢 15 项</h3>
+        <p>NVIDIA 与多所大学的研究者 12 月 3 日提交预印本，机器之心 12 月 6 日报道。方法叫 Agentic Geometric Perception。</p>
+        <p>它没有训练新的 3D 视觉模型。做法是让一个现成编码智能体读入图像或视频，自己写程序，调用现有方法作为工具，并检查中间结果。</p>
+        <p>在 12 个任务、16 个基准设置上，这套方法在 15 个设置里超过最强现有方法，精度最高提升 5.8 倍，且不需要任务特定训练。</p>
+        <p>代价在测试时计算。每个样本都要重新写程序、跑工具、验结果，推理时间和成本随任务复杂度上升。</p>
+        <p class="why"><b>看点</b>这不是训练了一个更强的 3D 模型，而是把推理流程本身变成搜索对象。对做 agent 的团队，可复用的是“把现有工具当函数、让模型写编排代码”的做法。今天能试的是论文；差的是延迟和成本，逐样本写程序在实时场景很难落地。看三个数：单样本端到端时延、工具调用失败率、换到开源模型后的胜率。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>产品与智能体</h2>
+      <span class="cen">Products &amp; Agents</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/06 12:13</span>
+          <a class="src" href="https://www.qbitai.com/2026/12/515599.html" target="_blank" rel="noopener noreferrer">量子位 ↗</a>
+        </div>
+        <h3>MSRA 把 Agent 脚手架拆到只剩 bash，分数高 5.1%、成本低 49%</h3>
+        <p>微软亚洲研究院联合西安交大、浙大、复旦推出开源 Agent harness Freehand。量子位 12 月 6 日报道，论文 12 月 1 日提交 arXiv。</p>
+        <p>它只给模型约 200 词运行说明、一个可设超时的 bash 工具、一份模型可编辑的本地记忆文件，以及每轮一行资源仪表盘。初始静态前缀约 0.35K token。</p>
+        <p>在 5 个领域、3 个前沿模型上，Freehand 在 11 组设置里平均比官方 harness 高 5.1 分。单任务成本从 7.34 美元降到 3.73 美元，降幅 49.2%。同机复测平均每题 6.25 分钟，快 17% 到 62%。</p>
+        <p>换成中低档模型，官方 harness 重新占优。GPT-6 Sol 低 5.7 个百分点，Claude Sonnet 5.5 低 6.7，DeepSeek V4.1 Flash 低 5.1。</p>
+        <p class="why"><b>看点</b>这是一次“脚手架是否必要”的消融。前沿模型能自己决定工作流，预设提示词和专用工具反而成了限制；弱模型仍需要拐杖。今天能用的是 MIT 许可的代码和 PyPI 包；不能直接上生产的是安全边界，Freehand 没有内置沙箱和执行审批，命令以本地用户权限运行。看三个数：在你的任务集上的分数差、每任务成本、容器隔离后的性能损失。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/06 14:52</span>
+          <a class="src" href="https://www.ithome.com/1/037/679.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>谷歌 Antigravity 周活破 500 万，官方重置全体 Gemini 额度</h3>
+        <p>谷歌 DeepMind 工程师瓦伦·莫汉 12 月 6 日在 X 宣布，Antigravity 的周活跃用户已突破 500 万。</p>
+        <p>为庆祝这一里程碑，官方将为所有用户重置 Gemini 额度。用户可以在重置后继续提交反馈。</p>
+        <p>Antigravity 是谷歌的 Agent 开发平台。Gemini 4 Hydrogen 面向免费版和 Google AI Plus 开放，Gemini 4 Carbon 和 Neon 需要 Pro 或更高套餐。平台此前已向香港、澳门用户开放。</p>
+        <p class="why"><b>看点</b>500 万周活是分发数字，不是能力数字。对做 Agent 工具的团队，真正的信号是谷歌把模型额度当成增长杠杆：先用重置扩用户，再按套餐分层收费。今天能用的是额度和区域开放；不能判断的是留存、付费转化和任务完成率。看三个数：重置后的周活、Pro 转化率、新增地区。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>具身智能</h2>
+      <span class="cen">Embodied AI</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/06 09:30</span>
+          <a class="src" href="http://en.people.cn/n3/2026/1206/c90000-20526418.html" target="_blank" rel="noopener noreferrer">新华社 / 人民网 ↗</a>
+        </div>
+        <h3>人形机器人技能挑战赛在马鞍山开赛，13 个赛项、100 多支队伍</h3>
+        <p>2026 人形机器人与具身智能实用技能挑战赛 12 月 5 日在安徽马鞍山开幕。新华社 12 月 6 日报道。</p>
+        <p>比赛设 13 个赛项，覆盖物流、制造、服务、安全、文体 5 个领域，100 多支队伍参加。</p>
+        <p>现场项目包括分拣货物、插 U 盘、取饮料、叠毛巾、打乒乓球和拔河。多数动作要求抓取、对准、插入和折叠。</p>
+        <p class="why"><b>看点</b>这些项目看起来简单，却都是接触密集的操作。失败模式比宣传视频更能说明问题：抓空、对不准、插不进、折叠后回弹。比赛成绩不能直接外推到工厂，因为场景固定、物体已知、没有节拍压力。但能看出国内团队在哪些动作上已经稳定。看三个数：完赛率、平均任务时间、失败集中在哪些动作。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>行业与资本</h2>
+      <span class="cen">Industry &amp; Capital</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/06 18:32</span>
+          <a class="src" href="https://finance.cnr.cn/ycbd/20261206/t20261206_527894850.shtml" target="_blank" rel="noopener noreferrer">央广网 ↗</a>
+        </div>
+        <h3>摩尔线程交付 2 万卡 MTT S5000 集群，用于大模型训练</h3>
+        <p>摩尔线程 12 月 6 日披露，MTT S5000 首次在单体智算集群层面实现 2 万卡批量交付。客户侧集群已全部上架并点亮。</p>
+        <p>集群主要用于大模型训练，也支持推理。终端客户通过 OEM 和经销渠道下单，摩尔线程提供基于 MTT S5000 的 GPU 产品。</p>
+        <p>这是公司目前单体集群最大规模交付。此前多个万卡级集群落地北京、杭州、无锡，京东云计划以摩尔线程 GPU 为底座建设十万卡集群。</p>
+        <p class="why"><b>看点</b>2 万卡是交付数字，不是可用算力数字。从点亮到稳定训练还有距离，互联、故障率、编译器和框架适配决定实际 MFU。对做国产算力的团队，今天能验证的是集群规模；不能验证的是训练同一模型要多少卡时、线性扩展效率多少。看三个数：实际 MFU、周均故障节点数、十万卡集群上线时间。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/06 11:03</span>
+          <a class="src" href="https://www.ithome.com/1/037/614.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>字节跳动朱文佳：我们没跑在最前面，国产卡可能撑起大规模训练</h3>
+        <p>据 IT之家 12 月 6 日报道，字节跳动大模型后训练负责人朱文佳在 12 月 3 日的 2026 字节跳动奖学金颁奖典礼上说，这一轮 AI 浪潮中“我们目前没跑在最前面”。</p>
+        <p>他说，字节与 Frontier Labs 还有比较大差距。对方有技术先发优势，积累了研究认知和工程经验，资源投入也相当充分。</p>
+        <p>朱文佳认为，未来国产卡可能为大规模训练提供关键支撑。去年开源的 Seed-OSS 系列模型，预训练就是在国产卡上完成的。</p>
+        <p>路透社 12 月 2 日报道，腾讯、阿里、字节把 2027 年预算中用于英伟达芯片和计算服务的部分资金转向国内替代产品。字节计划继续从华为、寒武纪采购。</p>
+        <p class="why"><b>看点</b>这是一句罕见的公开差距承认，也是一个采购信号。对工程师，关键落在国产卡能不能把同一模型的训练时间压到可接受范围，良率、互联效率和软件栈成熟度比口号重要。今天能确认的是 Seed-OSS 在国产卡上完成预训练；不能确认的是下一代模型会用多少国产卡、跑出多少 MFU。看三个数：国产卡在训练中的占比、下一代 Seed 模型的训练卡数、与英伟达方案的 MFU 差距。</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>本期收录 2026 年 12 月 6 日 08:00 至 12 月 7 日 08:00（北京时间）之间发布的报道，共 9 条。检索时间 12/07 08:00。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">AI Daily · Issue 042 · 24h window · Generated 2026-12-07 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>源泉混混，不舍昼夜，盈科而后进，放乎四海。<span class="foot-src">——《孟子·离娄下》</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">日报</a>
+        <a href="../../library/index.html">书屋</a>
+        <a href="../../tools.html">工具</a>
+        <a href="../../wish.html">许愿</a>
+        <a href="../../privacy.html">隐私</a>
+        <a href="../../feed.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI 日报 · 每天更新<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

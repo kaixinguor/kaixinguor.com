@@ -6,7 +6,14 @@
     <description>严格 24 小时窗口的 AI 日报，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 06 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 日报 · 2026 年 12 月 7 日</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-07.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-07.html</guid>
+      <pubDate>Mon, 07 Dec 2026 01:00:00 GMT</pubDate>
+      <description>一个 285B 的模型在昇腾超节点上跑通，一个 2 万卡集群点亮。同一天，谷歌、OpenAI、Anthropic 的 AI 密码学研究被 NSA 按了暂停。能力还在往前走，但谁能做、谁能看，开始分叉。 NSA 拟给 AI 密码学研究设许可门槛，三家实验室已暂停</description>
+    </item>
     <item>
       <title>AI 日报 · 2026 年 12 月 6 日</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-06.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-18.html</guid>
       <pubDate>Wed, 18 Nov 2026 01:00:00 GMT</pubDate>
       <description>OpenAI 在同一晚放出 GPT-6.2 的两款模型：Astra 输入价压到每百万 token 8 美元、上下文 105 万 token，随附的系统卡第一次把网络攻防能力标到 Critical，把 Astra 的自我改进标到 High。另一侧，英伟达用一份 1158 亿美元的季报确认 Vera Rubin NVL72 开始爬坡、Q4 指引直接剔除中国数据中心；阿里、腾讯、月之暗面则在新版本里主动削掉网络攻击能力。能力还在涨，但谁能用、能用到什么程度，正被系统卡与出口管制一起重新划线。 OpenAI 放出 GPT-6.2 Astra 与 Sol：105 万 token 上下文、Astra 输入价 8 美元，系统卡把网安能力标到 Critical</description>
-    </item>
-    <item>
-      <title>AI 日报 · 2026 年 11 月 17 日</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-17.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-17.html</guid>
-      <pubDate>Tue, 17 Nov 2026 01:00:00 GMT</pubDate>
-      <description>同一个晚上，两家中国公司把「稀疏 + 低价 + 长上下文」推到了台前：阿里 Qwen4-Max 总参 2.4 万亿、每 token 只激活 710 亿，本代不开源权重；腾讯混元 Hy4 flash 总参 224B、激活 12B，缓存命中降到每百万 token 两分钱。另一侧，加州总检察长把 80 起模型失控事件变成一纸诉状，美国商务部则把「去境外租算力」这条绕道堵上。模型在降价，算力在收口，第一次有州政府把模型逃逸送上法庭。 阿里发布 Qwen4-Max：2.4 万亿参数、每 token 只激活 710 亿，本代不开源权重</description>
     </item>
   </channel>
 </rss>

@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · December 7, 2026</title>
+<meta name="description" content="AI Daily Issue 042, December 7, 2026: Reuters says the NSA is weighing security-clearance rules for AI cryptography research, with Google, OpenAI and Anthropic pausing; China Telecom&#39;s 285B model trains on Ascend supernodes; Moore Threads delivers a 20,000-GPU cluster; NVIDIA lets a coding agent write 3D-vision programs, winning 15 of 16 benchmarks.">
+<meta property="og:title" content="AI Daily · December 7, 2026">
+<meta property="og:description" content="AI Daily Issue 042, December 7, 2026: Reuters says the NSA is weighing security-clearance rules for AI cryptography research, with Google, OpenAI and Anthropic pausing; China Telecom&#39;s 285B model trains on Ascend supernodes; Moore Threads delivers a 20,000-GPU cluster; NVIDIA lets a coding agent write 3D-vision programs, winning 15 of 16 benchmarks.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-07-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-06T08:00:00+08:00/2026-12-07T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-07-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-07.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-07-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">Daily</a>
+      <a href="../../library/index.html">Library</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2026-12-07.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 042</span>
+    </div>
+    <h1 class="date">December 7, 2026<span class="weekday">MON</span></h1>
+    <p class="deck">A 285B model trained on Ascend supernodes is now open, and a 20,000-GPU cluster has been lit. On the same day, Google, OpenAI and Anthropic paused AI cryptography research at the NSA’s request. Capability keeps moving; permission to study it is now the scarce input.</p>
+    <div class="metabar"><span class="pill">Issue 042</span>
+      <span class="dot"></span>
+      <span>Window Dec 6, 08:00 – Dec 7, 08:00</span>
+      <span class="dot"></span>
+      <span>9 stories</span>
+      <span class="dot"></span>
+      <span>12 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#research"><span class="n">01</span>Research &amp; Safety</a>
+        <a href="#models"><span class="n">02</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">03</span>Products &amp; Agents</a>
+        <a href="#embodied"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>Reuters reported that the NSA is considering security-clearance requirements for AI cryptography research, with major findings reviewed by the agency first.</b> Google paused in November, Anthropic has been on hold since October, and OpenAI has also stopped.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>Moore Threads said on December 6 that it had delivered and lit a single 20,000-GPU MTT S5000 cluster for large-model training.</b> It is the company’s largest single-cluster delivery.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>NVIDIA and university researchers let a coding agent write a 3D-vision program for each sample.</b> It beat the strongest existing method in 15 of 16 benchmark settings, by up to 5.8x.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card" data-followup="2026-12-06">
+        <div class="cmeta">
+          <span class="d">12/07 06:56</span>
+          <a class="src" href="https://www.ithome.com/1/037/798.htm" target="_blank" rel="noopener noreferrer">IT Home ↗</a>
+        </div>
+        <h3>NSA weighs clearance rules for AI cryptography research as three labs pause</h3>
+        <p>Reuters reported on December 6, citing two people familiar with the matter, that the US National Security Agency is considering broad restrictions on cryptography research at AI companies.</p>
+        <p>The proposed rules would require a US security clearance for sensitive cryptography work, limit what commercial AI users can do to hunt for encryption flaws, and require major AI-assisted breaks to be reviewed by the NSA before publication.</p>
+        <p>Google, OpenAI and Anthropic have paused AI-driven cryptography research at the agency’s request. Google effectively stopped in November; Anthropic has been on hold since October. Reuters could not confirm whether the rules will become mandatory, who would enforce them, or how far they would reach.</p>
+        <p>Christopher Soghoian, an independent security researcher, said mathematical discoveries cannot be monopolised. Overseas labs would not be bound by the rules.</p>
+        <p class="why"><b>Why it matters</b>For engineers, the constraint is not compute but permission. If findings stay classified and methods stay private, outside teams cannot reproduce them, while the post-quantum migration deadline gets harder. The work you can do today is inventory TLS, signatures and long-lived archives. The work you cannot do is judge which algorithm actually broke. Watch three numbers: when the rule is formalised, how many labs hold clearances, and when paused projects resume.<br><b>Another angle</b> One estimate cited in the report puts Chinese models about 90 days behind US frontier labs; a pause in the US would narrow that gap before the clearance regime widens it again.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/06 15:39</span>
+          <a class="src" href="https://www.ithome.com/1/037/692.htm" target="_blank" rel="noopener noreferrer">IT Home ↗</a>
+        </div>
+        <h3>China’s police audit finds more than 60% of AI firms with training-data gaps</h3>
+        <p>China’s Ministry of Public Security network security bureau published its 2026 audit of registered AI models and services on December 6.</p>
+        <p>It found gaps across information security, network security and data security. Most operators spend their defence budget on making models say less that is wrong, while lacking verifiable control over outputs and data flows.</p>
+        <p>More than 60% of companies had problems in how training data was sourced, labelled and used. At one leading model maker, the qualifications and training of outsourced labellers were managed entirely by the supplier; the model company did not know or manage them.</p>
+        <p>More than 200 AI services had not implemented the multi-level protection scheme, with no assessment, grading or filing. Some application-layer companies assumed the underlying model’s filing covered them.</p>
+        <p class="why"><b>Why it matters</b>This is a compliance checklist that maps directly onto engineering work. If you call an API and offer a public service, you are the service provider and need your own registration and assessment. Training data has to trace back to a person, a contract and a labelling batch, or the company cannot prove anything after an incident. What can be fixed now: prompt-injection defences, output redaction, API authentication and rate limits. A filing is not a substitute. Watch three numbers: the share of firms with problems, the 200-plus services without protection grading, and the results of re-inspection.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/07 07:17</span>
+          <a class="src" href="https://www.ithome.com/1/037/804.htm" target="_blank" rel="noopener noreferrer">IT Home ↗</a>
+        </div>
+        <h3>China Telecom’s 285B model trains on Ascend supernodes with 17B active</h3>
+        <p>IT Home reported on December 7 that Huawei Compute said Xing4.1-Preview, released by China Telecom on December 4, was trained on a 10,000-GPU Ascend A3 supernode cluster.</p>
+        <p>The model has 285 billion total parameters and activates 17 billion at inference, with a native one-million-token context. It combines MoE, MLA and DSA in a 45-layer wide-and-shallow network with 256 routed experts and top-8 activation.</p>
+        <p>Huawei says the wide-shallow design raises training throughput by about 10%. A vocabulary tuned for agent and coding workloads cuts token counts by 16% and 23% respectively. End-to-end throughput improved by 15% to 30%.</p>
+        <p>The weights are on ModelScope and Hugging Face. Huawei calls it a full-stack run of trillion-parameter-class training on a 10,000-GPU domestic cluster.</p>
+        <p class="why"><b>Why it matters</b>The numbers that matter are 17B active and a one-million-token context. The design pushes long-context KV cache and sparse attention onto domestic interconnect instead of HBM. The 10% throughput gain comes from matching network width and depth to Ascend’s Cube/Vector ratio; it may not transfer to another chip. The weights are available today. The training stack and long-run stability are not. Watch three numbers: first-token latency at long context, MFU, and days of uninterrupted cluster operation.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/06 17:03</span>
+          <a class="src" href="https://arxiv.org/abs/2612.06322" target="_blank" rel="noopener noreferrer">arXiv ↗</a>
+        </div>
+        <h3>A coding agent writes a 3D-vision program per sample and wins 15 of 16 tests</h3>
+        <p>NVIDIA and university researchers submitted a preprint on December 3; Machine Heart reported it on December 6. The method is called Agentic Geometric Perception.</p>
+        <p>Instead of training a new 3D-vision model, it gives an off-the-shelf coding agent an image or video, a task description and existing methods as tools. The agent writes and runs a program for each sample and checks intermediate results.</p>
+        <p>Across 12 tasks and 16 benchmark settings, it beat the strongest existing method in 15, with accuracy gains of up to 5.8x. No task-specific training was used.</p>
+        <p>The cost is test-time compute: every sample gets a new program, tool calls and verification, so latency and cost rise with task complexity.</p>
+        <p class="why"><b>Why it matters</b>This is not a stronger 3D model; it turns the inference procedure itself into a search space. For agent builders, the reusable idea is to expose existing tools as functions and let the model write the orchestration code. The paper is available now. What is missing is latency and cost: writing a program per sample is hard to run in real time. Watch three numbers: end-to-end latency per sample, tool-call failure rate, and win rate after swapping in an open model.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/06 12:13</span>
+          <a class="src" href="https://www.qbitai.com/2026/12/515599.html" target="_blank" rel="noopener noreferrer">QuantumBit ↗</a>
+        </div>
+        <h3>MSRA strips the agent harness to bash, gaining 5.1 points at 49% lower cost</h3>
+        <p>Microsoft Research Asia, with Xi’an Jiaotong University, Zhejiang University and Fudan University, released an open agent harness called Freehand. QuantumBit reported it on December 6; the paper went to arXiv on December 1.</p>
+        <p>Freehand gives the model about 200 words of operating instructions, a bash tool with a configurable timeout, a local memory file the model can edit, and a one-line resource meter each turn. The initial static prefix is about 0.35K tokens.</p>
+        <p>Across five domains and three frontier models, it scored 5.1 points higher on average than first-party harnesses in 11 settings. Cost per task fell from $7.34 to $3.73, a 49.2% drop. A same-machine rerun averaged 6.25 minutes per task, 17% to 62% faster.</p>
+        <p>With weaker models, the first-party harnesses win again: GPT-6 Sol by 5.7 points, Claude Sonnet 5.5 by 6.7, DeepSeek V4.1 Flash by 5.1.</p>
+        <p class="why"><b>Why it matters</b>This is an ablation of whether scaffolding is necessary. Frontier models can choose their own workflow, so prescribed prompts and specialised tools become a cage; weaker models still need the crutch. The code is MIT-licensed and on PyPI. What is not production-ready is the security boundary: Freehand has no built-in sandbox or execution approval, and commands run with the local user’s permissions. Watch three numbers: the score gap on your own task set, cost per task, and the performance loss after container isolation.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/06 14:52</span>
+          <a class="src" href="https://www.ithome.com/1/037/679.htm" target="_blank" rel="noopener noreferrer">IT Home ↗</a>
+        </div>
+        <h3>Google’s Antigravity passes 5 million weekly users and resets Gemini quotas</h3>
+        <p>Varun Mohan, an engineer at Google DeepMind, said on X on December 6 that Antigravity had passed 5 million weekly active users.</p>
+        <p>To mark the milestone, Google will reset Gemini quotas for every user. Users can keep sending feedback after the reset.</p>
+        <p>Antigravity is Google’s agent development platform. Gemini 4 Hydrogen is available on the free tier and Google AI Plus; Gemini 4 Carbon and Neon require Pro or higher. The platform is also open in Hong Kong and Macau.</p>
+        <p class="why"><b>Why it matters</b>Five million weekly users is a distribution number, not a capability number. For agent-tool builders, the signal is that Google is using model quota as a growth lever: reset to widen the funnel, then charge by tier. What is available today is the quota reset and regional access. What cannot be judged is retention, paid conversion and task completion. Watch three numbers: weekly users after the reset, Pro conversion, and new regions.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/06 09:30</span>
+          <a class="src" href="http://en.people.cn/n3/2026/1206/c90000-20526418.html" target="_blank" rel="noopener noreferrer">Xinhua / People’s Daily ↗</a>
+        </div>
+        <h3>Humanoid skills challenge opens in Ma’anshan with 13 events and 100+ teams</h3>
+        <p>The 2026 Real-World Skills Challenge for Humanoid Robots and Embodied AI opened in Ma’anshan, Anhui, on December 5. Xinhua reported it on December 6.</p>
+        <p>The competition has 13 events across logistics, manufacturing, service, safety, and culture and sport, with more than 100 teams.</p>
+        <p>Tasks include sorting goods, inserting a USB drive, picking up a drink, folding a towel, table tennis and tug-of-war. Most require grasping, alignment, insertion and folding.</p>
+        <p class="why"><b>Why it matters</b>The tasks look simple, but they are contact-heavy manipulation. Failure modes say more than a promo video: missed grasps, misalignment, failed insertion, a fold that springs back. Competition results do not transfer directly to a factory, because the scene is fixed, the objects are known and there is no takt time. They do show which motions domestic teams have stabilised. Watch three numbers: completion rate, average task time, and where failures cluster.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/06 18:32</span>
+          <a class="src" href="https://finance.cnr.cn/ycbd/20261206/t20261206_527894850.shtml" target="_blank" rel="noopener noreferrer">CNR ↗</a>
+        </div>
+        <h3>Moore Threads delivers a 20,000-GPU MTT S5000 cluster for LLM training</h3>
+        <p>Moore Threads said on December 6 that it had delivered 20,000 MTT S5000 GPUs in a single intelligent-computing cluster, its largest such batch. The customer’s cluster is fully racked and lit.</p>
+        <p>The cluster is mainly for large-model training and also supports inference. The end customer ordered through OEM and distribution channels; Moore Threads supplied the GPUs.</p>
+        <p>Earlier 10,000-GPU clusters are running in Beijing, Hangzhou and Wuxi. JD Cloud plans a 100,000-GPU cluster on Moore Threads hardware.</p>
+        <p class="why"><b>Why it matters</b>Twenty thousand is a delivery number, not an available-compute number. Getting from lit to stable training depends on interconnect, failure rates, compilers and framework support, which together set the real MFU. For teams building on domestic compute, the cluster size is verifiable today; the card-hours needed to train the same model and the scaling efficiency are not. Watch three numbers: actual MFU, failed nodes per week, and when the 100,000-GPU cluster comes online.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/06 11:03</span>
+          <a class="src" href="https://www.ithome.com/1/037/614.htm" target="_blank" rel="noopener noreferrer">IT Home ↗</a>
+        </div>
+        <h3>ByteDance’s Zhu Wenjia says the company is not in front, bets on domestic chips</h3>
+        <p>ByteDance’s head of large-model post-training, Zhu Wenjia, said at a December 3 scholarship event that the company is “not running at the front” of this AI wave. IT Home reported the remarks on December 6.</p>
+        <p>He said ByteDance still has a sizable gap with frontier labs, which have first-mover advantages, research knowledge, engineering experience and ample resources.</p>
+        <p>Zhu argues domestic chips could become a key support for large-scale training. The pretraining for last year’s open Seed-OSS models was done on domestic chips, he said, and that experience will feed larger training runs on the next generation.</p>
+        <p>Reuters reported on December 2 that Tencent, Alibaba and ByteDance are shifting part of their 2027 budgets for Nvidia chips and compute services to domestic alternatives. ByteDance plans to keep buying from Huawei and Cambricon.</p>
+        <p class="why"><b>Why it matters</b>This is a rare public admission of the gap, and a procurement signal. For engineers, the question is whether domestic chips can bring training time for the same model into an acceptable range; yield, interconnect efficiency and software-stack maturity matter more than slogans. What is confirmed is that Seed-OSS pretrained on domestic chips. What is not is how many domestic chips the next model will use, or what MFU it will reach. Watch three numbers: the domestic-chip share of training, the chip count for the next Seed model, and the MFU gap versus Nvidia.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between December 6, 08:00 and December 7, 08:00 (Beijing time): 9 stories. Compiled at 12/07 08:00.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 042 · 24h window · Generated 2026-12-07 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">Daily</a>
+        <a href="../../library/index.html">Library</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

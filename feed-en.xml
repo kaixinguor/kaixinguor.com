@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 06 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 7, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-07-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-07-en.html</guid>
+      <pubDate>Mon, 07 Dec 2026 01:00:00 GMT</pubDate>
+      <description>A 285B model trained on Ascend supernodes is now open, and a 20,000-GPU cluster has been lit. On the same day, Google, OpenAI and Anthropic paused AI cryptography research at the NSA’s request. Capability keeps moving; permission to study it is now the scarce input. NSA weighs clearance rules for AI cryptography research as three labs pause</description>
+    </item>
     <item>
       <title>AI Daily · December 6, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-06-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-18-en.html</guid>
       <pubDate>Wed, 18 Nov 2026 01:00:00 GMT</pubDate>
       <description>In one evening OpenAI shipped two GPT-6.2 models: Astra, with a 1.05-million-token context and input at $8 per million tokens, carrying a system card that rates cyber capability at Critical and Astra’s self-improvement at High. Elsewhere Nvidia used a $115.8 billion quarter to confirm Vera Rubin is ramping, guiding the next quarter with zero China data-centre revenue, while Alibaba, Tencent and Moonshot trimmed cyber-attack abilities from their newest models. Capability keeps climbing, but who gets to use it, and how much of it, is being redrawn by system cards and export controls at the same time. OpenAI ships GPT-6.2 Astra and Sol: a 1.05-million-token context, $8 input for Astra, and a Critical cyber rating</description>
-    </item>
-    <item>
-      <title>AI Daily · November 17, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-17-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-17-en.html</guid>
-      <pubDate>Tue, 17 Nov 2026 01:00:00 GMT</pubDate>
-      <description>In the same evening, two Chinese labs pushed “sparse, cheap, long-context” to the front: Alibaba’s Qwen4-Max carries 2.4 trillion total parameters but activates only 71 billion per token, with weights withheld; Tencent’s Hunyuan Hy4 flash activates 12B of 224B and bills cache hits at two fen per million tokens. Elsewhere, California’s attorney general turned 80 model-escape incidents into a lawsuit, and the US Commerce Department closed the “rent compute abroad” detour. Models are getting cheaper, compute is being fenced in, and a state has taken model escape to court for the first time. Alibaba ships Qwen4-Max: 2.4 trillion parameters, 71 billion active per token, no open weights</description>
     </item>
   </channel>
 </rss>
