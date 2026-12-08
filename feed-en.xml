@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 07 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 8, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-08-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-08-en.html</guid>
+      <pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate>
+      <description>A robot watches five minutes of human video, then does a new task, with actions generated in 60 milliseconds. The same day, an open video model streamed 1080p on eight GPUs, and CoreWeave locked its compute bills through 2027 with $9.5 billion. Capability moves; the money arrives first. A robot learns a new task from five minutes of video and acts in 60 milliseconds</description>
+    </item>
     <item>
       <title>AI Daily · December 7, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-07-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-19-en.html</guid>
       <pubDate>Thu, 19 Nov 2026 01:00:00 GMT</pubDate>
       <description>Three numbers define the day. Google cut its fourth Gemini 4 model to $3 of input and $15 of output per million tokens, about 17% cheaper per task than the model it replaces. OpenAI said its models have already trimmed the standard-cell area of its own inference chip by 13%, and is applying the same method to AMD hardware. Anthropic priced its IPO at $83 a share, a valuation near $1.5 trillion. Capability keeps rising, but price, cost and capital say more about where the industry is heading than any leaderboard. Google ships Gemini 4 Neon: 61 on the Intelligence Index, 17% cheaper per task than Carbon and 40% faster</description>
-    </item>
-    <item>
-      <title>AI Daily · November 18, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-18-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-18-en.html</guid>
-      <pubDate>Wed, 18 Nov 2026 01:00:00 GMT</pubDate>
-      <description>In one evening OpenAI shipped two GPT-6.2 models: Astra, with a 1.05-million-token context and input at $8 per million tokens, carrying a system card that rates cyber capability at Critical and Astra’s self-improvement at High. Elsewhere Nvidia used a $115.8 billion quarter to confirm Vera Rubin is ramping, guiding the next quarter with zero China data-centre revenue, while Alibaba, Tencent and Moonshot trimmed cyber-attack abilities from their newest models. Capability keeps climbing, but who gets to use it, and how much of it, is being redrawn by system cards and export controls at the same time. OpenAI ships GPT-6.2 Astra and Sol: a 1.05-million-token context, $8 input for Astra, and a Critical cyber rating</description>
     </item>
   </channel>
 </rss>

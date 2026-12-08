@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026 年 12 月 8 日</title>
+<meta name="description" content="2026-12-08 AI 日报第 043 期：星海图 G0.7 把机器人动作生成压到 60 毫秒、历史上下文拉到 5 分钟；生数开源 Vidu S3，1080p 实时生成跑在 8 张 GPU；CoreWeave 融资超 95 亿美元，覆盖 2027 年前算力账单。">
+<meta property="og:title" content="AI 日报 · 2026 年 12 月 8 日">
+<meta property="og:description" content="2026-12-08 AI 日报第 043 期：星海图 G0.7 把机器人动作生成压到 60 毫秒、历史上下文拉到 5 分钟；生数开源 Vidu S3，1080p 实时生成跑在 8 张 GPU；CoreWeave 融资超 95 亿美元，覆盖 2027 年前算力账单。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-08.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-07T08:00:00+08:00/2026-12-08T08:02:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-08.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-08.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-08-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "zh"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">跳到正文</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">日报</a>
+      <a href="../../library/index.html">书屋</a>
+      <a href="../../tools.html">工具</a>
+      <a href="../../wish.html">许愿</a>
+      <a class="lang-btn" href="2026-12-08-en.html" hreflang="en">EN</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI 日报</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">第 043 期</span>
+    </div>
+    <h1 class="date">2026 年 12 月 8 日<span class="weekday">TUE</span></h1>
+    <p class="deck">机器人看五分钟人类示范，就能换个任务接着干，动作生成压到 60 毫秒。同一天，开源视频模型把 1080p 实时生成放进 8 张 GPU，CoreWeave 用 95 亿美元把 2027 年前的算力账单锁进合同。能力在往前，钱先到位。</p>
+    <div class="metabar"><span class="pill">第 043 期</span>
+      <span class="dot"></span>
+      <span>窗口 12/07 08:00 – 12/08 08:02</span>
+      <span class="dot"></span>
+      <span>8 条</span>
+      <span class="dot"></span>
+      <span>阅读约 11 分钟</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="栏目">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>速览</a>
+        <a href="#embodied"><span class="n">01</span>具身智能</a>
+        <a href="#research"><span class="n">02</span>研究与安全</a>
+        <a href="#models"><span class="n">03</span>模型与能力</a>
+        <a href="#products"><span class="n">04</span>产品与智能体</a>
+        <a href="#capital"><span class="n">05</span>行业与资本</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>星海图的 G0.7 把机器人历史上下文拉到 5 分钟，动作生成压到 60 毫秒。</b>新任务不做后训练，约 5 小时示教数据即可上岗；公司称今年订单千台级。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>CoreWeave 用 30 亿美元股权、43 亿美元贷款和超过 15 亿美元客户预付款，凑出 95 亿美元以上。</b>公司称已覆盖 2027 年前已有合同的母公司层面资金需求。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>Anthropic CEO 阿莫代伊说，美国不该单方面暂停 AI，除非中国加入一份全球可核查的协议。</b>他认为达成概率很低，但值得试。</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>具身智能</h2>
+      <span class="cen">Embodied AI</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/07 11:12</span>
+          <a class="src" href="https://www.ncsti.gov.cn/kjdt/yqdy/yqdt/202612/t20261207_267942.html" target="_blank" rel="noopener noreferrer">北京亦庄 ↗</a>
+        </div>
+        <h3>机器人看 5 分钟示范就能换任务，动作生成压到 60 毫秒</h3>
+        <p>机器人在新任务里看 5 分钟人类示范，就能自己动手。北京亦庄 12 月 7 日公布，星海图的 G0.7 把历史上下文拉到 5 分钟，动作生成延迟压到 60 毫秒。</p>
+        <p>做法是把视频预测留在训练阶段。机器人部署后不再生成未来画面，直接解码动作，省掉一段推理。预训练用遥操作数据和人类操作视频；新任务不做任务后训练，约 5 小时示教数据就能上岗。</p>
+        <p>星海图同时走 VLA 和 WAM 两条技术路线，整机有轮臂、人形、双臂三条产品线。公司称，模型已在快递物流、电商零售、工业制造、能源电力四个领域落地。</p>
+        <p>全自主前置仓支持万级 SKU，全流程成功率 99%，这是厂商口径。公司 2026 年累计订单千台级，预计 2027 年到万台级。</p>
+        <p class="why"><b>看点</b>60 毫秒是动作解码延迟，不是端到端任务节拍；5 小时是后训练数据量，不是零样本。对做产线集成的团队，今天能试的是把示教视频压到 5 小时以内；不能确认的是换物体、换光照后的成功率，以及连续运行多久会漂移。看三个数：单任务端到端时延、5 小时示教后的成功率、无人工接管的最长连续运行时间。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/07 17:18</span>
+          <a class="src" href="https://city.news.cctv.com/2026/12/07/VIDEHkcYfI52wl3XJo8dBiFr261207.shtml" target="_blank" rel="noopener noreferrer">央视网 ↗</a>
+        </div>
+        <h3>鸿鹄贰号做到 2.05 米、74 个自由度，负载超过 50 公斤</h3>
+        <p>一台 2.05 米高的人形机器人能搬起 50 公斤，关节、肢体和躯干还能 360 度回转。央视网 12 月 7 日报道，成都人形机器人创新中心发布了“鸿鹄贰号”，整机 74 个自由度。</p>
+        <p>它的负载超过 50 公斤。目标场景是立体仓库和生产车间的重型部件上下料。</p>
+        <p>央视称，它未来会进入“危、难、险、重”工程场景替代人工作业。报道没有给出续航、行走速度和量产时间。</p>
+        <p class="why"><b>看点</b>2.05 米和 50 公斤把问题从“能不能走”换成“能不能搬”。身高超过两米，重心更高，搬重物时对关节扭矩和脚底接触的要求都上一个台阶；74 个自由度也意味着更多控制变量和故障点。今天能看到的是样机和参数，看不到的是连续搬运的节拍、跌倒后的恢复、仓库通道里的通过性。看三个数：额定负载下的连续工作时长、单次上下料循环时间、故障间隔。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>研究与安全</h2>
+      <span class="cen">Research &amp; Safety</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card" data-followup="2026-12-01">
+        <div class="cmeta">
+          <span class="d">12/07 15:13</span>
+          <a class="src" href="https://www.bgnes.com/economy/anthropic-ceo-backs-global-pause-in-ai-development-if-china-joins-agreement" target="_blank" rel="noopener noreferrer">BGNES / 法新社 ↗</a>
+        </div>
+        <h3>Amodei 说美国不该单方面暂停，除非中国也签一份可核查的协议</h3>
+        <p>美国不该单方面暂停 AI 开发，Anthropic 也不该。Anthropic CEO 达里奥·阿莫代伊 12 月 7 日在 X 上给出这个判断，条件是一份全球、可核查、包含中国的协议。</p>
+        <p>被问到是否支持暂停时，他说，如果真有这样的协议，应该做。他同时说，协议达成的概率很低，长期维持的概率更低。</p>
+        <p>他给出的替代路径是“全球放缓”。民主国家用严格监管控制前沿模型节奏；芯片出口管制、反蒸馏和实验室安全让中国慢下来，给民主国家留出放慢的空间。</p>
+        <p>这不是他第一次谈节奏。11 月 30 日的长文里，Anthropic 已把下一代模型预训练推迟六周。它还给递归自我改进设了 14 天等待期。</p>
+        <p class="why"><b>看点</b>这句话的重点在“可核查”和“包含中国”。没有核查机制，暂停只是单方面的产能让渡；没有中国参与，美国实验室停手只会把进度搬到别处。对工程师，短期看不到算力或 API 价格变化；中期要看两件事：出口管制清单是否再扩，“反蒸馏”会不会变成对模型输出的技术限制。市场先给了反应：Anthropic 股价在隔夜交易中跌约 3%。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>模型与能力</h2>
+      <span class="cen">Models &amp; Capability</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/07 20:41</span>
+          <a class="src" href="https://github.com/shengshu-ai/Vidu-S3" target="_blank" rel="noopener noreferrer">生数科技 / GitHub ↗</a>
+        </div>
+        <h3>Vidu S3 开源，1080p 实时生成压到 8 张 GPU</h3>
+        <p>1080p 视频可以实时生成，Studio 跑在 8 张 GPU 上。生数科技 12 月 7 日在 GitHub 开源 Vidu S3 的推理代码，权重同步放到 Hugging Face 和 ModelScope。论文 12 月 3 日挂在 arXiv。</p>
+        <p>它主打实时 1080p。Avatar 让一张肖像按语音和文字指令说话、拿道具、换衣服；Editing 直接改直播画面或录像里的服装、背景、主体和局部元素。</p>
+        <p>参数分两档。Pro 是 MoE：Avatar 总参数 132.8B、激活 23.6B；Editing 125.0B、激活 15.8B。Mini 是 dense，19.2B 和 12.8B。另加一个 12.9B 或 6.5B 的 refiner。</p>
+        <p>官方给的硬件门槛是 8 张 32GB 以上 NVIDIA GPU 跑实时 Studio，4 张跑离线 CLI；首次拉模型要 70–150GB 磁盘。论文还写了第三个模型 Game，用 agent 写游戏代码、视频模型渲染画面。</p>
+        <p class="why"><b>看点</b>1080p 实时生成过去是机房里的演示，现在实时要 8 张卡、离线 4 张，这是能算成本的变化。今天能跑的是 Avatar 和 Editing 的开源权重，许可证是社区模型协议，商用前要逐条读。不能直接替代的是稳定性和一致性：直播里换装、换背景，帧间闪烁和身份漂移才是验收项。看三个数：单路 1080p 的端到端延迟、8 卡并发的显存占用、10 分钟连续推流的漂移率。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>产品与智能体</h2>
+      <span class="cen">Products &amp; Agents</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/07 22:00</span>
+          <a class="src" href="https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/" target="_blank" rel="noopener noreferrer">Meta Newsroom ↗</a>
+        </div>
+        <h3>Meta 把 Muse 推进欧盟，18 岁以上可免费使用，本地合作方一个没点名</h3>
+        <p>欧盟 18 岁以上用户现在可以免费使用 Meta 的个人 AI agent，大部分用途免费，更多功能要订阅。Meta 12 月 7 日把 Muse 推向欧盟，入口是 iOS、Android、muse.ai 和 WhatsApp。</p>
+        <p>Muse 跑在 Muse Spark 上，这是 Meta Superintelligence Labs 的第一个模型。Meta 说它专为真实世界的 agent 任务训练。每个用户的 Muse 有一台云端虚拟电脑，登录态和文件放在那里，不和其他 Meta 服务混用。</p>
+        <p>它能开浏览器、填表、追退款、订行程。长任务在关掉 app 后继续跑，遇到需要确认的动作再回来问。购买和发邮件每次都要用户批准。</p>
+        <p>Meta 说 Muse 上线时带“各市场的本地连接伙伴”，但没有点名任何一家，也没说覆盖哪些国家。眼镜端只说“未来几个月”。</p>
+        <p class="why"><b>看点</b>这是 computer-use agent 第一次以十亿级用户为目标进欧盟。工程上值得看的是权限模型：每个动作要审批、支付不可见、对话不进广告系统。难点在网页侧，本地零售商没被点名，说明连接器还没铺完；agent 遇到没适配的站点只能靠视觉点选，失败率和风控拦截都会上来。看三个数：任务完成率、需要人工接管的步骤占比、单任务平均调用次数。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>行业与资本</h2>
+      <span class="cen">Industry &amp; Capital</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/07 21:39</span>
+          <a class="src" href="https://markets.ft.markitdigital.com/data/announce/full?dockey=600-202612070839BIZWIRE_USPRX____20261207_BW635269-1" target="_blank" rel="noopener noreferrer">CoreWeave / Business Wire ↗</a>
+        </div>
+        <h3>CoreWeave 一天凑出 95 亿美元，把 2027 年前的算力账单锁进合同</h3>
+        <p>CoreWeave 把 2027 年前的算力账单锁进了融资结构。公司 12 月 7 日公布一轮超过 95 亿美元的安排，覆盖已签合同的母公司层面资金需求。</p>
+        <p>股权部分是 30 亿美元。700 万股 A 类普通股加 4300 万份预付费权证，按每股 60 美元定价；另有 5000 万份行权价 95 美元的权证。全部由 Jane Street 认购。</p>
+        <p>债权部分是 43 亿美元的延迟提取定期贷款，利率 SOFR 加 300 个基点。公司还从 ATM 拿到约 6.5 亿美元，并预计从一家新客户拿到超过 15 亿美元的预付款。</p>
+        <p>CoreWeave 重申 2026 年指引。收入 130–133 亿美元，资本开支 370–390 亿美元，年末 ARR 200–210 亿美元。</p>
+        <p class="why"><b>看点</b>这笔钱不是扩产，是把已经签下的合同锁进融资结构。对工程师，影响价格的是资本开支 370–390 亿美元对应的 GPU 交付节奏。43 亿美元贷款按 SOFR+300bp 计的成本，最后也会摊到每小时 GPU 租金里。今天能确认的是 2027 年前的母公司层面资金缺口已补上；不能确认的是客户预付款背后的合同期限和取消条款。看三个数：季度资本开支、单卡每小时租金、客户预付款占总 backlog 的比例。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/07</span>
+          <a class="src" href="https://www.datologyai.com/blog/announcing-our-series-b-to-enable-every-enterprise-to-build-frontier-level-ai-from-its-own-data" target="_blank" rel="noopener noreferrer">DatologyAI ↗</a>
+        </div>
+        <h3>DatologyAI 用 1 亿美元 B 轮证明，数据策展能省下 6 倍预训练算力</h3>
+        <p>DatologyAI 把数据策展卖成了 10 亿美元估值。公司 12 月 7 日宣布 1 亿美元 B 轮，由 Bain Capital Ventures 和 NEA 联合领投。</p>
+        <p>公司做训练数据策展，卖点是同样的算力喂进更干净、配比更准的数据。它公布的一组对照里，用 Datology 策展的数据，模型达到最强开源数据基线的效果只需 1/6 的预训练算力。</p>
+        <p>另一个数字来自客户 Thomson Reuters。法律模型 Thomson-1 在盲评里以 57% 比 33% 胜过 GPT-5.6 Sol。法律 agent 任务成本约为对方的 1/100。最后一次训练约花 45 万美元 GPU 费用，团队不到 36 人。</p>
+        <p>这些数字都是 Datology 和客户的自测口径，基线和评测集由公司自己选定。</p>
+        <p class="why"><b>看点</b>给工程师的信号是“数据配比是算力乘数”，不是又一个融资消息。6 倍算力节省如果成立，等于把训练预算直接砍到六分之一；但对照实验的基线是 39 个公开数据集的混合，换到你的领域语料，收益可能小得多。今天能试的是它的 Curation Studio，跑在自己的环境里；不能直接信的是 57% 对 33% 的盲评，样本和评委都没公开。看三个数：你自己的 held-out 集上的分差、达到同分数所需的 token 数、数据清洗的吞吐。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/07 12:30</span>
+          <a class="src" href="https://www.egsea.com/news/detail/2370790.html" target="_blank" rel="noopener noreferrer">证券时报 ↗</a>
+        </div>
+        <h3>地瓜机器人累计出货 1000 万颗芯片，明年再推三款旭日 7</h3>
+        <p>地瓜机器人累计出货 1000 万颗芯片。公司 12 月 7 日在开发者大会上公布这个数字，今年出货量和营收都翻倍以上。</p>
+        <p>CEO 王丛说，明年会再推三款旭日 7 系列芯片。</p>
+        <p>公司没有公布具体型号、算力和价格。</p>
+        <p class="why"><b>看点</b>1000 万颗是累计出货，不是今年；翻倍是同比，不是绝对值。对做机器人产品的团队，旭日 7 的算力、功耗和工具链决定它能不能跑端侧 VLA。三款芯片如果覆盖低中高三档，竞争点在编译器和对主流框架的支持。今天能确认的是出货规模；不能确认的是新一代芯片的 TOPS、内存带宽和量产时间。看三个数：旭日 7 的 INT8 算力、典型功耗、SDK 对 PyTorch 的覆盖度。</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>本期收录 2026 年 12 月 7 日 08:00 至 12 月 8 日 08:02（北京时间）之间发布的报道，共 8 条。检索时间 12/08 08:02。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">AI Daily · Issue 043 · 24h window · Generated 2026-12-08 08:02</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>源泉混混，不舍昼夜，盈科而后进，放乎四海。<span class="foot-src">——《孟子·离娄下》</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">日报</a>
+        <a href="../../library/index.html">书屋</a>
+        <a href="../../tools.html">工具</a>
+        <a href="../../wish.html">许愿</a>
+        <a href="../../privacy.html">隐私</a>
+        <a href="../../feed.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI 日报 · 每天更新<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · December 8, 2026</title>
+<meta name="description" content="AI Daily Issue 043, December 8, 2026: Galaxea’s G0.7 generates robot actions in 60 milliseconds with five minutes of context; Shengshu open-sources Vidu S3 for real-time 1080p on eight GPUs; CoreWeave raises more than $9.5 billion to fund its backlog through 2027.">
+<meta property="og:title" content="AI Daily · December 8, 2026">
+<meta property="og:description" content="AI Daily Issue 043, December 8, 2026: Galaxea’s G0.7 generates robot actions in 60 milliseconds with five minutes of context; Shengshu open-sources Vidu S3 for real-time 1080p on eight GPUs; CoreWeave raises more than $9.5 billion to fund its backlog through 2027.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-08-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-07T08:00:00+08:00/2026-12-08T08:02:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-08-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-08.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-08-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">Daily</a>
+      <a href="../../library/index.html">Library</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2026-12-08.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 043</span>
+    </div>
+    <h1 class="date">December 8, 2026<span class="weekday">TUE</span></h1>
+    <p class="deck">A robot watches five minutes of human video, then does a new task, with actions generated in 60 milliseconds. The same day, an open video model streamed 1080p on eight GPUs, and CoreWeave locked its compute bills through 2027 with $9.5 billion. Capability moves; the money arrives first.</p>
+    <div class="metabar"><span class="pill">Issue 043</span>
+      <span class="dot"></span>
+      <span>Window Dec 7, 08:00 – Dec 8, 08:02</span>
+      <span class="dot"></span>
+      <span>8 stories</span>
+      <span class="dot"></span>
+      <span>11 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#embodied"><span class="n">01</span>Embodied AI</a>
+        <a href="#research"><span class="n">02</span>Research &amp; Safety</a>
+        <a href="#models"><span class="n">03</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">04</span>Products &amp; Agents</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>Galaxea’s G0.7 holds five minutes of robot history and generates actions in 60 milliseconds.</b> A new task needs no post-training, about five hours of demonstrations, and the company says this year’s orders reached the thousand-unit level.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>CoreWeave raised more than $9.5 billion through $3 billion of equity, a $4.3 billion loan and over $1.5 billion in customer prepayments.</b> It says the package covers parent-level funding for its existing backlog through 2027.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>Anthropic CEO Dario Amodei says the US should not pause AI alone, unless China joins a global, verifiable deal.</b> He puts the odds low, but says it is worth trying.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/07 11:12</span>
+          <a class="src" href="https://www.ncsti.gov.cn/kjdt/yqdy/yqdt/202612/t20261207_267942.html" target="_blank" rel="noopener noreferrer">Beijing E-Town ↗</a>
+        </div>
+        <h3>A robot learns a new task from five minutes of video and acts in 60 milliseconds</h3>
+        <p>A robot can watch five minutes of human demonstration and then do a new task. Beijing E-Town announced on December 7 that Galaxea’s G0.7 holds five minutes of history and generates an action in 60 milliseconds.</p>
+        <p>The trick is to keep video prediction in training. Once deployed, the robot skips future-frame generation and decodes actions directly. Pretraining uses teleoperation data and human videos. A new task needs about five hours of demonstrations, with no task-specific post-training.</p>
+        <p>Galaxea runs both VLA and WAM routes and sells wheeled-arm, humanoid and dual-arm robots. The company says G0.7 is deployed in logistics, e-commerce, manufacturing and energy.</p>
+        <p>It also says its autonomous front warehouse handles 10,000 SKUs at a 99% success rate, a company figure. Orders reached the thousand-unit level in 2026, and Galaxea expects 10,000 units in 2027.</p>
+        <p class="why"><b>Why it matters</b>Sixty milliseconds is action-decoding latency, not end-to-end task time. Five hours is post-training data, not zero-shot learning. For line integrators, the testable part today is squeezing demonstrations under five hours. The unknown is success after new objects and lighting, and how long the policy runs before drift. Watch three numbers: end-to-end task latency, success after five hours of demonstrations, and the longest run without human takeover.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/07 17:18</span>
+          <a class="src" href="https://city.news.cctv.com/2026/12/07/VIDEHkcYfI52wl3XJo8dBiFr261207.shtml" target="_blank" rel="noopener noreferrer">CCTV ↗</a>
+        </div>
+        <h3>Honghu II stands 2.05 metres tall with 74 degrees of freedom</h3>
+        <p>A humanoid robot 2.05 metres tall can lift 50 kilograms, and its joints, limbs and torso can rotate 360 degrees. CCTV reported on December 7 that the Chengdu Humanoid Robot Innovation Center had unveiled Honghu II, with 74 degrees of freedom.</p>
+        <p>Its payload exceeds 50 kilograms. The target is heavy-part loading in warehouses and factory floors.</p>
+        <p>CCTV said it may eventually replace people in dangerous, difficult and heavy engineering work. The report gave no battery life, walking speed or production date.</p>
+        <p class="why"><b>Why it matters</b>Height and payload shift the question from walking to lifting. Above two metres, the centre of gravity is higher, so joint torque and foot contact matter more. Seventy-four degrees of freedom also add control variables and failure points. The sample and specs are visible. Missing are cycle time under load, recovery after a fall, and clearance in warehouse aisles. Watch three numbers: continuous runtime at rated payload, one loading cycle, and time between failures.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card" data-followup="2026-12-01">
+        <div class="cmeta">
+          <span class="d">12/07 15:13</span>
+          <a class="src" href="https://www.bgnes.com/economy/anthropic-ceo-backs-global-pause-in-ai-development-if-china-joins-agreement" target="_blank" rel="noopener noreferrer">BGNES / AFP ↗</a>
+        </div>
+        <h3>Amodei backs a global AI pause only if China signs a verifiable deal</h3>
+        <p>The United States should not pause AI development alone, and neither should Anthropic. CEO Dario Amodei made that case on X on December 7, with one condition: a global, verifiable deal that includes China.</p>
+        <p>Asked whether he supported a pause, he said yes, if such a deal existed. He also put the odds of reaching it, and of sustaining it, very low.</p>
+        <p>His alternative is a global slowdown. Democracies would pace frontier models through strict regulation. Chip export controls, anti-distillation measures and lab security would slow China enough to create room.</p>
+        <p>This is not his first turn on pacing. In a November 30 essay, Anthropic delayed its next pretraining run by six weeks. It also imposed a 14-day waiting period on recursive self-improvement.</p>
+        <p class="why"><b>Why it matters</b>The operative words are verifiable and include China. Without verification, a pause is a unilateral gift of capacity. Without China, US labs stopping work only moves the progress elsewhere. Engineers will not see compute or API prices move this week. Watch two things: whether export controls expand, and whether anti-distillation becomes a technical limit on model outputs. The market reacted first: Anthropic shares fell about 3% in overnight trading.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/07 20:41</span>
+          <a class="src" href="https://github.com/shengshu-ai/Vidu-S3" target="_blank" rel="noopener noreferrer">Shengshu / GitHub ↗</a>
+        </div>
+        <h3>Vidu S3 opens its weights and streams 1080p on eight GPUs</h3>
+        <p>1080p video can now be generated in real time on eight GPUs. Shengshu open-sourced the inference code for Vidu S3 on GitHub on December 7 and put the weights on Hugging Face and ModelScope. The paper went to arXiv on December 3.</p>
+        <p>The pitch is real-time 1080p. Avatar animates a portrait from speech and text, picks up props and changes clothes. Editing rewrites clothing, backgrounds, subjects and local details in live or recorded video.</p>
+        <p>There are two sizes. The Pro backbones use MoE: Avatar has 132.8 billion total parameters and 23.6 billion active; Editing has 125.0 billion and 15.8 billion. The Mini backbones are dense at 19.2 billion and 12.8 billion, with a 12.9 or 6.5 billion refiner.</p>
+        <p>The stated hardware floor is eight Nvidia GPUs with at least 32GB each for live Studio work, or four for the offline CLI, plus 70–150GB of disk for the first download. The paper also describes a third model, Game, where agents write game code and a video model renders the frames.</p>
+        <p class="why"><b>Why it matters</b>Real-time 1080p generation used to be a data-centre demo. Eight GPUs live, or four offline, is a cost you can calculate. Avatar and Editing weights are available now under a community model licence, which needs a careful read before commercial use. Stability is the open question: flicker between frames and identity drift are what a live stream will expose. Watch three numbers: end-to-end latency per 1080p stream, memory use at eight concurrent streams, and drift over a ten-minute run.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/07 22:00</span>
+          <a class="src" href="https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/" target="_blank" rel="noopener noreferrer">Meta Newsroom ↗</a>
+        </div>
+        <h3>Meta brings Muse to the EU for free, without naming local partners</h3>
+        <p>Anyone aged 18 or over in the EU can now use Meta’s personal AI agent, free for most purposes with subscription plans for more. Meta brought Muse to the bloc on December 7, on iOS, Android, muse.ai and WhatsApp.</p>
+        <p>Muse runs on Muse Spark, the first model from Meta Superintelligence Labs. Meta says it was trained for real-world agent work. Every Muse gets a virtual computer in the cloud, where logins and files live apart from Meta’s other services.</p>
+        <p>It opens browsers, fills forms, chases refunds and books trips. Long tasks keep running after the app is closed, and Muse comes back when it needs approval. Purchases and emails require a fresh go-ahead.</p>
+        <p>Meta says Muse arrives with local connector partners across EU markets, but names none and does not say which countries they cover. Glasses support is only “in the months ahead”.</p>
+        <p class="why"><b>Why it matters</b>This is a computer-use agent aimed at a billion-scale audience, now inside EU rules. The permission model is the engineering story: approvals for important actions, no visibility into payment details, and no Muse data in ad systems. The hard part is the open web. With no named local partners, many retailers are not adapted, so the agent falls back to visual clicking, where failure rates and bot defences rise. Watch three numbers: task completion, the share of steps needing human takeover, and calls per task.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/07 21:39</span>
+          <a class="src" href="https://markets.ft.markitdigital.com/data/announce/full?dockey=600-202612070839BIZWIRE_USPRX____20261207_BW635269-1" target="_blank" rel="noopener noreferrer">CoreWeave / Business Wire ↗</a>
+        </div>
+        <h3>CoreWeave raises over $9.5 billion to fund its backlog through 2027</h3>
+        <p>CoreWeave has locked its compute bills through 2027 into a financing structure. On December 7 the company announced more than $9.5 billion to cover its remaining parent-level capital needs for the existing backlog.</p>
+        <p>The equity piece is $3 billion. It includes 7 million Class A shares and 43 million pre-funded warrants at $60, plus 50 million detachable warrants struck at $95. Jane Street bought the whole offering.</p>
+        <p>The debt piece is a $4.3 billion delayed-draw term loan at SOFR plus 300 basis points. CoreWeave also raised about $650 million through its at-the-market programme and expects more than $1.5 billion in a prepayment from a new customer.</p>
+        <p>The company reiterated 2026 guidance. Revenue should reach $13.0–13.3 billion, capital spending $37–39 billion, and exit ARR $20–21 billion.</p>
+        <p class="why"><b>Why it matters</b>This is not expansion capital. It locks already-signed contracts into a financing structure. For engineers, the numbers that reach GPU hour prices are the $37–39 billion capex and the cost of the $4.3 billion loan at SOFR plus 300bp. What is settled is the parent-level funding gap through 2027. What is not is the tenor and cancellation terms behind customer prepayments. Watch three numbers: quarterly capex, GPU rent per hour, and prepayments as a share of backlog.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/07</span>
+          <a class="src" href="https://www.datologyai.com/blog/announcing-our-series-b-to-enable-every-enterprise-to-build-frontier-level-ai-from-its-own-data" target="_blank" rel="noopener noreferrer">DatologyAI ↗</a>
+        </div>
+        <h3>DatologyAI raises $100 million to sell data curation as a compute multiplier</h3>
+        <p>DatologyAI has turned data curation into a $1 billion valuation. The company announced a $100 million Series B on December 7, co-led by Bain Capital Ventures and NEA.</p>
+        <p>It curates training data. Its claim is that cleaner, better-balanced data gets more capability from the same compute. In one comparison, a model trained on Datology-curated data matched the strongest open-data baseline with one-sixth of the pretraining compute.</p>
+        <p>A customer number: Thomson Reuters says its legal model Thomson-1 was preferred over GPT-5.6 Sol by 57% to 33% in blind expert tests. Legal agent tasks cost about 1/100 as much. The final training run used about $450,000 of GPU compute, with fewer than three dozen people.</p>
+        <p>Those figures are self-reported by Datology and its customer, with baselines and test sets chosen by the company.</p>
+        <p class="why"><b>Why it matters</b>The signal for engineers is that data mix acts as a compute multiplier. If a six-fold saving holds, a training budget falls to one-sixth. But the baseline was a hand-built mix of 39 public datasets; on your domain corpus the gain may be much smaller. Curation Studio runs inside your environment and is testable now. The 57–33 result is not independently checkable: sample and judges are undisclosed. Watch three numbers: the gap on your held-out set, tokens needed to reach the same score, and cleaning throughput.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/07 12:30</span>
+          <a class="src" href="https://www.egsea.com/news/detail/2370790.html" target="_blank" rel="noopener noreferrer">Securities Times ↗</a>
+        </div>
+        <h3>D-Robotics has shipped 10 million chips and plans three Sunrise 7 parts</h3>
+        <p>D-Robotics has shipped 10 million chips in total. The company gave the figure at its developer conference on December 7, saying shipments and revenue both more than doubled this year.</p>
+        <p>CEO Wang Cong said the company will launch three more Sunrise 7 chips next year.</p>
+        <p>It did not disclose model names, compute or prices.</p>
+        <p class="why"><b>Why it matters</b>Ten million is a cumulative figure, not this year’s shipments. Doubling is a year-on-year rate, not an absolute number. For robot builders, the Sunrise 7 compute, power draw and toolchain decide whether it can run an on-device VLA model. If the three parts cover low, mid and high tiers, the competition is in compilers and framework support. What is confirmed is shipment scale. Missing are TOPS, memory bandwidth and production timing. Watch three numbers: INT8 TOPS, typical power, and SDK coverage for PyTorch.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between December 7, 08:00 and December 8, 08:02 (Beijing time): 8 stories. Compiled at 12/08 08:02.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 043 · 24h window · Generated 2026-12-08 08:02</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">Daily</a>
+        <a href="../../library/index.html">Library</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>
