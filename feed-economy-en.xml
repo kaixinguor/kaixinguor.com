@@ -6,7 +6,14 @@
     <description>An economy daily: central banks, growth and the companies that book the profit.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-economy-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 07 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Economic Daily · December 8, 2026</title>
+      <link>https://kaixinguor.com/daily-economy/web/2026-12-08-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-08-en.html</guid>
+      <pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate>
+      <description>On December 7, the Politburo put investment stabilisation into its 2027 economic plan. Fixed-asset investment fell 8.1% in January-October and private investment fell 11.4%. The same day, new rules lowered the social security fund’s safe-asset floor to 40% and opened a 30% direct-equity bucket; foreign reserves ended November at $3.3841 trillion, down $21 billion. Excavator exports reached 11,207 units, 1,814 more than domestic sales, while the Daqin coal line shipped 11.93% less than a year earlier. Politburo puts investment stabilisation into 2027 plan as capex falls 8.1%</description>
+    </item>
     <item>
       <title>Economic Daily · December 7, 2026</title>
       <link>https://kaixinguor.com/daily-economy/web/2026-12-07-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-11-19-en.html</guid>
       <pubDate>Thu, 19 Nov 2026 01:00:00 GMT</pubDate>
       <description>Two prices for money, on the same day. The October FOMC minutes show almost every official thought further increases would be needed; two raised the possibility of more than 25 basis points in December, and futures now fully price 25 in December and another 25 in January. The euro area&#39;s October inflation was confirmed at 4.0%, with energy running at 21.0%. China priced the other end of the curve: Rmb150bn of seven-year recapitalisation bonds cleared at 1.40%, only 15 basis points over three-year paper, while Shanghai and Shenzhen turnover shrank to Rmb1.37trn, a 16-month low. In industry, Tencent spent Rmb81.4bn of capex against Rmb63.6bn of net profit and saw gross margin slip to 56%; WTI settled at $83.26, down 3.2%, and LME copper fell 3.91%.One market is pricing risk with higher rates; the other is pricing seven-year money at 1.40%. Both are asking whose balance sheet lasts longer. Fed minutes: almost every official saw further hikes ahead, and two floated more than 25 basis points in December</description>
-    </item>
-    <item>
-      <title>Economic Daily · November 18, 2026</title>
-      <link>https://kaixinguor.com/daily-economy/web/2026-11-18-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-11-18-en.html</guid>
-      <pubDate>Wed, 18 Nov 2026 01:00:00 GMT</pubDate>
-      <description>One price governs the short end. The PBOC lent Rmb700.2bn overnight at 1.25% on November 18 and drained a net Rmb13.8bn against maturities; the finance ministry&#39;s Rmb650m market-making sale cleared two- and three-year paper at the same 1.25% — overnight, two years and three years pinned to a single level. Pricing shifted elsewhere too. US retail sales rose just 0.2% in October against 0.8% in September, and the three main indexes fell more than 1%, the Dow down 848.75 points with financials and utilities leading. In industry, Nvidia reported $115.8bn of quarterly revenue, up 103%, guided to $130bn and cut its gross-margin outlook to 71-72%; JD.com grew revenue 3.5% to Rmb309.6bn and swung to a Rmb5.2bn operating profit. When the front end is pinned, the long end has to be priced on something else. PBOC injects Rmb700.2bn of overnight cash at 1.25% and drains Rmb13.8bn net against Rmb714bn of maturities</description>
     </item>
   </channel>
 </rss>
