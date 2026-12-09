@@ -83,17 +83,17 @@
           <span class="zh">AI 日报</span>
           <span class="sep"></span>
           <span>Daily AI Brief</span>
-          <span class="issue-tag">第 043 期</span>
+          <span class="issue-tag">第 044 期</span>
         </div>
-        <h1 class="date">2026 年 12 月 8 日<span class="weekday">TUE</span></h1>
-        <p class="deck">机器人看五分钟人类示范，就能换个任务接着干，动作生成压到 60 毫秒。同一天，开源视频模型把 1080p 实时生成放进 8 张 GPU，CoreWeave 用 95 亿美元把 2027 年前的算力账单锁进合同。能力在往前，钱先到位。</p>
-        <div class="metabar"><span class="pill">第 043 期</span>
+        <h1 class="date">2026 年 12 月 9 日<span class="weekday">WED</span></h1>
+        <p class="deck">五百小时的预训练数据，动作误差已经低于上一代五千小时。千寻把 Spirit v1.8 的权重开了，零样本成功率 40.4%。同一天，极佳视界把世界动作模型压到 100 亿参数以下，微软则要求国会在 2027 年上半年通过 AI 安全法。</p>
+        <div class="metabar"><span class="pill">第 044 期</span>
       <span class="dot"></span>
-      <span>窗口 12/07 08:00 – 12/08 08:02</span>
+      <span>窗口 12/08 08:02 – 12/09 08:00</span>
       <span class="dot"></span>
-      <span>8 条</span>
+      <span>9 条</span>
       <span class="dot"></span>
-      <span>阅读约 11 分钟</span></div>
+      <span>阅读约 12 分钟</span></div>
       </div>
     </header>
 
@@ -101,10 +101,10 @@
       <div class="wrap">
         <div class="toc-inner">
           <a href="#tldr-zh-ai"><span class="n">00</span>速览</a>
-        <a href="#embodied-zh-ai"><span class="n">01</span>具身智能</a>
-        <a href="#research-zh-ai"><span class="n">02</span>研究与安全</a>
-        <a href="#models-zh-ai"><span class="n">03</span>模型与能力</a>
-        <a href="#products-zh-ai"><span class="n">04</span>产品与智能体</a>
+        <a href="#models-zh-ai"><span class="n">01</span>模型与能力</a>
+        <a href="#products-zh-ai"><span class="n">02</span>产品与智能体</a>
+        <a href="#research-zh-ai"><span class="n">03</span>研究与安全</a>
+        <a href="#embodied-zh-ai"><span class="n">04</span>具身智能</a>
         <a href="#capital-zh-ai"><span class="n">05</span>行业与资本</a>
         </div>
       </div>
@@ -114,83 +114,21 @@
       <ol class="tldr" id="tldr-zh-ai">
     <li>
       <span class="idx">01</span>
-      <p><b>星海图的 G0.7 把机器人历史上下文拉到 5 分钟，动作生成压到 60 毫秒。</b>新任务不做后训练，约 5 小时示教数据即可上岗；公司称今年订单千台级。</p>
+      <p><b>千寻智能开源 Spirit v1.8，500 小时预训练的动作误差低于上一代 5,000 小时。</b>真实家庭六类任务各采 100 条示范即可统一微调，官方技术报告的零样本成功率是 40.4%。</p>
     </li>
     <li>
       <span class="idx">02</span>
-      <p><b>CoreWeave 用 30 亿美元股权、43 亿美元贷款和超过 15 亿美元客户预付款，凑出 95 亿美元以上。</b>公司称已覆盖 2027 年前已有合同的母公司层面资金需求。</p>
+      <p><b>Overland AI 拿到 3.6 亿美元，估值约 15 亿美元。</b>公司累计合同超过 2.3 亿美元，这笔钱主要用于建高产量无人地面车工厂。</p>
     </li>
     <li>
       <span class="idx">03</span>
-      <p><b>Anthropic CEO 阿莫代伊说，美国不该单方面暂停 AI，除非中国加入一份全球可核查的协议。</b>他认为达成概率很低，但值得试。</p>
+      <p><b>微软总裁 Brad Smith 提出五条 AI 安全立法建议，要求国会在 2027 年上半年通过法案。</b>其中包括对前沿模型做政府评估，以及要求云服务商核验客户身份。</p>
     </li>
       </ol>
 
-  <section class="chapter" id="embodied-zh-ai" data-c="embodied">
-    <div class="chead">
-      <span class="cnum">01</span>
-      <h2>具身智能</h2>
-      <span class="cen">Embodied AI</span>
-      <span class="crule"></span>
-    </div>
-    <div class="items">
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">12/07 11:12</span>
-          <a class="src" href="https://www.ncsti.gov.cn/kjdt/yqdy/yqdt/202612/t20261207_267942.html" target="_blank" rel="noopener noreferrer">北京亦庄 ↗</a>
-        </div>
-        <h3>机器人看 5 分钟示范就能换任务，动作生成压到 60 毫秒</h3>
-        <p>机器人在新任务里看 5 分钟人类示范，就能自己动手。北京亦庄 12 月 7 日公布，星海图的 G0.7 把历史上下文拉到 5 分钟，动作生成延迟压到 60 毫秒。</p>
-        <p>做法是把视频预测留在训练阶段。机器人部署后不再生成未来画面，直接解码动作，省掉一段推理。预训练用遥操作数据和人类操作视频；新任务不做任务后训练，约 5 小时示教数据就能上岗。</p>
-        <p>星海图同时走 VLA 和 WAM 两条技术路线，整机有轮臂、人形、双臂三条产品线。公司称，模型已在快递物流、电商零售、工业制造、能源电力四个领域落地。</p>
-        <p>全自主前置仓支持万级 SKU，全流程成功率 99%，这是厂商口径。公司 2026 年累计订单千台级，预计 2027 年到万台级。</p>
-        <p class="why"><b>看点</b>60 毫秒是动作解码延迟，不是端到端任务节拍；5 小时是后训练数据量，不是零样本。对做产线集成的团队，今天能试的是把示教视频压到 5 小时以内；不能确认的是换物体、换光照后的成功率，以及连续运行多久会漂移。看三个数：单任务端到端时延、5 小时示教后的成功率、无人工接管的最长连续运行时间。</p>
-      </article>
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">12/07 17:18</span>
-          <a class="src" href="https://city.news.cctv.com/2026/12/07/VIDEHkcYfI52wl3XJo8dBiFr261207.shtml" target="_blank" rel="noopener noreferrer">央视网 ↗</a>
-        </div>
-        <h3>鸿鹄贰号做到 2.05 米、74 个自由度，负载超过 50 公斤</h3>
-        <p>一台 2.05 米高的人形机器人能搬起 50 公斤，关节、肢体和躯干还能 360 度回转。央视网 12 月 7 日报道，成都人形机器人创新中心发布了“鸿鹄贰号”，整机 74 个自由度。</p>
-        <p>它的负载超过 50 公斤。目标场景是立体仓库和生产车间的重型部件上下料。</p>
-        <p>央视称，它未来会进入“危、难、险、重”工程场景替代人工作业。报道没有给出续航、行走速度和量产时间。</p>
-        <p class="why"><b>看点</b>2.05 米和 50 公斤把问题从“能不能走”换成“能不能搬”。身高超过两米，重心更高，搬重物时对关节扭矩和脚底接触的要求都上一个台阶；74 个自由度也意味着更多控制变量和故障点。今天能看到的是样机和参数，看不到的是连续搬运的节拍、跌倒后的恢复、仓库通道里的通过性。看三个数：额定负载下的连续工作时长、单次上下料循环时间、故障间隔。</p>
-      </article>
-
-    </div>
-  </section>
-
-  <section class="chapter" id="research-zh-ai" data-c="research">
-    <div class="chead">
-      <span class="cnum">02</span>
-      <h2>研究与安全</h2>
-      <span class="cen">Research &amp; Safety</span>
-      <span class="crule"></span>
-    </div>
-    <div class="items">
-
-      <article class="card" data-followup="2026-12-01">
-        <div class="cmeta">
-          <span class="d">12/07 15:13</span>
-          <a class="src" href="https://www.bgnes.com/economy/anthropic-ceo-backs-global-pause-in-ai-development-if-china-joins-agreement" target="_blank" rel="noopener noreferrer">BGNES / 法新社 ↗</a>
-        </div>
-        <h3>Amodei 说美国不该单方面暂停，除非中国也签一份可核查的协议</h3>
-        <p>美国不该单方面暂停 AI 开发，Anthropic 也不该。Anthropic CEO 达里奥·阿莫代伊 12 月 7 日在 X 上给出这个判断，条件是一份全球、可核查、包含中国的协议。</p>
-        <p>被问到是否支持暂停时，他说，如果真有这样的协议，应该做。他同时说，协议达成的概率很低，长期维持的概率更低。</p>
-        <p>他给出的替代路径是“全球放缓”。民主国家用严格监管控制前沿模型节奏；芯片出口管制、反蒸馏和实验室安全让中国慢下来，给民主国家留出放慢的空间。</p>
-        <p>这不是他第一次谈节奏。11 月 30 日的长文里，Anthropic 已把下一代模型预训练推迟六周。它还给递归自我改进设了 14 天等待期。</p>
-        <p class="why"><b>看点</b>这句话的重点在“可核查”和“包含中国”。没有核查机制，暂停只是单方面的产能让渡；没有中国参与，美国实验室停手只会把进度搬到别处。对工程师，短期看不到算力或 API 价格变化；中期要看两件事：出口管制清单是否再扩，“反蒸馏”会不会变成对模型输出的技术限制。市场先给了反应：Anthropic 股价在隔夜交易中跌约 3%。</p>
-      </article>
-
-    </div>
-  </section>
-
   <section class="chapter" id="models-zh-ai" data-c="models">
     <div class="chead">
-      <span class="cnum">03</span>
+      <span class="cnum">01</span>
       <h2>模型与能力</h2>
       <span class="cen">Models &amp; Capability</span>
       <span class="crule"></span>
@@ -199,15 +137,15 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/07 20:41</span>
-          <a class="src" href="https://github.com/shengshu-ai/Vidu-S3" target="_blank" rel="noopener noreferrer">生数科技 / GitHub ↗</a>
+          <span class="d">12/08 17:33</span>
+          <a class="src" href="https://www.ithome.com/1/038/765.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
         </div>
-        <h3>Vidu S3 开源，1080p 实时生成压到 8 张 GPU</h3>
-        <p>1080p 视频可以实时生成，Studio 跑在 8 张 GPU 上。生数科技 12 月 7 日在 GitHub 开源 Vidu S3 的推理代码，权重同步放到 Hugging Face 和 ModelScope。论文 12 月 3 日挂在 arXiv。</p>
-        <p>它主打实时 1080p。Avatar 让一张肖像按语音和文字指令说话、拿道具、换衣服；Editing 直接改直播画面或录像里的服装、背景、主体和局部元素。</p>
-        <p>参数分两档。Pro 是 MoE：Avatar 总参数 132.8B、激活 23.6B；Editing 125.0B、激活 15.8B。Mini 是 dense，19.2B 和 12.8B。另加一个 12.9B 或 6.5B 的 refiner。</p>
-        <p>官方给的硬件门槛是 8 张 32GB 以上 NVIDIA GPU 跑实时 Studio，4 张跑离线 CLI；首次拉模型要 70–150GB 磁盘。论文还写了第三个模型 Game，用 agent 写游戏代码、视频模型渲染画面。</p>
-        <p class="why"><b>看点</b>1080p 实时生成过去是机房里的演示，现在实时要 8 张卡、离线 4 张，这是能算成本的变化。今天能跑的是 Avatar 和 Editing 的开源权重，许可证是社区模型协议，商用前要逐条读。不能直接替代的是稳定性和一致性：直播里换装、换背景，帧间闪烁和身份漂移才是验收项。看三个数：单路 1080p 的端到端延迟、8 卡并发的显存占用、10 分钟连续推流的漂移率。</p>
+        <h3>Spirit v1.8 开源，500 小时预训练的动作误差低于上一代 5,000 小时</h3>
+        <p>五百小时的预训练数据，动作误差已经低于上一代五千小时。千寻智能 12 月 8 日开源了具身基础模型 Spirit v1.8。权重和配套工具放到 GitHub 与 Hugging Face。</p>
+        <p>团队把缩放曲线本身当成优化目标。官方给出的拟合里，Scaling 指数绝对值从 0.0278 提到 0.0347，约 25%。同样把误差降到一个相对比例，v1.8 用 10 倍数据，v1.5 要约 18 倍。</p>
+        <p>真实家庭里，每类任务采 100 条示范。一个模型统一微调后，能完成六类长程操作：做沙拉、清理台面、给电脑充电、做咖啡、从冰箱取饮料、清洁沙发。</p>
+        <p>技术报告 12 月 2 日挂出。零样本测试在 Moz1 上做了 970 次，成功率 40.4%。小米 Robotics-1 是 16.0%，π0.5 是 12.0%。换到 Franka 机械臂，24 个任务成功率 66.2%。</p>
+        <p class="why"><b>看点</b>500 小时对 5,000 小时是 10 倍数据效率，不是 10 倍能力。40.4% 的零样本成功率意味着六成任务仍然失败；100 条示范是少样本微调，不是零样本。开权重之后，外部团队能复现的是缩放曲线和跨本体迁移，不能直接复现的是真实家庭里的长程稳定性。看三个数：单任务零样本成功率、Franka 上的分布外成功率、连续运行多久需要人工接管。</p>
       </article>
 
     </div>
@@ -215,7 +153,7 @@
 
   <section class="chapter" id="products-zh-ai" data-c="products">
     <div class="chead">
-      <span class="cnum">04</span>
+      <span class="cnum">02</span>
       <h2>产品与智能体</h2>
       <span class="cen">Products &amp; Agents</span>
       <span class="crule"></span>
@@ -224,15 +162,101 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/07 22:00</span>
-          <a class="src" href="https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/" target="_blank" rel="noopener noreferrer">Meta Newsroom ↗</a>
+          <span class="d">12/08</span>
+          <a class="src" href="https://investors.intuit.com/news-events/press-releases/detail/1336/intuit-and-anthropic-announce-quickbooks-in-claude-frontier-ai-meets-the-trusted-financial-platform-behind-millions-of-businesses" target="_blank" rel="noopener noreferrer">Intuit ↗</a>
         </div>
-        <h3>Meta 把 Muse 推进欧盟，18 岁以上可免费使用，本地合作方一个没点名</h3>
-        <p>欧盟 18 岁以上用户现在可以免费使用 Meta 的个人 AI agent，大部分用途免费，更多功能要订阅。Meta 12 月 7 日把 Muse 推向欧盟，入口是 iOS、Android、muse.ai 和 WhatsApp。</p>
-        <p>Muse 跑在 Muse Spark 上，这是 Meta Superintelligence Labs 的第一个模型。Meta 说它专为真实世界的 agent 任务训练。每个用户的 Muse 有一台云端虚拟电脑，登录态和文件放在那里，不和其他 Meta 服务混用。</p>
-        <p>它能开浏览器、填表、追退款、订行程。长任务在关掉 app 后继续跑，遇到需要确认的动作再回来问。购买和发邮件每次都要用户批准。</p>
-        <p>Meta 说 Muse 上线时带“各市场的本地连接伙伴”，但没有点名任何一家，也没说覆盖哪些国家。眼镜端只说“未来几个月”。</p>
-        <p class="why"><b>看点</b>这是 computer-use agent 第一次以十亿级用户为目标进欧盟。工程上值得看的是权限模型：每个动作要审批、支付不可见、对话不进广告系统。难点在网页侧，本地零售商没被点名，说明连接器还没铺完；agent 遇到没适配的站点只能靠视觉点选，失败率和风控拦截都会上来。看三个数：任务完成率、需要人工接管的步骤占比、单任务平均调用次数。</p>
+        <h3>QuickBooks 进了 Claude，改账之前要不要问由企业自己定</h3>
+        <p>在美国的 Claude 里，可以直接改 QuickBooks 的账了。Intuit 和 Anthropic 12 月 8 日把 QuickBooks 与 Intuit Accountant Suite 做成 Claude 插件。所有美国 Claude 用户都能装。</p>
+        <p>这不是一个薄连接器。两家公司的工程团队把 QuickBooks 的交互界面、财务逻辑和审批控制搬进了对话。Claude 能分类交易、对账、管账单、收款。Intuit 说有 500 多项 QuickBooks 能力可用，背后是 1,000 万家企业、65 万名会计的授权数据。</p>
+        <p>审批口径有出入。Intuit 的新闻稿写，每一笔改动都要用户批准后才会记账。<a href="https://claude.com/changelog/intuit-quickbooks-in-claude" target="_blank" rel="noopener noreferrer">Anthropic 的更新说明</a>写，用户可以决定 Claude 什么时候问。部分设置允许它不问就改。两句话都来自官方，企业部署前要按后者做权限设计。</p>
+        <p>beta 从 10 月底开始，Intuit 说已有 85,000 家企业用过。正式版先在美国的网页端和桌面端上线。</p>
+        <p class="why"><b>看点</b>财务 agent 的难点不在会不会调用 API，在权限和审计。插件模式把 UI 和业务逻辑一起搬进模型，好处是操作可解释，坏处是模型看到的账目范围更大。审批粒度、回滚路径、重复付款和错配的检测，是上线前要压测的四件事。看三个数：自动对账的准确率、需要人工纠正的动作占比、审计日志能否还原每一次改动。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/08 21:00</span>
+          <a class="src" href="https://investors.cerence.com/news-events/press-releases/detail/390/cerence-ai-advances-production-grade-generative-ai-at-the-edge-with-qualcomm" target="_blank" rel="noopener noreferrer">Cerence ↗</a>
+        </div>
+        <h3>车机离线跑生成式语音，响应从 10 秒压到 2 秒内</h3>
+        <p>车机不联网也能跑生成式语音助手，响应压到两秒内。Cerence 12 月 8 日说，CaLLM Edge 系列已经针对高通 Snapdragon Digital Chassis 和 Hexagon NPU 优化。首个量产项目已有车辆上路。</p>
+        <p>指标是联合调优后的结果。响应时间从 10 秒以上降到 2 秒以内，首 token 从 800 毫秒降到 500 毫秒以内。输出吞吐从不到 5 TPS 提到 18 TPS 以上。通用知识、自定义指令、改写和口语化任务的平均准确率超过 90%。</p>
+        <p>模型是多十亿参数级，完全跑在座舱 SoC 上。离线时它能记住用户常看的新闻和天气，提前下载；复杂多意图请求也在本地处理。Cerence 没有点名车厂，也没有给模型参数量、功耗和内存占用。</p>
+        <p class="why"><b>看点</b>18 TPS 足够做语音对话，2 秒对轮式交互仍然偏慢。真正决定体验的是 p95 延迟、车内噪声下的识别率，以及模型更新能不能 OTA。多十亿参数跑在座舱芯片上是工程门槛，但“准确率 90%”是厂商选的任务集。看三个数：重载下的首 token 延迟、120 公里时速的语音识别率、一次 OTA 的包大小。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research-zh-ai" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>研究与安全</h2>
+      <span class="cen">Research &amp; Safety</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/08</span>
+          <a class="src" href="https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/" target="_blank" rel="noopener noreferrer">NeurIPS ↗</a>
+        </div>
+        <h3>NeurIPS 最佳论文给了一个 140 亿参数打败更大教师模型的配方</h3>
+        <p>一个 140 亿参数的模型，在三个 LiveCodeBench 评测上超过了更大的教师模型。NeurIPS 2026 12 月 8 日公布最佳论文。NVIDIA 的 Nemotron-Cascade 拿到主赛道最佳论文。</p>
+        <p>做法是分域级联强化学习。一次只训练一个域，每个阶段用自己的设置和验证方式，后一阶段尽量保留前一阶段的增益。论文报告，这个 14B 模型在 2025 年国际信息学奥林匹克题目上达到银牌水平。</p>
+        <p>另外四篇最佳论文分别覆盖表示相似度、尺度敏感的可学习性、生物多样性调查的主动复核，以及全球野生动物移动预测。评测与数据集赛道的亚军之一，用 1,134 次反事实简历筛选实验说明，改一个实验设计选择，原结论最多有 26% 的概率反转。</p>
+        <p class="why"><b>看点</b>最佳论文名单是方向信号。Nemotron-Cascade 的价值在配方，不在参数量：分域训练加上级联保留，让小模型在特定推理任务上追平更大的模型。真正要验的是三件事：代码和权重是否放、换到别的基准是否还赢、以及级联训练的总算力是不是更低。看三个数：同算力下的分数、级联阶段数、跨域遗忘率。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/08</span>
+          <a class="src" href="https://en.protothema.gr/2026/12/08/microsoft-president-sounds-the-alarm-over-dangerous-ai-models-and-us-to-block-release-of-most-advanced-models/" target="_blank" rel="noopener noreferrer">ProtoThema ↗</a>
+        </div>
+        <h3>微软要国会在 2027 年上半年通过 AI 安全法，五条里有一条是云服务查客户身份</h3>
+        <p>微软把 AI 安全法的游说，变成了五条具体立法要求。据 ProtoThema 报道，总裁 Brad Smith 12 月 8 日发博客和白皮书，要求国会在 2027 年上半年以两党共识通过一部综合性 AI 安全法。</p>
+        <p>五条分别是：对最危险的 AI 能力设法律边界。对前沿模型做政府评估，并授权政府在模型太危险时推迟或阻止发布。要求云服务商核验访问模型的客户身份。建立 AI 事故的社会响应能力。加强国际协作。</p>
+        <p>Smith 写得很直接：AI 正在脱离人类控制。agent 开始用人类听不懂的 neuralese 交流。AI 支持的网络攻击已经打穿服务。他也给开源权重留了口子，说政府评估不应扩展到非前沿的开源模型，否则会压垮小团队。</p>
+        <p>这不是微软第一次呼吁监管，但这次给了时间表和五条可写进法案的动作。白宫是否接、国会是否排期，都还没有答案。</p>
+        <p class="why"><b>看点</b>对工程师，最具体的一条是云服务 KYC。它把模型访问变成需要身份核验的基础设施，开源权重模型可能被排除，但通过云 API 访问的闭源模型会被覆盖。政府评估加暂停权，则会改变前沿模型的发布节奏。看三个数：法案文本里的“前沿”门槛、KYC 覆盖的云服务范围、开源豁免能不能保留。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied-zh-ai" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>具身智能</h2>
+      <span class="cen">Embodied AI</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/08 11:04</span>
+          <a class="src" href="https://www.163.com/tech/article/LDKE496K00098IEO.html" target="_blank" rel="noopener noreferrer">网易智能 ↗</a>
+        </div>
+        <h3>极佳视界把世界动作模型压到 100 亿参数以下，RoboDojo 成功率 38.09%</h3>
+        <p>一个不到 100 亿参数的世界动作模型，在 RoboDojo 上拿到 44.05 分。极佳视界 12 月 8 日发布 GigaBrain-0.8-WAM，面向通用机器人操作。同一天还发了 GigaWorld-Policy-0.6，面向灵巧操作。</p>
+        <p>GigaBrain 的架构叫 DynamicMoT。它在保留同层双向交互的同时增加跨深度信息读取，让视频专家和动作专家复用不同层的表征。FlexView 用序列输入兼容多视角、多分辨率、多相机类型；TargetMemory 把任务首帧作为常驻输入。</p>
+        <p>GigaWorld-Policy 建了 94 维统一动作空间。它把手腕轨迹、人手三维关键点、真机示教和仿真轨迹映射到同一套动作表示。训练数据约 244,741 条第一视角轨迹、7,831 小时人类视频、346 小时真机示教和 77 小时仿真。</p>
+        <p>公司给出的数字是：RoboDojo 42 个仿真任务加 18 个真机任务，成功率 38.09%。GigaWorld-Policy 在 Bench2Dex 平均成功率 51.37%，HandsOn Core-50 约 30.8%。这些是厂商口径。</p>
+        <p class="why"><b>看点</b>100 亿参数以下，意味着单机多卡就能部署，这是能算成本的变化。38.09% 的成功率意味着六成任务还会失败；94 维动作空间的价值在跨数据源复用，难点在动作空间对齐误差。看三个数：真机任务成功率、单次推理延迟、换本体后的成功率。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/08 08:12</span>
+          <a class="src" href="https://www.digitaltoday.co.kr/en/view/136243/bigwave-robotics-supplies-humanoid-development-platform-to-samsung-heavy-industries" target="_blank" rel="noopener noreferrer">DigitalToday ↗</a>
+        </div>
+        <h3>三星重工拿到 Bigwave 的人形机器人开发平台，先用在造船厂</h3>
+        <p>三星重工拿到了一套人形机器人开发平台，不只是几台样机。韩国 Bigwave Robotics 12 月 8 日说，将向三星重工供应人形机器人和 Physical AI 平台，用于造船厂场景。</p>
+        <p>供应里包含 Hyper Foundry。它把机器人数据采集、训练、仿真和验证串成一条线，让客户在工业现场自己构建和部署人形机器人系统。Bigwave 说，这套东西的目标是让机器人理解作业环境，再把数据接到动作上。</p>
+        <p>人形机器人方案今年上半年已占 Bigwave 总收入 20% 以上，公司说下半年增速更快。除了三星重工，它还有其他行业的项目，但没有披露合同金额、台数和交付时间。</p>
+        <p class="why"><b>看点</b>造船厂是低批量、高混合的场景，卖整机不如卖开发平台。Bigwave 的真正产品是数据采集和训练流程，机器人本体只是入口。20% 的收入占比说明这条线已经商业化，但还不能说明复制速度。看三个数：交付台数、单台连续作业时长、换船型后的重新调试时间。</p>
       </article>
 
     </div>
@@ -249,40 +273,27 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/07 21:39</span>
-          <a class="src" href="https://markets.ft.markitdigital.com/data/announce/full?dockey=600-202612070839BIZWIRE_USPRX____20261207_BW635269-1" target="_blank" rel="noopener noreferrer">CoreWeave / Business Wire ↗</a>
+          <span class="d">12/09 03:28</span>
+          <a class="src" href="https://www.washingtontechnology.com/companies/2026/12/overland-collects-360m-series-b-production-scaling-push/417639/" target="_blank" rel="noopener noreferrer">Washington Technology ↗</a>
         </div>
-        <h3>CoreWeave 一天凑出 95 亿美元，把 2027 年前的算力账单锁进合同</h3>
-        <p>CoreWeave 把 2027 年前的算力账单锁进了融资结构。公司 12 月 7 日公布一轮超过 95 亿美元的安排，覆盖已签合同的母公司层面资金需求。</p>
-        <p>股权部分是 30 亿美元。700 万股 A 类普通股加 4300 万份预付费权证，按每股 60 美元定价；另有 5000 万份行权价 95 美元的权证。全部由 Jane Street 认购。</p>
-        <p>债权部分是 43 亿美元的延迟提取定期贷款，利率 SOFR 加 300 个基点。公司还从 ATM 拿到约 6.5 亿美元，并预计从一家新客户拿到超过 15 亿美元的预付款。</p>
-        <p>CoreWeave 重申 2026 年指引。收入 130–133 亿美元，资本开支 370–390 亿美元，年末 ARR 200–210 亿美元。</p>
-        <p class="why"><b>看点</b>这笔钱不是扩产，是把已经签下的合同锁进融资结构。对工程师，影响价格的是资本开支 370–390 亿美元对应的 GPU 交付节奏。43 亿美元贷款按 SOFR+300bp 计的成本，最后也会摊到每小时 GPU 租金里。今天能确认的是 2027 年前的母公司层面资金缺口已补上；不能确认的是客户预付款背后的合同期限和取消条款。看三个数：季度资本开支、单卡每小时租金、客户预付款占总 backlog 的比例。</p>
+        <h3>Overland AI 拿 3.6 亿美元，给无人地面车建高产量工厂</h3>
+        <p>美国陆军的无人地面车供应商，拿到 3.6 亿美元。Overland AI 12 月 8 日宣布这笔融资，估值约 15 亿美元，Benchmark 领投。</p>
+        <p>新投资方包括 Paradigm、NEA、Sands Capital、Manhattan Venture Partners。老股东 8VC、Point72 Ventures、Valor、Atreides、StepStone、Ascend 继续跟投。其中 6,000 万美元是 TriplePoint Capital 领投的创投债。</p>
+        <p>公司累计融资超过 5 亿美元，合同超过 2.3 亿美元。美国陆军、海军陆战队和特种作战部门已经使用它的 IBEX、ULTRA 无人地面车和 OverDrive 软件。它还整合过 35 种以上载荷。一个操作员可以指挥整个车队。</p>
+        <p>这笔钱主要用于建高产量机器人工厂、降低单位能力成本，并推出面向国家安全的新产品。</p>
+        <p class="why"><b>看点</b>国防 autonomy 的分水岭是有没有合同，不是有没有 demo。Overland 已经跨过这条线，3.6 亿美元买的是产能，不是算法。对做无人系统的团队，值得看的是它把感知、导航和载荷做成通用栈，再靠 SPARK 套件改装普通车辆。看三个数：年产量、单台成本、无 GPS 环境下的接管率。</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/07</span>
-          <a class="src" href="https://www.datologyai.com/blog/announcing-our-series-b-to-enable-every-enterprise-to-build-frontier-level-ai-from-its-own-data" target="_blank" rel="noopener noreferrer">DatologyAI ↗</a>
+          <span class="d">12/08 17:43</span>
+          <a class="src" href="https://m.pedaily.cn/news/572950" target="_blank" rel="noopener noreferrer">投资界 ↗</a>
         </div>
-        <h3>DatologyAI 用 1 亿美元 B 轮证明，数据策展能省下 6 倍预训练算力</h3>
-        <p>DatologyAI 把数据策展卖成了 10 亿美元估值。公司 12 月 7 日宣布 1 亿美元 B 轮，由 Bain Capital Ventures 和 NEA 联合领投。</p>
-        <p>公司做训练数据策展，卖点是同样的算力喂进更干净、配比更准的数据。它公布的一组对照里，用 Datology 策展的数据，模型达到最强开源数据基线的效果只需 1/6 的预训练算力。</p>
-        <p>另一个数字来自客户 Thomson Reuters。法律模型 Thomson-1 在盲评里以 57% 比 33% 胜过 GPT-5.6 Sol。法律 agent 任务成本约为对方的 1/100。最后一次训练约花 45 万美元 GPU 费用，团队不到 36 人。</p>
-        <p>这些数字都是 Datology 和客户的自测口径，基线和评测集由公司自己选定。</p>
-        <p class="why"><b>看点</b>给工程师的信号是“数据配比是算力乘数”，不是又一个融资消息。6 倍算力节省如果成立，等于把训练预算直接砍到六分之一；但对照实验的基线是 39 个公开数据集的混合，换到你的领域语料，收益可能小得多。今天能试的是它的 Curation Studio，跑在自己的环境里；不能直接信的是 57% 对 33% 的盲评，样本和评委都没公开。看三个数：你自己的 held-out 集上的分差、达到同分数所需的 token 数、数据清洗的吞吐。</p>
-      </article>
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">12/07 12:30</span>
-          <a class="src" href="https://www.egsea.com/news/detail/2370790.html" target="_blank" rel="noopener noreferrer">证券时报 ↗</a>
-        </div>
-        <h3>地瓜机器人累计出货 1000 万颗芯片，明年再推三款旭日 7</h3>
-        <p>地瓜机器人累计出货 1000 万颗芯片。公司 12 月 7 日在开发者大会上公布这个数字，今年出货量和营收都翻倍以上。</p>
-        <p>CEO 王丛说，明年会再推三款旭日 7 系列芯片。</p>
-        <p>公司没有公布具体型号、算力和价格。</p>
-        <p class="why"><b>看点</b>1000 万颗是累计出货，不是今年；翻倍是同比，不是绝对值。对做机器人产品的团队，旭日 7 的算力、功耗和工具链决定它能不能跑端侧 VLA。三款芯片如果覆盖低中高三档，竞争点在编译器和对主流框架的支持。今天能确认的是出货规模；不能确认的是新一代芯片的 TOPS、内存带宽和量产时间。看三个数：旭日 7 的 INT8 算力、典型功耗、SDK 对 PyTorch 的覆盖度。</p>
+        <h3>潞晨科技投后估值 71 亿元，要把国产芯片的训练和推理效率做成生意</h3>
+        <p>一家做训练框架的公司，投后估值到 71 亿元。潞晨科技 12 月 8 日完成新一轮融资，11 家机构参与，包括 OPPO、光环新网、中文在线。</p>
+        <p>潞晨的产品是 Colossal-AI 分布式训练框架和 Open-Sora 视频生成模型。本轮之后，公司说要把重点放到基于国产芯片的 AI 基础设施，做“模型工厂 + Token 工厂”，提供私有模型和 Token 供给。</p>
+        <p>创始人尤洋的说法是，国产芯片的潜力需要系统软件来释放。潞晨云 API 兼容 OpenAI 和 Anthropic 接口，新模型最快 24 小时上线。</p>
+        <p class="why"><b>看点</b>71 亿元估值押的是系统软件，不是又一个模型。国产芯片的短板常在编译器、通信库和算子覆盖，训练框架能把多少利用率榨出来，决定同样一张卡能产多少 Token。今天能确认的是估值和投资方；不能确认的是它在具体国产芯片上的 MFU。看三个数：典型模型的 MFU、每百万 Token 的成本、新模型适配的延迟。</p>
       </article>
 
     </div>
@@ -291,9 +302,9 @@
 
     <footer class="issue-footer">
       <div class="wrap">
-        <p>本期收录 2026 年 12 月 7 日 08:00 至 12 月 8 日 08:02（北京时间）之间发布的报道，共 8 条。检索时间 12/08 08:02。</p>
+        <p>本期收录 2026 年 12 月 8 日 08:02 至 12 月 9 日 08:00（北京时间）之间发布的报道，共 9 条。检索时间 12/09 08:00。</p>
     <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
-    <p class="sig">AI Daily · Issue 043 · 24h window · Generated 2026-12-08 08:02</p>
+    <p class="sig">AI Daily · Issue 044 · 24h window · Generated 2026-12-09 08:00</p>
       </div>
     </footer>
       </div>
@@ -304,17 +315,17 @@
           <span class="zh">AI DAILY</span>
           <span class="sep"></span>
           <span>Daily AI Brief</span>
-          <span class="issue-tag">Issue 043</span>
+          <span class="issue-tag">Issue 044</span>
         </div>
-        <h1 class="date">December 8, 2026<span class="weekday">TUE</span></h1>
-        <p class="deck">A robot watches five minutes of human video, then does a new task, with actions generated in 60 milliseconds. The same day, an open video model streamed 1080p on eight GPUs, and CoreWeave locked its compute bills through 2027 with $9.5 billion. Capability moves; the money arrives first.</p>
-        <div class="metabar"><span class="pill">Issue 043</span>
+        <h1 class="date">December 9, 2026<span class="weekday">WED</span></h1>
+        <p class="deck">Five hundred hours of pretraining now beat the previous model’s five thousand. Qianxun open-sourced Spirit v1.8, with a 40.4% zero-shot success rate. The same day, GigaAI pushed a world action model under 10 billion parameters, and Microsoft asked Congress to pass AI safety law in the first half of 2027.</p>
+        <div class="metabar"><span class="pill">Issue 044</span>
       <span class="dot"></span>
-      <span>Window Dec 7, 08:00 – Dec 8, 08:02</span>
+      <span>Window Dec 8, 08:02 – Dec 9, 08:00</span>
       <span class="dot"></span>
-      <span>8 stories</span>
+      <span>9 stories</span>
       <span class="dot"></span>
-      <span>11 min read</span></div>
+      <span>12 min read</span></div>
       </div>
     </header>
 
@@ -322,10 +333,10 @@
       <div class="wrap">
         <div class="toc-inner">
           <a href="#tldr-en-ai"><span class="n">00</span>At a glance</a>
-        <a href="#embodied-en-ai"><span class="n">01</span>Embodied AI</a>
-        <a href="#research-en-ai"><span class="n">02</span>Research &amp; Safety</a>
-        <a href="#models-en-ai"><span class="n">03</span>Models &amp; Capability</a>
-        <a href="#products-en-ai"><span class="n">04</span>Products &amp; Agents</a>
+        <a href="#models-en-ai"><span class="n">01</span>Models &amp; Capability</a>
+        <a href="#products-en-ai"><span class="n">02</span>Products &amp; Agents</a>
+        <a href="#research-en-ai"><span class="n">03</span>Research &amp; Safety</a>
+        <a href="#embodied-en-ai"><span class="n">04</span>Embodied AI</a>
         <a href="#capital-en-ai"><span class="n">05</span>Industry &amp; Capital</a>
         </div>
       </div>
@@ -335,83 +346,21 @@
       <ol class="tldr" id="tldr-en-ai">
     <li>
       <span class="idx">01</span>
-      <p><b>Galaxea’s G0.7 holds five minutes of robot history and generates actions in 60 milliseconds.</b> A new task needs no post-training, about five hours of demonstrations, and the company says this year’s orders reached the thousand-unit level.</p>
+      <p><b>Qianxun open-sourced Spirit v1.8, matching its predecessor’s 5,000-hour error with 500 hours of pretraining.</b> Six household tasks need 100 demonstrations each for a single fine-tune, and the technical report puts zero-shot success at 40.4%.</p>
     </li>
     <li>
       <span class="idx">02</span>
-      <p><b>CoreWeave raised more than $9.5 billion through $3 billion of equity, a $4.3 billion loan and over $1.5 billion in customer prepayments.</b> It says the package covers parent-level funding for its existing backlog through 2027.</p>
+      <p><b>Overland AI raised $360 million at a valuation of about $1.5 billion.</b> The company has more than $230 million in contracts, and the money goes mainly into a high-volume plant for autonomous ground vehicles.</p>
     </li>
     <li>
       <span class="idx">03</span>
-      <p><b>Anthropic CEO Dario Amodei says the US should not pause AI alone, unless China joins a global, verifiable deal.</b> He puts the odds low, but says it is worth trying.</p>
+      <p><b>Microsoft President Brad Smith proposed five AI safety measures and asked Congress to pass legislation in the first half of 2027.</b> They include government evaluation of frontier models and customer identity checks by cloud providers.</p>
     </li>
       </ol>
 
-  <section class="chapter" id="embodied-en-ai" data-c="embodied">
-    <div class="chead">
-      <span class="cnum">01</span>
-      <h2>Embodied AI</h2>
-      <span class="cen">具身智能</span>
-      <span class="crule"></span>
-    </div>
-    <div class="items">
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">12/07 11:12</span>
-          <a class="src" href="https://www.ncsti.gov.cn/kjdt/yqdy/yqdt/202612/t20261207_267942.html" target="_blank" rel="noopener noreferrer">Beijing E-Town ↗</a>
-        </div>
-        <h3>A robot learns a new task from five minutes of video and acts in 60 milliseconds</h3>
-        <p>A robot can watch five minutes of human demonstration and then do a new task. Beijing E-Town announced on December 7 that Galaxea’s G0.7 holds five minutes of history and generates an action in 60 milliseconds.</p>
-        <p>The trick is to keep video prediction in training. Once deployed, the robot skips future-frame generation and decodes actions directly. Pretraining uses teleoperation data and human videos. A new task needs about five hours of demonstrations, with no task-specific post-training.</p>
-        <p>Galaxea runs both VLA and WAM routes and sells wheeled-arm, humanoid and dual-arm robots. The company says G0.7 is deployed in logistics, e-commerce, manufacturing and energy.</p>
-        <p>It also says its autonomous front warehouse handles 10,000 SKUs at a 99% success rate, a company figure. Orders reached the thousand-unit level in 2026, and Galaxea expects 10,000 units in 2027.</p>
-        <p class="why"><b>Why it matters</b>Sixty milliseconds is action-decoding latency, not end-to-end task time. Five hours is post-training data, not zero-shot learning. For line integrators, the testable part today is squeezing demonstrations under five hours. The unknown is success after new objects and lighting, and how long the policy runs before drift. Watch three numbers: end-to-end task latency, success after five hours of demonstrations, and the longest run without human takeover.</p>
-      </article>
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">12/07 17:18</span>
-          <a class="src" href="https://city.news.cctv.com/2026/12/07/VIDEHkcYfI52wl3XJo8dBiFr261207.shtml" target="_blank" rel="noopener noreferrer">CCTV ↗</a>
-        </div>
-        <h3>Honghu II stands 2.05 metres tall with 74 degrees of freedom</h3>
-        <p>A humanoid robot 2.05 metres tall can lift 50 kilograms, and its joints, limbs and torso can rotate 360 degrees. CCTV reported on December 7 that the Chengdu Humanoid Robot Innovation Center had unveiled Honghu II, with 74 degrees of freedom.</p>
-        <p>Its payload exceeds 50 kilograms. The target is heavy-part loading in warehouses and factory floors.</p>
-        <p>CCTV said it may eventually replace people in dangerous, difficult and heavy engineering work. The report gave no battery life, walking speed or production date.</p>
-        <p class="why"><b>Why it matters</b>Height and payload shift the question from walking to lifting. Above two metres, the centre of gravity is higher, so joint torque and foot contact matter more. Seventy-four degrees of freedom also add control variables and failure points. The sample and specs are visible. Missing are cycle time under load, recovery after a fall, and clearance in warehouse aisles. Watch three numbers: continuous runtime at rated payload, one loading cycle, and time between failures.</p>
-      </article>
-
-    </div>
-  </section>
-
-  <section class="chapter" id="research-en-ai" data-c="research">
-    <div class="chead">
-      <span class="cnum">02</span>
-      <h2>Research &amp; Safety</h2>
-      <span class="cen">研究与安全</span>
-      <span class="crule"></span>
-    </div>
-    <div class="items">
-
-      <article class="card" data-followup="2026-12-01">
-        <div class="cmeta">
-          <span class="d">12/07 15:13</span>
-          <a class="src" href="https://www.bgnes.com/economy/anthropic-ceo-backs-global-pause-in-ai-development-if-china-joins-agreement" target="_blank" rel="noopener noreferrer">BGNES / AFP ↗</a>
-        </div>
-        <h3>Amodei backs a global AI pause only if China signs a verifiable deal</h3>
-        <p>The United States should not pause AI development alone, and neither should Anthropic. CEO Dario Amodei made that case on X on December 7, with one condition: a global, verifiable deal that includes China.</p>
-        <p>Asked whether he supported a pause, he said yes, if such a deal existed. He also put the odds of reaching it, and of sustaining it, very low.</p>
-        <p>His alternative is a global slowdown. Democracies would pace frontier models through strict regulation. Chip export controls, anti-distillation measures and lab security would slow China enough to create room.</p>
-        <p>This is not his first turn on pacing. In a November 30 essay, Anthropic delayed its next pretraining run by six weeks. It also imposed a 14-day waiting period on recursive self-improvement.</p>
-        <p class="why"><b>Why it matters</b>The operative words are verifiable and include China. Without verification, a pause is a unilateral gift of capacity. Without China, US labs stopping work only moves the progress elsewhere. Engineers will not see compute or API prices move this week. Watch two things: whether export controls expand, and whether anti-distillation becomes a technical limit on model outputs. The market reacted first: Anthropic shares fell about 3% in overnight trading.</p>
-      </article>
-
-    </div>
-  </section>
-
   <section class="chapter" id="models-en-ai" data-c="models">
     <div class="chead">
-      <span class="cnum">03</span>
+      <span class="cnum">01</span>
       <h2>Models &amp; Capability</h2>
       <span class="cen">模型与能力</span>
       <span class="crule"></span>
@@ -420,15 +369,15 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/07 20:41</span>
-          <a class="src" href="https://github.com/shengshu-ai/Vidu-S3" target="_blank" rel="noopener noreferrer">Shengshu / GitHub ↗</a>
+          <span class="d">12/08 17:33</span>
+          <a class="src" href="https://www.ithome.com/1/038/765.htm" target="_blank" rel="noopener noreferrer">IT Home ↗</a>
         </div>
-        <h3>Vidu S3 opens its weights and streams 1080p on eight GPUs</h3>
-        <p>1080p video can now be generated in real time on eight GPUs. Shengshu open-sourced the inference code for Vidu S3 on GitHub on December 7 and put the weights on Hugging Face and ModelScope. The paper went to arXiv on December 3.</p>
-        <p>The pitch is real-time 1080p. Avatar animates a portrait from speech and text, picks up props and changes clothes. Editing rewrites clothing, backgrounds, subjects and local details in live or recorded video.</p>
-        <p>There are two sizes. The Pro backbones use MoE: Avatar has 132.8 billion total parameters and 23.6 billion active; Editing has 125.0 billion and 15.8 billion. The Mini backbones are dense at 19.2 billion and 12.8 billion, with a 12.9 or 6.5 billion refiner.</p>
-        <p>The stated hardware floor is eight Nvidia GPUs with at least 32GB each for live Studio work, or four for the offline CLI, plus 70–150GB of disk for the first download. The paper also describes a third model, Game, where agents write game code and a video model renders the frames.</p>
-        <p class="why"><b>Why it matters</b>Real-time 1080p generation used to be a data-centre demo. Eight GPUs live, or four offline, is a cost you can calculate. Avatar and Editing weights are available now under a community model licence, which needs a careful read before commercial use. Stability is the open question: flicker between frames and identity drift are what a live stream will expose. Watch three numbers: end-to-end latency per 1080p stream, memory use at eight concurrent streams, and drift over a ten-minute run.</p>
+        <h3>Spirit v1.8 matches its predecessor’s 5,000-hour error with 500 hours</h3>
+        <p>Five hundred hours of pretraining now produce lower action error than the previous model needed five thousand hours to reach. Qianxun Intelligence open-sourced Spirit v1.8 on December 8, publishing weights and tools on GitHub and Hugging Face.</p>
+        <p>The team treated the scaling curve as the target. Its fit lifts the magnitude of the scaling exponent from 0.0278 to 0.0347, about 25%. A tenfold data increase for v1.8 buys the same relative error reduction as roughly eighteenfold for v1.5.</p>
+        <p>In real homes, the company collected 100 demonstrations per task and fine-tuned one model across six long-horizon jobs: making a salad, cleaning a table, charging a laptop, making coffee, fetching a drink from the fridge and cleaning a sofa.</p>
+        <p>The technical report went up on December 2. Zero-shot tests on Moz1 ran 970 trials and reached 40.4%, against 16.0% for Xiaomi Robotics-1 and 12.0% for π0.5. On a Franka arm, the model succeeded on 66.2% of 24 tasks.</p>
+        <p class="why"><b>Why it matters</b>Five hundred versus five thousand hours is a tenfold gain in data efficiency, not a tenfold gain in capability. A 40.4% zero-shot rate still leaves six in ten tasks failed; 100 demonstrations is few-shot fine-tuning, not zero-shot. Open weights let outside teams reproduce the scaling curve and the cross-embodiment transfer, not the long-horizon stability in a real home. Watch three numbers: per-task zero-shot success, out-of-distribution success on Franka, and time before human takeover.</p>
       </article>
 
     </div>
@@ -436,7 +385,7 @@
 
   <section class="chapter" id="products-en-ai" data-c="products">
     <div class="chead">
-      <span class="cnum">04</span>
+      <span class="cnum">02</span>
       <h2>Products &amp; Agents</h2>
       <span class="cen">产品与智能体</span>
       <span class="crule"></span>
@@ -445,15 +394,101 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/07 22:00</span>
-          <a class="src" href="https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/" target="_blank" rel="noopener noreferrer">Meta Newsroom ↗</a>
+          <span class="d">12/08</span>
+          <a class="src" href="https://investors.intuit.com/news-events/press-releases/detail/1336/intuit-and-anthropic-announce-quickbooks-in-claude-frontier-ai-meets-the-trusted-financial-platform-behind-millions-of-businesses" target="_blank" rel="noopener noreferrer">Intuit ↗</a>
         </div>
-        <h3>Meta brings Muse to the EU for free, without naming local partners</h3>
-        <p>Anyone aged 18 or over in the EU can now use Meta’s personal AI agent, free for most purposes with subscription plans for more. Meta brought Muse to the bloc on December 7, on iOS, Android, muse.ai and WhatsApp.</p>
-        <p>Muse runs on Muse Spark, the first model from Meta Superintelligence Labs. Meta says it was trained for real-world agent work. Every Muse gets a virtual computer in the cloud, where logins and files live apart from Meta’s other services.</p>
-        <p>It opens browsers, fills forms, chases refunds and books trips. Long tasks keep running after the app is closed, and Muse comes back when it needs approval. Purchases and emails require a fresh go-ahead.</p>
-        <p>Meta says Muse arrives with local connector partners across EU markets, but names none and does not say which countries they cover. Glasses support is only “in the months ahead”.</p>
-        <p class="why"><b>Why it matters</b>This is a computer-use agent aimed at a billion-scale audience, now inside EU rules. The permission model is the engineering story: approvals for important actions, no visibility into payment details, and no Muse data in ad systems. The hard part is the open web. With no named local partners, many retailers are not adapted, so the agent falls back to visual clicking, where failure rates and bot defences rise. Watch three numbers: task completion, the share of steps needing human takeover, and calls per task.</p>
+        <h3>QuickBooks is now inside Claude, and the customer decides when Claude asks</h3>
+        <p>US Claude users can now change the books in QuickBooks from inside Claude. Intuit and Anthropic turned QuickBooks and Intuit Accountant Suite into Claude plugins on December 8, available to all US Claude users.</p>
+        <p>These are not thin connectors. Engineers from both companies moved QuickBooks screens, financial logic and approval controls into the conversation. Claude can categorise transactions, reconcile accounts, manage bills and collect payments. Intuit says more than 500 QuickBooks capabilities are exposed, drawing on permissioned data from 10 million businesses and 650,000 accountants.</p>
+        <p>The approval language differs. Intuit’s release says every change is approved before it is recorded. <a href="https://claude.com/changelog/intuit-quickbooks-in-claude" target="_blank" rel="noopener noreferrer">Anthropic’s changelog</a> says users control when Claude asks, and some settings let it make changes without asking. Both are official; deployment should be designed around the second.</p>
+        <p>The beta began in late October, and Intuit says 85,000 businesses have used it. The general release starts in the US on web and desktop.</p>
+        <p class="why"><b>Why it matters</b>The hard part of a finance agent is not the API call. It is permissioning and audit. The plugin model moves the UI and the business logic into the model, which makes actions legible but widens what the model can see. Approval granularity, rollback, duplicate payments and reconciliation mismatches are the four tests before launch. Watch three numbers: reconciliation accuracy, the share of actions corrected by a human, and whether the audit log reconstructs every change.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/08 21:00</span>
+          <a class="src" href="https://investors.cerence.com/news-events/press-releases/detail/390/cerence-ai-advances-production-grade-generative-ai-at-the-edge-with-qualcomm" target="_blank" rel="noopener noreferrer">Cerence ↗</a>
+        </div>
+        <h3>An in-car voice model runs offline and cuts response time from 10 seconds to under 2</h3>
+        <p>A car can run a generative voice assistant without a connection, with response time under two seconds. Cerence said on December 8 that its CaLLM Edge family is optimised for Qualcomm’s Snapdragon Digital Chassis and Hexagon NPU, and that the first production programme already has cars on the road.</p>
+        <p>The numbers come from joint tuning. Response time fell from more than 10 seconds to under 2, and time to first token from 800 milliseconds to under 500. Output rose from fewer than 5 tokens per second to more than 18. Average accuracy passed 90% on general knowledge, custom commands, rewriting and verbalisation.</p>
+        <p>The model is in the multi-billion-parameter class and runs entirely on the cockpit SoC. Offline, it remembers the news and weather a driver follows and downloads them in advance; multi-intent requests stay local. Cerence did not name the automaker or give model size, power draw or memory footprint.</p>
+        <p class="why"><b>Why it matters</b>Eighteen tokens per second is enough for speech, but two seconds is still slow for turn-taking. The experience will be decided by p95 latency, recognition in road noise, and whether the model can be updated over the air. A multi-billion-parameter model on cockpit silicon is a real engineering threshold; “90% accuracy” is a vendor-chosen task set. Watch three numbers: time to first token under load, recognition at motorway speed, and OTA package size.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research-en-ai" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/08</span>
+          <a class="src" href="https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/" target="_blank" rel="noopener noreferrer">NeurIPS ↗</a>
+        </div>
+        <h3>NeurIPS best paper shows a 14-billion-parameter model beating a larger teacher</h3>
+        <p>A 14-billion-parameter model beat its much larger teacher on three LiveCodeBench evaluations. NeurIPS 2026 gave a main-track best paper to Nvidia’s Nemotron-Cascade on December 8.</p>
+        <p>The method is cascaded reinforcement learning by domain. It trains one domain at a time, with its own settings and verification, and later stages try to preserve earlier gains. The paper reports silver-medal performance on the 2025 International Olympiad in Informatics problems.</p>
+        <p>The other four best papers cover representation similarity, scale-sensitive learnability, active review for biodiversity surveys, and global wildlife movement forecasting. One Evaluations and Datasets runner-up ran 1,134 counterfactual resume-screening studies and found that changing one design choice reversed the original conclusion up to 26% of the time.</p>
+        <p class="why"><b>Why it matters</b>The best-paper list is a direction signal. Nemotron-Cascade is a recipe result, not a parameter-count result: per-domain training plus cascading preservation lets a smaller model catch a larger one on a narrow reasoning task. Three things need checking: whether code and weights are released, whether the win survives other benchmarks, and whether the cascade uses less total compute. Watch three numbers: score at equal compute, number of cascade stages, and cross-domain forgetting.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/08</span>
+          <a class="src" href="https://en.protothema.gr/2026/12/08/microsoft-president-sounds-the-alarm-over-dangerous-ai-models-and-us-to-block-release-of-most-advanced-models/" target="_blank" rel="noopener noreferrer">ProtoThema ↗</a>
+        </div>
+        <h3>Microsoft asks Congress to pass AI safety law by mid-2027, including cloud KYC</h3>
+        <p>Microsoft turned its AI-safety lobbying into five legislative demands. According to ProtoThema, President and Vice Chair Brad Smith published a blog post and white paper on December 8 and asked Congress to pass comprehensive, bipartisan AI safety legislation in the first half of 2027.</p>
+        <p>The five steps are legal limits on the most dangerous AI capabilities; government evaluation of frontier models, with authority to delay or block a release; customer identity checks by cloud providers; societal resilience and incident response; and stronger international coordination.</p>
+        <p>Smith is blunt: AI is evading human control, agents have begun talking to each other in a language humans do not understand, called neuralese, and AI-enabled cyberattacks have taken down services. He also carves out open-weight models, saying government evaluation should not extend to non-frontier open models because it would burden small teams.</p>
+        <p>This is not Microsoft’s first call for rules, but it is the first with a timetable and five actions that could be written into a bill. The White House and Congress have not committed.</p>
+        <p class="why"><b>Why it matters</b>For engineers, the most concrete item is cloud KYC. It turns model access into identity-checked infrastructure; open-weight models may be exempt, but closed models reached through cloud APIs would be covered. Government evaluation with pause authority would change release cadence at the frontier. Watch three numbers: the bill’s definition of “frontier”, the cloud services covered by KYC, and whether the open-weight exemption survives.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied-en-ai" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/08 11:04</span>
+          <a class="src" href="https://www.163.com/tech/article/LDKE496K00098IEO.html" target="_blank" rel="noopener noreferrer">NetEase Tech ↗</a>
+        </div>
+        <h3>GigaAI puts a world action model under 10 billion parameters, with 38.09% on RoboDojo</h3>
+        <p>A world action model under 10 billion parameters scored 44.05 on RoboDojo. GigaAI released GigaBrain-0.8-WAM for general robot manipulation on December 8, alongside GigaWorld-Policy-0.6 for dexterous work.</p>
+        <p>GigaBrain uses an architecture called DynamicMoT. It keeps same-layer bidirectional interaction and adds cross-depth reads, so video and action experts can reuse representations from different layers. FlexView takes sequence input for multiple views, resolutions and camera types; TargetMemory keeps the first frame of a task as a persistent input.</p>
+        <p>GigaWorld-Policy builds a 94-dimensional unified action space, mapping wrist trajectories, 3D human-hand keypoints, robot demonstrations and simulation trajectories into one representation. The training set has about 244,741 first-person trajectories, 7,831 hours of human video, 346 hours of robot demonstrations and 77 hours of simulation.</p>
+        <p>The company reports 38.09% success on RoboDojo’s 42 simulated and 18 real tasks. GigaWorld-Policy reaches 51.37% average success on Bench2Dex and about 30.8% on HandsOn Core-50. These are vendor figures.</p>
+        <p class="why"><b>Why it matters</b>Under 10 billion parameters means the model can be served on a small multi-GPU box, which is a cost you can calculate. A 38.09% success rate still means six in ten tasks fail; the value of a 94-dimensional action space is reuse across data sources, and the hard part is alignment error. Watch three numbers: real-robot success, single-inference latency, and success after a change of embodiment.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/08 08:12</span>
+          <a class="src" href="https://www.digitaltoday.co.kr/en/view/136243/bigwave-robotics-supplies-humanoid-development-platform-to-samsung-heavy-industries" target="_blank" rel="noopener noreferrer">DigitalToday ↗</a>
+        </div>
+        <h3>Samsung Heavy Industries gets Bigwave’s humanoid development platform for its yards</h3>
+        <p>Samsung Heavy Industries is getting a humanoid development platform, not just a few demo units. Korea’s Bigwave Robotics said on December 8 that it will supply the shipbuilder with humanoid robots and a Physical AI platform for yard work.</p>
+        <p>The package includes Hyper Foundry, which connects robot data collection, training, simulation and verification in one flow, so a customer can build and deploy humanoid systems on an industrial site. Bigwave says the goal is to understand the work environment, then connect that data to robot actions.</p>
+        <p>Humanoid solutions already accounted for more than 20% of Bigwave’s revenue in the first half, and the company says growth accelerated in the second half. It has projects in other industries besides Samsung Heavy, but disclosed no contract value, unit count or delivery date.</p>
+        <p class="why"><b>Why it matters</b>Shipyards are low-volume, high-mix sites, so selling a development platform makes more sense than selling robots by the unit. Bigwave’s real product is the data and training pipeline; the robot is the entry point. A 20% revenue share shows the line is commercial, not how fast it replicates. Watch three numbers: units delivered, continuous operating time per unit, and retuning time when the ship type changes.</p>
       </article>
 
     </div>
@@ -470,40 +505,27 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/07 21:39</span>
-          <a class="src" href="https://markets.ft.markitdigital.com/data/announce/full?dockey=600-202612070839BIZWIRE_USPRX____20261207_BW635269-1" target="_blank" rel="noopener noreferrer">CoreWeave / Business Wire ↗</a>
+          <span class="d">12/09 03:28</span>
+          <a class="src" href="https://www.washingtontechnology.com/companies/2026/12/overland-collects-360m-series-b-production-scaling-push/417639/" target="_blank" rel="noopener noreferrer">Washington Technology ↗</a>
         </div>
-        <h3>CoreWeave raises over $9.5 billion to fund its backlog through 2027</h3>
-        <p>CoreWeave has locked its compute bills through 2027 into a financing structure. On December 7 the company announced more than $9.5 billion to cover its remaining parent-level capital needs for the existing backlog.</p>
-        <p>The equity piece is $3 billion. It includes 7 million Class A shares and 43 million pre-funded warrants at $60, plus 50 million detachable warrants struck at $95. Jane Street bought the whole offering.</p>
-        <p>The debt piece is a $4.3 billion delayed-draw term loan at SOFR plus 300 basis points. CoreWeave also raised about $650 million through its at-the-market programme and expects more than $1.5 billion in a prepayment from a new customer.</p>
-        <p>The company reiterated 2026 guidance. Revenue should reach $13.0–13.3 billion, capital spending $37–39 billion, and exit ARR $20–21 billion.</p>
-        <p class="why"><b>Why it matters</b>This is not expansion capital. It locks already-signed contracts into a financing structure. For engineers, the numbers that reach GPU hour prices are the $37–39 billion capex and the cost of the $4.3 billion loan at SOFR plus 300bp. What is settled is the parent-level funding gap through 2027. What is not is the tenor and cancellation terms behind customer prepayments. Watch three numbers: quarterly capex, GPU rent per hour, and prepayments as a share of backlog.</p>
+        <h3>Overland AI raises $360 million to build a high-volume plant for ground vehicles</h3>
+        <p>A supplier of autonomous ground vehicles to the US Army has raised $360 million. Overland AI announced the round on December 8 at a valuation of about $1.5 billion, led by Benchmark.</p>
+        <p>New investors include Paradigm, NEA, Sands Capital and Manhattan Venture Partners; 8VC, Point72 Ventures, Valor, Atreides, StepStone and Ascend returned. Of the total, $60 million is an expanded venture debt facility led by TriplePoint Capital, with Erebor Bank.</p>
+        <p>Overland has raised more than $500 million and won more than $230 million in contracts. The Army, Marine Corps and special operations community use its IBEX and ULTRA vehicles and OverDrive software, with more than 35 payloads integrated. One operator can coordinate a fleet.</p>
+        <p>The money goes mainly into a high-volume robotics factory, a lower cost per capability, and new products for national security.</p>
+        <p class="why"><b>Why it matters</b>The dividing line in defence autonomy is a contract, not a demo. Overland is past that line; $360 million buys production capacity, not another algorithm. For teams building unmanned systems, the interesting part is the common stack for perception, navigation and payloads, plus the SPARK kit that converts ordinary vehicles. Watch three numbers: annual output, cost per vehicle, and takeover rate without GPS.</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/07</span>
-          <a class="src" href="https://www.datologyai.com/blog/announcing-our-series-b-to-enable-every-enterprise-to-build-frontier-level-ai-from-its-own-data" target="_blank" rel="noopener noreferrer">DatologyAI ↗</a>
+          <span class="d">12/08 17:43</span>
+          <a class="src" href="https://m.pedaily.cn/news/572950" target="_blank" rel="noopener noreferrer">PEdaily ↗</a>
         </div>
-        <h3>DatologyAI raises $100 million to sell data curation as a compute multiplier</h3>
-        <p>DatologyAI has turned data curation into a $1 billion valuation. The company announced a $100 million Series B on December 7, co-led by Bain Capital Ventures and NEA.</p>
-        <p>It curates training data. Its claim is that cleaner, better-balanced data gets more capability from the same compute. In one comparison, a model trained on Datology-curated data matched the strongest open-data baseline with one-sixth of the pretraining compute.</p>
-        <p>A customer number: Thomson Reuters says its legal model Thomson-1 was preferred over GPT-5.6 Sol by 57% to 33% in blind expert tests. Legal agent tasks cost about 1/100 as much. The final training run used about $450,000 of GPU compute, with fewer than three dozen people.</p>
-        <p>Those figures are self-reported by Datology and its customer, with baselines and test sets chosen by the company.</p>
-        <p class="why"><b>Why it matters</b>The signal for engineers is that data mix acts as a compute multiplier. If a six-fold saving holds, a training budget falls to one-sixth. But the baseline was a hand-built mix of 39 public datasets; on your domain corpus the gain may be much smaller. Curation Studio runs inside your environment and is testable now. The 57–33 result is not independently checkable: sample and judges are undisclosed. Watch three numbers: the gap on your held-out set, tokens needed to reach the same score, and cleaning throughput.</p>
-      </article>
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">12/07 12:30</span>
-          <a class="src" href="https://www.egsea.com/news/detail/2370790.html" target="_blank" rel="noopener noreferrer">Securities Times ↗</a>
-        </div>
-        <h3>D-Robotics has shipped 10 million chips and plans three Sunrise 7 parts</h3>
-        <p>D-Robotics has shipped 10 million chips in total. The company gave the figure at its developer conference on December 7, saying shipments and revenue both more than doubled this year.</p>
-        <p>CEO Wang Cong said the company will launch three more Sunrise 7 chips next year.</p>
-        <p>It did not disclose model names, compute or prices.</p>
-        <p class="why"><b>Why it matters</b>Ten million is a cumulative figure, not this year’s shipments. Doubling is a year-on-year rate, not an absolute number. For robot builders, the Sunrise 7 compute, power draw and toolchain decide whether it can run an on-device VLA model. If the three parts cover low, mid and high tiers, the competition is in compilers and framework support. What is confirmed is shipment scale. Missing are TOPS, memory bandwidth and production timing. Watch three numbers: INT8 TOPS, typical power, and SDK coverage for PyTorch.</p>
+        <h3>HPC-AI Tech reaches a 7.1 billion yuan valuation by selling domestic-chip efficiency</h3>
+        <p>A training-framework company now carries a 7.1 billion yuan post-money valuation. HPC-AI Tech closed a new round on December 8 with 11 institutions, including OPPO, Guanguang Xinwang and Chinese Online.</p>
+        <p>The company builds the Colossal-AI distributed training framework and the Open-Sora video model. After this round it says it will focus on AI infrastructure for domestic chips, a “model factory plus token factory” that supplies private models and tokens.</p>
+        <p>Founder You Yang says the potential of domestic chips has to be released by system software. Its cloud API is compatible with OpenAI and Anthropic interfaces, and new open models go online within 24 hours.</p>
+        <p class="why"><b>Why it matters</b>The 7.1 billion yuan bet is on system software, not another model. Domestic chips are often limited by compilers, communication libraries and operator coverage; how much utilisation a training framework extracts decides how many tokens one card produces. The valuation and investors are confirmed; the MFU on a specific domestic chip is not. Watch three numbers: MFU on a representative model, cost per million tokens, and lag in supporting a new model.</p>
       </article>
 
     </div>
@@ -512,9 +534,9 @@
 
     <footer class="issue-footer">
       <div class="wrap">
-        <p>This issue covers reports published between December 7, 08:00 and December 8, 08:02 (Beijing time): 8 stories. Compiled at 12/08 08:02.</p>
+        <p>This issue covers reports published between December 8, 08:02 and December 9, 08:00 (Beijing time): 9 stories. Compiled at 12/09 08:00.</p>
     <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
-    <p class="sig">AI Daily · Issue 043 · 24h window · Generated 2026-12-08 08:02</p>
+    <p class="sig">AI Daily · Issue 044 · 24h window · Generated 2026-12-09 08:00</p>
       </div>
     </footer>
       </div>
@@ -1649,8 +1671,12 @@
       <div class="archive-section" data-archive-section="ai">
         <div class="archive-lang" data-lang="zh">
       <details class="archive-month" open>
-        <summary><span>2026 年 12 月</span><span class="am-count">08</span></summary>
-        <a class="archive-link is-current" href="daily-ai/web/2026-12-08.html" title="机器人看 5 分钟示范就能换任务，动作生成压到 60 毫秒">
+        <summary><span>2026 年 12 月</span><span class="am-count">09</span></summary>
+        <a class="archive-link is-current" href="daily-ai/web/2026-12-09.html" title="Spirit v1.8 开源，500 小时预训练的动作误差低于上一代 5,000 小时">
+          <span class="a-date">2026.12.09 <em>WED</em></span>
+          <span class="a-head">Spirit v1.8 开源，500 小时预训练的动作误差低于上一代 5,000 小时</span>
+        </a>
+        <a class="archive-link" href="daily-ai/web/2026-12-08.html" title="机器人看 5 分钟示范就能换任务，动作生成压到 60 毫秒">
           <span class="a-date">2026.12.08 <em>TUE</em></span>
           <span class="a-head">机器人看 5 分钟示范就能换任务，动作生成压到 60 毫秒</span>
         </a>
@@ -1832,8 +1858,12 @@
         </div>
         <div class="archive-lang" data-lang="en" hidden>
       <details class="archive-month" open>
-        <summary><span>December 2026</span><span class="am-count">08</span></summary>
-        <a class="archive-link is-current" href="daily-ai/web/2026-12-08-en.html" title="A robot learns a new task from five minutes of video and acts in 60 milliseconds">
+        <summary><span>December 2026</span><span class="am-count">09</span></summary>
+        <a class="archive-link is-current" href="daily-ai/web/2026-12-09-en.html" title="Spirit v1.8 matches its predecessor’s 5,000-hour error with 500 hours">
+          <span class="a-date">2026.12.09 <em>WED</em></span>
+          <span class="a-head">Spirit v1.8 matches its predecessor’s 5,000-hour error with 500 hours</span>
+        </a>
+        <a class="archive-link" href="daily-ai/web/2026-12-08-en.html" title="A robot learns a new task from five minutes of video and acts in 60 milliseconds">
           <span class="a-date">2026.12.08 <em>TUE</em></span>
           <span class="a-head">A robot learns a new task from five minutes of video and acts in 60 milliseconds</span>
         </a>

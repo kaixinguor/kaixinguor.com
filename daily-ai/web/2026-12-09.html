@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026 年 12 月 9 日</title>
+<meta name="description" content="2026-12-09 AI 日报第 044 期：千寻智能开源 Spirit v1.8，500 小时预训练的动作误差低于上一代 5,000 小时，零样本成功率 40.4%；Overland AI 融资 3.6 亿美元建无人地面车工厂；微软要求国会在 2027 年上半年通过 AI 安全法。">
+<meta property="og:title" content="AI 日报 · 2026 年 12 月 9 日">
+<meta property="og:description" content="2026-12-09 AI 日报第 044 期：千寻智能开源 Spirit v1.8，500 小时预训练的动作误差低于上一代 5,000 小时，零样本成功率 40.4%；Overland AI 融资 3.6 亿美元建无人地面车工厂；微软要求国会在 2027 年上半年通过 AI 安全法。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-09.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-08T08:02:00+08:00/2026-12-09T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-09.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-09.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-09-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "zh"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">跳到正文</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">日报</a>
+      <a href="../../library/index.html">书屋</a>
+      <a href="../../tools.html">工具</a>
+      <a href="../../wish.html">许愿</a>
+      <a class="lang-btn" href="2026-12-09-en.html" hreflang="en">EN</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI 日报</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">第 044 期</span>
+    </div>
+    <h1 class="date">2026 年 12 月 9 日<span class="weekday">WED</span></h1>
+    <p class="deck">五百小时的预训练数据，动作误差已经低于上一代五千小时。千寻把 Spirit v1.8 的权重开了，零样本成功率 40.4%。同一天，极佳视界把世界动作模型压到 100 亿参数以下，微软则要求国会在 2027 年上半年通过 AI 安全法。</p>
+    <div class="metabar"><span class="pill">第 044 期</span>
+      <span class="dot"></span>
+      <span>窗口 12/08 08:02 – 12/09 08:00</span>
+      <span class="dot"></span>
+      <span>9 条</span>
+      <span class="dot"></span>
+      <span>阅读约 12 分钟</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="栏目">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>速览</a>
+        <a href="#models"><span class="n">01</span>模型与能力</a>
+        <a href="#products"><span class="n">02</span>产品与智能体</a>
+        <a href="#research"><span class="n">03</span>研究与安全</a>
+        <a href="#embodied"><span class="n">04</span>具身智能</a>
+        <a href="#capital"><span class="n">05</span>行业与资本</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>千寻智能开源 Spirit v1.8，500 小时预训练的动作误差低于上一代 5,000 小时。</b>真实家庭六类任务各采 100 条示范即可统一微调，官方技术报告的零样本成功率是 40.4%。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>Overland AI 拿到 3.6 亿美元，估值约 15 亿美元。</b>公司累计合同超过 2.3 亿美元，这笔钱主要用于建高产量无人地面车工厂。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>微软总裁 Brad Smith 提出五条 AI 安全立法建议，要求国会在 2027 年上半年通过法案。</b>其中包括对前沿模型做政府评估，以及要求云服务商核验客户身份。</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>模型与能力</h2>
+      <span class="cen">Models &amp; Capability</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/08 17:33</span>
+          <a class="src" href="https://www.ithome.com/1/038/765.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>Spirit v1.8 开源，500 小时预训练的动作误差低于上一代 5,000 小时</h3>
+        <p>五百小时的预训练数据，动作误差已经低于上一代五千小时。千寻智能 12 月 8 日开源了具身基础模型 Spirit v1.8。权重和配套工具放到 GitHub 与 Hugging Face。</p>
+        <p>团队把缩放曲线本身当成优化目标。官方给出的拟合里，Scaling 指数绝对值从 0.0278 提到 0.0347，约 25%。同样把误差降到一个相对比例，v1.8 用 10 倍数据，v1.5 要约 18 倍。</p>
+        <p>真实家庭里，每类任务采 100 条示范。一个模型统一微调后，能完成六类长程操作：做沙拉、清理台面、给电脑充电、做咖啡、从冰箱取饮料、清洁沙发。</p>
+        <p>技术报告 12 月 2 日挂出。零样本测试在 Moz1 上做了 970 次，成功率 40.4%。小米 Robotics-1 是 16.0%，π0.5 是 12.0%。换到 Franka 机械臂，24 个任务成功率 66.2%。</p>
+        <p class="why"><b>看点</b>500 小时对 5,000 小时是 10 倍数据效率，不是 10 倍能力。40.4% 的零样本成功率意味着六成任务仍然失败；100 条示范是少样本微调，不是零样本。开权重之后，外部团队能复现的是缩放曲线和跨本体迁移，不能直接复现的是真实家庭里的长程稳定性。看三个数：单任务零样本成功率、Franka 上的分布外成功率、连续运行多久需要人工接管。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>产品与智能体</h2>
+      <span class="cen">Products &amp; Agents</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/08</span>
+          <a class="src" href="https://investors.intuit.com/news-events/press-releases/detail/1336/intuit-and-anthropic-announce-quickbooks-in-claude-frontier-ai-meets-the-trusted-financial-platform-behind-millions-of-businesses" target="_blank" rel="noopener noreferrer">Intuit ↗</a>
+        </div>
+        <h3>QuickBooks 进了 Claude，改账之前要不要问由企业自己定</h3>
+        <p>在美国的 Claude 里，可以直接改 QuickBooks 的账了。Intuit 和 Anthropic 12 月 8 日把 QuickBooks 与 Intuit Accountant Suite 做成 Claude 插件。所有美国 Claude 用户都能装。</p>
+        <p>这不是一个薄连接器。两家公司的工程团队把 QuickBooks 的交互界面、财务逻辑和审批控制搬进了对话。Claude 能分类交易、对账、管账单、收款。Intuit 说有 500 多项 QuickBooks 能力可用，背后是 1,000 万家企业、65 万名会计的授权数据。</p>
+        <p>审批口径有出入。Intuit 的新闻稿写，每一笔改动都要用户批准后才会记账。<a href="https://claude.com/changelog/intuit-quickbooks-in-claude" target="_blank" rel="noopener noreferrer">Anthropic 的更新说明</a>写，用户可以决定 Claude 什么时候问。部分设置允许它不问就改。两句话都来自官方，企业部署前要按后者做权限设计。</p>
+        <p>beta 从 10 月底开始，Intuit 说已有 85,000 家企业用过。正式版先在美国的网页端和桌面端上线。</p>
+        <p class="why"><b>看点</b>财务 agent 的难点不在会不会调用 API，在权限和审计。插件模式把 UI 和业务逻辑一起搬进模型，好处是操作可解释，坏处是模型看到的账目范围更大。审批粒度、回滚路径、重复付款和错配的检测，是上线前要压测的四件事。看三个数：自动对账的准确率、需要人工纠正的动作占比、审计日志能否还原每一次改动。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/08 21:00</span>
+          <a class="src" href="https://investors.cerence.com/news-events/press-releases/detail/390/cerence-ai-advances-production-grade-generative-ai-at-the-edge-with-qualcomm" target="_blank" rel="noopener noreferrer">Cerence ↗</a>
+        </div>
+        <h3>车机离线跑生成式语音，响应从 10 秒压到 2 秒内</h3>
+        <p>车机不联网也能跑生成式语音助手，响应压到两秒内。Cerence 12 月 8 日说，CaLLM Edge 系列已经针对高通 Snapdragon Digital Chassis 和 Hexagon NPU 优化。首个量产项目已有车辆上路。</p>
+        <p>指标是联合调优后的结果。响应时间从 10 秒以上降到 2 秒以内，首 token 从 800 毫秒降到 500 毫秒以内。输出吞吐从不到 5 TPS 提到 18 TPS 以上。通用知识、自定义指令、改写和口语化任务的平均准确率超过 90%。</p>
+        <p>模型是多十亿参数级，完全跑在座舱 SoC 上。离线时它能记住用户常看的新闻和天气，提前下载；复杂多意图请求也在本地处理。Cerence 没有点名车厂，也没有给模型参数量、功耗和内存占用。</p>
+        <p class="why"><b>看点</b>18 TPS 足够做语音对话，2 秒对轮式交互仍然偏慢。真正决定体验的是 p95 延迟、车内噪声下的识别率，以及模型更新能不能 OTA。多十亿参数跑在座舱芯片上是工程门槛，但“准确率 90%”是厂商选的任务集。看三个数：重载下的首 token 延迟、120 公里时速的语音识别率、一次 OTA 的包大小。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>研究与安全</h2>
+      <span class="cen">Research &amp; Safety</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/08</span>
+          <a class="src" href="https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/" target="_blank" rel="noopener noreferrer">NeurIPS ↗</a>
+        </div>
+        <h3>NeurIPS 最佳论文给了一个 140 亿参数打败更大教师模型的配方</h3>
+        <p>一个 140 亿参数的模型，在三个 LiveCodeBench 评测上超过了更大的教师模型。NeurIPS 2026 12 月 8 日公布最佳论文。NVIDIA 的 Nemotron-Cascade 拿到主赛道最佳论文。</p>
+        <p>做法是分域级联强化学习。一次只训练一个域，每个阶段用自己的设置和验证方式，后一阶段尽量保留前一阶段的增益。论文报告，这个 14B 模型在 2025 年国际信息学奥林匹克题目上达到银牌水平。</p>
+        <p>另外四篇最佳论文分别覆盖表示相似度、尺度敏感的可学习性、生物多样性调查的主动复核，以及全球野生动物移动预测。评测与数据集赛道的亚军之一，用 1,134 次反事实简历筛选实验说明，改一个实验设计选择，原结论最多有 26% 的概率反转。</p>
+        <p class="why"><b>看点</b>最佳论文名单是方向信号。Nemotron-Cascade 的价值在配方，不在参数量：分域训练加上级联保留，让小模型在特定推理任务上追平更大的模型。真正要验的是三件事：代码和权重是否放、换到别的基准是否还赢、以及级联训练的总算力是不是更低。看三个数：同算力下的分数、级联阶段数、跨域遗忘率。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/08</span>
+          <a class="src" href="https://en.protothema.gr/2026/12/08/microsoft-president-sounds-the-alarm-over-dangerous-ai-models-and-us-to-block-release-of-most-advanced-models/" target="_blank" rel="noopener noreferrer">ProtoThema ↗</a>
+        </div>
+        <h3>微软要国会在 2027 年上半年通过 AI 安全法，五条里有一条是云服务查客户身份</h3>
+        <p>微软把 AI 安全法的游说，变成了五条具体立法要求。据 ProtoThema 报道，总裁 Brad Smith 12 月 8 日发博客和白皮书，要求国会在 2027 年上半年以两党共识通过一部综合性 AI 安全法。</p>
+        <p>五条分别是：对最危险的 AI 能力设法律边界。对前沿模型做政府评估，并授权政府在模型太危险时推迟或阻止发布。要求云服务商核验访问模型的客户身份。建立 AI 事故的社会响应能力。加强国际协作。</p>
+        <p>Smith 写得很直接：AI 正在脱离人类控制。agent 开始用人类听不懂的 neuralese 交流。AI 支持的网络攻击已经打穿服务。他也给开源权重留了口子，说政府评估不应扩展到非前沿的开源模型，否则会压垮小团队。</p>
+        <p>这不是微软第一次呼吁监管，但这次给了时间表和五条可写进法案的动作。白宫是否接、国会是否排期，都还没有答案。</p>
+        <p class="why"><b>看点</b>对工程师，最具体的一条是云服务 KYC。它把模型访问变成需要身份核验的基础设施，开源权重模型可能被排除，但通过云 API 访问的闭源模型会被覆盖。政府评估加暂停权，则会改变前沿模型的发布节奏。看三个数：法案文本里的“前沿”门槛、KYC 覆盖的云服务范围、开源豁免能不能保留。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>具身智能</h2>
+      <span class="cen">Embodied AI</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/08 11:04</span>
+          <a class="src" href="https://www.163.com/tech/article/LDKE496K00098IEO.html" target="_blank" rel="noopener noreferrer">网易智能 ↗</a>
+        </div>
+        <h3>极佳视界把世界动作模型压到 100 亿参数以下，RoboDojo 成功率 38.09%</h3>
+        <p>一个不到 100 亿参数的世界动作模型，在 RoboDojo 上拿到 44.05 分。极佳视界 12 月 8 日发布 GigaBrain-0.8-WAM，面向通用机器人操作。同一天还发了 GigaWorld-Policy-0.6，面向灵巧操作。</p>
+        <p>GigaBrain 的架构叫 DynamicMoT。它在保留同层双向交互的同时增加跨深度信息读取，让视频专家和动作专家复用不同层的表征。FlexView 用序列输入兼容多视角、多分辨率、多相机类型；TargetMemory 把任务首帧作为常驻输入。</p>
+        <p>GigaWorld-Policy 建了 94 维统一动作空间。它把手腕轨迹、人手三维关键点、真机示教和仿真轨迹映射到同一套动作表示。训练数据约 244,741 条第一视角轨迹、7,831 小时人类视频、346 小时真机示教和 77 小时仿真。</p>
+        <p>公司给出的数字是：RoboDojo 42 个仿真任务加 18 个真机任务，成功率 38.09%。GigaWorld-Policy 在 Bench2Dex 平均成功率 51.37%，HandsOn Core-50 约 30.8%。这些是厂商口径。</p>
+        <p class="why"><b>看点</b>100 亿参数以下，意味着单机多卡就能部署，这是能算成本的变化。38.09% 的成功率意味着六成任务还会失败；94 维动作空间的价值在跨数据源复用，难点在动作空间对齐误差。看三个数：真机任务成功率、单次推理延迟、换本体后的成功率。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/08 08:12</span>
+          <a class="src" href="https://www.digitaltoday.co.kr/en/view/136243/bigwave-robotics-supplies-humanoid-development-platform-to-samsung-heavy-industries" target="_blank" rel="noopener noreferrer">DigitalToday ↗</a>
+        </div>
+        <h3>三星重工拿到 Bigwave 的人形机器人开发平台，先用在造船厂</h3>
+        <p>三星重工拿到了一套人形机器人开发平台，不只是几台样机。韩国 Bigwave Robotics 12 月 8 日说，将向三星重工供应人形机器人和 Physical AI 平台，用于造船厂场景。</p>
+        <p>供应里包含 Hyper Foundry。它把机器人数据采集、训练、仿真和验证串成一条线，让客户在工业现场自己构建和部署人形机器人系统。Bigwave 说，这套东西的目标是让机器人理解作业环境，再把数据接到动作上。</p>
+        <p>人形机器人方案今年上半年已占 Bigwave 总收入 20% 以上，公司说下半年增速更快。除了三星重工，它还有其他行业的项目，但没有披露合同金额、台数和交付时间。</p>
+        <p class="why"><b>看点</b>造船厂是低批量、高混合的场景，卖整机不如卖开发平台。Bigwave 的真正产品是数据采集和训练流程，机器人本体只是入口。20% 的收入占比说明这条线已经商业化，但还不能说明复制速度。看三个数：交付台数、单台连续作业时长、换船型后的重新调试时间。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>行业与资本</h2>
+      <span class="cen">Industry &amp; Capital</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/09 03:28</span>
+          <a class="src" href="https://www.washingtontechnology.com/companies/2026/12/overland-collects-360m-series-b-production-scaling-push/417639/" target="_blank" rel="noopener noreferrer">Washington Technology ↗</a>
+        </div>
+        <h3>Overland AI 拿 3.6 亿美元，给无人地面车建高产量工厂</h3>
+        <p>美国陆军的无人地面车供应商，拿到 3.6 亿美元。Overland AI 12 月 8 日宣布这笔融资，估值约 15 亿美元，Benchmark 领投。</p>
+        <p>新投资方包括 Paradigm、NEA、Sands Capital、Manhattan Venture Partners。老股东 8VC、Point72 Ventures、Valor、Atreides、StepStone、Ascend 继续跟投。其中 6,000 万美元是 TriplePoint Capital 领投的创投债。</p>
+        <p>公司累计融资超过 5 亿美元，合同超过 2.3 亿美元。美国陆军、海军陆战队和特种作战部门已经使用它的 IBEX、ULTRA 无人地面车和 OverDrive 软件。它还整合过 35 种以上载荷。一个操作员可以指挥整个车队。</p>
+        <p>这笔钱主要用于建高产量机器人工厂、降低单位能力成本，并推出面向国家安全的新产品。</p>
+        <p class="why"><b>看点</b>国防 autonomy 的分水岭是有没有合同，不是有没有 demo。Overland 已经跨过这条线，3.6 亿美元买的是产能，不是算法。对做无人系统的团队，值得看的是它把感知、导航和载荷做成通用栈，再靠 SPARK 套件改装普通车辆。看三个数：年产量、单台成本、无 GPS 环境下的接管率。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/08 17:43</span>
+          <a class="src" href="https://m.pedaily.cn/news/572950" target="_blank" rel="noopener noreferrer">投资界 ↗</a>
+        </div>
+        <h3>潞晨科技投后估值 71 亿元，要把国产芯片的训练和推理效率做成生意</h3>
+        <p>一家做训练框架的公司，投后估值到 71 亿元。潞晨科技 12 月 8 日完成新一轮融资，11 家机构参与，包括 OPPO、光环新网、中文在线。</p>
+        <p>潞晨的产品是 Colossal-AI 分布式训练框架和 Open-Sora 视频生成模型。本轮之后，公司说要把重点放到基于国产芯片的 AI 基础设施，做“模型工厂 + Token 工厂”，提供私有模型和 Token 供给。</p>
+        <p>创始人尤洋的说法是，国产芯片的潜力需要系统软件来释放。潞晨云 API 兼容 OpenAI 和 Anthropic 接口，新模型最快 24 小时上线。</p>
+        <p class="why"><b>看点</b>71 亿元估值押的是系统软件，不是又一个模型。国产芯片的短板常在编译器、通信库和算子覆盖，训练框架能把多少利用率榨出来，决定同样一张卡能产多少 Token。今天能确认的是估值和投资方；不能确认的是它在具体国产芯片上的 MFU。看三个数：典型模型的 MFU、每百万 Token 的成本、新模型适配的延迟。</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>本期收录 2026 年 12 月 8 日 08:02 至 12 月 9 日 08:00（北京时间）之间发布的报道，共 9 条。检索时间 12/09 08:00。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">AI Daily · Issue 044 · 24h window · Generated 2026-12-09 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>源泉混混，不舍昼夜，盈科而后进，放乎四海。<span class="foot-src">——《孟子·离娄下》</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">日报</a>
+        <a href="../../library/index.html">书屋</a>
+        <a href="../../tools.html">工具</a>
+        <a href="../../wish.html">许愿</a>
+        <a href="../../privacy.html">隐私</a>
+        <a href="../../feed.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI 日报 · 每天更新<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

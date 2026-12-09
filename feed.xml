@@ -6,7 +6,14 @@
     <description>严格 24 小时窗口的 AI 日报，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 08 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 日报 · 2026 年 12 月 9 日</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-09.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-09.html</guid>
+      <pubDate>Wed, 09 Dec 2026 01:00:00 GMT</pubDate>
+      <description>五百小时的预训练数据，动作误差已经低于上一代五千小时。千寻把 Spirit v1.8 的权重开了，零样本成功率 40.4%。同一天，极佳视界把世界动作模型压到 100 亿参数以下，微软则要求国会在 2027 年上半年通过 AI 安全法。 Spirit v1.8 开源，500 小时预训练的动作误差低于上一代 5,000 小时</description>
+    </item>
     <item>
       <title>AI 日报 · 2026 年 12 月 8 日</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-08.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-20.html</guid>
       <pubDate>Fri, 20 Nov 2026 01:00:00 GMT</pubDate>
       <description>两条线在同一个 24 小时里交叉：资本端，Anthropic 以 813 亿美元公开募资在纳斯达克挂牌，开盘涨 34%、收盘只剩 17%，招股书里那张 9009 亿美元的算力采购承诺表比股价更值得读；供给端，阿里把季度资本开支加到 504.77 亿元、AI 云收入做到 609.73 亿元，自研芯片真武 V900 排到 2027 年一季度。而当天最像「工程」的进展来自一篇论文：只改 harness 的四个模块，SWE-bench Lite 成功率从 5% 提到 40%，钱和算力之外，还有一层被忽视的可优化空间。 Anthropic 纳斯达克首日：开盘涨 34%、收盘只剩 17%，813 亿美元募资刷新 IPO 纪录</description>
-    </item>
-    <item>
-      <title>AI 日报 · 2026 年 11 月 19 日</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-19.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-19.html</guid>
-      <pubDate>Thu, 19 Nov 2026 01:00:00 GMT</pubDate>
-      <description>这一天值得记的是三个数字：Google 把第四款 Gemini 4 压到每百万 token 输入 3 美元、输出 15 美元，单任务成本比上一代低约 17%；OpenAI 说模型已经把自家推理芯片的标准单元面积砍掉 13%，并把同一套方法用到 AMD 的硬件上；Anthropic 把 IPO 定在每股 83 美元、估值约 1.5 万亿美元。能力还在涨，但价格、成本与资本这三条线，比任何榜单都更能说明行业正在往哪走。 Google 发布 Gemini 4 Neon：智能指数 61 分排第三，每任务成本比 Carbon 低 17%、耗时少 40%</description>
     </item>
   </channel>
 </rss>

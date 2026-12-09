@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 08 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 9, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-09-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-09-en.html</guid>
+      <pubDate>Wed, 09 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Five hundred hours of pretraining now beat the previous model’s five thousand. Qianxun open-sourced Spirit v1.8, with a 40.4% zero-shot success rate. The same day, GigaAI pushed a world action model under 10 billion parameters, and Microsoft asked Congress to pass AI safety law in the first half of 2027. Spirit v1.8 matches its predecessor’s 5,000-hour error with 500 hours</description>
+    </item>
     <item>
       <title>AI Daily · December 8, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-08-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-20-en.html</guid>
       <pubDate>Fri, 20 Nov 2026 01:00:00 GMT</pubDate>
       <description>Two lines crossed in the same 24 hours. On the capital side, Anthropic raised $81.3bn and listed on Nasdaq: the stock opened up 34%, closed up 17%, and the $900.9bn table of compute commitments in its prospectus matters more than the share price. On the supply side, Alibaba lifted quarterly capex to ¥50.5bn, booked ¥61.0bn of AI cloud revenue and scheduled its Zhenwu V900 chip for Q1 2027. Yet the day&#39;s most engineering-shaped result was a paper: rewrite four harness modules and SWE-bench Lite goes from 5% to 40% — a layer of optimisable surface that neither money nor GPUs buy. Anthropic&#39;s Nasdaq debut: opens up 34%, closes up 17%, on a record $81.3bn raise</description>
-    </item>
-    <item>
-      <title>AI Daily · November 19, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-19-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-19-en.html</guid>
-      <pubDate>Thu, 19 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Three numbers define the day. Google cut its fourth Gemini 4 model to $3 of input and $15 of output per million tokens, about 17% cheaper per task than the model it replaces. OpenAI said its models have already trimmed the standard-cell area of its own inference chip by 13%, and is applying the same method to AMD hardware. Anthropic priced its IPO at $83 a share, a valuation near $1.5 trillion. Capability keeps rising, but price, cost and capital say more about where the industry is heading than any leaderboard. Google ships Gemini 4 Neon: 61 on the Intelligence Index, 17% cheaper per task than Carbon and 40% faster</description>
     </item>
   </channel>
 </rss>
