@@ -6,7 +6,14 @@
     <description>An economy daily: central banks, growth and the companies that book the profit.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-economy-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 09 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Economic Daily · December 10, 2026</title>
+      <link>https://kaixinguor.com/daily-economy/web/2026-12-10-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-10-en.html</guid>
+      <pubDate>Thu, 10 Dec 2026 01:00:00 GMT</pubDate>
+      <description>The Federal Reserve lifted its policy rate to 4.00%-4.25%, and its own dot plot now puts the end-2027 median at 4.6%, implying at least two more hikes next year. China’s November CPI was 0.6% while producer prices ran at 5.3%, so upstream costs are still not reaching consumers. The same day, a 15-year Chinese sovereign bond in Hong Kong cleared at 1.83%, 242 basis points below the U.S. policy rate. China UAS plans to sell RMB 3.7 billion of drone systems, more than its entire 2025 revenue. Fed raises rates to 4.25% and signals two more hikes in 2027</description>
+    </item>
     <item>
       <title>Economic Daily · December 9, 2026</title>
       <link>https://kaixinguor.com/daily-economy/web/2026-12-09-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-11-21-en.html</guid>
       <pubDate>Sat, 21 Nov 2026 01:00:00 GMT</pubDate>
       <description>Two price chains repriced at once. In the United States, the Nasdaq fell 5.28% and Nvidia about 14% on November 20, leaving the Dow and the S&amp;P 500 more than 10% below their recent highs — even as the 10-year Treasury yield dropped 12 basis points to 4.92% and the odds of a December hike slipped from 100% to 91.4%. The discount rate eased; the cash flows did not. In China, budget revenue for January–October rose 4.9% to Rmb19.57tn while spending rose just 1% and land-sale revenue fell 25.8%; the same day the Shanghai Composite lost 1.23%, the SSE 50 gained 0.45% and the four big state banks closed at year highs. In industry, NetEase&#39;s games revenue fell 1.7% and its Hong Kong shares dropped as much as 19%, while the Global Electronics Association warned that PCB orders rose 56.1% against 13.3% shipment growth, with shortages running at least into the first half of 2027.Risk premia, not policy rates, did the repricing: one pool of money, four prices — for equity, government debt, land and factory capacity. Nasdaq falls 5.28% and Nvidia about 14%, leaving the Dow and S&amp;P 500 more than 10% below their recent highs</description>
-    </item>
-    <item>
-      <title>Economic Daily · November 20, 2026</title>
-      <link>https://kaixinguor.com/daily-economy/web/2026-11-20-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-11-20-en.html</guid>
-      <pubDate>Fri, 20 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Three prices for money, on one day. China left the loan prime rate unchanged for an 18th month — 3.0% at one year and 3.5% at five and above — while the central bank supplied Rmb379.5bn of overnight reverse repos at 1.25%. The finance ministry sold $2bn of three-year dollar bonds in Hong Kong at 4.821%, covered 36 times. Japan&#39;s October core inflation ran at 2.2% and swaps put an 86% chance on a December hike. In the United States, jobless claims came in at 203,000 and the Philadelphia Fed index dropped from 20.9 to 6.3. On the corporate side, Anthropic ended its first session up 17.07% after an $81.3bn IPO, Pinduoduo reported flat revenue of Rmb108.3bn with Rmb29.5bn of profit, and Alibaba grew revenue 10% with adjusted EBITA up 260%.The policy rate is frozen, the cross-currency spread is widening and equity risk is being repriced — the same money, quoted differently by duration, and the longest balance sheets feel it first. China leaves the LPR unchanged for an 18th month at 3.0% and 3.5%, with overnight repo still at 1.25%</description>
     </item>
   </channel>
 </rss>
