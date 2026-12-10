@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 09 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 10, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-10-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-10-en.html</guid>
+      <pubDate>Thu, 10 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Google is taking its enterprise Gemini agent global. It works inside Gmail, Jira and Salesforce, team minis get their own inboxes and accounts, and admins can mix Gemini 4 with Claude and, next week, OpenAI models. The same day, Samsung paid $14.5 billion for a data-centre cooling company, and Skywork put a full-scene audio model behind an API. Google opens its enterprise agent worldwide, and team minis get their own inboxes</description>
+    </item>
     <item>
       <title>AI Daily · December 9, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-09-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-21-en.html</guid>
       <pubDate>Sat, 21 Nov 2026 01:00:00 GMT</pubDate>
       <description>In one window, Tencent put the full 770B Hy4 weights on the public internet under Apache 2.0; Huawei turned the &quot;AI phone&quot; into a whole-device proposition with the 5,499-yuan OSTA Xingmang O1 Pro; and Cloudflare collapsed browser automation into a single API call.Money and rules moved too: Hong Kong wrote agent management into a seven-item action list, and DeepSeek&#39;s new round closed the same week — supply, product, governance and capital, all advancing on the same day. Tencent opens all Hy4 weights: 770B total, 49B active, Apache 2.0 and cleared for commercial use</description>
-    </item>
-    <item>
-      <title>AI Daily · November 20, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-20-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-20-en.html</guid>
-      <pubDate>Fri, 20 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Two lines crossed in the same 24 hours. On the capital side, Anthropic raised $81.3bn and listed on Nasdaq: the stock opened up 34%, closed up 17%, and the $900.9bn table of compute commitments in its prospectus matters more than the share price. On the supply side, Alibaba lifted quarterly capex to ¥50.5bn, booked ¥61.0bn of AI cloud revenue and scheduled its Zhenwu V900 chip for Q1 2027. Yet the day&#39;s most engineering-shaped result was a paper: rewrite four harness modules and SWE-bench Lite goes from 5% to 40% — a layer of optimisable surface that neither money nor GPUs buy. Anthropic&#39;s Nasdaq debut: opens up 34%, closes up 17%, on a record $81.3bn raise</description>
     </item>
   </channel>
 </rss>

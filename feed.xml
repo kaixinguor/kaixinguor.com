@@ -6,7 +6,14 @@
     <description>严格 24 小时窗口的 AI 日报，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 09 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 日报 · 2026 年 12 月 10 日</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-10.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Google 把企业版 Gemini agent 推到全球：它进 Gmail、Jira 和 Salesforce，团队 mini 有了自己的邮箱和账号，模型可以在 Gemini 4、Claude 和下周接入的 OpenAI 之间切换。同一天，三星用 145 亿美元买下数据中心冷却公司 Modexus，昆仑万维把全场景音频模型做成了托管 API。 Google 把企业 agent 铺到全球，团队 mini 有自己的邮箱和席位</description>
+    </item>
     <item>
       <title>AI 日报 · 2026 年 12 月 9 日</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-09.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-21.html</guid>
       <pubDate>Sat, 21 Nov 2026 01:00:00 GMT</pubDate>
       <description>同一个窗口里，腾讯把 770B 的 Hy4 权重全部放上公网，Apache 2.0 可商用；华为用 5499 元起的星芒 O1 Pro 把「AI 手机」做成整机命题；Cloudflare 把浏览器自动化压成一次 API 调用。规则和钱也没停下：香港把 AI 智能体的管理指引写进七项行动，DeepSeek 的新一轮融资在同一周落定——供给、产品、治理与资本，这次是同一天推进。 腾讯混元开放 Hy4 全部权重：770B 总参数、49B 激活，Apache 2.0 可商用</description>
-    </item>
-    <item>
-      <title>AI 日报 · 2026 年 11 月 20 日</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-20.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-20.html</guid>
-      <pubDate>Fri, 20 Nov 2026 01:00:00 GMT</pubDate>
-      <description>两条线在同一个 24 小时里交叉：资本端，Anthropic 以 813 亿美元公开募资在纳斯达克挂牌，开盘涨 34%、收盘只剩 17%，招股书里那张 9009 亿美元的算力采购承诺表比股价更值得读；供给端，阿里把季度资本开支加到 504.77 亿元、AI 云收入做到 609.73 亿元，自研芯片真武 V900 排到 2027 年一季度。而当天最像「工程」的进展来自一篇论文：只改 harness 的四个模块，SWE-bench Lite 成功率从 5% 提到 40%，钱和算力之外，还有一层被忽视的可优化空间。 Anthropic 纳斯达克首日：开盘涨 34%、收盘只剩 17%，813 亿美元募资刷新 IPO 纪录</description>
     </item>
   </channel>
 </rss>
