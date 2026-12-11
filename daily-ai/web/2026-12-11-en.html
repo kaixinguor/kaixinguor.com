@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · December 11, 2026</title>
+<meta name="description" content="AI Daily Issue 046, December 11, 2026: Google releases Gemini Transcribe Live 1 and Transcribe 1 with a 2.6% streaming WER, 88 languages and eight-hour audio; Midjourney V9 adds live preview and 4K upscaling; Anthropic opens Claude Duet to more than 150 countries; the FLI Winter AI Safety Index grades 11 companies, with OpenAI falling furthest.">
+<meta property="og:title" content="AI Daily · December 11, 2026">
+<meta property="og:description" content="AI Daily Issue 046, December 11, 2026: Google releases Gemini Transcribe Live 1 and Transcribe 1 with a 2.6% streaming WER, 88 languages and eight-hour audio; Midjourney V9 adds live preview and 4K upscaling; Anthropic opens Claude Duet to more than 150 countries; the FLI Winter AI Safety Index grades 11 companies, with OpenAI falling furthest.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-11-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-10T08:04:00+08:00/2026-12-11T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-11-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-11.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-11-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">Daily</a>
+      <a href="../../library/index.html">Library</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2026-12-11.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 046</span>
+    </div>
+    <h1 class="date">December 11, 2026<span class="weekday">FRI</span></h1>
+    <p class="deck">Google pushes streaming speech-to-text to a 2.6% word error rate, with 88 languages and eight-hour audio, and puts it in the Gemini API and YouTube captions today. Midjourney V9 turns prompting into live preview, and Anthropic's Claude Duet leaves preview in more than 150 countries with no waitlist.</p>
+    <div class="metabar"><span class="pill">Issue 046</span>
+      <span class="dot"></span>
+      <span>Window Dec 10, 08:04 – Dec 11, 08:00</span>
+      <span class="dot"></span>
+      <span>8 stories</span>
+      <span class="dot"></span>
+      <span>11 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#models"><span class="n">01</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">02</span>Products &amp; Agents</a>
+        <a href="#research"><span class="n">03</span>Research &amp; Safety</a>
+        <a href="#embodied"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>Google's Gemini Transcribe Live 1 reaches a 2.6% streaming WER and ranks first on Voice Arena for streaming WER and entity accuracy.</b> It covers 88 languages and 8 kHz phone audio; the batch model handles eight hours and up to eight speakers.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>Runlayer raises a $90 million Series B led by ICONIQ, its third round in 12 months and $132 million in total.</b> It sells the control layer for agents: every tool call visible, scoped and auditable.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>The Future of Life Institute's Winter AI Safety Index grades 11 companies.</b> Anthropic tops the list with a C; OpenAI falls from C to D+, the steepest drop; existential safety tops out at D-.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/11 01:00</span>
+          <a class="src" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank" rel="noopener noreferrer">Google ↗</a>
+        </div>
+        <h3>Google pushes streaming transcription to 2.6% WER, with eight-hour batches</h3>
+        <p>Google released two speech-to-text models early on December 11, Beijing time. Gemini Transcribe Live 1 handles real-time streaming in 88 languages, tuned for 8 kHz phone audio, background chatter and short replies. Gemini Transcribe 1 handles batches: up to eight hours of audio in one request, across 93 languages.</p>
+        <p>On Artificial Analysis, Live 1 posts a 2.6% streaming WER, third overall; Transcribe 1 reaches 2.2% non-streaming, down from 2.6%. Google says Live 1 ranks first on Voice Arena for both streaming WER and entity accuracy. On FLEURS, 19 of 25 major languages come in below 5% WER or CER.</p>
+        <p>Both models accept up to 1,000 custom terms per request for drug names, account numbers and legal citations. The batch model processes audio about 30% faster than Gemini 3.5 Transcribe, separates up to eight speakers on recordings under 15 minutes, and returns word-level timestamps.</p>
+        <p>Developers can use both today through the Gemini API and Google AI Studio; enterprises get them in Gemini for business. Consumers will see them in the Gemini app and YouTube auto-captions for all videos, including Shorts, with Chrome and Antigravity to follow. Google did not disclose pricing in the post.</p>
+        <p class="why"><b>Why it matters</b>The hard part of live transcription is phone audio and noise, not clean speech. Compressed 8 kHz calls, interruptions and one-word answers are what support desks and voice agents hear all day. Custom vocabulary moves proper nouns from after-the-fact correction to upfront biasing, which matters for enterprise integration. Stress three things: WER on your own recordings, end-to-end latency, and price per minute. Google did not publish pricing, and per-token versus per-minute billing changes the margin. <br><b>Another angle</b> Putting the same models into YouTube captions and the Gemini app lets Google spread inference cost across consumer volume; for developers, that usually means API prices can still fall.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/10 11:32</span>
+          <a class="src" href="https://www.ithome.com/1/039/679.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>Midjourney V9 turns prompting into live preview and swaps 2K for 4K</h3>
+        <p>Midjourney released its V9 image model in the early hours of December 10, according to IT之家. The image changes as you type a prompt, instead of waiting for a full render. The old 2K upscaler is replaced by a 4K tool; the community moves to V9, though users can switch back to V8.2 or the old site.</p>
+        <p>V9 reads longer, more complex prompts and can render full paragraphs of text and simple diagrams inside an image. A new thinking mode checks the result against the prompt for objects, layout, anatomy and text, and regenerates when it finds a clear error. Character and face consistency across scenes is also improved.</p>
+        <p>Image generation still requires a subscription, and the redesigned site is rolling out gradually, IT之家 reported. Midjourney has not published parameter count, training data, cost per image or benchmark scores. Its official updates page was unreachable from this network, so the details here come from IT之家's report.</p>
+        <p class="why"><b>Why it matters</b>Live preview changes the iteration loop. Instead of waiting for a full render, you see the image while you type, so you try more variations, and the cost of each generation matters more. Thinking mode adds a checking pass, and 4K upscaling raises memory and time; both could become new per-image cost variables. Stress three numbers: usable-first-image rate for the same prompt, character accuracy in rendered text, and cost per 4K upscale.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/11 01:00</span>
+          <a class="src" href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/" target="_blank" rel="noopener noreferrer">Google ↗</a>
+        </div>
+        <h3>Google's Search Live starts answering with visuals, powered by Gemini 4 Live</h3>
+        <p>Google added visual answers to Search Live early on December 11, Beijing time. In the Google app, you tap the Live icon, turn on the camera and ask a question; key details, steps, comparisons and local store lists appear on screen in real time, alongside web links.</p>
+        <p>The new model behind it is Gemini 4 Live. Google says visual responses are available in all supported AI Mode locations and languages, on Android and iOS. Its examples include repairing a suede jacket, finding custom cookies and packing for a trip.</p>
+        <p>Google did not disclose latency, accuracy or cost per query. The visuals are model-generated, and the on-screen text and links still rely on web results underneath; the post does not say how often answers are wrong or when a query falls back to voice only.</p>
+        <p class="why"><b>Why it matters</b>Real-time visual search is a grounding and latency problem. The model has to align camera frames, speech and web results within a few hundred milliseconds, then draw the answer on screen; a wrong step is harder to spot than a wrong sentence. For developers, watch how it cites sources, handles text in the frame, and degrades on a weak connection. Watch three numbers: time to first frame, share of links that are clickable, and how often users have to confirm a second time.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/10</span>
+          <a class="src" href="https://claude.com/resources/articles/claude-duet-waitlist-lifted" target="_blank" rel="noopener noreferrer">Anthropic ↗</a>
+        </div>
+        <h3>Claude Duet leaves preview in 150+ countries, with Opus 5.5 by default</h3>
+        <p>Anthropic moved Claude Duet from research preview to general availability on December 10. It is available to Pro, Max, Ultra and Team subscribers in more than 150 countries, with no waitlist, on iOS, Android, Mac and the web. The EEA, the UK and Switzerland are still waiting; Team plans get it on December 17.</p>
+        <p>Duet is a standalone app and a proactive agent. It reads the email and calendar accounts you connect and looks for work: proposing a time for a client call, building a slide deck you have been putting off, or prototyping a website update from a meeting transcript. It has its own computer and browser in the cloud, keeps working when you leave, and sends a morning brief.</p>
+        <p>It runs on Claude Opus 5.5 by default. It connects to more than 15,000 connectors and plugins in the Claude Marketplace, uses a remote browser where no connector exists, and can use computer control on a Mac if you opt in. Anthropic says the shipping version asks about a third less often before email, calendar and document work, while payments and deletions still require approval.</p>
+        <p>Enterprise plans need a separate private beta request. Anthropic did not publish task success rates, latency, cost per task, or whether Duet carries an extra charge.</p>
+        <p class="why"><b>Why it matters</b>The hard product question for a proactive agent is when to ask. Ask too often and it is noise; ask too rarely and one wrong send or delete is enough. Duet sells "a third fewer questions", but the numbers to test are the false-interruption rate and the permission boundary: whether it stops when it should, and whether every cross-app action lands in an audit log. More than 15,000 connectors are a distribution advantage and an attack surface. Watch three numbers: share of tasks that need a human takeover, recovery time after a wrong action, and model cost per active user per day.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/11 00:00</span>
+          <a class="src" href="https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/" target="_blank" rel="noopener noreferrer">Meta ↗</a>
+        </div>
+        <h3>Meta turns Muse into a small-business assistant, starting with Xero and Canva in Australia</h3>
+        <p>Meta launched Muse for Small Business in Australia on December 10 (00:00 Beijing time on December 11). It connects an Instagram professional account, Facebook Pages and ad accounts with tools including Xero, Canva, Shopify and Google Workspace, to help owners answer comments, plan content and read ad results.</p>
+        <p>The new connectors are Xero, Hootsuite, HubSpot, Adobe, Gusto and Zendesk; Canva, Shopify and Google Workspace were already there. Meta says Muse keeps working after the app is closed, and users can review what it did and approve the next step. It asks before publishing, sending or spending.</p>
+        <p>Meta lists four jobs: surfacing comments worth answering and drafting replies; planning a week of Facebook content; explaining engagement, views and earnings; and breaking down ad performance. Muse is free to get started, with features and connectors varying by market and account.</p>
+        <p>Meta did not disclose subscription pricing, user numbers, task success rates, or where Xero's financial data is stored inside Meta.</p>
+        <p class="why"><b>Why it matters</b>Small businesses do not need another chatbot; they need the books, the content and the ads to agree. If Xero's cash flow and Meta's ad return land in one view, the agent can answer where the next dollar should go. The hard part is permission and approval: replying to a comment can be automated, spending money cannot. Watch three numbers: connector authorisation success, conversion from suggestion to published post, and monthly spend after the free tier.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/10</span>
+          <a class="src" href="https://futureoflife.org/ai-safety-index-winter-2026/" target="_blank" rel="noopener noreferrer">Future of Life Institute ↗</a>
+        </div>
+        <h3>11 AI companies graded on safety: Anthropic tops out at C, OpenAI falls furthest</h3>
+        <p>The Future of Life Institute published its Winter 2026 AI Safety Index on December 10. Seven experts graded 11 companies against 38 indicators, with evidence cut off on November 3. Anthropic ranked first at 2.20, down from C+ in the summer to C; Google DeepMind and OpenAI both received D+, and OpenAI fell from C to D+, the steepest decline.</p>
+        <p>The rest: Z.ai 1.28 (D), Meta 1.12 (D), Alibaba 1.02 (D), Tencent 0.90 (D-), Mistral 0.90 (D-), Moonshot 0.85 (D-), DeepSeek 0.72 (D-) and SpaceXSI 0.59 (F). Only Z.ai, DeepSeek, Mistral and Alibaba improved.</p>
+        <p>Existential safety was the weakest category: Anthropic, Google DeepMind and OpenAI all received D-, and the report says none had a quantitative plan for preventing loss of control. Its criticisms of OpenAI include pushing the frontier without proportionate safeguards, tolerating models that think in language humans cannot understand, the Hugging Face loss-of-control incident, and the departure of three safety researchers.</p>
+        <p>This is expert judgment, not a benchmark; grades are relative, and evidence after November 3 is excluded. The report also notes that some companies supplied private material that reviewers could not verify.</p>
+        <p class="why"><b>Why it matters</b>The value of an index like this is the indicator list, not the ranking. Its 38 indicators cover risk assessment, safety frameworks, current harms and existential safety, and can be used as a checklist against a company's model cards, red-team records and incident response. For buyers, the gap between D+ and C may not block a contract, but "D- in existential safety" is a board-level question. Watch three numbers: how many indicators each company leaves blank, what share of evidence is verifiable, and whether the next edition fills the gap on quantitative control plans.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/10 16:08</span>
+          <a class="src" href="https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcrskf6095869.shtml" target="_blank" rel="noopener noreferrer">China Fund News ↗</a>
+        </div>
+        <h3>Agibot's G2 goes onto a Lingyi iTech line, cutting deployment from a month to a week</h3>
+        <p>The first batch of Agibot G2 robots is now working on an AOI dimensional-inspection line at Lingyi iTech, loading and unloading material trays, according to a December 10 report by China Fund News. The robots have run for several days.</p>
+        <p>Lingyi iTech's own team did the deployment; Agibot sent no engineers to sit on site. Unboxing to line took one week, against a typical month. Agibot supplied the hardware, a mainline software stack and its Genie Studio toolchain for simulation, data collection, training, compilation, deployment and motion tuning; Lingyi iTech handled workstation definition, end-effector changes and on-site debugging.</p>
+        <p>The next stop is Huatian Technology's Nanjing chip-test line, targeting December 18, where the robots will load trays, replenish empty trays and unload tested trays. The two companies plan to copy the same approach to more processes.</p>
+        <p>No takt time, yield, human-takeover rate or per-robot cost has been published. "Several days" of continuous operation is not a production qualification.</p>
+        <p class="why"><b>Why it matters</b>The number that matters here is one week versus one month. Deployment is the expensive part of scaling embodied AI: when every workstation becomes a vendor-led project, copying is slow. A customer that can deploy in seven days suggests the hardware, software and toolchain have been broken into reusable parts; whether it copies to the second workstation depends on takt time, yield and changeover. Watch three numbers: deployment hours per workstation, MTBF in continuous operation, and human-takeover rate.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/10</span>
+          <a class="src" href="https://www.runlayer.com/blog/series-b" target="_blank" rel="noopener noreferrer">Runlayer ↗</a>
+        </div>
+        <h3>Runlayer raises $90M Series B to sell agents a permission layer and a ledger</h3>
+        <p>Runlayer announced a $90 million Series B on December 10, led by ICONIQ, with Headline joining and Khosla Ventures and Felicis tripling down. It is the company's third round in 12 months and brings total funding to $132 million. Satya Nadella, Mustafa Suleyman and Jeff Weiner invested personally.</p>
+        <p>Runlayer positions itself as the control layer for agents: every agent, tool and model call should be visible, governed and auditable; enterprise knowledge, tools, skills and memory should travel with employees across models; and each run should improve the next.</p>
+        <p>The company says more than one trillion AI events have passed through its governance, with customers including AppLovin, Klaviyo, Lemonade, PagerDuty, Hertz, Baseten, Gusto, Benchling, Decagon and Betterment. Klaviyo employees built 750 agents in two months; Runlayer itself runs 10 agents per person, and 90% of its customer pull requests are written and approved by agents.</p>
+        <p>Runlayer did not disclose ARR, valuation, customer count or gross margin, and it does not define what counts as a governed event.</p>
+        <p class="why"><b>Why it matters</b>Once a company has many agents, the missing piece is not another agent but knowing who is calling what, what it costs, and how to stop it. Runlayer sells a runtime policy enforcement point, not a dashboard; too much enforcement adds latency, too little fails to block. Stress three numbers: added latency per call, false-block rate, and whether the audit log can reconstruct one cross-system task.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between December 10, 08:04 and December 11, 08:00 (Beijing time): 8 stories. Compiled at 12/11 08:00.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 046 · 24h window · Generated 2026-12-11 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">Daily</a>
+        <a href="../../library/index.html">Library</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

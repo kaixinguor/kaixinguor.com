@@ -1,0 +1,56 @@
+{
+  "section": "ai",
+  "date": "2026-12-11",
+  "issue": "046",
+  "issueLabel": "第 046 期",
+  "wechatTitle": "AI 日报 · 12月11日",
+  "platform": "wechat",
+  "channels": [
+    "wechat-newspic"
+  ],
+  "headline": "Google 把流式转写的 WER 压到 2.6%，8 小时音频一次转完",
+  "deck": "Google 把语音转写的流式错误率压到 2.6%，88 种语言、8 小时长音频，今天进 Gemini API 和 YouTube 字幕。同一天，Midjourney V9 把出图变成边打字边预览，Anthropic 的 Claude Duet 走出预览，150 多个国家免排队。",
+  "window": "12/10 08:04 – 12/11 08:00",
+  "count": 8,
+  "readMinutes": 11,
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Google 把流式转写的 WER 压到 2.6%，8 小时音频一次转完",
+      "chapter": "模型与能力",
+      "source": "Google",
+      "time": "12/11 01:00",
+      "summary": "Google 12 月 11 日凌晨发布两个语音转写模型。Gemini Transcribe Live 1 做实时流式，覆盖 88 种语言。它专门处理 8kHz 电话音、背景人声和很短的回复。Gemini Transcribe 1 做批量，一次能转 8 小时录音，支持 93 种语言。 在 Artificial Analysis 上，Live 1 的流式 WER 是 2.6%，排第三。",
+      "why": "实时转写真正的门槛在电话音和噪声，不在安静环境下的准确率。8kHz 压缩音频、抢话、短回答，是客服和语音 agent 每天遇到的输入。1,000 个自定义词把专有名词从“事后改”变成“事前偏置”，对企业集成更实用。要压测三件事：自己录音上的 WER、端到端延迟、每分钟价格。Google 没给价格，按 token 计费和按分钟计费的差别会直接改变毛利。 另一个视角：同一批模型同时进 YouTube 字幕和 Gemini App，说明 Google 想用消费级流量摊薄推理成本。对开发者，这通常意味着 API 价格还有下探空间。"
+    },
+    {
+      "rank": 2,
+      "title": "Runlayer 拿 9,000 万美元 B 轮，卖 agent 的权限和账本",
+      "chapter": "行业与资本",
+      "source": "Runlayer",
+      "time": "12/10",
+      "summary": "Runlayer 12 月 10 日宣布 9,000 万美元 B 轮。ICONIQ 领投，Headline 跟投，Khosla Ventures 和 Felicis 追加三倍。这是它 12 个月里的第三轮，累计融资 1.32 亿美元。Satya Nadella、Mustafa Suleyman、Jeff Weiner 以个人身份参投。 Runlayer 把自己定位成 agent 的控制层。每一次 agent、工具和模型调用都要可见、可管、可审计。",
+      "why": "agent 多了以后，企业缺的不是再做一个 agent，而是知道谁在调什么、花了多少、能不能停。Runlayer 卖的是运行时的策略执行点，不是仪表盘。这层如果做得重，会加延迟；做得轻，又拦不住。要压测三个数：单次调用的额外延迟、误拦截率、审计日志能否还原一次跨系统任务。"
+    },
+    {
+      "rank": 3,
+      "title": "11 家 AI 公司安全评级：Anthropic 最高只有 C，OpenAI 跌得最狠",
+      "chapter": "研究与安全",
+      "source": "Future of Life Institute",
+      "time": "12/10",
+      "summary": "Future of Life Institute 12 月 10 日发布 2026 年冬季 AI 安全指数。7 位专家用 38 个指标评了 11 家公司，证据截止 11 月 3 日。Anthropic 以 2.20 分排第一，等级从夏季的 C+ 降到 C。Google DeepMind 和 OpenAI 都是 D+，OpenAI 从 C 掉到 D+，跌幅最大。 其余依次是 Z.ai 1.28（D）、Meta 1.12（D）、阿里 1.02（D）。",
+      "why": "这类指数的价值不在排名，在指标清单。38 个指标覆盖风险评估、安全框架、当前伤害和存在性安全。可以直接拿来对照自己公司的模型卡、红队记录和事故响应。对采购方，D+ 和 C 的差别可能进不了合同，但“存在性安全 D-”会成为董事会问题。看三个数：报告里每家公司的指标缺口数、证据可核实比例、以及下一期是否补上量化控制方案。"
+    }
+  ],
+  "files": {
+    "wechat": [
+      "wechat/01-cover.png",
+      "wechat/02-story-1.png",
+      "wechat/03-story-2.png",
+      "wechat/04-story-3.png",
+      "wechat/05-overview.png"
+    ]
+  },
+  "copy": "公众号-图片消息.md",
+  "zips": {}
+}

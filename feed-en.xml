@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 10 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 11, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-11-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-11-en.html</guid>
+      <pubDate>Fri, 11 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Google pushes streaming speech-to-text to a 2.6% word error rate, with 88 languages and eight-hour audio, and puts it in the Gemini API and YouTube captions today. Midjourney V9 turns prompting into live preview, and Anthropic&#39;s Claude Duet leaves preview in more than 150 countries with no waitlist. Google pushes streaming transcription to 2.6% WER, with eight-hour batches</description>
+    </item>
     <item>
       <title>AI Daily · December 10, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-10-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-22-en.html</guid>
       <pubDate>Sun, 22 Nov 2026 01:00:00 GMT</pubDate>
       <description>The centre of gravity moved from what shipped to how capability gets taken: OpenAI laid out its defences against adversarial distillation, cutting reasoning-extraction success on earlier requests from 54.0% to 0.2%, while Signal simply turned screenshots off by default to keep screen-reading agents away from private chats.Supply did not pause: the Hunyuan team put small Hy models and a 24GB-VRAM build on the roadmap, the DeepSeek V1 author open-sourced an agent that lives on your own computer, and MachinePulse split &quot;letting an agent decide&quot; into a dedicated 31B model — the further capability moves onto the device, the more &quot;who holds the context&quot; and &quot;who holds the judgement&quot; become the same question. OpenAI details anti-distillation defences: extraction of earlier reasoning falls from 54.0% to 0.2%</description>
-    </item>
-    <item>
-      <title>AI Daily · November 21, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-21-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-21-en.html</guid>
-      <pubDate>Sat, 21 Nov 2026 01:00:00 GMT</pubDate>
-      <description>In one window, Tencent put the full 770B Hy4 weights on the public internet under Apache 2.0; Huawei turned the &quot;AI phone&quot; into a whole-device proposition with the 5,499-yuan OSTA Xingmang O1 Pro; and Cloudflare collapsed browser automation into a single API call.Money and rules moved too: Hong Kong wrote agent management into a seven-item action list, and DeepSeek&#39;s new round closed the same week — supply, product, governance and capital, all advancing on the same day. Tencent opens all Hy4 weights: 770B total, 49B active, Apache 2.0 and cleared for commercial use</description>
     </item>
   </channel>
 </rss>

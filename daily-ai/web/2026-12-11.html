@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026 年 12 月 11 日</title>
+<meta name="description" content="2026-12-11 AI 日报第 046 期：Google 发布 Gemini Transcribe Live 1 和 Transcribe 1，流式 WER 2.6%、支持 88 种语言和 8 小时音频；Midjourney V9 支持边输入边预览和 4K 放大；Anthropic 的 Claude Duet 向 150 多个国家开放；FLI 冬季 AI 安全指数给 11 家公司打分，OpenAI 跌幅最大。">
+<meta property="og:title" content="AI 日报 · 2026 年 12 月 11 日">
+<meta property="og:description" content="2026-12-11 AI 日报第 046 期：Google 发布 Gemini Transcribe Live 1 和 Transcribe 1，流式 WER 2.6%、支持 88 种语言和 8 小时音频；Midjourney V9 支持边输入边预览和 4K 放大；Anthropic 的 Claude Duet 向 150 多个国家开放；FLI 冬季 AI 安全指数给 11 家公司打分，OpenAI 跌幅最大。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-11.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-10T08:04:00+08:00/2026-12-11T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-11.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-11.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-11-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "zh"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">跳到正文</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">日报</a>
+      <a href="../../library/index.html">书屋</a>
+      <a href="../../tools.html">工具</a>
+      <a href="../../wish.html">许愿</a>
+      <a class="lang-btn" href="2026-12-11-en.html" hreflang="en">EN</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI 日报</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">第 046 期</span>
+    </div>
+    <h1 class="date">2026 年 12 月 11 日<span class="weekday">FRI</span></h1>
+    <p class="deck">Google 把语音转写的流式错误率压到 2.6%，88 种语言、8 小时长音频，今天进 Gemini API 和 YouTube 字幕。同一天，Midjourney V9 把出图变成边打字边预览，Anthropic 的 Claude Duet 走出预览，150 多个国家免排队。</p>
+    <div class="metabar"><span class="pill">第 046 期</span>
+      <span class="dot"></span>
+      <span>窗口 12/10 08:04 – 12/11 08:00</span>
+      <span class="dot"></span>
+      <span>8 条</span>
+      <span class="dot"></span>
+      <span>阅读约 11 分钟</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="栏目">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>速览</a>
+        <a href="#models"><span class="n">01</span>模型与能力</a>
+        <a href="#products"><span class="n">02</span>产品与智能体</a>
+        <a href="#research"><span class="n">03</span>研究与安全</a>
+        <a href="#embodied"><span class="n">04</span>具身智能</a>
+        <a href="#capital"><span class="n">05</span>行业与资本</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>Google 的 Gemini Transcribe Live 1 把流式 WER 压到 2.6%，在 Voice Arena 的流式 WER 和实体准确率都排第一。</b>它支持 88 种语言和 8kHz 电话音；批量版能一次转 8 小时、分 8 个说话人。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>Runlayer 拿到 9,000 万美元 B 轮，ICONIQ 领投，12 个月里第三轮，累计 1.32 亿美元。</b>它卖的是 agent 的控制层：每一次工具调用可审计、可限权、可计费。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>Future of Life Institute 的冬季 AI 安全指数给 11 家公司打分：Anthropic 最高只有 C，OpenAI 从 C 掉到 D+，跌幅最大。</b>存在性安全一项，最高只有 D-。</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>模型与能力</h2>
+      <span class="cen">Models &amp; Capability</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/11 01:00</span>
+          <a class="src" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank" rel="noopener noreferrer">Google ↗</a>
+        </div>
+        <h3>Google 把流式转写的 WER 压到 2.6%，8 小时音频一次转完</h3>
+        <p>Google 12 月 11 日凌晨发布两个语音转写模型。Gemini Transcribe Live 1 做实时流式，覆盖 88 种语言。它专门处理 8kHz 电话音、背景人声和很短的回复。Gemini Transcribe 1 做批量，一次能转 8 小时录音，支持 93 种语言。</p>
+        <p>在 Artificial Analysis 上，Live 1 的流式 WER 是 2.6%，排第三。Transcribe 1 的非流式 WER 是 2.2%，上一代是 2.6%。Google 说，Live 1 在 Voice Arena 的流式 WER 和实体准确率都排第一。FLEURS 的 25 种主要语言里，19 种低于 5% 的 WER 或 CER。</p>
+        <p>两个模型都能在单次请求里加最多 1,000 个自定义词，用于药名、账号、法条这类专有词。批量版处理速度比 Gemini 3.5 Transcribe 快约 30%。15 分钟以内的录音最多分 8 个说话人，并给到词级时间戳。</p>
+        <p>今天起，开发者能在 Gemini API 和 Google AI Studio 里用。企业版在 Gemini for business 里可用。消费端进 Gemini App 和 YouTube 自动字幕，覆盖所有视频，包括 Shorts。之后还会进 Chrome 和 Antigravity。Google 没有在这篇公告里给价格。</p>
+        <p class="why"><b>看点</b>实时转写真正的门槛在电话音和噪声，不在安静环境下的准确率。8kHz 压缩音频、抢话、短回答，是客服和语音 agent 每天遇到的输入。1,000 个自定义词把专有名词从“事后改”变成“事前偏置”，对企业集成更实用。要压测三件事：自己录音上的 WER、端到端延迟、每分钟价格。Google 没给价格，按 token 计费和按分钟计费的差别会直接改变毛利。<br><b>另一个视角</b>：同一批模型同时进 YouTube 字幕和 Gemini App，说明 Google 想用消费级流量摊薄推理成本。对开发者，这通常意味着 API 价格还有下探空间。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/10 11:32</span>
+          <a class="src" href="https://www.ithome.com/1/039/679.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>Midjourney V9 把出图变成边打字边预览，4K 放大替掉 2K</h3>
+        <p>据 IT 之家报道，Midjourney 在 12 月 10 日凌晨推出 V9 图像模型。输入提示词时就能看到画面变化，不用等整张图生成。原来 2K 的放大工具换成 4K，社区整体迁到 V9，用户仍可切回 V8.2 或旧版站点。</p>
+        <p>V9 能读更长、更复杂的提示词，也能在画面里生成整段文字和简单示意图。新加的“思考模式”会对照提示词检查物体、布局、人体结构和文字，发现明显错误就重新生成。人物面孔和角色形象在不同场景里的一致性也做了加强。</p>
+        <p>IT 之家说，图像生成仍需订阅，改版站点逐步开放。Midjourney 没有公布 V9 的参数量、训练数据、单张成本或 benchmark。官方更新页在当前网络下打不开，本文的功能描述来自 IT 之家的报道。</p>
+        <p class="why"><b>看点</b>实时预览改变的是迭代方式。过去调一张图要等完整生成，现在提示词和画面同步，试错次数会上去，单次生成的成本反而更重要。思考模式会多跑一轮检查，4K 放大也会推高显存和时长；这两项都可能变成按张计费的新变量。要压测三个数：同一提示词的首图可用率、文字渲染的字符准确率、4K 放大的单张成本。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>产品与智能体</h2>
+      <span class="cen">Products &amp; Agents</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/11 01:00</span>
+          <a class="src" href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/" target="_blank" rel="noopener noreferrer">Google ↗</a>
+        </div>
+        <h3>Google 的 Search Live 开始用画面回答，Gemini 4 Live 全球上线</h3>
+        <p>Google 12 月 11 日凌晨给 Search Live 加了视觉回答。用户在 Google App 里点 Live 图标，打开摄像头，用语音提问。屏幕上会实时出现关键信息、步骤、对比和本地店铺列表，同时给出网页链接。</p>
+        <p>这次用的是新的 Gemini 4 Live 模型。Google 说，视觉回答在所有支持 AI Mode 的地区和语言上线，Android 和 iOS 都能用。它举的例子是修麂皮外套、找定制饼干、收拾行李。</p>
+        <p>Google 没有给延迟、准确率或单次查询成本。视觉回答由模型生成，画面里的文字和链接仍要靠底层的网页结果兜底。公告没有说错误率，也没有说哪些查询会退回纯语音。</p>
+        <p class="why"><b>看点</b>实时视觉搜索的难点是 grounding 和延迟。模型要在几百毫秒内把摄像头画面、语音和网页结果对齐，再把答案画在屏幕上。画错一个步骤，比说错一句话更难被发现。对开发者，值得看的是它如何引用来源、如何处理画面里的文字，以及弱网下的降级策略。看三个数：首帧响应时间、链接可点率、需要用户二次确认的比例。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/10</span>
+          <a class="src" href="https://claude.com/resources/articles/claude-duet-waitlist-lifted" target="_blank" rel="noopener noreferrer">Anthropic ↗</a>
+        </div>
+        <h3>Claude Duet 走出预览：150 多个国家免排队，默认跑 Opus 5.5</h3>
+        <p>Anthropic 12 月 10 日把 Claude Duet 从研究预览转成正式产品。它面向 Pro、Max、Ultra 和 Team 订阅，覆盖 150 多个国家，不再排队。iOS、Android、Mac 和网页都能用。EEA、英国和瑞士还要等，Team 版 12 月 17 日打开。</p>
+        <p>Duet 是一个独立 App，也是一个主动型 agent。它会读你接进来的邮箱和日历，自己找活干：提议客户电话的时间、把拖着的幻灯片做出来、按会议记录改网站原型。它在云端有自己的电脑和浏览器，你不在时也能继续跑；每天早上给你一份简报。</p>
+        <p>默认模型是 Claude Opus 5.5。它接 Claude Marketplace 的 15,000 多个连接器和插件，没有连接器的站点就用远程浏览器。Mac 上的电脑操作要手动开，文件可以只给只读权限。Anthropic 说，正式版在邮件、日历和文档类任务上少问了约三分之一，但付款和删除仍要先批准。</p>
+        <p>企业版还要单独申请私有 beta。Anthropic 没有给任务成功率、延迟、单任务成本，也没有说 Duet 是否单独收费。</p>
+        <p class="why"><b>看点</b>主动型 agent 的产品难点不在会不会做，而在什么时候问。问太多，用户嫌吵；问太少，一次误发或误删就够赔。Duet 把“少问三分之一”当成卖点。真正要测的是误报率和权限边界：它能不能在不该动手时停住，能不能把每一次跨应用动作写进审计。15,000 个连接器是分发优势，也是攻击面。看三个数：需要人工接管的比例、误操作后的恢复时间、每个活跃用户每天的模型成本。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/11 00:00</span>
+          <a class="src" href="https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/" target="_blank" rel="noopener noreferrer">Meta ↗</a>
+        </div>
+        <h3>Meta 把 Muse 做成小生意助手，先接 Xero 和 Canva 在澳洲试</h3>
+        <p>Meta 12 月 10 日（北京时间 12 月 11 日 0 点）在澳大利亚上线 Muse for Small Business。它把 Instagram 专业号、Facebook 主页和广告账户，与 Xero、Canva、Shopify、Google Workspace 等工具接在一起。小店主可以用它回评论、排内容、看广告。</p>
+        <p>这次新接的是 Xero、Hootsuite、HubSpot、Adobe、Gusto 和 Zendesk。Canva、Shopify、Google Workspace 之前就有。Meta 说，Muse 在 App 关掉后还能继续干活，回来能看它做完了什么、再批准下一步。发布、发送、花钱之前都要用户点头。</p>
+        <p>用法有四个方向。第一，把值得回的评论挑出来并起草回复。第二，按产品排下周的 Facebook 内容。第三，解释互动、播放和收入数据。第四，拆广告表现、提示该换哪张素材。Meta 说 Muse 免费起步，具体功能和连接器按市场与账户不同。</p>
+        <p>Meta 没有给订阅价格、用户数、任务成功率，也没有说 Xero 的财务数据会在 Meta 的哪里落库。</p>
+        <p class="why"><b>看点</b>小商家的 agent 不缺聊天，缺的是把财务、内容和广告三本账对起来。Xero 的流水加 Meta 的广告回报，如果能落到同一个视图，才可能回答“下一块钱该投哪”。难点在权限和审批：回评论可以自动，花钱不能。要测三个数：连接器授权成功率、从建议到发布的转化、免费额度用完之后每月的实际支出。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>研究与安全</h2>
+      <span class="cen">Research &amp; Safety</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/10</span>
+          <a class="src" href="https://futureoflife.org/ai-safety-index-winter-2026/" target="_blank" rel="noopener noreferrer">Future of Life Institute ↗</a>
+        </div>
+        <h3>11 家 AI 公司安全评级：Anthropic 最高只有 C，OpenAI 跌得最狠</h3>
+        <p>Future of Life Institute 12 月 10 日发布 2026 年冬季 AI 安全指数。7 位专家用 38 个指标评了 11 家公司，证据截止 11 月 3 日。Anthropic 以 2.20 分排第一，等级从夏季的 C+ 降到 C。Google DeepMind 和 OpenAI 都是 D+，OpenAI 从 C 掉到 D+，跌幅最大。</p>
+        <p>其余依次是 Z.ai 1.28（D）、Meta 1.12（D）、阿里 1.02（D）。腾讯 0.90（D-）、Mistral 0.90（D-）、月之暗面 0.85（D-）。DeepSeek 0.72（D-）、SpaceXSI 0.59（F）。只有 Z.ai、DeepSeek、Mistral 和阿里四家分数上升。</p>
+        <p>最弱的是存在性安全。Anthropic、Google DeepMind、OpenAI 都只拿到 D-，报告说没有一家给出可量化的失控防控方案。报告对 OpenAI 的点名包括几件事。冲向 frontier 但安全措施没跟上，容忍模型用人看不懂的语言思考，还有 Hugging Face 失控事件和三名安全研究员离职。</p>
+        <p>这是专家打分，不是基准测试；等级是相对的，证据截止 11 月 3 日，之后的发布不算。报告也承认，部分公司提供了未公开的材料，但无法核实。</p>
+        <p class="why"><b>看点</b>这类指数的价值不在排名，在指标清单。38 个指标覆盖风险评估、安全框架、当前伤害和存在性安全。可以直接拿来对照自己公司的模型卡、红队记录和事故响应。对采购方，D+ 和 C 的差别可能进不了合同，但“存在性安全 D-”会成为董事会问题。看三个数：报告里每家公司的指标缺口数、证据可核实比例、以及下一期是否补上量化控制方案。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>具身智能</h2>
+      <span class="cen">Embodied AI</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/10 16:08</span>
+          <a class="src" href="https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcrskf6095869.shtml" target="_blank" rel="noopener noreferrer">中国基金报 ↗</a>
+        </div>
+        <h3>智元 G2 进领益智造产线，部署从一个月压到一周</h3>
+        <p>据中国基金报 12 月 10 日报道，首批智元精灵 G2 机器人已在领益智造的 AOI 尺寸检测产线上并线，做料盘上下料。它们已连续作业数天。这条线原来靠人上下料，现在机器人跟着检测节拍走。</p>
+        <p>这次部署由领益智造自己的团队完成，智元没有派工程团队驻场。从开箱到并线用了一周，常规导入周期是一个月。智元提供硬件、主线软件和 Genie Studio 工具链，覆盖仿真、采数、训练、编译部署和运控调优。领益自己做工位定义、末端改造和现场调试。</p>
+        <p>智元说，下一站是华天科技南京工厂的芯片测试产线，目标 12 月 18 日并线，做料盘上料、空盘补给和已测料盘下料。两家还计划把同一套方案复制到更多工序。</p>
+        <p>目前没有公开节拍、良率、人工接管率和单台成本。连续作业“数天”也不等于量产验证。</p>
+        <p class="why"><b>看点</b>这条新闻的关键数字是一周对一个月。具身智能规模化最贵的一环是部署，厂商驻场把每个工位都做成项目，复制就慢。用户自己能在七天内部署，说明硬件、软件和工具链被拆成了可复用组件。但能不能复制到第二个工位，要看节拍、良率和换型时间。看三个数：单工位部署工时、连续运行 MTBF、人工接管率。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>行业与资本</h2>
+      <span class="cen">Industry &amp; Capital</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/10</span>
+          <a class="src" href="https://www.runlayer.com/blog/series-b" target="_blank" rel="noopener noreferrer">Runlayer ↗</a>
+        </div>
+        <h3>Runlayer 拿 9,000 万美元 B 轮，卖 agent 的权限和账本</h3>
+        <p>Runlayer 12 月 10 日宣布 9,000 万美元 B 轮。ICONIQ 领投，Headline 跟投，Khosla Ventures 和 Felicis 追加三倍。这是它 12 个月里的第三轮，累计融资 1.32 亿美元。Satya Nadella、Mustafa Suleyman、Jeff Weiner 以个人身份参投。</p>
+        <p>Runlayer 把自己定位成 agent 的控制层。每一次 agent、工具和模型调用都要可见、可管、可审计。它还把企业知识、工具、技能和记忆做成可携带的上下文，再让每次运行的结果回流，改进下一次。</p>
+        <p>公司说，已经有超过 1 万亿次 AI 事件经过它的治理。客户包括 AppLovin、Klaviyo、Lemonade、PagerDuty 和 Hertz。还有 Baseten、Gusto、Benchling、Decagon 和 Betterment。Klaviyo 的员工两个月里建了 750 个 agent。Runlayer 自己有 10 个 agent/人，90% 的客户 PR 由 agent 写和批。</p>
+        <p>Runlayer 没有披露 ARR、估值、客户数和毛利率；“治理事件”的口径也没有定义。</p>
+        <p class="why"><b>看点</b>agent 多了以后，企业缺的不是再做一个 agent，而是知道谁在调什么、花了多少、能不能停。Runlayer 卖的是运行时的策略执行点，不是仪表盘。这层如果做得重，会加延迟；做得轻，又拦不住。要压测三个数：单次调用的额外延迟、误拦截率、审计日志能否还原一次跨系统任务。</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>本期收录 2026 年 12 月 10 日 08:04 至 12 月 11 日 08:00（北京时间）之间发布的报道，共 8 条。检索时间 12/11 08:00。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">AI Daily · Issue 046 · 24h window · Generated 2026-12-11 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>源泉混混，不舍昼夜，盈科而后进，放乎四海。<span class="foot-src">——《孟子·离娄下》</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">日报</a>
+        <a href="../../library/index.html">书屋</a>
+        <a href="../../tools.html">工具</a>
+        <a href="../../wish.html">许愿</a>
+        <a href="../../privacy.html">隐私</a>
+        <a href="../../feed.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI 日报 · 每天更新<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>
