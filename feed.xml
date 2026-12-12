@@ -6,7 +6,14 @@
     <description>严格 24 小时窗口的 AI 日报，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 11 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 日报 · 2026 年 12 月 12 日</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-12.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-12.html</guid>
+      <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
+      <description>OpenAI 用 GPT-6.3 Astra 把编程单任务成本压到 4.40 美元，原生音视频让长视频分析便宜 95%。同一天，Anthropic 把自动 AI 研发风险改成「不确定」，下一代预训练推到 1 月；路透社称 DeepSeek 目标 2500 亿美元估值，2 月初递表。 GPT-6.3 Astra 把编程成本压到十分之一，原生音视频一次读完</description>
+    </item>
     <item>
       <title>AI 日报 · 2026 年 12 月 11 日</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-11.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-23.html</guid>
       <pubDate>Mon, 23 Nov 2026 01:00:00 GMT</pubDate>
       <description>OpenAI 的首席科学家把「何时该踩刹车」写成了一个可测量的指标：用困惑度给全行业划一道共同开发门槛，并且顺手公开了自家 GPT-3.5 的 0.99 与 GPT-4 的 0.91。同一天，Anthropic 的数学家把第二道千禧难题推向「已提交待核验」，MiniMax 说内部模型已经能自动找出密码方案的构造缺陷，而纳德拉承认 Claude Code 只用半年就让 VS Code 失去了存在感——能力、验证与工具链，正在同一周里互相改写着对方的评分标准。 OpenAI 首席科学家提议按困惑度设行业共同开发门槛：0.8 出现新能力，0.68–0.7 还有变革</description>
-    </item>
-    <item>
-      <title>AI 日报 · 2026 年 11 月 22 日</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-22.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-22.html</guid>
-      <pubDate>Sun, 22 Nov 2026 01:00:00 GMT</pubDate>
-      <description>这一天的重心从「发了什么模型」移到「能力怎么被拿走」：OpenAI 把对抗性蒸馏的防护拆开讲，旧请求的推理提取成功率从 54.0% 压到 0.2%；Signal 干脆默认关掉截图，用系统政策的边角料挡住读屏的智能体。供给端也没停：混元团队在 Reddit 上把 Hy 小模型和 24GB 显存版本写进路线图，DeepSeek V1 作者开源了一个装在个人电脑上的 Agent，MachinePulse 则把「替 Agent 做选择题」拆成 31B 的专用模型——能力越往端上走，谁持有上下文、谁持有判断权，就越像同一个问题。 OpenAI 公布反蒸馏防护：旧请求的推理提取成功率从 54.0% 压到 0.2%</description>
     </item>
   </channel>
 </rss>

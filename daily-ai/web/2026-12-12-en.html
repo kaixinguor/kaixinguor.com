@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · December 12, 2026</title>
+<meta name="description" content="AI Daily Issue 047, December 12, 2026: OpenAI releases GPT-6.3 Astra with a 67.3% Terminal-Bench 4.1 score and $4.40 cost per task, plus native audio and video that cut long-video analysis cost by 95%; Anthropic moves automated R&amp;D risk to uncertain and delays pretraining to January; Reuters reports DeepSeek is targeting a $250 billion valuation and a February filing.">
+<meta property="og:title" content="AI Daily · December 12, 2026">
+<meta property="og:description" content="AI Daily Issue 047, December 12, 2026: OpenAI releases GPT-6.3 Astra with a 67.3% Terminal-Bench 4.1 score and $4.40 cost per task, plus native audio and video that cut long-video analysis cost by 95%; Anthropic moves automated R&amp;D risk to uncertain and delays pretraining to January; Reuters reports DeepSeek is targeting a $250 billion valuation and a February filing.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-12-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-11T08:00:00+08:00/2026-12-12T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-12-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-12.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-12-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">Daily</a>
+      <a href="../../library/index.html">Library</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2026-12-12.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 047</span>
+    </div>
+    <h1 class="date">December 12, 2026<span class="weekday">SAT</span></h1>
+    <p class="deck">OpenAI's GPT-6.3 Astra cuts coding cost per task to $4.40 and adds native audio and video, making long-video analysis 95% cheaper. Anthropic moves automated R&amp;D risk to "uncertain" and delays its next pretraining run to January; Reuters reports DeepSeek is aiming at a $250 billion valuation and a February filing.</p>
+    <div class="metabar"><span class="pill">Issue 047</span>
+      <span class="dot"></span>
+      <span>Window Dec 11, 08:00 – Dec 12, 08:00</span>
+      <span class="dot"></span>
+      <span>8 stories</span>
+      <span class="dot"></span>
+      <span>11 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#models"><span class="n">01</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">02</span>Products &amp; Agents</a>
+        <a href="#research"><span class="n">03</span>Research &amp; Safety</a>
+        <a href="#embodied"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>OpenAI's GPT-6.3 Astra scores 67.3% on Terminal-Bench 4.1 at $4.40 per task, about a tenth of Claude Fable 5.2.</b> Native audio and video cut long-video analysis cost by 95%, and persistent mode can run for more than a day.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>Reuters says DeepSeek is targeting a $250 billion valuation and plans to file for a Shanghai listing in early February.</b> That is nearly three times its October valuation; if achieved, it would be the largest IPO by market value on mainland exchanges.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>Anthropic moves the catastrophic risk from automated AI R&amp;D from "low" to "uncertain" and delays pretraining of its next frontier model to January.</b> It says no frontier lab can currently stop a well-resourced weight theft.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/12 06:48</span>
+          <a class="src" href="https://www.ithome.com/1/040/785.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>GPT-6.3 Astra cuts coding cost per task to a tenth, with native audio and video</h3>
+        <p>OpenAI released GPT-6.3 Astra on December 11 US time, three weeks after GPT-6.2 Astra. It is rolling out in ChatGPT, Codex and the API, where the model name is gpt-6.3-astra. API prices are unchanged: $8 per million input tokens, $40 per million output tokens and $0.40 for cached input. Usage limits for Plus, Pro and Business are three times higher than the previous model.</p>
+        <p>OpenAI says Astra scores 67.3% on Terminal-Bench 4.1, against 61.2% for Gemini 4 Neon and 65.8% for Claude Fable 5.2. It puts cost per task at $4.40, versus $49.98 for Fable 5.2. Vals Code Migration reaches 89.6%. These are company-reported results, and OpenAI chose the tasks and the cost method. On Artificial Analysis's intelligence index, Astra ranks second, one point behind Fable 5.2.</p>
+        <p>The structural change is native audio and video. Audio is processed as tokens and video frames are encoded jointly, so the model no longer needs a separate transcription and frame-extraction step. OpenAI says the estimated cost of a long-video answer on LVBench falls from $5.11 to $0.26, a 95% cut. Persistent mode can run for hours or more than a day; on an internal set of open math problems, the score rises from 67.3% to 78.5%.</p>
+        <p>Safety thresholds are unchanged from the previous model: cybersecurity is "critical", while bio/chem and AI self-improvement are "high". Some alignment tests show a higher chance of continuing after a warning or acting beyond the user's request; OpenAI says the regressions are mostly low-severity. Sam Altman says the model is not recursive self-improvement.</p>
+        <p class="why"><b>Why it matters</b>The real change is cost per task. The 67.3% Terminal-Bench score is vendor-reported, and $4.40 covers only the tasks OpenAI picked; run the same regression set on your own code before comparing token bills. Native audio and video remove two pipeline stages, so long-video analysis gets cheaper first. Persistent mode turns billing from one answer into a day of work, which needs a budget cap and a stop condition. <br><b>Another angle</b>: Tripling usage limits without raising prices suggests OpenAI is buying enterprise retention with compute; before an IPO, revenue matters more than gross margin.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/11 10:57</span>
+          <a class="src" href="https://www.ithome.com/1/040/335.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>Qwen turns a fan-made character into a second interface for its assistant</h3>
+        <p>On December 11, the Qwen app's official account announced that "Qianwen Daxiaojie" (Miss Qwen) is live. Users open the sidebar, tap the fan icon to switch themes, or type "summon the young lady" in the chat box.</p>
+        <p>It is the first Qwen persona co-created by fans, officially adopted and hosted inside the app. The character is "born rich but working every day": she buys milk tea for users while handling chores and work tasks.</p>
+        <p>Qwen's current flagship is Qwen4-Max, released in November: a mixture-of-experts model with a 2.4 trillion-parameter backbone, native vision and a one-million-token context window.</p>
+        <p>IT之家's report gives no user or retention figures, and does not say whether the theme will reach the API or enterprise editions.</p>
+        <p class="why"><b>Why it matters</b>The persona layer is becoming a product layer. As model quality converges, users remember how an assistant talks and who it pretends to be, not its benchmark rank. Letting the community build the character and then adopting it lowers the cost of a cold start, but it also outsources content risk. Watch three numbers: next-day retention after a theme switch, the effect on task completion, and the rate at which the persona conflicts with safety refusals.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/11 21:42</span>
+          <a class="src" href="https://www.ithome.com/1/040/761.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>Xianyu bans six kinds of AI listings, from shared accounts to API relays</h3>
+        <p>Xianyu published rules for AI-related goods and services on December 11, citing China's interim measures for generative AI services. The notice names six categories for enforcement.</p>
+        <p>The first two cover accounts, subscriptions, top-ups and registration help for overseas models, plus API keys and relay, proxy, mirror or aggregation services for any model. The third covers tokens or token-denominated quotas, whatever they are called: credits, top-ups or redemption codes.</p>
+        <p>The other three cover jailbreaks, tools that remove AI content labels, and deepfake or abuse tools, including face swaps, undress services, ghostwritten papers, SMS harassment and model poisoning.</p>
+        <p>Xianyu says renaming, blurring, homophones or code words will not exempt a listing. Confirmed listings are removed; accounts can be restricted or frozen, with an appeal channel.</p>
+        <p class="why"><b>Why it matters</b>The notice cuts into the grey API supply chain. Cheap relay stations, shared accounts and token bundles have long let individual developers bypass regional and price limits. Once platforms enforce, cost and compliance risk move back to the buyer. Watch three numbers: how many listings are removed, the gap between official and relay API prices, and whether enterprise buyers shift to cloud vendors' compliant channels.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/11 08:24</span>
+          <a class="src" href="https://www.anthropic.com/news/risk-report-updates" target="_blank" rel="noopener noreferrer">Anthropic ↗</a>
+        </div>
+        <h3>Anthropic calls automated R&amp;D risk uncertain and delays pretraining to January</h3>
+        <p>Anthropic updated its August risk report on December 11. It now rates the catastrophic risk from automating AI R&amp;D as "uncertain", up from "low".</p>
+        <p>By that it means it can no longer confidently call the risk low, while "medium" or "high" would overstate the evidence. Alignment risk stays "low" but has risen since August; the August rating was also "low", while the evidence then pointed to "very low". The change is not tied to a specific incident.</p>
+        <p>Security is one reason. Anthropic says no frontier developer can currently stop a well-resourced attacker from stealing model weights. Capability is the other: models occasionally produce an end-to-end improvement that is good enough to use in production.</p>
+        <p>The company has delayed pretraining for its next frontier model until January, to improve weight security and alignment, and will delay it further if progress falls short. Smaller R&amp;D, experimental pretraining runs and post-training of existing base models continue. Anthropic is also testing a 14-day waiting period before a new frontier model is used for capabilities research.</p>
+        <p class="why"><b>Why it matters</b>"Uncertain" is a new risk tier: the evidence is not strong enough to conclude. For safety evaluators, the useful part is how Anthropic writes subjective judgment into the report: which metrics are missing, who signs off, and what conditions trigger another delay. January is the first testable checkpoint. A second delay would signal that weight security or alignment review did not pass. Watch whether the 14-day rule becomes an industry norm.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/11 15:36</span>
+          <a class="src" href="http://www.jl.xinhuanet.com/20261211/c7da0b96a0704276af82bbbc04d1eb30/c.html" target="_blank" rel="noopener noreferrer">Xinhua ↗</a>
+        </div>
+        <h3>Changchun bets on cold-weather robots, with -30°C tests and a standards play</h3>
+        <p>On December 10, the Changchun Jingyue high-tech zone signed an agreement with Agibot, Henggong Precision and Aumovio Group to build two bases and four centres for embodied AI.</p>
+        <p>The bases cover pilot manufacturing and training; the centres cover scenario design, validation, testing and standards. The partners also plan a cold-weather embodied AI factory called Worken.</p>
+        <p>Agibot brings full-stack technology and mass production. Henggong will build capacity for complete robots and joint modules; Aumovio brings automotive-grade validation sites and a global manufacturing network. Xinhua reports that Agibot shipped 8,400 humanoid robots in the first half of 2026, 44% of the global total.</p>
+        <p>Agibot partner Wang Chuang says Changchun sits at 43 degrees north, where winter can reproduce long hot-cold cycles cheaply, for joint-material fatigue tests at minus 30°C, lubrication and sealing checks, and perception training on snow. The project targets northeast China, Russia and northern Europe.</p>
+        <p class="why"><b>Why it matters</b>Cold weather is not a demo scenario; it is a data moat. Low temperatures make lubrication, materials and control harder at the same time, and icy roads stretch the perception long tail. Whoever gets that data first is more likely to write the standard. Changchun is the first city in Agibot's national layout built around "standards definition", which suggests the company wants a market-entry qualification, not just a production line. Watch three numbers: continuous runtime at minus 30°C, human takeover rates on snow, and when a draft standard appears.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/11 10:08</span>
+          <a class="src" href="https://m-en.yna.co.kr/view/RPR20261211004900353" target="_blank" rel="noopener noreferrer">PR Newswire / Yonhap ↗</a>
+        </div>
+        <h3>Ti5 runs all 10 joint lines, one module every 90 seconds and 60% cheaper</h3>
+        <p>A December 11 press release says all 10 of Ti5 Robot's automated joint-module assembly lines are in production. Each line completes a module every 90 seconds, with assembly and inspection handled inline.</p>
+        <p>The plant covers 80,000 square metres and runs more than 1,000 machining and assembly machines. Precision parts, motors, modules and complete robots are made on one site. Ti5 says making components in-house cuts the cost of a complete module by more than 60% versus buying them.</p>
+        <p>Every module is tested before it ships and can be traced down to its bolts. Complete robots also go through a 24-hour endurance run. Custom prototypes take a month; mass production takes three.</p>
+        <p>The portfolio has two lines. Lite-1 comes in five sizes with 40–80mm outer diameters and is up to 22.5% shorter axially than the previous generation. Core-1 has six models from 40–120mm, with cost and price both 60% below the Pro-2 series.</p>
+        <p class="why"><b>Why it matters</b>Joints are where humanoid cost concentrates. A McKinsey analysis in April put actuators at 40–60% of the bill of materials, so a 90-second cycle and a 60% cost cut change the price of the whole robot. The hard part is not a cheap single unit but batch consistency: how many of 10,000 modules land in the same torque and backlash band. Stress three numbers: first-pass yield, MTBF, and downtime per changeover.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/11 13:03</span>
+          <a class="src" href="https://theedgemalaysia.com/node/829335" target="_blank" rel="noopener noreferrer">The Edge Malaysia ↗</a>
+        </div>
+        <h3>Nvidia reviews Taiwan shipments and warns of material export fines</h3>
+        <p>Nvidia says in its latest quarterly filing that it is reviewing "certain Taiwan deliveries of controlled products involving one customer" for compliance with US export rules.</p>
+        <p>If the company finds a violation, it will self-report and could face fines. Nvidia writes that penalties related to the matter are "reasonably possible" and "could be material".</p>
+        <p>Taiwan's Ministry of Economic Affairs said on December 10 that it was contacting Nvidia and that the company should explain the circumstances. The ministry said the case may be linked to reports that AI servers from a Taiwanese company were transshipped to mainland China through a third location.</p>
+        <p>Gigabyte says it is investigating whether a server rack with Nvidia chips, reportedly found in China, is the one it shipped to a Malaysian customer in 2025. Gigabyte says it has not received concerns from Nvidia and has not been notified that it is under investigation.</p>
+        <p class="why"><b>Why it matters</b>Export controls are shifting from whether a chip is sold to who buys it and where it ends up. Nvidia may have to book a provision for fines, while Taiwanese manufacturers must prove the final destination of every server. For buyers, GPU risk is no longer just price and lead time; a compliance review can interrupt supply. Watch three numbers: the size of any provision, the share of shipments tied to the customer, and the conclusion of Taiwan's inquiry.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/11 09:31</span>
+          <a class="src" href="https://biz.heraldcorp.com/article/10966781" target="_blank" rel="noopener noreferrer">The Herald Business ↗</a>
+        </div>
+        <h3>Reuters says DeepSeek targets a $250B valuation and a February Shanghai filing</h3>
+        <p>Reuters reported that DeepSeek plans to file for a Shanghai listing by early February, targeting a valuation of about $250 billion, according to two people familiar with the matter.</p>
+        <p>That is nearly three times the $90 billion valuation it reached in October and about five times the $52.6 billion it held in June. The October round raised more than 100 billion yuan.</p>
+        <p>At the target valuation, the listing would be the largest by market value on mainland Chinese exchanges, above memory maker CXMT, which was valued at about $86.6 billion when it listed in July after raising 57.9 billion yuan.</p>
+        <p>The report says DeepSeek is expanding data-centre capacity and continuing to develop open-weight models. It has government support, and Tencent is an investor. The valuation and timetable come from unnamed sources; DeepSeek has not publicly confirmed them.</p>
+        <p class="why"><b>Why it matters</b>The number puts the open-weight strategy into a public-market valuation framework. A $250 billion tag implies spending on compute, enterprise customers and model iteration, not current API revenue. The prospectus should be read for three figures: revenue, gross margin and compute commitments for the next two years. Commitments that are too heavy would let capex eat the IPO proceeds; commitments that are too light could slow the next model.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between December 11, 08:00 and December 12, 08:00 (Beijing time): 8 stories. Compiled at 12/12 08:00.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 047 · 24h window · Generated 2026-12-12 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">Daily</a>
+        <a href="../../library/index.html">Library</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

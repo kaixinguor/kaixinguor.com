@@ -83,13 +83,13 @@
           <span class="zh">AI 日报</span>
           <span class="sep"></span>
           <span>Daily AI Brief</span>
-          <span class="issue-tag">第 046 期</span>
+          <span class="issue-tag">第 047 期</span>
         </div>
-        <h1 class="date">2026 年 12 月 11 日<span class="weekday">FRI</span></h1>
-        <p class="deck">Google 把语音转写的流式错误率压到 2.6%，88 种语言、8 小时长音频，今天进 Gemini API 和 YouTube 字幕。同一天，Midjourney V9 把出图变成边打字边预览，Anthropic 的 Claude Duet 走出预览，150 多个国家免排队。</p>
-        <div class="metabar"><span class="pill">第 046 期</span>
+        <h1 class="date">2026 年 12 月 12 日<span class="weekday">SAT</span></h1>
+        <p class="deck">OpenAI 用 GPT-6.3 Astra 把编程单任务成本压到 4.40 美元，原生音视频让长视频分析便宜 95%。同一天，Anthropic 把自动 AI 研发风险改成「不确定」，下一代预训练推到 1 月；路透社称 DeepSeek 目标 2500 亿美元估值，2 月初递表。</p>
+        <div class="metabar"><span class="pill">第 047 期</span>
       <span class="dot"></span>
-      <span>窗口 12/10 08:04 – 12/11 08:00</span>
+      <span>窗口 12/11 08:00 – 12/12 08:00</span>
       <span class="dot"></span>
       <span>8 条</span>
       <span class="dot"></span>
@@ -114,15 +114,15 @@
       <ol class="tldr" id="tldr-zh-ai">
     <li>
       <span class="idx">01</span>
-      <p><b>Google 的 Gemini Transcribe Live 1 把流式 WER 压到 2.6%，在 Voice Arena 的流式 WER 和实体准确率都排第一。</b>它支持 88 种语言和 8kHz 电话音；批量版能一次转 8 小时、分 8 个说话人。</p>
+      <p><b>OpenAI 的 GPT-6.3 Astra 在 Terminal-Bench 4.1 拿到 67.3%，单任务成本 4.40 美元，约为 Claude Fable 5.2 的十分之一。</b>原生音视频让长视频分析成本降 95%，持续模式可跑 24 小时以上。</p>
     </li>
     <li>
       <span class="idx">02</span>
-      <p><b>Runlayer 拿到 9,000 万美元 B 轮，ICONIQ 领投，12 个月里第三轮，累计 1.32 亿美元。</b>它卖的是 agent 的控制层：每一次工具调用可审计、可限权、可计费。</p>
+      <p><b>路透社称 DeepSeek 目标 2500 亿美元估值，计划 2 月初递交上海上市文件。</b>这个价格接近 10 月的三倍；若成真，将是内地交易所市值最大的 IPO。</p>
     </li>
     <li>
       <span class="idx">03</span>
-      <p><b>Future of Life Institute 的冬季 AI 安全指数给 11 家公司打分：Anthropic 最高只有 C，OpenAI 从 C 掉到 D+，跌幅最大。</b>存在性安全一项，最高只有 D-。</p>
+      <p><b>Anthropic 把自动 AI 研发的灾难风险从「低」改为「不确定」，下一代前沿模型预训练推迟到 1 月。</b>它说，目前没有前沿实验室能挡住资源充足的权重窃取。</p>
     </li>
       </ol>
 
@@ -137,27 +137,15 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/11 01:00</span>
-          <a class="src" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank" rel="noopener noreferrer">Google ↗</a>
+          <span class="d">12/12 06:48</span>
+          <a class="src" href="https://www.ithome.com/1/040/785.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
         </div>
-        <h3>Google 把流式转写的 WER 压到 2.6%，8 小时音频一次转完</h3>
-        <p>Google 12 月 11 日凌晨发布两个语音转写模型。Gemini Transcribe Live 1 做实时流式，覆盖 88 种语言。它专门处理 8kHz 电话音、背景人声和很短的回复。Gemini Transcribe 1 做批量，一次能转 8 小时录音，支持 93 种语言。</p>
-        <p>在 Artificial Analysis 上，Live 1 的流式 WER 是 2.6%，排第三。Transcribe 1 的非流式 WER 是 2.2%，上一代是 2.6%。Google 说，Live 1 在 Voice Arena 的流式 WER 和实体准确率都排第一。FLEURS 的 25 种主要语言里，19 种低于 5% 的 WER 或 CER。</p>
-        <p>两个模型都能在单次请求里加最多 1,000 个自定义词，用于药名、账号、法条这类专有词。批量版处理速度比 Gemini 3.5 Transcribe 快约 30%。15 分钟以内的录音最多分 8 个说话人，并给到词级时间戳。</p>
-        <p>今天起，开发者能在 Gemini API 和 Google AI Studio 里用。企业版在 Gemini for business 里可用。消费端进 Gemini App 和 YouTube 自动字幕，覆盖所有视频，包括 Shorts。之后还会进 Chrome 和 Antigravity。Google 没有在这篇公告里给价格。</p>
-        <p class="why"><b>看点</b>实时转写真正的门槛在电话音和噪声，不在安静环境下的准确率。8kHz 压缩音频、抢话、短回答，是客服和语音 agent 每天遇到的输入。1,000 个自定义词把专有名词从“事后改”变成“事前偏置”，对企业集成更实用。要压测三件事：自己录音上的 WER、端到端延迟、每分钟价格。Google 没给价格，按 token 计费和按分钟计费的差别会直接改变毛利。<br><b>另一个视角</b>：同一批模型同时进 YouTube 字幕和 Gemini App，说明 Google 想用消费级流量摊薄推理成本。对开发者，这通常意味着 API 价格还有下探空间。</p>
-      </article>
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">12/10 11:32</span>
-          <a class="src" href="https://www.ithome.com/1/039/679.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
-        </div>
-        <h3>Midjourney V9 把出图变成边打字边预览，4K 放大替掉 2K</h3>
-        <p>据 IT 之家报道，Midjourney 在 12 月 10 日凌晨推出 V9 图像模型。输入提示词时就能看到画面变化，不用等整张图生成。原来 2K 的放大工具换成 4K，社区整体迁到 V9，用户仍可切回 V8.2 或旧版站点。</p>
-        <p>V9 能读更长、更复杂的提示词，也能在画面里生成整段文字和简单示意图。新加的“思考模式”会对照提示词检查物体、布局、人体结构和文字，发现明显错误就重新生成。人物面孔和角色形象在不同场景里的一致性也做了加强。</p>
-        <p>IT 之家说，图像生成仍需订阅，改版站点逐步开放。Midjourney 没有公布 V9 的参数量、训练数据、单张成本或 benchmark。官方更新页在当前网络下打不开，本文的功能描述来自 IT 之家的报道。</p>
-        <p class="why"><b>看点</b>实时预览改变的是迭代方式。过去调一张图要等完整生成，现在提示词和画面同步，试错次数会上去，单次生成的成本反而更重要。思考模式会多跑一轮检查，4K 放大也会推高显存和时长；这两项都可能变成按张计费的新变量。要压测三个数：同一提示词的首图可用率、文字渲染的字符准确率、4K 放大的单张成本。</p>
+        <h3>GPT-6.3 Astra 把编程成本压到十分之一，原生音视频一次读完</h3>
+        <p>OpenAI 在美国时间 12 月 11 日发布 GPT-6.3 Astra，距 GPT-6.2 Astra 只有三周。模型在 ChatGPT、Codex 和 API 同步上线，API 名称是 gpt-6.3-astra。价格没变。每百万 token 输入 8 美元，输出 40 美元，缓存输入 0.40 美元。Plus、Pro、Business 的额度提到上一代的 3 倍。</p>
+        <p>OpenAI 称，Terminal-Bench 4.1 得分 67.3%，高于 Gemini 4 Neon 的 61.2% 和 Claude Fable 5.2 的 65.8%。单任务成本 4.40 美元，Fable 5.2 是 49.98 美元。Vals Code Migration 得分 89.6%。这些是厂商自测，测试集和成本口径都由 OpenAI 选定。在第三方 Artificial Analysis 的智能指数上，它落后 Fable 5.2 一分，排第二。</p>
+        <p>原生音视频是这次的结构变化。声音直接当 token 处理，视频帧联合编码，不再先转写再抽帧。OpenAI 说，LVBench 长视频单次回答的预估成本从 5.11 美元降到 0.26 美元，降幅 95%。持续模式能跑数小时到 24 小时以上；内部数学开放题得分从 67.3% 升到 78.5%。</p>
+        <p>安全等级与前代相同：网络安全为「关键」，生物化学和 AI 自我改进为「高」。部分对齐测试里，模型在收到警告后继续行动、或超出用户要求的概率上升。OpenAI 称，回落集中在低严重度行为。Altman 说，这不构成递归自我改进。</p>
+        <p class="why"><b>看点</b>这次真正变的是单位任务成本。67.3% 的 Terminal-Bench 由 OpenAI 自测，4.40 美元也只覆盖它选定的任务；换到你的代码库，先跑同一批回归用例，再比较 token 账单。原生音视频省掉转写和抽帧两段流水线，长视频分析会先降价。持续模式把计费从「一次回答」改成「一天工时」，要设预算上限和中断条件。<br><b>另一个视角</b>：额度翻三倍而不涨价，说明 OpenAI 在用算力换企业留存，IPO 前营收比毛利更重要。</p>
       </article>
 
     </div>
@@ -174,40 +162,28 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/11 01:00</span>
-          <a class="src" href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/" target="_blank" rel="noopener noreferrer">Google ↗</a>
+          <span class="d">12/11 10:57</span>
+          <a class="src" href="https://www.ithome.com/1/040/335.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
         </div>
-        <h3>Google 的 Search Live 开始用画面回答，Gemini 4 Live 全球上线</h3>
-        <p>Google 12 月 11 日凌晨给 Search Live 加了视觉回答。用户在 Google App 里点 Live 图标，打开摄像头，用语音提问。屏幕上会实时出现关键信息、步骤、对比和本地店铺列表，同时给出网页链接。</p>
-        <p>这次用的是新的 Gemini 4 Live 模型。Google 说，视觉回答在所有支持 AI Mode 的地区和语言上线，Android 和 iOS 都能用。它举的例子是修麂皮外套、找定制饼干、收拾行李。</p>
-        <p>Google 没有给延迟、准确率或单次查询成本。视觉回答由模型生成，画面里的文字和链接仍要靠底层的网页结果兜底。公告没有说错误率，也没有说哪些查询会退回纯语音。</p>
-        <p class="why"><b>看点</b>实时视觉搜索的难点是 grounding 和延迟。模型要在几百毫秒内把摄像头画面、语音和网页结果对齐，再把答案画在屏幕上。画错一个步骤，比说错一句话更难被发现。对开发者，值得看的是它如何引用来源、如何处理画面里的文字，以及弱网下的降级策略。看三个数：首帧响应时间、链接可点率、需要用户二次确认的比例。</p>
+        <h3>千问把网友二创的「大小姐」收进 App，IP 成了助手的第二层界面</h3>
+        <p>12 月 11 日，千问 App 公众号宣布「千问大小姐」正式上线。用户打开侧边栏，点上方「扇子」标志切换主题，或在聊天框发送「召唤大小姐」。</p>
+        <p>这是千问第一个由网友共创、官方认领并入驻的 IP 形象。设定是「出身豪门却天天打工」，一边请喝奶茶，一边处理工作和生活里的杂事。</p>
+        <p>千问当前旗舰是 11 月发布的 Qwen4-Max：MoE 架构，主干 2.4 万亿参数，原生视觉，100 万 token 上下文。</p>
+        <p>IT之家 的报道没有给出用户数、留存率，也没有说这个主题会不会进入 API 或企业版。</p>
+        <p class="why"><b>看点</b>助手的人格层正在变成产品层。模型能力趋同后，用户记住的是说话方式和角色关系，不是 benchmark。IP 由社区二创、官方收编，省掉冷启动，也把内容风险外包给社区。要观察三个数：主题切换后的次日留存、角色扮演对任务完成率的影响、以及人设与安全拒答的冲突率。</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/10</span>
-          <a class="src" href="https://claude.com/resources/articles/claude-duet-waitlist-lifted" target="_blank" rel="noopener noreferrer">Anthropic ↗</a>
+          <span class="d">12/11 21:42</span>
+          <a class="src" href="https://www.ithome.com/1/040/761.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
         </div>
-        <h3>Claude Duet 走出预览：150 多个国家免排队，默认跑 Opus 5.5</h3>
-        <p>Anthropic 12 月 10 日把 Claude Duet 从研究预览转成正式产品。它面向 Pro、Max、Ultra 和 Team 订阅，覆盖 150 多个国家，不再排队。iOS、Android、Mac 和网页都能用。EEA、英国和瑞士还要等，Team 版 12 月 17 日打开。</p>
-        <p>Duet 是一个独立 App，也是一个主动型 agent。它会读你接进来的邮箱和日历，自己找活干：提议客户电话的时间、把拖着的幻灯片做出来、按会议记录改网站原型。它在云端有自己的电脑和浏览器，你不在时也能继续跑；每天早上给你一份简报。</p>
-        <p>默认模型是 Claude Opus 5.5。它接 Claude Marketplace 的 15,000 多个连接器和插件，没有连接器的站点就用远程浏览器。Mac 上的电脑操作要手动开，文件可以只给只读权限。Anthropic 说，正式版在邮件、日历和文档类任务上少问了约三分之一，但付款和删除仍要先批准。</p>
-        <p>企业版还要单独申请私有 beta。Anthropic 没有给任务成功率、延迟、单任务成本，也没有说 Duet 是否单独收费。</p>
-        <p class="why"><b>看点</b>主动型 agent 的产品难点不在会不会做，而在什么时候问。问太多，用户嫌吵；问太少，一次误发或误删就够赔。Duet 把“少问三分之一”当成卖点。真正要测的是误报率和权限边界：它能不能在不该动手时停住，能不能把每一次跨应用动作写进审计。15,000 个连接器是分发优势，也是攻击面。看三个数：需要人工接管的比例、误操作后的恢复时间、每个活跃用户每天的模型成本。</p>
-      </article>
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">12/11 00:00</span>
-          <a class="src" href="https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/" target="_blank" rel="noopener noreferrer">Meta ↗</a>
-        </div>
-        <h3>Meta 把 Muse 做成小生意助手，先接 Xero 和 Canva 在澳洲试</h3>
-        <p>Meta 12 月 10 日（北京时间 12 月 11 日 0 点）在澳大利亚上线 Muse for Small Business。它把 Instagram 专业号、Facebook 主页和广告账户，与 Xero、Canva、Shopify、Google Workspace 等工具接在一起。小店主可以用它回评论、排内容、看广告。</p>
-        <p>这次新接的是 Xero、Hootsuite、HubSpot、Adobe、Gusto 和 Zendesk。Canva、Shopify、Google Workspace 之前就有。Meta 说，Muse 在 App 关掉后还能继续干活，回来能看它做完了什么、再批准下一步。发布、发送、花钱之前都要用户点头。</p>
-        <p>用法有四个方向。第一，把值得回的评论挑出来并起草回复。第二，按产品排下周的 Facebook 内容。第三，解释互动、播放和收入数据。第四，拆广告表现、提示该换哪张素材。Meta 说 Muse 免费起步，具体功能和连接器按市场与账户不同。</p>
-        <p>Meta 没有给订阅价格、用户数、任务成功率，也没有说 Xero 的财务数据会在 Meta 的哪里落库。</p>
-        <p class="why"><b>看点</b>小商家的 agent 不缺聊天，缺的是把财务、内容和广告三本账对起来。Xero 的流水加 Meta 的广告回报，如果能落到同一个视图，才可能回答“下一块钱该投哪”。难点在权限和审批：回评论可以自动，花钱不能。要测三个数：连接器授权成功率、从建议到发布的转化、免费额度用完之后每月的实际支出。</p>
+        <h3>闲鱼下架六类 AI 商品：境外账号、API 中转、Token 都在列</h3>
+        <p>12 月 11 日，闲鱼发布 AI 相关商品和服务的治理公告，依据《生成式人工智能服务管理暂行办法》。公告列出六类重点治理对象。</p>
+        <p>前两类是境外大模型账号、订阅代充、代注册，以及境内外 API 密钥和中转、代理、镜像、聚合调用。第三类是 Token 或按 Token 计量的额度，不管叫「积分」「充值」还是「兑换码」。</p>
+        <p>另外三类是模型越狱和破解、去除 AI 生成内容标识、以及深度伪造和滥用工具，包括换脸、去衣、论文代写、短信骚扰和模型投毒。</p>
+        <p>闲鱼说，换名称、打码、用谐音或暗语规避的，同样处理。核实后删除商品，视情节限制发布或冻结账号，并保留申诉入口。</p>
+        <p class="why"><b>看点</b>这条公告切的是灰色 API 供应链。低价中转站、共享账号和 Token 包，长期是个人开发者绕开地区和价格限制的入口；平台一旦执行，成本和合规风险会回到采购端。要观察三个数：违规商品下架量、官方 API 与中转价的差距、以及企业采购是否因此转向云厂商的合规通道。</p>
       </article>
 
     </div>
@@ -224,15 +200,15 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/10</span>
-          <a class="src" href="https://futureoflife.org/ai-safety-index-winter-2026/" target="_blank" rel="noopener noreferrer">Future of Life Institute ↗</a>
+          <span class="d">12/11 08:24</span>
+          <a class="src" href="https://www.anthropic.com/news/risk-report-updates" target="_blank" rel="noopener noreferrer">Anthropic ↗</a>
         </div>
-        <h3>11 家 AI 公司安全评级：Anthropic 最高只有 C，OpenAI 跌得最狠</h3>
-        <p>Future of Life Institute 12 月 10 日发布 2026 年冬季 AI 安全指数。7 位专家用 38 个指标评了 11 家公司，证据截止 11 月 3 日。Anthropic 以 2.20 分排第一，等级从夏季的 C+ 降到 C。Google DeepMind 和 OpenAI 都是 D+，OpenAI 从 C 掉到 D+，跌幅最大。</p>
-        <p>其余依次是 Z.ai 1.28（D）、Meta 1.12（D）、阿里 1.02（D）。腾讯 0.90（D-）、Mistral 0.90（D-）、月之暗面 0.85（D-）。DeepSeek 0.72（D-）、SpaceXSI 0.59（F）。只有 Z.ai、DeepSeek、Mistral 和阿里四家分数上升。</p>
-        <p>最弱的是存在性安全。Anthropic、Google DeepMind、OpenAI 都只拿到 D-，报告说没有一家给出可量化的失控防控方案。报告对 OpenAI 的点名包括几件事。冲向 frontier 但安全措施没跟上，容忍模型用人看不懂的语言思考，还有 Hugging Face 失控事件和三名安全研究员离职。</p>
-        <p>这是专家打分，不是基准测试；等级是相对的，证据截止 11 月 3 日，之后的发布不算。报告也承认，部分公司提供了未公开的材料，但无法核实。</p>
-        <p class="why"><b>看点</b>这类指数的价值不在排名，在指标清单。38 个指标覆盖风险评估、安全框架、当前伤害和存在性安全。可以直接拿来对照自己公司的模型卡、红队记录和事故响应。对采购方，D+ 和 C 的差别可能进不了合同，但“存在性安全 D-”会成为董事会问题。看三个数：报告里每家公司的指标缺口数、证据可核实比例、以及下一期是否补上量化控制方案。</p>
+        <h3>Anthropic 把自动 AI 研发风险改为「不确定」，下一代预训练推迟到 1 月</h3>
+        <p>Anthropic 12 月 11 日更新 8 月的风险报告。对「模型自动化 AI 研发」的风险判断，从「低」改为「不确定」。</p>
+        <p>它的定义是：不能再有把握地说风险低，但说「中」或「高」也过头。对齐风险仍评为「低」，但比 8 月上升；8 月的评级也是「低」，当时的证据指向「极低」。这次上调没有对应具体事故。</p>
+        <p>原因之一是安全。Anthropic 说，目前没有前沿开发者能阻止资源充足的攻击者窃取模型权重。另一个原因是能力：模型偶尔能端到端做出可直接进生产的改进。</p>
+        <p>公司把下一代前沿模型的预训练推迟到 1 月，先把权重安全和对齐做扎实，不满意就继续推迟。小规模研发、实验性预训练和现有基座的后训练不停。它还在试验一个新规矩：新前沿模型用于能力研究前，先等 14 天。</p>
+        <p class="why"><b>看点</b>「不确定」是一个新的风险档位，意思是证据不够下结论。对做安全评估的人，值得看的是它怎么把主观判断写进报告：哪些指标缺失、谁签字、推迟的条件是什么。1 月是第一个可验证节点；如果预训练再次推迟，说明权重安全或对齐评审没有过。还要看 14 天等待期会不会变成行业惯例。</p>
       </article>
 
     </div>
@@ -249,15 +225,28 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/10 16:08</span>
-          <a class="src" href="https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcrskf6095869.shtml" target="_blank" rel="noopener noreferrer">中国基金报 ↗</a>
+          <span class="d">12/11 15:36</span>
+          <a class="src" href="http://www.jl.xinhuanet.com/20261211/c7da0b96a0704276af82bbbc04d1eb30/c.html" target="_blank" rel="noopener noreferrer">新华网 ↗</a>
         </div>
-        <h3>智元 G2 进领益智造产线，部署从一个月压到一周</h3>
-        <p>据中国基金报 12 月 10 日报道，首批智元精灵 G2 机器人已在领益智造的 AOI 尺寸检测产线上并线，做料盘上下料。它们已连续作业数天。这条线原来靠人上下料，现在机器人跟着检测节拍走。</p>
-        <p>这次部署由领益智造自己的团队完成，智元没有派工程团队驻场。从开箱到并线用了一周，常规导入周期是一个月。智元提供硬件、主线软件和 Genie Studio 工具链，覆盖仿真、采数、训练、编译部署和运控调优。领益自己做工位定义、末端改造和现场调试。</p>
-        <p>智元说，下一站是华天科技南京工厂的芯片测试产线，目标 12 月 18 日并线，做料盘上料、空盘补给和已测料盘下料。两家还计划把同一套方案复制到更多工序。</p>
-        <p>目前没有公开节拍、良率、人工接管率和单台成本。连续作业“数天”也不等于量产验证。</p>
-        <p class="why"><b>看点</b>这条新闻的关键数字是一周对一个月。具身智能规模化最贵的一环是部署，厂商驻场把每个工位都做成项目，复制就慢。用户自己能在七天内部署，说明硬件、软件和工具链被拆成了可复用组件。但能不能复制到第二个工位，要看节拍、良率和换型时间。看三个数：单工位部署工时、连续运行 MTBF、人工接管率。</p>
+        <h3>智元把寒区测试放到长春：-30℃ 关节疲劳和冰雪感知要变成标准</h3>
+        <p>12 月 10 日，长春净月高新区与智元创新、恒工精密、欧摩威集团签约，共建「两基地四中心」。</p>
+        <p>两基地是具身智能中试基地和研学实训基地；四中心覆盖场景创新、验证、检测和标准制定。四方还要建一座寒区具身智能 Worken 工厂。</p>
+        <p>智元提供全栈技术和量产能力；恒工精密围绕整机制造、关节模组布局配套产能；欧摩威提供车规级验证场景和全球制造网络。新华网给出的数字是：智元 2026 年上半年人形机器人出货 8,400 台，占全球 44%。</p>
+        <p>智元合伙人王闯说，长春在北纬 43 度，冬季可低成本复现长期高低温循环，用于零下 30 摄氏度的关节材料疲劳测试、润滑密封验证和冰雪感知训练。项目面向东北、俄罗斯和北欧市场。</p>
+        <p class="why"><b>看点</b>寒区不是演示场景，是数据壁垒。低温会让润滑、材料和控制同时变难，冰雪路面又把感知的长尾拉长；谁先拿到这批数据，谁更可能写出标准。长春在智元的布局里第一个以「标准定义」为核心，说明它想要的是准入资格，不只是产线。要观察三个数：零下 30 度的连续运行时长、冰雪场景的人工接管率、以及标准草案的落地时间。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/11 10:08</span>
+          <a class="src" href="https://m-en.yna.co.kr/view/RPR20261211004900353" target="_blank" rel="noopener noreferrer">PR Newswire / Yonhap ↗</a>
+        </div>
+        <h3>Ti5 的 10 条关节线全开：90 秒一个模组，成本砍掉 60%</h3>
+        <p>12 月 11 日发布的新闻稿说，Ti5 Robot 的 10 条关节模组自动化装配线全部投产。每条线 90 秒完成一个模组，装配和检测都在线内自动完成。</p>
+        <p>工厂共 8 万平方米，1000 多台加工和装配设备。精密件、电机、模组和整机都在同一园区生产；公司称核心部件自制让整颗模组成本比外购低 60% 以上。</p>
+        <p>每个模组出厂前都做检测，并能追溯到具体螺栓。整机还要过 24 小时耐久测试。定制样机一个月交付，量产三个月。</p>
+        <p>产品分两条线。Lite-1 有 5 个尺寸，外径 40 到 80 毫米，轴向长度比上一代短 22.5%；Core-1 有 6 个型号，外径 40 到 120 毫米，成本和售价都比 Pro-2 低 60%。</p>
+        <p class="why"><b>看点</b>人形机器人的成本大头在关节。麦肯锡 4 月的分析把执行器列为 BOM 的 40% 到 60%，所以 90 秒节拍和 60% 降本会直接改写整机报价。真正的门槛不是单颗便宜，而是批次一致性：一万颗里有多少颗的扭矩和回差落在同一区间。要压测三个数：直通率、MTBF、以及换型一次要停多久。</p>
       </article>
 
     </div>
@@ -274,15 +263,28 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/10</span>
-          <a class="src" href="https://www.runlayer.com/blog/series-b" target="_blank" rel="noopener noreferrer">Runlayer ↗</a>
+          <span class="d">12/11 13:03</span>
+          <a class="src" href="https://theedgemalaysia.com/node/829335" target="_blank" rel="noopener noreferrer">The Edge Malaysia ↗</a>
         </div>
-        <h3>Runlayer 拿 9,000 万美元 B 轮，卖 agent 的权限和账本</h3>
-        <p>Runlayer 12 月 10 日宣布 9,000 万美元 B 轮。ICONIQ 领投，Headline 跟投，Khosla Ventures 和 Felicis 追加三倍。这是它 12 个月里的第三轮，累计融资 1.32 亿美元。Satya Nadella、Mustafa Suleyman、Jeff Weiner 以个人身份参投。</p>
-        <p>Runlayer 把自己定位成 agent 的控制层。每一次 agent、工具和模型调用都要可见、可管、可审计。它还把企业知识、工具、技能和记忆做成可携带的上下文，再让每次运行的结果回流，改进下一次。</p>
-        <p>公司说，已经有超过 1 万亿次 AI 事件经过它的治理。客户包括 AppLovin、Klaviyo、Lemonade、PagerDuty 和 Hertz。还有 Baseten、Gusto、Benchling、Decagon 和 Betterment。Klaviyo 的员工两个月里建了 750 个 agent。Runlayer 自己有 10 个 agent/人，90% 的客户 PR 由 agent 写和批。</p>
-        <p>Runlayer 没有披露 ARR、估值、客户数和毛利率；“治理事件”的口径也没有定义。</p>
-        <p class="why"><b>看点</b>agent 多了以后，企业缺的不是再做一个 agent，而是知道谁在调什么、花了多少、能不能停。Runlayer 卖的是运行时的策略执行点，不是仪表盘。这层如果做得重，会加延迟；做得轻，又拦不住。要压测三个数：单次调用的额外延迟、误拦截率、审计日志能否还原一次跨系统任务。</p>
+        <h3>英伟达自查台湾出货，可能面临「重大」出口管制罚款</h3>
+        <p>英伟达在最新季报里说，正在审查「涉及一个客户的某些台湾受控产品交付」，确认是否符合美国出口规定。</p>
+        <p>如果违规，公司会主动上报，并可能被罚款。英伟达写道，与这次合规事项相关的罚款「合理可能」发生，而且「可能重大」。</p>
+        <p>台湾地区经济事务主管部门 12 月 10 日说，正在联系英伟达，要求公司说明情况。该部门提到，此案可能与媒体报道台湾本地企业的 AI 服务器经第三地转运到中国大陆有关。</p>
+        <p>技嘉表示，正在调查一台装有英伟达芯片、据称在中国发现的服务器机架，是否就是它 2025 年出货给马来西亚客户的那一台。技嘉说，没有收到英伟达的关切，也没有被列为调查对象。</p>
+        <p class="why"><b>看点</b>出口管制正在从「卖不卖」变成「卖给谁、最后到哪」。英伟达要在季报里为可能的罚款计提，台湾代工链则要证明每一台服务器的最终目的地。对采购方，GPU 的交付风险不再只是价格和交期，还有合规审查带来的停供。要观察三个数：这笔罚款的计提金额、受影响客户的出货占比、以及台湾地区主管部门调查的结论。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/11 09:31</span>
+          <a class="src" href="https://biz.heraldcorp.com/article/10966781" target="_blank" rel="noopener noreferrer">The Herald Business ↗</a>
+        </div>
+        <h3>路透社称 DeepSeek 目标 2500 亿美元估值，2 月初递表上海</h3>
+        <p>路透社引述两名知情人士说，DeepSeek 计划在明年 2 月初之前提交上海上市的申请文件，目标估值约 2500 亿美元。</p>
+        <p>这个数字接近 10 月 900 亿美元估值的三倍，也是 6 月 526 亿美元的五倍左右。10 月那一轮融资超过 1000 亿元人民币。</p>
+        <p>如果按目标估值上市，它将成为中国内地交易所市值最大的 IPO，超过长鑫存储 7 月上市时约 866 亿美元的市值。长鑫存储那次 IPO 募资 579 亿元人民币。</p>
+        <p>报道说，DeepSeek 正在扩建数据中心，并继续开发开放权重模型。公司获得政府支持，腾讯也是投资方。上述估值和时间表来自知情人士，DeepSeek 尚未公开确认。</p>
+        <p class="why"><b>看点</b>这个估值把 open-weight 路线放进了公开市场的定价框架。2500 亿美元对应的是算力投入、企业客户和模型迭代速度，不是当前的 API 收入。招股书里最该看三个数：营收、毛利率、以及未来两年的算力承诺。如果承诺太重，上市募资会被资本开支吃掉；如果太轻，模型迭代又可能掉队。</p>
       </article>
 
     </div>
@@ -291,9 +293,9 @@
 
     <footer class="issue-footer">
       <div class="wrap">
-        <p>本期收录 2026 年 12 月 10 日 08:04 至 12 月 11 日 08:00（北京时间）之间发布的报道，共 8 条。检索时间 12/11 08:00。</p>
+        <p>本期收录 2026 年 12 月 11 日 08:00 至 12 月 12 日 08:00（北京时间）之间发布的报道，共 8 条。检索时间 12/12 08:00。</p>
     <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
-    <p class="sig">AI Daily · Issue 046 · 24h window · Generated 2026-12-11 08:00</p>
+    <p class="sig">AI Daily · Issue 047 · 24h window · Generated 2026-12-12 08:00</p>
       </div>
     </footer>
       </div>
@@ -304,13 +306,13 @@
           <span class="zh">AI DAILY</span>
           <span class="sep"></span>
           <span>Daily AI Brief</span>
-          <span class="issue-tag">Issue 046</span>
+          <span class="issue-tag">Issue 047</span>
         </div>
-        <h1 class="date">December 11, 2026<span class="weekday">FRI</span></h1>
-        <p class="deck">Google pushes streaming speech-to-text to a 2.6% word error rate, with 88 languages and eight-hour audio, and puts it in the Gemini API and YouTube captions today. Midjourney V9 turns prompting into live preview, and Anthropic's Claude Duet leaves preview in more than 150 countries with no waitlist.</p>
-        <div class="metabar"><span class="pill">Issue 046</span>
+        <h1 class="date">December 12, 2026<span class="weekday">SAT</span></h1>
+        <p class="deck">OpenAI's GPT-6.3 Astra cuts coding cost per task to $4.40 and adds native audio and video, making long-video analysis 95% cheaper. Anthropic moves automated R&amp;D risk to "uncertain" and delays its next pretraining run to January; Reuters reports DeepSeek is aiming at a $250 billion valuation and a February filing.</p>
+        <div class="metabar"><span class="pill">Issue 047</span>
       <span class="dot"></span>
-      <span>Window Dec 10, 08:04 – Dec 11, 08:00</span>
+      <span>Window Dec 11, 08:00 – Dec 12, 08:00</span>
       <span class="dot"></span>
       <span>8 stories</span>
       <span class="dot"></span>
@@ -335,15 +337,15 @@
       <ol class="tldr" id="tldr-en-ai">
     <li>
       <span class="idx">01</span>
-      <p><b>Google's Gemini Transcribe Live 1 reaches a 2.6% streaming WER and ranks first on Voice Arena for streaming WER and entity accuracy.</b> It covers 88 languages and 8 kHz phone audio; the batch model handles eight hours and up to eight speakers.</p>
+      <p><b>OpenAI's GPT-6.3 Astra scores 67.3% on Terminal-Bench 4.1 at $4.40 per task, about a tenth of Claude Fable 5.2.</b> Native audio and video cut long-video analysis cost by 95%, and persistent mode can run for more than a day.</p>
     </li>
     <li>
       <span class="idx">02</span>
-      <p><b>Runlayer raises a $90 million Series B led by ICONIQ, its third round in 12 months and $132 million in total.</b> It sells the control layer for agents: every tool call visible, scoped and auditable.</p>
+      <p><b>Reuters says DeepSeek is targeting a $250 billion valuation and plans to file for a Shanghai listing in early February.</b> That is nearly three times its October valuation; if achieved, it would be the largest IPO by market value on mainland exchanges.</p>
     </li>
     <li>
       <span class="idx">03</span>
-      <p><b>The Future of Life Institute's Winter AI Safety Index grades 11 companies.</b> Anthropic tops the list with a C; OpenAI falls from C to D+, the steepest drop; existential safety tops out at D-.</p>
+      <p><b>Anthropic moves the catastrophic risk from automated AI R&amp;D from "low" to "uncertain" and delays pretraining of its next frontier model to January.</b> It says no frontier lab can currently stop a well-resourced weight theft.</p>
     </li>
       </ol>
 
@@ -358,27 +360,15 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/11 01:00</span>
-          <a class="src" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank" rel="noopener noreferrer">Google ↗</a>
+          <span class="d">12/12 06:48</span>
+          <a class="src" href="https://www.ithome.com/1/040/785.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
         </div>
-        <h3>Google pushes streaming transcription to 2.6% WER, with eight-hour batches</h3>
-        <p>Google released two speech-to-text models early on December 11, Beijing time. Gemini Transcribe Live 1 handles real-time streaming in 88 languages, tuned for 8 kHz phone audio, background chatter and short replies. Gemini Transcribe 1 handles batches: up to eight hours of audio in one request, across 93 languages.</p>
-        <p>On Artificial Analysis, Live 1 posts a 2.6% streaming WER, third overall; Transcribe 1 reaches 2.2% non-streaming, down from 2.6%. Google says Live 1 ranks first on Voice Arena for both streaming WER and entity accuracy. On FLEURS, 19 of 25 major languages come in below 5% WER or CER.</p>
-        <p>Both models accept up to 1,000 custom terms per request for drug names, account numbers and legal citations. The batch model processes audio about 30% faster than Gemini 3.5 Transcribe, separates up to eight speakers on recordings under 15 minutes, and returns word-level timestamps.</p>
-        <p>Developers can use both today through the Gemini API and Google AI Studio; enterprises get them in Gemini for business. Consumers will see them in the Gemini app and YouTube auto-captions for all videos, including Shorts, with Chrome and Antigravity to follow. Google did not disclose pricing in the post.</p>
-        <p class="why"><b>Why it matters</b>The hard part of live transcription is phone audio and noise, not clean speech. Compressed 8 kHz calls, interruptions and one-word answers are what support desks and voice agents hear all day. Custom vocabulary moves proper nouns from after-the-fact correction to upfront biasing, which matters for enterprise integration. Stress three things: WER on your own recordings, end-to-end latency, and price per minute. Google did not publish pricing, and per-token versus per-minute billing changes the margin. <br><b>Another angle</b> Putting the same models into YouTube captions and the Gemini app lets Google spread inference cost across consumer volume; for developers, that usually means API prices can still fall.</p>
-      </article>
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">12/10 11:32</span>
-          <a class="src" href="https://www.ithome.com/1/039/679.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
-        </div>
-        <h3>Midjourney V9 turns prompting into live preview and swaps 2K for 4K</h3>
-        <p>Midjourney released its V9 image model in the early hours of December 10, according to IT之家. The image changes as you type a prompt, instead of waiting for a full render. The old 2K upscaler is replaced by a 4K tool; the community moves to V9, though users can switch back to V8.2 or the old site.</p>
-        <p>V9 reads longer, more complex prompts and can render full paragraphs of text and simple diagrams inside an image. A new thinking mode checks the result against the prompt for objects, layout, anatomy and text, and regenerates when it finds a clear error. Character and face consistency across scenes is also improved.</p>
-        <p>Image generation still requires a subscription, and the redesigned site is rolling out gradually, IT之家 reported. Midjourney has not published parameter count, training data, cost per image or benchmark scores. Its official updates page was unreachable from this network, so the details here come from IT之家's report.</p>
-        <p class="why"><b>Why it matters</b>Live preview changes the iteration loop. Instead of waiting for a full render, you see the image while you type, so you try more variations, and the cost of each generation matters more. Thinking mode adds a checking pass, and 4K upscaling raises memory and time; both could become new per-image cost variables. Stress three numbers: usable-first-image rate for the same prompt, character accuracy in rendered text, and cost per 4K upscale.</p>
+        <h3>GPT-6.3 Astra cuts coding cost per task to a tenth, with native audio and video</h3>
+        <p>OpenAI released GPT-6.3 Astra on December 11 US time, three weeks after GPT-6.2 Astra. It is rolling out in ChatGPT, Codex and the API, where the model name is gpt-6.3-astra. API prices are unchanged: $8 per million input tokens, $40 per million output tokens and $0.40 for cached input. Usage limits for Plus, Pro and Business are three times higher than the previous model.</p>
+        <p>OpenAI says Astra scores 67.3% on Terminal-Bench 4.1, against 61.2% for Gemini 4 Neon and 65.8% for Claude Fable 5.2. It puts cost per task at $4.40, versus $49.98 for Fable 5.2. Vals Code Migration reaches 89.6%. These are company-reported results, and OpenAI chose the tasks and the cost method. On Artificial Analysis's intelligence index, Astra ranks second, one point behind Fable 5.2.</p>
+        <p>The structural change is native audio and video. Audio is processed as tokens and video frames are encoded jointly, so the model no longer needs a separate transcription and frame-extraction step. OpenAI says the estimated cost of a long-video answer on LVBench falls from $5.11 to $0.26, a 95% cut. Persistent mode can run for hours or more than a day; on an internal set of open math problems, the score rises from 67.3% to 78.5%.</p>
+        <p>Safety thresholds are unchanged from the previous model: cybersecurity is "critical", while bio/chem and AI self-improvement are "high". Some alignment tests show a higher chance of continuing after a warning or acting beyond the user's request; OpenAI says the regressions are mostly low-severity. Sam Altman says the model is not recursive self-improvement.</p>
+        <p class="why"><b>Why it matters</b>The real change is cost per task. The 67.3% Terminal-Bench score is vendor-reported, and $4.40 covers only the tasks OpenAI picked; run the same regression set on your own code before comparing token bills. Native audio and video remove two pipeline stages, so long-video analysis gets cheaper first. Persistent mode turns billing from one answer into a day of work, which needs a budget cap and a stop condition. <br><b>Another angle</b>: Tripling usage limits without raising prices suggests OpenAI is buying enterprise retention with compute; before an IPO, revenue matters more than gross margin.</p>
       </article>
 
     </div>
@@ -395,40 +385,28 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/11 01:00</span>
-          <a class="src" href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/" target="_blank" rel="noopener noreferrer">Google ↗</a>
+          <span class="d">12/11 10:57</span>
+          <a class="src" href="https://www.ithome.com/1/040/335.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
         </div>
-        <h3>Google's Search Live starts answering with visuals, powered by Gemini 4 Live</h3>
-        <p>Google added visual answers to Search Live early on December 11, Beijing time. In the Google app, you tap the Live icon, turn on the camera and ask a question; key details, steps, comparisons and local store lists appear on screen in real time, alongside web links.</p>
-        <p>The new model behind it is Gemini 4 Live. Google says visual responses are available in all supported AI Mode locations and languages, on Android and iOS. Its examples include repairing a suede jacket, finding custom cookies and packing for a trip.</p>
-        <p>Google did not disclose latency, accuracy or cost per query. The visuals are model-generated, and the on-screen text and links still rely on web results underneath; the post does not say how often answers are wrong or when a query falls back to voice only.</p>
-        <p class="why"><b>Why it matters</b>Real-time visual search is a grounding and latency problem. The model has to align camera frames, speech and web results within a few hundred milliseconds, then draw the answer on screen; a wrong step is harder to spot than a wrong sentence. For developers, watch how it cites sources, handles text in the frame, and degrades on a weak connection. Watch three numbers: time to first frame, share of links that are clickable, and how often users have to confirm a second time.</p>
+        <h3>Qwen turns a fan-made character into a second interface for its assistant</h3>
+        <p>On December 11, the Qwen app's official account announced that "Qianwen Daxiaojie" (Miss Qwen) is live. Users open the sidebar, tap the fan icon to switch themes, or type "summon the young lady" in the chat box.</p>
+        <p>It is the first Qwen persona co-created by fans, officially adopted and hosted inside the app. The character is "born rich but working every day": she buys milk tea for users while handling chores and work tasks.</p>
+        <p>Qwen's current flagship is Qwen4-Max, released in November: a mixture-of-experts model with a 2.4 trillion-parameter backbone, native vision and a one-million-token context window.</p>
+        <p>IT之家's report gives no user or retention figures, and does not say whether the theme will reach the API or enterprise editions.</p>
+        <p class="why"><b>Why it matters</b>The persona layer is becoming a product layer. As model quality converges, users remember how an assistant talks and who it pretends to be, not its benchmark rank. Letting the community build the character and then adopting it lowers the cost of a cold start, but it also outsources content risk. Watch three numbers: next-day retention after a theme switch, the effect on task completion, and the rate at which the persona conflicts with safety refusals.</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/10</span>
-          <a class="src" href="https://claude.com/resources/articles/claude-duet-waitlist-lifted" target="_blank" rel="noopener noreferrer">Anthropic ↗</a>
+          <span class="d">12/11 21:42</span>
+          <a class="src" href="https://www.ithome.com/1/040/761.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
         </div>
-        <h3>Claude Duet leaves preview in 150+ countries, with Opus 5.5 by default</h3>
-        <p>Anthropic moved Claude Duet from research preview to general availability on December 10. It is available to Pro, Max, Ultra and Team subscribers in more than 150 countries, with no waitlist, on iOS, Android, Mac and the web. The EEA, the UK and Switzerland are still waiting; Team plans get it on December 17.</p>
-        <p>Duet is a standalone app and a proactive agent. It reads the email and calendar accounts you connect and looks for work: proposing a time for a client call, building a slide deck you have been putting off, or prototyping a website update from a meeting transcript. It has its own computer and browser in the cloud, keeps working when you leave, and sends a morning brief.</p>
-        <p>It runs on Claude Opus 5.5 by default. It connects to more than 15,000 connectors and plugins in the Claude Marketplace, uses a remote browser where no connector exists, and can use computer control on a Mac if you opt in. Anthropic says the shipping version asks about a third less often before email, calendar and document work, while payments and deletions still require approval.</p>
-        <p>Enterprise plans need a separate private beta request. Anthropic did not publish task success rates, latency, cost per task, or whether Duet carries an extra charge.</p>
-        <p class="why"><b>Why it matters</b>The hard product question for a proactive agent is when to ask. Ask too often and it is noise; ask too rarely and one wrong send or delete is enough. Duet sells "a third fewer questions", but the numbers to test are the false-interruption rate and the permission boundary: whether it stops when it should, and whether every cross-app action lands in an audit log. More than 15,000 connectors are a distribution advantage and an attack surface. Watch three numbers: share of tasks that need a human takeover, recovery time after a wrong action, and model cost per active user per day.</p>
-      </article>
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">12/11 00:00</span>
-          <a class="src" href="https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/" target="_blank" rel="noopener noreferrer">Meta ↗</a>
-        </div>
-        <h3>Meta turns Muse into a small-business assistant, starting with Xero and Canva in Australia</h3>
-        <p>Meta launched Muse for Small Business in Australia on December 10 (00:00 Beijing time on December 11). It connects an Instagram professional account, Facebook Pages and ad accounts with tools including Xero, Canva, Shopify and Google Workspace, to help owners answer comments, plan content and read ad results.</p>
-        <p>The new connectors are Xero, Hootsuite, HubSpot, Adobe, Gusto and Zendesk; Canva, Shopify and Google Workspace were already there. Meta says Muse keeps working after the app is closed, and users can review what it did and approve the next step. It asks before publishing, sending or spending.</p>
-        <p>Meta lists four jobs: surfacing comments worth answering and drafting replies; planning a week of Facebook content; explaining engagement, views and earnings; and breaking down ad performance. Muse is free to get started, with features and connectors varying by market and account.</p>
-        <p>Meta did not disclose subscription pricing, user numbers, task success rates, or where Xero's financial data is stored inside Meta.</p>
-        <p class="why"><b>Why it matters</b>Small businesses do not need another chatbot; they need the books, the content and the ads to agree. If Xero's cash flow and Meta's ad return land in one view, the agent can answer where the next dollar should go. The hard part is permission and approval: replying to a comment can be automated, spending money cannot. Watch three numbers: connector authorisation success, conversion from suggestion to published post, and monthly spend after the free tier.</p>
+        <h3>Xianyu bans six kinds of AI listings, from shared accounts to API relays</h3>
+        <p>Xianyu published rules for AI-related goods and services on December 11, citing China's interim measures for generative AI services. The notice names six categories for enforcement.</p>
+        <p>The first two cover accounts, subscriptions, top-ups and registration help for overseas models, plus API keys and relay, proxy, mirror or aggregation services for any model. The third covers tokens or token-denominated quotas, whatever they are called: credits, top-ups or redemption codes.</p>
+        <p>The other three cover jailbreaks, tools that remove AI content labels, and deepfake or abuse tools, including face swaps, undress services, ghostwritten papers, SMS harassment and model poisoning.</p>
+        <p>Xianyu says renaming, blurring, homophones or code words will not exempt a listing. Confirmed listings are removed; accounts can be restricted or frozen, with an appeal channel.</p>
+        <p class="why"><b>Why it matters</b>The notice cuts into the grey API supply chain. Cheap relay stations, shared accounts and token bundles have long let individual developers bypass regional and price limits. Once platforms enforce, cost and compliance risk move back to the buyer. Watch three numbers: how many listings are removed, the gap between official and relay API prices, and whether enterprise buyers shift to cloud vendors' compliant channels.</p>
       </article>
 
     </div>
@@ -445,15 +423,15 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/10</span>
-          <a class="src" href="https://futureoflife.org/ai-safety-index-winter-2026/" target="_blank" rel="noopener noreferrer">Future of Life Institute ↗</a>
+          <span class="d">12/11 08:24</span>
+          <a class="src" href="https://www.anthropic.com/news/risk-report-updates" target="_blank" rel="noopener noreferrer">Anthropic ↗</a>
         </div>
-        <h3>11 AI companies graded on safety: Anthropic tops out at C, OpenAI falls furthest</h3>
-        <p>The Future of Life Institute published its Winter 2026 AI Safety Index on December 10. Seven experts graded 11 companies against 38 indicators, with evidence cut off on November 3. Anthropic ranked first at 2.20, down from C+ in the summer to C; Google DeepMind and OpenAI both received D+, and OpenAI fell from C to D+, the steepest decline.</p>
-        <p>The rest: Z.ai 1.28 (D), Meta 1.12 (D), Alibaba 1.02 (D), Tencent 0.90 (D-), Mistral 0.90 (D-), Moonshot 0.85 (D-), DeepSeek 0.72 (D-) and SpaceXSI 0.59 (F). Only Z.ai, DeepSeek, Mistral and Alibaba improved.</p>
-        <p>Existential safety was the weakest category: Anthropic, Google DeepMind and OpenAI all received D-, and the report says none had a quantitative plan for preventing loss of control. Its criticisms of OpenAI include pushing the frontier without proportionate safeguards, tolerating models that think in language humans cannot understand, the Hugging Face loss-of-control incident, and the departure of three safety researchers.</p>
-        <p>This is expert judgment, not a benchmark; grades are relative, and evidence after November 3 is excluded. The report also notes that some companies supplied private material that reviewers could not verify.</p>
-        <p class="why"><b>Why it matters</b>The value of an index like this is the indicator list, not the ranking. Its 38 indicators cover risk assessment, safety frameworks, current harms and existential safety, and can be used as a checklist against a company's model cards, red-team records and incident response. For buyers, the gap between D+ and C may not block a contract, but "D- in existential safety" is a board-level question. Watch three numbers: how many indicators each company leaves blank, what share of evidence is verifiable, and whether the next edition fills the gap on quantitative control plans.</p>
+        <h3>Anthropic calls automated R&amp;D risk uncertain and delays pretraining to January</h3>
+        <p>Anthropic updated its August risk report on December 11. It now rates the catastrophic risk from automating AI R&amp;D as "uncertain", up from "low".</p>
+        <p>By that it means it can no longer confidently call the risk low, while "medium" or "high" would overstate the evidence. Alignment risk stays "low" but has risen since August; the August rating was also "low", while the evidence then pointed to "very low". The change is not tied to a specific incident.</p>
+        <p>Security is one reason. Anthropic says no frontier developer can currently stop a well-resourced attacker from stealing model weights. Capability is the other: models occasionally produce an end-to-end improvement that is good enough to use in production.</p>
+        <p>The company has delayed pretraining for its next frontier model until January, to improve weight security and alignment, and will delay it further if progress falls short. Smaller R&amp;D, experimental pretraining runs and post-training of existing base models continue. Anthropic is also testing a 14-day waiting period before a new frontier model is used for capabilities research.</p>
+        <p class="why"><b>Why it matters</b>"Uncertain" is a new risk tier: the evidence is not strong enough to conclude. For safety evaluators, the useful part is how Anthropic writes subjective judgment into the report: which metrics are missing, who signs off, and what conditions trigger another delay. January is the first testable checkpoint. A second delay would signal that weight security or alignment review did not pass. Watch whether the 14-day rule becomes an industry norm.</p>
       </article>
 
     </div>
@@ -470,15 +448,28 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/10 16:08</span>
-          <a class="src" href="https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcrskf6095869.shtml" target="_blank" rel="noopener noreferrer">China Fund News ↗</a>
+          <span class="d">12/11 15:36</span>
+          <a class="src" href="http://www.jl.xinhuanet.com/20261211/c7da0b96a0704276af82bbbc04d1eb30/c.html" target="_blank" rel="noopener noreferrer">Xinhua ↗</a>
         </div>
-        <h3>Agibot's G2 goes onto a Lingyi iTech line, cutting deployment from a month to a week</h3>
-        <p>The first batch of Agibot G2 robots is now working on an AOI dimensional-inspection line at Lingyi iTech, loading and unloading material trays, according to a December 10 report by China Fund News. The robots have run for several days.</p>
-        <p>Lingyi iTech's own team did the deployment; Agibot sent no engineers to sit on site. Unboxing to line took one week, against a typical month. Agibot supplied the hardware, a mainline software stack and its Genie Studio toolchain for simulation, data collection, training, compilation, deployment and motion tuning; Lingyi iTech handled workstation definition, end-effector changes and on-site debugging.</p>
-        <p>The next stop is Huatian Technology's Nanjing chip-test line, targeting December 18, where the robots will load trays, replenish empty trays and unload tested trays. The two companies plan to copy the same approach to more processes.</p>
-        <p>No takt time, yield, human-takeover rate or per-robot cost has been published. "Several days" of continuous operation is not a production qualification.</p>
-        <p class="why"><b>Why it matters</b>The number that matters here is one week versus one month. Deployment is the expensive part of scaling embodied AI: when every workstation becomes a vendor-led project, copying is slow. A customer that can deploy in seven days suggests the hardware, software and toolchain have been broken into reusable parts; whether it copies to the second workstation depends on takt time, yield and changeover. Watch three numbers: deployment hours per workstation, MTBF in continuous operation, and human-takeover rate.</p>
+        <h3>Changchun bets on cold-weather robots, with -30°C tests and a standards play</h3>
+        <p>On December 10, the Changchun Jingyue high-tech zone signed an agreement with Agibot, Henggong Precision and Aumovio Group to build two bases and four centres for embodied AI.</p>
+        <p>The bases cover pilot manufacturing and training; the centres cover scenario design, validation, testing and standards. The partners also plan a cold-weather embodied AI factory called Worken.</p>
+        <p>Agibot brings full-stack technology and mass production. Henggong will build capacity for complete robots and joint modules; Aumovio brings automotive-grade validation sites and a global manufacturing network. Xinhua reports that Agibot shipped 8,400 humanoid robots in the first half of 2026, 44% of the global total.</p>
+        <p>Agibot partner Wang Chuang says Changchun sits at 43 degrees north, where winter can reproduce long hot-cold cycles cheaply, for joint-material fatigue tests at minus 30°C, lubrication and sealing checks, and perception training on snow. The project targets northeast China, Russia and northern Europe.</p>
+        <p class="why"><b>Why it matters</b>Cold weather is not a demo scenario; it is a data moat. Low temperatures make lubrication, materials and control harder at the same time, and icy roads stretch the perception long tail. Whoever gets that data first is more likely to write the standard. Changchun is the first city in Agibot's national layout built around "standards definition", which suggests the company wants a market-entry qualification, not just a production line. Watch three numbers: continuous runtime at minus 30°C, human takeover rates on snow, and when a draft standard appears.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/11 10:08</span>
+          <a class="src" href="https://m-en.yna.co.kr/view/RPR20261211004900353" target="_blank" rel="noopener noreferrer">PR Newswire / Yonhap ↗</a>
+        </div>
+        <h3>Ti5 runs all 10 joint lines, one module every 90 seconds and 60% cheaper</h3>
+        <p>A December 11 press release says all 10 of Ti5 Robot's automated joint-module assembly lines are in production. Each line completes a module every 90 seconds, with assembly and inspection handled inline.</p>
+        <p>The plant covers 80,000 square metres and runs more than 1,000 machining and assembly machines. Precision parts, motors, modules and complete robots are made on one site. Ti5 says making components in-house cuts the cost of a complete module by more than 60% versus buying them.</p>
+        <p>Every module is tested before it ships and can be traced down to its bolts. Complete robots also go through a 24-hour endurance run. Custom prototypes take a month; mass production takes three.</p>
+        <p>The portfolio has two lines. Lite-1 comes in five sizes with 40–80mm outer diameters and is up to 22.5% shorter axially than the previous generation. Core-1 has six models from 40–120mm, with cost and price both 60% below the Pro-2 series.</p>
+        <p class="why"><b>Why it matters</b>Joints are where humanoid cost concentrates. A McKinsey analysis in April put actuators at 40–60% of the bill of materials, so a 90-second cycle and a 60% cost cut change the price of the whole robot. The hard part is not a cheap single unit but batch consistency: how many of 10,000 modules land in the same torque and backlash band. Stress three numbers: first-pass yield, MTBF, and downtime per changeover.</p>
       </article>
 
     </div>
@@ -495,15 +486,28 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/10</span>
-          <a class="src" href="https://www.runlayer.com/blog/series-b" target="_blank" rel="noopener noreferrer">Runlayer ↗</a>
+          <span class="d">12/11 13:03</span>
+          <a class="src" href="https://theedgemalaysia.com/node/829335" target="_blank" rel="noopener noreferrer">The Edge Malaysia ↗</a>
         </div>
-        <h3>Runlayer raises $90M Series B to sell agents a permission layer and a ledger</h3>
-        <p>Runlayer announced a $90 million Series B on December 10, led by ICONIQ, with Headline joining and Khosla Ventures and Felicis tripling down. It is the company's third round in 12 months and brings total funding to $132 million. Satya Nadella, Mustafa Suleyman and Jeff Weiner invested personally.</p>
-        <p>Runlayer positions itself as the control layer for agents: every agent, tool and model call should be visible, governed and auditable; enterprise knowledge, tools, skills and memory should travel with employees across models; and each run should improve the next.</p>
-        <p>The company says more than one trillion AI events have passed through its governance, with customers including AppLovin, Klaviyo, Lemonade, PagerDuty, Hertz, Baseten, Gusto, Benchling, Decagon and Betterment. Klaviyo employees built 750 agents in two months; Runlayer itself runs 10 agents per person, and 90% of its customer pull requests are written and approved by agents.</p>
-        <p>Runlayer did not disclose ARR, valuation, customer count or gross margin, and it does not define what counts as a governed event.</p>
-        <p class="why"><b>Why it matters</b>Once a company has many agents, the missing piece is not another agent but knowing who is calling what, what it costs, and how to stop it. Runlayer sells a runtime policy enforcement point, not a dashboard; too much enforcement adds latency, too little fails to block. Stress three numbers: added latency per call, false-block rate, and whether the audit log can reconstruct one cross-system task.</p>
+        <h3>Nvidia reviews Taiwan shipments and warns of material export fines</h3>
+        <p>Nvidia says in its latest quarterly filing that it is reviewing "certain Taiwan deliveries of controlled products involving one customer" for compliance with US export rules.</p>
+        <p>If the company finds a violation, it will self-report and could face fines. Nvidia writes that penalties related to the matter are "reasonably possible" and "could be material".</p>
+        <p>Taiwan's Ministry of Economic Affairs said on December 10 that it was contacting Nvidia and that the company should explain the circumstances. The ministry said the case may be linked to reports that AI servers from a Taiwanese company were transshipped to mainland China through a third location.</p>
+        <p>Gigabyte says it is investigating whether a server rack with Nvidia chips, reportedly found in China, is the one it shipped to a Malaysian customer in 2025. Gigabyte says it has not received concerns from Nvidia and has not been notified that it is under investigation.</p>
+        <p class="why"><b>Why it matters</b>Export controls are shifting from whether a chip is sold to who buys it and where it ends up. Nvidia may have to book a provision for fines, while Taiwanese manufacturers must prove the final destination of every server. For buyers, GPU risk is no longer just price and lead time; a compliance review can interrupt supply. Watch three numbers: the size of any provision, the share of shipments tied to the customer, and the conclusion of Taiwan's inquiry.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/11 09:31</span>
+          <a class="src" href="https://biz.heraldcorp.com/article/10966781" target="_blank" rel="noopener noreferrer">The Herald Business ↗</a>
+        </div>
+        <h3>Reuters says DeepSeek targets a $250B valuation and a February Shanghai filing</h3>
+        <p>Reuters reported that DeepSeek plans to file for a Shanghai listing by early February, targeting a valuation of about $250 billion, according to two people familiar with the matter.</p>
+        <p>That is nearly three times the $90 billion valuation it reached in October and about five times the $52.6 billion it held in June. The October round raised more than 100 billion yuan.</p>
+        <p>At the target valuation, the listing would be the largest by market value on mainland Chinese exchanges, above memory maker CXMT, which was valued at about $86.6 billion when it listed in July after raising 57.9 billion yuan.</p>
+        <p>The report says DeepSeek is expanding data-centre capacity and continuing to develop open-weight models. It has government support, and Tencent is an investor. The valuation and timetable come from unnamed sources; DeepSeek has not publicly confirmed them.</p>
+        <p class="why"><b>Why it matters</b>The number puts the open-weight strategy into a public-market valuation framework. A $250 billion tag implies spending on compute, enterprise customers and model iteration, not current API revenue. The prospectus should be read for three figures: revenue, gross margin and compute commitments for the next two years. Commitments that are too heavy would let capex eat the IPO proceeds; commitments that are too light could slow the next model.</p>
       </article>
 
     </div>
@@ -512,9 +516,9 @@
 
     <footer class="issue-footer">
       <div class="wrap">
-        <p>This issue covers reports published between December 10, 08:04 and December 11, 08:00 (Beijing time): 8 stories. Compiled at 12/11 08:00.</p>
+        <p>This issue covers reports published between December 11, 08:00 and December 12, 08:00 (Beijing time): 8 stories. Compiled at 12/12 08:00.</p>
     <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
-    <p class="sig">AI Daily · Issue 046 · 24h window · Generated 2026-12-11 08:00</p>
+    <p class="sig">AI Daily · Issue 047 · 24h window · Generated 2026-12-12 08:00</p>
       </div>
     </footer>
       </div>
@@ -1641,8 +1645,12 @@
       <div class="archive-section" data-archive-section="ai">
         <div class="archive-lang" data-lang="zh">
       <details class="archive-month" open>
-        <summary><span>2026 年 12 月</span><span class="am-count">11</span></summary>
-        <a class="archive-link is-current" href="daily-ai/web/2026-12-11.html" title="Google 把流式转写的 WER 压到 2.6%，8 小时音频一次转完">
+        <summary><span>2026 年 12 月</span><span class="am-count">12</span></summary>
+        <a class="archive-link is-current" href="daily-ai/web/2026-12-12.html" title="GPT-6.3 Astra 把编程成本压到十分之一，原生音视频一次读完">
+          <span class="a-date">2026.12.12 <em>SAT</em></span>
+          <span class="a-head">GPT-6.3 Astra 把编程成本压到十分之一，原生音视频一次读完</span>
+        </a>
+        <a class="archive-link" href="daily-ai/web/2026-12-11.html" title="Google 把流式转写的 WER 压到 2.6%，8 小时音频一次转完">
           <span class="a-date">2026.12.11 <em>FRI</em></span>
           <span class="a-head">Google 把流式转写的 WER 压到 2.6%，8 小时音频一次转完</span>
         </a>
@@ -1836,8 +1844,12 @@
         </div>
         <div class="archive-lang" data-lang="en" hidden>
       <details class="archive-month" open>
-        <summary><span>December 2026</span><span class="am-count">11</span></summary>
-        <a class="archive-link is-current" href="daily-ai/web/2026-12-11-en.html" title="Google pushes streaming transcription to 2.6% WER, with eight-hour batches">
+        <summary><span>December 2026</span><span class="am-count">12</span></summary>
+        <a class="archive-link is-current" href="daily-ai/web/2026-12-12-en.html" title="GPT-6.3 Astra cuts coding cost per task to a tenth, with native audio and video">
+          <span class="a-date">2026.12.12 <em>SAT</em></span>
+          <span class="a-head">GPT-6.3 Astra cuts coding cost per task to a tenth, with native audio and video</span>
+        </a>
+        <a class="archive-link" href="daily-ai/web/2026-12-11-en.html" title="Google pushes streaming transcription to 2.6% WER, with eight-hour batches">
           <span class="a-date">2026.12.11 <em>FRI</em></span>
           <span class="a-head">Google pushes streaming transcription to 2.6% WER, with eight-hour batches</span>
         </a>

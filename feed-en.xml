@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 11 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 12, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-12-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-12-en.html</guid>
+      <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
+      <description>OpenAI&#39;s GPT-6.3 Astra cuts coding cost per task to $4.40 and adds native audio and video, making long-video analysis 95% cheaper. Anthropic moves automated R&amp;D risk to &quot;uncertain&quot; and delays its next pretraining run to January; Reuters reports DeepSeek is aiming at a $250 billion valuation and a February filing. GPT-6.3 Astra cuts coding cost per task to a tenth, with native audio and video</description>
+    </item>
     <item>
       <title>AI Daily · December 11, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-11-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-23-en.html</guid>
       <pubDate>Mon, 23 Nov 2026 01:00:00 GMT</pubDate>
       <description>OpenAI&#39;s chief scientist has turned &quot;when to brake&quot; into a measurable quantity: a shared development limit keyed to perplexity, published alongside his own lab&#39;s numbers — GPT-3.5 at about 0.99, GPT-4 at about 0.91.The same day, an Anthropic mathematician pushed a second Millennium Problem into &quot;submitted, awaiting verification&quot;, MiniMax said its internal model now finds construction flaws in ciphers on its own, and Nadella conceded that Claude Code made VS Code lose its default status in six months — capability, verification and tooling rewriting each other&#39;s scorecards in the same week. OpenAI&#39;s chief scientist wants shared development limits set by perplexity: new capabilities below 0.8, more to come at 0.68–0.7</description>
-    </item>
-    <item>
-      <title>AI Daily · November 22, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-22-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-22-en.html</guid>
-      <pubDate>Sun, 22 Nov 2026 01:00:00 GMT</pubDate>
-      <description>The centre of gravity moved from what shipped to how capability gets taken: OpenAI laid out its defences against adversarial distillation, cutting reasoning-extraction success on earlier requests from 54.0% to 0.2%, while Signal simply turned screenshots off by default to keep screen-reading agents away from private chats.Supply did not pause: the Hunyuan team put small Hy models and a 24GB-VRAM build on the roadmap, the DeepSeek V1 author open-sourced an agent that lives on your own computer, and MachinePulse split &quot;letting an agent decide&quot; into a dedicated 31B model — the further capability moves onto the device, the more &quot;who holds the context&quot; and &quot;who holds the judgement&quot; become the same question. OpenAI details anti-distillation defences: extraction of earlier reasoning falls from 54.0% to 0.2%</description>
     </item>
   </channel>
 </rss>
