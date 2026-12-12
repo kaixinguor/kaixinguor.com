@@ -6,7 +6,14 @@
     <description>An economy daily: central banks, growth and the companies that book the profit.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-economy-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 11 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Economic Daily · December 12, 2026</title>
+      <link>https://kaixinguor.com/daily-economy/web/2026-12-12-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-12-en.html</guid>
+      <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
+      <description>China’s three stock exchanges reopened corporate bonds to residential developers on December 11, allowing refinancing of existing debt and project loans with a 20% cap on working capital. The IEA cut its 2027 oil-supply forecast by 1.3 million barrels a day, yet crude fell 6%. Kweichow Moutai declared a RMB 32 billion interim dividend, Midea cancelled RMB 12.1 billion of buyback shares, and Great Wall Motor received RMB 4.17 billion of overseas tax subsidies. China’s exchanges reopen the corporate bond market to housing developers, with a 20% cap on working capital</description>
+    </item>
     <item>
       <title>Economic Daily · December 11, 2026</title>
       <link>https://kaixinguor.com/daily-economy/web/2026-12-11-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-11-23-en.html</guid>
       <pubDate>Mon, 23 Nov 2026 01:00:00 GMT</pubDate>
       <description>This issue is about who sets the price of liquidity. On Sunday evening the exchanges cut the minimum margin ratio back to 80% from 100%, so the same collateral now carries 25% more position, and paired that with ChiNext market-maker rules and Rmb2.758bn of fee reductions. None of it prints money; all of it lowers the price of trading and leverage. Seoul wrote the same story in a harder key: after KOSPI fell more than 5% in a session, the government put its KRW515bn stabilisation fund on deployment standby, eased buyback filing limits and tightened short-selling surveillance — administrative buyers standing in for private ones who are leaving. The bank data show the bill: a 1.41% net interest margin held up by deposit repricing, and an NPL ratio that rose 2bp. Copper turns tariff expectations into a map of inventories, with 94% of exchange stocks sitting in the US and the Yangshan premium at a record $500 a tonne.Liquidity is never free: it is paid for either by a price or by somebody&#39;s balance sheet. Margin ratio cut back to 80% from November 30, with ChiNext market makers floated and Rmb2.758bn of new fee cuts</description>
-    </item>
-    <item>
-      <title>Economic Daily · November 22, 2026</title>
-      <link>https://kaixinguor.com/daily-economy/web/2026-11-22-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-11-22-en.html</guid>
-      <pubDate>Sun, 22 Nov 2026 01:00:00 GMT</pubDate>
-      <description>This issue is about the gap between a quoted price and a traded one. Spot gold fell to about $3,500 an ounce on November 21, a 14-month low, down nearly 9% on the week and roughly 36% from its January peak — yet Chinese jewellery brands have cut their per-gram tags by only a little over Rmb600 from the year&#39;s high. Cement makers sent out price-increase letters of Rmb20 to Rmb80 a tonne this month while the national average was still falling week on week. The SCFI slipped just 1.9%, but the US west coast fell 5.6% and South America 20-foot boxes 15.2%; the route-by-route split says the front-loading is over more clearly than the composite does. On the policy side, the PBOC will auction Rmb50bn of bills in Hong Kong to add points to the offshore renminbi curve, the NDRC is chasing both fund payments and physical work volume, and the battery consumption tax has put a 2%-to-4% timetable between cell makers and carmakers.A price is not a number printed on a quote sheet; it is the outcome of a negotiation, and whoever holds the leverage pushes the tax, the freight and the cost onto somebody else. Spot gold slides to about $3,500, a 14-month low, as Chinese jewellery tags fall just over Rmb600 a gram from the peak</description>
     </item>
   </channel>
 </rss>
