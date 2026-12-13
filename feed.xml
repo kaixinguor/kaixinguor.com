@@ -6,7 +6,14 @@
     <description>严格 24 小时窗口的 AI 日报，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 12 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 日报 · 2026 年 12 月 13 日</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-13.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-13.html</guid>
+      <pubDate>Sun, 13 Dec 2026 01:00:00 GMT</pubDate>
+      <description>OpenAI 的数学仓库一次增加 12 篇手稿，谢努瓦猜想、abc 猜想和 Dedekind zeta 的广义黎曼猜想都在列。Kimi 把 2.8 万亿参数的 K3.1 Pro 搬上 128 卡昇腾超节点，ACE Music 让 8GB 显卡在本机生成整首歌。资本端，OpenAI 企业产品收入比目标低 42%，得州三分之二的并网申请还没有客户。 OpenAI 数学仓库再挂 12 篇手稿，谢努瓦猜想和 abc 猜想都在列</description>
+    </item>
     <item>
       <title>AI 日报 · 2026 年 12 月 12 日</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-12.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-24.html</guid>
       <pubDate>Tue, 24 Nov 2026 01:00:00 GMT</pubDate>
       <description>智谱把「更深」换成了「更久」：GLM-5.4 让一组共享权重的网络层循环执行，在约 7500 亿参数的基座上宣称跑出 2 万亿至 3 万亿参数级的效果，而权重和 API 都还没放出来。同一天，商汤把「自我修正」塞进 8B 开源模型，Google 把钱包和云盘接进搜索，Anthropic 把企业数据的存储权交还给客户，OpenAI 与思科用一层运行时盾牌替掉「等补丁」的时间——而在市场那一侧，黄仁勋的回归一天就换回了 9520 亿美元市值。 智谱发布 GLM-5.4：共享权重层循环执行，7500 亿参数基座宣称达到 2 万亿至 3 万亿参数级</description>
-    </item>
-    <item>
-      <title>AI 日报 · 2026 年 11 月 23 日</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-23.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-23.html</guid>
-      <pubDate>Mon, 23 Nov 2026 01:00:00 GMT</pubDate>
-      <description>OpenAI 的首席科学家把「何时该踩刹车」写成了一个可测量的指标：用困惑度给全行业划一道共同开发门槛，并且顺手公开了自家 GPT-3.5 的 0.99 与 GPT-4 的 0.91。同一天，Anthropic 的数学家把第二道千禧难题推向「已提交待核验」，MiniMax 说内部模型已经能自动找出密码方案的构造缺陷，而纳德拉承认 Claude Code 只用半年就让 VS Code 失去了存在感——能力、验证与工具链，正在同一周里互相改写着对方的评分标准。 OpenAI 首席科学家提议按困惑度设行业共同开发门槛：0.8 出现新能力，0.68–0.7 还有变革</description>
     </item>
   </channel>
 </rss>

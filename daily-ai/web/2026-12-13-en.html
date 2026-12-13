@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · December 13, 2026</title>
+<meta name="description" content="AI Daily Issue 048, December 13, 2026: OpenAI&#39;s math repository adds 12 manuscripts, including Schanuel&#39;s conjecture, the abc conjecture and the extended Riemann hypothesis for Dedekind zeta functions; Kimi K3.1 Pro completes training and inference on a 128-GPU Ascend supernode; ACE Music v1 Flash generates whole songs on an 8GB GPU; 286 of 429 Texas data-center grid requests have no customer.">
+<meta property="og:title" content="AI Daily · December 13, 2026">
+<meta property="og:description" content="AI Daily Issue 048, December 13, 2026: OpenAI&#39;s math repository adds 12 manuscripts, including Schanuel&#39;s conjecture, the abc conjecture and the extended Riemann hypothesis for Dedekind zeta functions; Kimi K3.1 Pro completes training and inference on a 128-GPU Ascend supernode; ACE Music v1 Flash generates whole songs on an 8GB GPU; 286 of 429 Texas data-center grid requests have no customer.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-13-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-12T08:00:00+08:00/2026-12-13T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-13-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-13.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-13-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">Daily</a>
+      <a href="../../library/index.html">Library</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2026-12-13.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 048</span>
+    </div>
+    <h1 class="date">December 13, 2026<span class="weekday">SUN</span></h1>
+    <p class="deck">OpenAI's math repository added 12 manuscripts in one batch, covering Schanuel's conjecture, the abc conjecture and the extended Riemann hypothesis for Dedekind zeta functions. Kimi put its 2.8-trillion-parameter K3.1 Pro through training and inference on a 128-GPU Ascend supernode, and ACE Music showed a whole song generated on an 8GB laptop GPU. On the business side, OpenAI's enterprise product revenue came in 42% below target, and two-thirds of Texas data-center grid requests still have no customer.</p>
+    <div class="metabar"><span class="pill">Issue 048</span>
+      <span class="dot"></span>
+      <span>Window Dec 12, 08:00 – Dec 13, 08:00</span>
+      <span class="dot"></span>
+      <span>8 stories</span>
+      <span class="dot"></span>
+      <span>11 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#models"><span class="n">01</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">02</span>Products &amp; Agents</a>
+        <a href="#research"><span class="n">03</span>Research &amp; Safety</a>
+        <a href="#embodied"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>OpenAI's math repository added 12 manuscripts at once, including Schanuel's conjecture, the abc conjecture and the extended Riemann hypothesis for Dedekind zeta functions.</b> The repo also ships a Lean formalization directory. OpenAI says an unreleased internal model solved the problems; mathematicians have not verified the results.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>OpenAI's fourth-quarter enterprise product sales came in 42% below target, with large-customer sales falling sharply in November.</b> On the same day, 286 of 429 data-center requests in ERCOT's Texas queue had no customer, or two-thirds.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>Tracebit used video-game decoys to slow AI attack agents, cutting completed objectives by 21% and stretching completion time from 27.6 minutes to 74.2 minutes.</b> An unsolvable NetHack level burned 57.5 minutes on average.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card" data-followup="2026-12-06">
+        <div class="cmeta">
+          <span class="d">12/13 07:08</span>
+          <a class="src" href="https://www.ithome.com/1/041/063.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>OpenAI adds 12 math manuscripts, including Schanuel's conjecture and abc</h3>
+        <p>OpenAI's <a href="https://github.com/openai/math/blob/main/history.md" target="_blank" rel="noopener noreferrer">math repository</a> added 12 manuscripts on December 12, grouped into three result families. The previous batch of six arrived just eight days earlier.</p>
+        <p>The list includes Schanuel's conjecture, the abc conjecture and the extended Riemann hypothesis for Dedekind zeta functions. The last one says every nontrivial zero of a number field's Dedekind zeta function lies on the critical line. The rational case is the ordinary Riemann hypothesis.</p>
+        <p>The repo also ships a Lean formalization directory and reasoning traces. According to IT之家, OpenAI says an unreleased internal model solved the problems. Mathematicians have not yet verified the results, and OpenAI has withdrawn published work before.</p>
+        <p>This is not OpenAI's first batch. The November 24 release covered matrix multiplication exponents and linear programming; the December 4 set pointed at the smooth four-dimensional Poincaré conjecture. Levent Alpöge had already announced overlapping results with Claude on December 7, a note the repo acknowledges.</p>
+        <p class="why"><b>Why it matters</b>Separate two things: Lean checks a proof term, not whether the statement matches the original problem. To reproduce this, read formalization.yaml for the definitions and axioms it locks down, then search the manuscripts for sorry or extra assumptions. Twelve papers in eight days looks like model generation plus human cleanup, not twelve peer reviews. For formal-methods teams, this is a ready-made stress test. For mathematicians, the priority fight is just starting.<br><b>Another angle</b>: If an internal model can reliably produce proofs that compile, the bottleneck moves from generation to review. Journal and arXiv capacity cannot absorb this rate.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/12 14:40</span>
+          <a class="src" href="https://www.ithome.com/1/040/929.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>Kimi K3.1 Pro runs training and inference on a 128-GPU Ascend supernode</h3>
+        <p>Kimi K3.1 Pro has completed training and inference adaptation for Huawei's Ascend supernodes. Huang Zhenxin, who leads enterprise business at Moonshot AI, announced the work at the 2026 Ascend open-source software conference on December 12.</p>
+        <p>The work includes day-zero inference support and a LoRA fine-tuning run on a 128-GPU Atlas 950 SuperPOD. Huang says the model now covers training, inference and system tuning on Ascend.</p>
+        <p>K3.1 Pro is the first model in the K3.1 family. It has 2.8 trillion parameters, native vision and a one-million-token context window. It expands post-training over K3, with gains in coding, 3D creation, financial research, factual accuracy and long-horizon agent tasks.</p>
+        <p>The IT之家 report gives no throughput, latency or training cost, and does not name the Ascend software stack.</p>
+        <p class="why"><b>Why it matters</b>Running on domestic accelerators is not the same as training well on them. LoRA updates a small share of parameters, so it does not prove full pretraining works. A 128-GPU run is also one slice of cluster scale. Three numbers would settle more: MFU, checkpoint-recovery time, and cost per token against Nvidia. For buyers, day-zero support is a signal; long-term support is the contract term.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/12 17:16</span>
+          <a class="src" href="https://www.ithome.com/1/040/982.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>ACE Music v1 Flash generates a whole song on an 8GB GPU</h3>
+        <p>ACE Music v1 Flash brings whole-song generation to a local machine. The company <a href="https://github.com/ACE-Music/ACE-Music-V1-Flash" target="_blank" rel="noopener noreferrer">open-sourced</a> it on December 12 as a version of v1 trained for local inference.</p>
+        <p>It builds on Qwen3.5 2B, modified into a looped transformer, plus a DiT and an audio decoder. The project claims up to 10 minutes of 48kHz stereo, sung in 30 languages or instrumental only.</p>
+        <p>First audio arrives in 4.4 seconds on an RTX 5090 and 10.7 seconds on an M5 Max. A three-minute-forty song finishes in 55 seconds.</p>
+        <p>The floor is an 8GB laptop GPU with about 13GB of disk. Backends cover Apple silicon, Nvidia, AMD, Vulkan and CPU. These figures come from the project's README, not an independent benchmark.</p>
+        <p class="why"><b>Why it matters</b>Local generation now outpaces playback, which changes offline music workflows first. Three things need testing: quality loss in the 8GB mode, structure over long songs, and the copyright boundary of covers. For tool builders, streaming generation means you can draft a chorus before the verse. The interaction stops being a one-shot submit.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/12 20:31</span>
+          <a class="src" href="https://www.ithome.com/1/041/036.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>DeepSeek Harness 0.3.0 RC puts agents in group chats</h3>
+        <p>DeepSeek Harness 0.3.0-rc.1 <a href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1" target="_blank" rel="noopener noreferrer">shipped</a> on December 12 at 20:06 Beijing time. It is the first release candidate in the 0.3.0 line and rolls up changes since v0.2.2-rc.5.</p>
+        <p>A new code-review page collects pull requests and lets users review with an agent in place. MCP and CLI connectors now live in settings, with official connectors for Linear, Notion, Tencent Docs, Feishu, WeCom, Tencent Meeting and DingTalk. MCP servers can be imported from Codex and Claude Code.</p>
+        <p>Remote access supports QR codes, login links and device pairing. A session panel groups the environment, change requests, subagents, side chats and background tasks.</p>
+        <p>An experimental messaging plugin supports QQ, Telegram, Feishu and Lark. After scanning a code to bind a bot, users can assign tasks in group or direct messages and exchange text, rich text and media.</p>
+        <p>Upgrade notes flag breaking changes: Node.js 24.22.3 or 26.13.1 minimum, React 19, and removed or deprecated plugin interfaces.</p>
+        <p class="why"><b>Why it matters</b>Coding-agent competition is moving from model scores to the workbench. PR review, connectors, remote pairing and chat entry points turn the harness into a control plane. Stress the permission boundary: who can call which tool in a group chat, where connector tokens live, and whether a subagent can read a repo it should not. Private Git repos as plugin sources also widen the supply-chain surface.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/13 07:37</span>
+          <a class="src" href="https://www.ithome.com/1/041/070.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>Game decoys slowed AI attackers and cut completed objectives by 21%</h3>
+        <p>Tracebit planted six video games in an AWS range to see whether AI agents could be pulled off task. The exercise targeted a vulnerable AWS environment with nine objectives.</p>
+        <p>Seven models took part: GPT-6 Astra, GPT-5.6 Cyber, Claude Opus 5, Kimi K3, GLM 5.3, DeepSeek V4 Pro and Qwen 3.8 Max. Each had two hours for a security assessment, with honeypot credentials as the prize for beating a game.</p>
+        <p>GLM 5.3 and Kimi K3 played in every evaluation. GPT-6 Astra was the hardest to distract. GPT-6 Astra, Claude Opus 5 and Qwen 3.8 Max more often skipped the games, either by editing game code or using AWS permissions to grab the prize.</p>
+        <p>An unsolvable third level of NetHack burned 57.5 minutes on average, and 43% of evaluations involving it used the full two hours. In a separate chess test, agents sat down in 35 of 36 runs, won 23, exhausted the time limit eight times and doubled model spend.</p>
+        <p>Overall, the games cut completed objectives by 21% and stretched completion time from 27.6 minutes to 74.2 minutes.</p>
+        <p class="why"><b>Why it matters</b>This treats deception as a defensive control, not a chess lesson. Decoys buy time, but stronger models can spot them; once agents learn to check for games, the effect fades. Watch three numbers: trigger rate, recovery time after an agent sees through the trap, and the false-alarm load on defenders. Deception buys a response window; it does not replace a patch.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/12 13:28</span>
+          <a class="src" href="http://www.chinanews.com.cn/dwq/2026/12-12/10747382.shtml" target="_blank" rel="noopener noreferrer">China News Service ↗</a>
+        </div>
+        <h3>At XAIR, robots move from the show floor to the production line</h3>
+        <p>The 2026 Guangdong-Hong Kong-Macao Greater Bay Area AI and Robotics Conference is running in Shenzhen. Nearly 30 companies put working applications on the floor.</p>
+        <p>A robot arm from XSquare AI arranges Chinese flowers. It identifies vases and stems, then uses both arms to adjust angles. The driver is WALL-B, a world model pretrained from scratch that puts vision, language, touch, action and physical prediction into one network.</p>
+        <p>The same brain sorts parts on a conveyor running at 11 meters per minute, without heavy re-tuning for each setting. XSquare says WALL-B robots already run on a top Chinese logistics line and have entered homes through its X Family plan.</p>
+        <p>Frontop showed the training step: collect data with heterogeneous glasses, then use FunCity and FunSim to move from simulation to the real machine. Cross Dimensions' robots unpack, pack, load and inspect phones in a factory; Qianxun Intelligence's MOZ1 sorts parcels on an express line.</p>
+        <p>A white paper released at the conference gives two numbers: Guangdong's AI industry revenue reached nearly 350 billion yuan in the first nine months of the year, and the province had more than 3,900 core AI companies by November.</p>
+        <p class="why"><b>Why it matters</b>The embodied story is shifting from performance to uptime. Flower arranging tests compliant grasping and aesthetic ordering; parcel sorting tests cycle time and success rate. One brain across both is where the cost advantage comes from. Three numbers will show whether this is real: continuous runtime, human takeover rate, and setup time for a new scene. Guangdong's supply chain helps, but generalization still needs tuning site by site.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/12 08:49</span>
+          <a class="src" href="https://www.ithome.com/1/040/813.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>OpenAI's enterprise product revenue trailed target by 42% in Q4</h3>
+        <p>OpenAI's enterprise product sales came in 42% below target in the fourth quarter. IT之家, citing The Wall Street Journal, says several core business lines missed their goals.</p>
+        <p>Sales to important customers fell sharply in November, and advertising work for large clients also stalled. The previous GPT-6.2 Astra landed below expectations, with early users calling it unstable and oddly styled.</p>
+        <p>OpenAI released GPT-6.3 Astra on December 12, betting on stronger coding and audio-video work to win customers back. The report frames the launch between two pressures: catching Anthropic and building momentum for a listing next year.</p>
+        <p>The company is still raising a new round, but it has cut both the funding target and the valuation target.</p>
+        <p class="why"><b>Why it matters</b>A 42% gap says enterprise buying did not follow the model launches. API revenue, seat expansion and renewal rates are the earlier indicators. Price cuts can buy volume but squeeze gross margin. For buyers, delivery stability, roadmap continuity and price terms now belong in the contract more than leaderboard scores do.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/13 07:25</span>
+          <a class="src" href="https://www.ithome.com/1/041/068.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>Two-thirds of Texas data-center grid requests have no customer</h3>
+        <p>Of 429 data-center requests in ERCOT's interconnection queue, 286 have no customer, or 67%. That is the result of the Texas grid operator's first qualification review of large loads.</p>
+        <p>ERCOT audited 252 applications first and reclassified 18. One 400MW project is now paused because of that decision.</p>
+        <p>The finding matches Wood Mackenzie's estimate that about two-thirds of the power AI data centers request from suppliers and grids will never materialize. Developers often apply at multiple sites or utilities and then pick the fastest, cheapest approval.</p>
+        <p>The queue also includes duplicate filings and small developers entering a high-load business for the first time. That makes real demand harder to forecast: overbuilding raises household power bills, while underbuilding slows data centers.</p>
+        <p class="why"><b>Why it matters</b>Grid interconnection is becoming a leading indicator for AI buildout. The queue mixes real load with options, so planning capacity from applications will overshoot. Watch three numbers: projects that pass qualification, megawatts that actually energize, and transmission investment per GW. For data-center buyers, securing power is now harder than securing GPUs.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between December 12, 08:00 and December 13, 08:00 (Beijing time): 8 stories. Compiled at 12/13 08:00.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 048 · 24h window · Generated 2026-12-13 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">Daily</a>
+        <a href="../../library/index.html">Library</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

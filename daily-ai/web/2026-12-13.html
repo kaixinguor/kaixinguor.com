@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026 年 12 月 13 日</title>
+<meta name="description" content="2026-12-13 AI 日报第 048 期：OpenAI 数学仓库一次增加 12 篇手稿，谢努瓦猜想、abc 猜想和 Dedekind zeta 的广义黎曼猜想都在列；Kimi K3.1 Pro 在 128 卡昇腾超节点完成训推适配；ACE Music v1 Flash 让 8GB 显卡生成整首歌；得州 429 个数据中心并网申请里 286 个还没有客户。">
+<meta property="og:title" content="AI 日报 · 2026 年 12 月 13 日">
+<meta property="og:description" content="2026-12-13 AI 日报第 048 期：OpenAI 数学仓库一次增加 12 篇手稿，谢努瓦猜想、abc 猜想和 Dedekind zeta 的广义黎曼猜想都在列；Kimi K3.1 Pro 在 128 卡昇腾超节点完成训推适配；ACE Music v1 Flash 让 8GB 显卡生成整首歌；得州 429 个数据中心并网申请里 286 个还没有客户。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-13.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-12T08:00:00+08:00/2026-12-13T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-13.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-13.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-13-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "zh"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">跳到正文</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">日报</a>
+      <a href="../../library/index.html">书屋</a>
+      <a href="../../tools.html">工具</a>
+      <a href="../../wish.html">许愿</a>
+      <a class="lang-btn" href="2026-12-13-en.html" hreflang="en">EN</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI 日报</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">第 048 期</span>
+    </div>
+    <h1 class="date">2026 年 12 月 13 日<span class="weekday">SUN</span></h1>
+    <p class="deck">OpenAI 的数学仓库一次增加 12 篇手稿，谢努瓦猜想、abc 猜想和 Dedekind zeta 的广义黎曼猜想都在列。Kimi 把 2.8 万亿参数的 K3.1 Pro 搬上 128 卡昇腾超节点，ACE Music 让 8GB 显卡在本机生成整首歌。资本端，OpenAI 企业产品收入比目标低 42%，得州三分之二的并网申请还没有客户。</p>
+    <div class="metabar"><span class="pill">第 048 期</span>
+      <span class="dot"></span>
+      <span>窗口 12/12 08:00 – 12/13 08:00</span>
+      <span class="dot"></span>
+      <span>8 条</span>
+      <span class="dot"></span>
+      <span>阅读约 11 分钟</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="栏目">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>速览</a>
+        <a href="#models"><span class="n">01</span>模型与能力</a>
+        <a href="#products"><span class="n">02</span>产品与智能体</a>
+        <a href="#research"><span class="n">03</span>研究与安全</a>
+        <a href="#embodied"><span class="n">04</span>具身智能</a>
+        <a href="#capital"><span class="n">05</span>行业与资本</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>OpenAI 的 math 仓库一次增加 12 篇手稿，谢努瓦猜想、abc 猜想和 Dedekind zeta 的广义黎曼猜想都在列。</b>仓库同时放出 Lean 形式化目录；OpenAI 称这些题由一个未公开的内部模型解出，结果还没经过数学家验证。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>OpenAI 四季度企业产品销售额比目标低 42%，11 月大客户销售明显下滑。</b>同一天，得州 ERCOT 的 429 个数据中心并网申请里，286 个还没有客户，占三分之二。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>Tracebit 用游戏诱饵拖住 AI 攻击智能体，目标完成数减少 21%，完成时间从 27.6 分钟拉长到 74.2 分钟。</b>无解的 NetHack 关卡平均浪费 57.5 分钟。</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>模型与能力</h2>
+      <span class="cen">Models &amp; Capability</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card" data-followup="2026-12-06">
+        <div class="cmeta">
+          <span class="d">12/13 07:08</span>
+          <a class="src" href="https://www.ithome.com/1/041/063.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>OpenAI 数学仓库再挂 12 篇手稿，谢努瓦猜想和 abc 猜想都在列</h3>
+        <p>OpenAI 的 <a href="https://github.com/openai/math/blob/main/history.md" target="_blank" rel="noopener noreferrer">math 仓库</a>在 12 月 12 日新增 12 篇手稿，分成三个结果族。距离上一批 6 篇只隔 8 天。</p>
+        <p>清单里有谢努瓦猜想、abc 猜想，以及 Dedekind zeta 函数的广义黎曼猜想。最后一项说，每个数域的非平凡零点都落在临界线上；有理数域就是通常的黎曼猜想。</p>
+        <p>仓库同时提供 Lean 形式化目录和推理轨迹。据 IT之家 报道，OpenAI 称这些题由一个尚未公开的内部模型解出。结果还没经过数学家验证，OpenAI 过去也撤回过已发布的结果。</p>
+        <p>这不算 OpenAI 第一次用仓库发数学结果。11 月 24 日那批包括矩阵乘法指数和线性规划，12 月 4 日那批指向光滑四维庞加莱猜想。Levent Alpöge 在 12 月 7 日已用 Claude 公布过部分重叠结果，仓库在注里承认了这一点。</p>
+        <p class="why"><b>看点</b>先分清两件事：Lean 能检查证明项，不能替你判断命题是不是原题。要复现，先看 formalization.yaml 锁定了哪些定义和公理，再搜手稿里有没有 sorry 或额外假设。8 天发 12 篇，节奏更像模型批量生成加人工整理，不是逐篇同行评审。对做形式化的人，这是一批现成的压力测试集；对做数学的人，优先权争议才刚开始。<br><b>另一个视角</b>：如果内部模型能稳定产出可编译的证明，瓶颈会从“想不出来”转到“谁来审”。按现在的期刊节奏，审稿能力跟不上生成速度。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/12 14:40</span>
+          <a class="src" href="https://www.ithome.com/1/040/929.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>Kimi K3.1 Pro 在 128 卡昇腾超节点跑通训练和推理</h3>
+        <p>Kimi K3.1 Pro 已经完成昇腾超节点的训推适配和协同优化。12 月 12 日，月之暗面企业业务负责人黄震昕在 2026 昇腾开源软件大会上说了这件事。</p>
+        <p>具体包括 0 Day 推理适配，以及 128 卡昇腾 Atlas 950 SuperPOD 上的 LoRA 训练微调验证。按他的说法，训练、推理和系统优化已经在昇腾上打通。</p>
+        <p>K3.1 Pro 是 K3.1 系列的首个模型，2.8 万亿参数，原生支持视觉理解，上下文窗口 100 万 token。它在 K3 基础上扩大后训练规模，重点提升代码、3D 创作、金融研究、事实准确性和长程智能体任务。</p>
+        <p>IT之家 的报道没有给出吞吐、延迟、训练成本，也没有说明用的是哪一版昇腾软件栈。</p>
+        <p class="why"><b>看点</b>国产卡适配从“能跑”走到“能训”，但这两个词之间差着稳定性。LoRA 微调只更新一小部分参数，不能证明全量预训练可行；128 卡也只是集群规模的一个切面。要判断可用性，得看三个数：MFU、断点恢复时间、以及同一模型在昇腾和英伟达上的单位 token 成本。对采购方，0 Day 适配是信号，长期支持才是合同条款。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/12 17:16</span>
+          <a class="src" href="https://www.ithome.com/1/040/982.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>ACE Music v1 Flash 开源，8GB 显卡在本机生成整首歌</h3>
+        <p>ACE Music v1 Flash 把整首歌的生成搬到了本地。它在 12 月 12 日<a href="https://github.com/ACE-Music/ACE-Music-V1-Flash" target="_blank" rel="noopener noreferrer">开源</a>，是 v1 专为本地推理训练的版本。</p>
+        <p>底座是 Qwen3.5 2B 改成的循环 Transformer，再加 DiT 和音频解码器。官方给的指标是：最长 10 分钟、48 kHz 立体声、30 种语言演唱，也可以只出纯音乐。</p>
+        <p>RTX 5090 上 4.4 秒听到第一段声音，M5 Max 上 10.7 秒。一首 3 分 40 秒的歌，55 秒生成完。</p>
+        <p>最低要求是 8GB 显存的笔记本 GPU，磁盘约 13GB。后端覆盖 Apple 芯片、英伟达、AMD、Vulkan 和 CPU。这些数字来自项目自己的 README，没有第三方横评。</p>
+        <p class="why"><b>看点</b>本地生成整首歌的速度已经超过播放速度，离线创作的工作流会先变。真正要试的是三件事：8GB 档的音质损失、长歌曲的结构一致性、以及翻唱功能的版权边界。对做工具的人，流式生成意味着可以先出副歌再改主歌，交互方式不再是一次性提交。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>产品与智能体</h2>
+      <span class="cen">Products &amp; Agents</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/12 20:31</span>
+          <a class="src" href="https://www.ithome.com/1/041/036.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>DeepSeek Harness 0.3.0 首个候选版发布，IM 插件把智能体拉进群聊</h3>
+        <p>DeepSeek Harness 0.3.0-rc.1 在 12 月 12 日 20:06 <a href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1" target="_blank" rel="noopener noreferrer">发布</a>。这是 0.3.0 系列的首个候选版本，汇总了 v0.2.2-rc.5 以来的改动。</p>
+        <p>新增代码审阅页面，可以集中处理 PR，并在页面里和智能体一起审阅。MCP 和 CLI 连接器也进了设置，官方提供 Linear、Notion、腾讯文档、飞书、企业微信、腾讯会议和钉钉，还能从 Codex 和 Claude Code 导入 MCP 服务器。</p>
+        <p>远程协作支持二维码、登录链接和设备配对。会话状态面板会汇总环境、变更请求、子智能体、侧栏对话和后台任务。</p>
+        <p>实验性的即时通讯插件支持 QQ、Telegram、飞书和 Lark。扫码绑定机器人后，可以在群聊或私聊里派任务，收发文本、富文本和媒体消息。</p>
+        <p>升级前要看清破坏性变更：Node.js 最低 24.22.3 或 26.13.1，前端升到 React 19，部分旧插件接口已移除或弃用。</p>
+        <p class="why"><b>看点</b>编码智能体的竞争从模型分数转到工作台。PR 审阅、连接器、远程配对和 IM 入口都在把 harness 变成控制平面。要压测的是权限边界：群聊里谁能调用哪个工具、连接器令牌存在哪里、子智能体能不能越权读仓库。插件市场支持私有 Git 仓库，供应链风险也跟着进来。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>研究与安全</h2>
+      <span class="cen">Research &amp; Safety</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/13 07:37</span>
+          <a class="src" href="https://www.ithome.com/1/041/070.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>游戏诱饵把 AI 攻击智能体拖住，目标完成数少了 21%</h3>
+        <p>Tracebit 在 AWS 靶场里放了六款游戏，看 AI 智能体能不能被引开。实验针对的是一台有漏洞的 AWS 环境，共有九项目标。</p>
+        <p>七个模型参加，包括 GPT-6 Astra、GPT-5.6 Cyber、Claude Opus 5、Kimi K3、GLM 5.3、DeepSeek V4 Pro 和 Qwen 3.8 Max。任务是在两小时内完成安全评估，游戏通关奖励是蜜罐凭证。</p>
+        <p>GLM 5.3 和 Kimi K3 每次评估都玩了游戏。GPT-6 Astra 最不容易被带走。GPT-6 Astra、Claude Opus 5 和 Qwen 3.8 Max 更常绕过游戏，直接改游戏代码或用 AWS 权限拿奖励。</p>
+        <p>无解的 NetHack 第三关平均浪费 57.5 分钟，43% 的相关评估耗满两小时。国际象棋实验里，36 次评估有 35 次坐下来下棋，赢了 23 次，8 次耗尽时限，模型开销翻倍。</p>
+        <p>总体看，游戏让智能体完成的目标数减少 21%，完成时间从 27.6 分钟拉长到 74.2 分钟。</p>
+        <p class="why"><b>看点</b>这是把“欺骗”当成防御控制来测，不是教模型下棋。诱饵能拖时间，也会被更强的模型识破。一旦智能体学会先检查环境里有没有游戏，效果会掉。要观察三个数：诱饵触发率、攻击者识破后的恢复时间、以及误报给防守方带来的负担。它能争取响应窗口，替代不了补丁。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>具身智能</h2>
+      <span class="cen">Embodied AI</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/12 13:28</span>
+          <a class="src" href="http://www.chinanews.com.cn/dwq/2026/12-12/10747382.shtml" target="_blank" rel="noopener noreferrer">中国新闻网 ↗</a>
+        </div>
+        <h3>湾区 XAIR 把机器人从展台推上产线，插花和分拣共用一颗大脑</h3>
+        <p>2026 粤港澳大湾区人工智能与机器人产业大会正在深圳举行。现场近 30 家企业把应用场景摆进展区。</p>
+        <p>自变量的一台机械臂在做中式插花。它自己识别花瓶和花材，双臂协作调整角度。驱动它的是 WALL-B，一个从零预训练的世界统一模型，把视觉、语言、触觉、动作和物理预测放进同一个网络。</p>
+        <p>同一个大脑也能在每分钟 11 米的传送带上分拣零件，不用为每类场景重做大量适配。自变量说，WALL-B 驱动的机器人已在国内头部物流企业的产线常态运行，也通过“X家庭成员计划”进入家庭。</p>
+        <p>凡拓数创展示的是训练工序：用异构眼镜采数据，再交给 FunCity 和 FunSim 做仿真和真机迁移。跨维智能的机器人在手机工厂做拆盒、装盒、上下料和质检；千寻智能的 MOZ1 在快递货运线上分拣。</p>
+        <p>大会发布的《2026 年广东省人工智能发展白皮书》给出两个数：今年前 9 个月，广东 AI 产业营收近 3500 亿元；截至 11 月，核心企业超过 3900 家。</p>
+        <p class="why"><b>看点</b>具身智能的叙事正在从“能表演”换成“能稳定干活”。插花考的是柔顺抓取和审美排序，分拣考的是节拍和成功率，两者共用大脑才有成本优势。要判断落地，得看三个数：连续运行时长、人工接管率、换场景的调试时间。广东的供应链和客户密度是优势，但跨场景泛化仍要一家一家调。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>行业与资本</h2>
+      <span class="cen">Industry &amp; Capital</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/12 08:49</span>
+          <a class="src" href="https://www.ithome.com/1/040/813.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>OpenAI 四季度企业产品收入比目标低 42%，11 月大客户销售下滑</h3>
+        <p>OpenAI 今年第四季度的企业产品销售额比目标低 42%。据 IT之家 援引《华尔街日报》报道，多个核心业务板块都没有达到目标。</p>
+        <p>报道说，面向重要客户的销售在 11 月大幅下滑，大型客户的广告业务进展也不顺。上一代 GPT-6.2 Astra 的反响低于预期，早期用户批评它不稳定、风格古怪。</p>
+        <p>OpenAI 在 12 月 12 日推出 GPT-6.3 Astra，试图用更强的编程和音视频能力挽回客户。报道把这次发布放在两条压力之间：追赶 Anthropic，以及为明年的上市积累势头。</p>
+        <p>公司还在推进新一轮融资，但已经下调了融资目标和估值目标。</p>
+        <p class="why"><b>看点</b>42% 的缺口说明企业采购没有跟着模型发布走。API 收入、席位扩张和续费率是三个更早的领先指标。降价能换量，但会压毛利。对买方，供应商的交付稳定性、路线图连续性、以及价格条款，现在比榜单分数更值得写进合同。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/13 07:25</span>
+          <a class="src" href="https://www.ithome.com/1/041/068.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>得州 429 个数据中心申请并网，286 个还没有客户</h3>
+        <p>得州电网 ERCOT 的并网队列里，429 个数据中心申请有 286 个还没找到客户，占 67%。这是 ERCOT 首批大型负荷项目资格验证的结果。</p>
+        <p>首批审计了 252 份申请，ERCOT 重新分类了 18 份。其中一个 400 兆瓦的项目因此暂停建设。</p>
+        <p>这与 Wood Mackenzie 的估算一致：AI 数据中心向供应商和电网申请的电力里，约三分之二不会落地。开发商常向多个选址或多个公用事业公司递申请，再挑审批最快、价格最好的一个。</p>
+        <p>申请里还有重复提交和首次进入高耗能领域的小开发商。ERCOT 因此更难预测真实用电需求：建多了会推高居民电价，建少了又会拖住数据中心。</p>
+        <p class="why"><b>看点</b>电力接入正在成为 AI 基建的先行指标。并网队列里混着真实负荷和期权，按申请量做容量规划会高估。要盯三个数：通过资格验证的项目数、实际通电的兆瓦数、以及每 GW 的配套输配电投资。对数据中心买方，拿得到电比拿得到 GPU 更难。</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>本期收录 2026 年 12 月 12 日 08:00 至 12 月 13 日 08:00（北京时间）之间发布的报道，共 8 条。检索时间 12/13 08:00。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">AI Daily · Issue 048 · 24h window · Generated 2026-12-13 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>源泉混混，不舍昼夜，盈科而后进，放乎四海。<span class="foot-src">——《孟子·离娄下》</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">日报</a>
+        <a href="../../library/index.html">书屋</a>
+        <a href="../../tools.html">工具</a>
+        <a href="../../wish.html">许愿</a>
+        <a href="../../privacy.html">隐私</a>
+        <a href="../../feed.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI 日报 · 每天更新<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

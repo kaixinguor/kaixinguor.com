@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 12 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 13, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-13-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-13-en.html</guid>
+      <pubDate>Sun, 13 Dec 2026 01:00:00 GMT</pubDate>
+      <description>OpenAI&#39;s math repository added 12 manuscripts in one batch, covering Schanuel&#39;s conjecture, the abc conjecture and the extended Riemann hypothesis for Dedekind zeta functions. Kimi put its 2.8-trillion-parameter K3.1 Pro through training and inference on a 128-GPU Ascend supernode, and ACE Music showed a whole song generated on an 8GB laptop GPU. On the business side, OpenAI&#39;s enterprise product revenue came in 42% below target, and two-thirds of Texas data-center grid requests still have no customer. OpenAI adds 12 math manuscripts, including Schanuel&#39;s conjecture and abc</description>
+    </item>
     <item>
       <title>AI Daily · December 12, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-12-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-24-en.html</guid>
       <pubDate>Tue, 24 Nov 2026 01:00:00 GMT</pubDate>
       <description>Zhipu trades depth for time: GLM-5.4 runs one set of shared-weight layers in a loop and claims 2–3T-class capability from a 750-billion-parameter base — with neither the weights nor the API out the door yet.The same day, SenseTime puts self-correction inside an 8B open model, Google plugs Wallet and Drive into Search, Anthropic hands storage and keys back to the customer, and OpenAI and Cisco replace &quot;wait for the patch&quot; with a runtime shield — while on the market side, Jensen Huang&#39;s return bought back $952 billion of market value in a single session. Zhipu releases GLM-5.4: looping shared weights, a 750B base and a claim of 2–3T-class capability</description>
-    </item>
-    <item>
-      <title>AI Daily · November 23, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-23-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-23-en.html</guid>
-      <pubDate>Mon, 23 Nov 2026 01:00:00 GMT</pubDate>
-      <description>OpenAI&#39;s chief scientist has turned &quot;when to brake&quot; into a measurable quantity: a shared development limit keyed to perplexity, published alongside his own lab&#39;s numbers — GPT-3.5 at about 0.99, GPT-4 at about 0.91.The same day, an Anthropic mathematician pushed a second Millennium Problem into &quot;submitted, awaiting verification&quot;, MiniMax said its internal model now finds construction flaws in ciphers on its own, and Nadella conceded that Claude Code made VS Code lose its default status in six months — capability, verification and tooling rewriting each other&#39;s scorecards in the same week. OpenAI&#39;s chief scientist wants shared development limits set by perplexity: new capabilities below 0.8, more to come at 0.68–0.7</description>
     </item>
   </channel>
 </rss>
