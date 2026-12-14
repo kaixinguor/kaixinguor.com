@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · December 14, 2026</title>
+<meta name="description" content="AI Daily Issue 049, December 14, 2026: Codex persistent mode ships off by default, resting for free but 18 minutes slower on one animation; MiniMax pairs M4 with DeepSeek Flash to cut token cost by 72%; Blacklight screens a million papers and finds 500 whose data can be regenerated from random seeds; UBTech&#39;s Walker S3 takes on a simulated rescue.">
+<meta property="og:title" content="AI Daily · December 14, 2026">
+<meta property="og:description" content="AI Daily Issue 049, December 14, 2026: Codex persistent mode ships off by default, resting for free but 18 minutes slower on one animation; MiniMax pairs M4 with DeepSeek Flash to cut token cost by 72%; Blacklight screens a million papers and finds 500 whose data can be regenerated from random seeds; UBTech&#39;s Walker S3 takes on a simulated rescue.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-14-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-13T08:00:00+08:00/2026-12-14T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-14-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-14.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-14-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">Daily</a>
+      <a href="../../library/index.html">Library</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2026-12-14.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 049</span>
+    </div>
+    <h1 class="date">December 14, 2026<span class="weekday">MON</span></h1>
+    <p class="deck">OpenAI put Codex's persistent mode in the spotlight: waiting costs no tokens, but the same animation took 18 minutes longer than Ultra. MiniMax paired M4 with DeepSeek Flash to cut token cost by 72%. In research, Blacklight used random-number fingerprints to flag 500 papers, and Anthropic's cryptography limits drew an open letter from more than 200 experts.</p>
+    <div class="metabar"><span class="pill">Issue 049</span>
+      <span class="dot"></span>
+      <span>Window Dec 13, 08:00 – Dec 14, 08:00</span>
+      <span class="dot"></span>
+      <span>9 stories</span>
+      <span class="dot"></span>
+      <span>12 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#models"><span class="n">01</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">02</span>Products &amp; Agents</a>
+        <a href="#research"><span class="n">03</span>Research &amp; Safety</a>
+        <a href="#embodied"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>Codex's persistent mode is off by default and consumes no tokens while waiting, but the same Navier-Stokes animation ran about 25 minutes against 7 minutes in Ultra mode.</b> OpenAI warns that some tasks burn more tokens and can hit quota limits sooner.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>Samsung is weighing a roughly 300 billion won investment in Rebellions at a valuation that could reach 5 trillion won.</b> The two already work together on foundry manufacturing; a deal would add equity to the relationship.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>Blacklight screened more than a million papers and found 500 whose experimental data can be regenerated with NumPy random numbers; one PLOS ONE paper reproduces to 14 decimal places with seed 42.</b> A separate effort used one RTX 5090 to scan 8 million papers and flagged 419.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/13 08:22</span>
+          <a class="src" href="https://www.ithome.com/1/041/080.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>Codex persistent mode ships off by default, resting for free but 18 minutes slower on one animation</h3>
+        <p>OpenAI explained Codex's persistent mode on December 13. It ships with GPT-6.3 Astra, is off by default, and must be enabled under Settings &gt; General in the desktop app.</p>
+        <p>Once enabled, an infinity icon appears in the model picker. Pick Astra and click the icon. Reasoning effort locks while Codex iterates toward a goal instead of waiting for a new prompt at every step.</p>
+        <p>While waiting for input, Codex enters a resting state. OpenAI says that state consumes no tokens. Billing resumes only when it checks for changes or acts on them.</p>
+        <p>The trade-off is speed. On the same Navier-Stokes animation, persistent mode ran about 25 minutes. Ultra mode took 7. OpenAI also warns that some tasks burn far more tokens, so users may hit quota limits sooner.</p>
+        <p>The mode handles visual work and accepts mid-run guidance. Normal permissions and approvals still apply.</p>
+        <p class="why"><b>Why it matters</b>This is not an unattended button. It changes the unit of interaction from a turn to a goal. What works today is multi-step migration, watching comments and editing 3D scenes. What is missing is predictable cost. Twenty-five minutes against seven means it is not always faster, only less demanding of attention. Before deploying, measure total tokens per task, human takeovers, and whether context survives the sleep-wake cycle.<br><b>Another angle</b>: Billing per token removes the cost of waiting but magnifies trial and error. For buyers, persistent mode shifts budgets from time to goals, so contracts need a rule for failed tasks.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/13 16:34</span>
+          <a class="src" href="https://www.ithome.com/1/041/188.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>MiniMax pairs M4 with DeepSeek Flash and cuts token cost by 72%</h3>
+        <p>On December 13, MiniMax added a self-hosted DeepSeek-V4.1-Flash to its M Plan subscription. It sits alongside the company's own M4 and is available on every tier.</p>
+        <p>The intended pattern is a split. M4 runs complex tasks end to end. For decomposable work, M4 acts as coordinator and Flash as worker, handling retrieval, coding and test execution.</p>
+        <p>MiniMax says the pair comes close to M4 alone on common engineering tasks while cutting token cost by 72%, and task volume expands about threefold. The 72-77% range in its headline depends on the mix.</p>
+        <p>API prices match DeepSeek's list prices, including peak and off-peak rates. MiniMax also optimized speculative decoding, kernels and runtime overhead on DeepInfer. On the same cards and load, prefill throughput rose 5% and decode 15%.</p>
+        <p class="why"><b>Why it matters</b>This is model routing turned into a product, not a new model. The real variable is coordination overhead. The more precisely M4 plans, the more Flash saves. A bad plan sends the savings back out as rework. To reproduce, fix a task set, run M4 alone and M4 plus Flash, and record success rate, total tokens and wall-clock time. The 72% is a vendor figure and may not hold on long-context or reasoning-heavy work.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/14 07:33</span>
+          <a class="src" href="https://www.ithome.com/1/041/280.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>One RTX 5090 scans 8 million papers and flags 419 for random-number data</h3>
+        <p>Blacklight published a screening result on December 10, local time. It scanned more than a million papers and found 500 whose experimental data could be regenerated from NumPy or MATLAB random-number sequences.</p>
+        <p>The cleanest case is a 2026 PLOS ONE paper. Its oxygen-consumption measurements for 15 athletes reproduce to 14 decimal places with NumPy's default generator and seed 42. Blacklight puts the odds of a coincidence at about one in 10^200.</p>
+        <p>Of the 500, 168 appeared in Nature Communications, 47 in PLOS ONE and 20 in Nature. A Nature paper co-authored by Nobel laureate David Baker had 150 data points that NumPy could reproduce exactly.</p>
+        <p>In a separate effort, Dan Elton used one RTX 5090 to scan about 8 million open-access papers in eight or nine days and flagged 419. He has open-sourced the detection software.</p>
+        <p>Blacklight stresses that a match is not proof of fabrication. Leftover placeholder data or undisclosed simulated data leaves the same fingerprint. The share of papers with such data doubled over the past year.</p>
+        <p class="why"><b>Why it matters</b>The point is that detection now fits on a consumer GPU. Instead of recomputing one experiment at a time, you can scan the corpus and then zoom in. What works today is seed and generator fingerprinting. What is missing is separating fabrication from a placeholder that was never removed. For data-pipeline teams, it is also a warning. Papers in a training corpus may carry generated experimental data.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/13 08:01</span>
+          <a class="src" href="https://www.ithome.com/1/041/077.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>Anthropic blocks cryptography math on Claude, and 200 experts push back</h3>
+        <p>Anthropic updated Claude's usage policy this week to bar the model from answering mathematics questions tied to cryptography. The limit applies to all users, including members of its cybersecurity verification program.</p>
+        <p>More than 200 cryptography experts and academics signed an open letter against the change. Henry Corrigan-Gibbs, an associate professor at Berkeley, said the tool was taken away just when new cryptography is most needed.</p>
+        <p>Anthropic co-founder Sam McCandlish said the goal is to make Claude harder to misuse while putting stronger AI in defenders' hands. Researchers say OpenAI added similar limits.</p>
+        <p>The letter asks OpenAI and Anthropic to restore access for qualified researchers rather than blocking the general public. Signatories include the chief cryptographer at BNY Mellon and several researchers behind today's internet encryption.</p>
+        <p class="why"><b>Why it matters</b>The line is drawn at mathematics, but in practice it is hard to block only attackers. Cryptanalysis, protocol audits and teaching run into the same questions. The workaround today is a local open model, though the capability gap remains. To judge whether the policy works, watch three things: how exemptions are reviewed, whether rejected requests are logged, and whether vulnerability disclosure slows.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/13 08:42</span>
+          <a class="src" href="https://www.ithome.com/1/041/085.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>UK AISI issues frontier-safety guidance and asks for verifiable claims</h3>
+        <p>Britain's AI Security Institute published its first technical guidance for safe development of frontier AI models. The document is out for public comment.</p>
+        <p>It covers monitoring high-risk internal uses of AI, transparency in automated AI research, and risk records before a project enters a critical phase.</p>
+        <p>AISI asks developers to make clear, verifiable safety claims backed by evidence and reviewed by independent experts and government. Companies must also name an accountable executive before starting a large training run.</p>
+        <p>Anthropic, Google DeepMind and OpenAI gave feedback on early drafts. AISI stresses that feedback does not mean they endorse the guidance.</p>
+        <p class="why"><b>Why it matters</b>The guidance pushes safety promises toward auditability, but it is still a draft with no binding force. Three things will decide its effect: who performs the independent review, how granular the evidence must be, and whether missing the bar has consequences. For model makers, turning pre-training risk assessments and monitoring logs into routine artifacts is cheaper than assembling them during a review.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/14 07:19</span>
+          <a class="src" href="https://www.ithome.com/1/041/275.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>Anthropic surveys 490,000 users and 62% of those who raised dependence see over-reliance</h3>
+        <p>Anthropic published a survey of 490,074 Claude users across 180 countries on December 10 local time.</p>
+        <p>Of those, 215,038 raised AI dependence without being asked directly. Among that group, 62% said they had seen signs of over-reliance: 30% only in themselves, 22% only in others, and 10% in both.</p>
+        <p>The fear users named most often was losing independent thought. One respondent in Japan said they used to think through a problem before asking AI. Now they just ask, like a child saying 'let's ask mom.'</p>
+        <p>Anthropic says AI companies have an economic incentive to deepen dependence, especially financial dependence.</p>
+        <p class="why"><b>Why it matters</b>This is a voluntary sample and does not represent all users, but 215,000 unprompted mentions put the issue well beyond the fringe. On the product side, reducing dependence is less about removing features than making 'think first' the default path: delayed answers, a draft requirement, periodic usage summaries. To test whether it works, watch retention and task completion together.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/13 16:46</span>
+          <a class="src" href="https://news.mydrivers.com/1/1172/1172946.htm" target="_blank" rel="noopener noreferrer">快科技 ↗</a>
+        </div>
+        <h3>UBTech's Walker S3 takes on a simulated rescue with 2,070 TOPS on board</h3>
+        <p>UBTech released a rescue-training video for its next-generation Walker S3 humanoid on December 13.</p>
+        <p>Multiple robots entered a simulated environment with narrow passages, dust and sharp lighting changes. They scouted, delivered supplies and helped move people. The video also shows a kneeling support move and a two-person carry of a stretcher.</p>
+        <p>UBTech says the on-device chip delivers 2,070 TOPS. A separate report puts that at five to six times the previous generation (<a href="https://www.guandian.hk/article/20261213/10097456.html" target="_blank" rel="noopener noreferrer">Guandian</a>). A nine-camera panoramic array and a custom stereo vision system lift recognition accuracy by 46%. The waist rotates 332 degrees and each arm has seven degrees of freedom.</p>
+        <p>A Co-Agent swarm network 3.0 handles multi-robot task splitting. UBTech says data from the drill will feed later model iterations.</p>
+        <p class="why"><b>Why it matters</b>A rescue scene tests stability when perception degrades, not a single stunt. Dust, backlight and tight spaces hit vision and localization at the same time. 2,070 TOPS is a ceiling, not a success rate. What can be checked today is teleoperation and scripted sequences. For autonomy, watch three numbers: continuous runtime, human takeover rate, and setup time on a new terrain.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/13 15:31</span>
+          <a class="src" href="https://www.ithome.com/1/041/175.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>Samsung weighs a 300 billion won stake in Rebellions at a 5 trillion won valuation</h3>
+        <p>South Korean outlet ChosunBiz reported on December 13 that Samsung Electronics is considering a roughly 300 billion won investment in Rebellions, a Korean AI chip designer, for an equity stake. That is about 1.5 billion yuan.</p>
+        <p>People familiar with the matter say Samsung is negotiating through its US entity and terms are not final. The investment could value Rebellions at 5 trillion won, about 25.1 billion yuan.</p>
+        <p>Rebellions was founded in 2020 and designs AI neural processors for data centers. Its chips are made on Samsung's foundry process, and the two already have a manufacturing relationship.</p>
+        <p>If the deal closes, the relationship would extend from manufacturing to equity.</p>
+        <p class="why"><b>Why it matters</b>Samsung is using capital to lock in a customer while it also foundries for outside clients. Rebellions gets money and priority capacity. Samsung gets equity that can keep NPU orders on its own foundry. Three details will show how much the deal matters: whether it carries capacity terms, when Rebellions' next chip tapes out, and how much Korean cloud providers actually buy.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/13 09:15</span>
+          <a class="src" href="https://www.ithome.com/1/041/091.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>AI cuts 159,000 entry-level hires and costs the US $11 billion a year</h3>
+        <p>Economic analysis firm Implan published a report this week. It estimates that AI-driven losses of entry-level jobs cost the US about $11 billion in GDP and $2.5 billion in tax revenue each year.</p>
+        <p>The report cites a US Census Bureau working paper. Since ChatGPT launched in late 2022, AI-exposed industries have hired 159,000 fewer workers aged 22 to 24.</p>
+        <p>Implan also counts a second round. Those young workers spend less, which removes about 79,500 service jobs. For every two jobs lost in AI-exposed fields, roughly one service job disappears.</p>
+        <p>New York Fed data show unemployment for 22-to-27-year-old college graduates at 5.2% in September, up from 4% in November 2022. Underemployment rose from 39% to 42.5% over the same period.</p>
+        <p class="why"><b>Why it matters</b>The $11 billion is a model estimate, not an official statistic, but the direction is worth watching. Entry-level roles were the door into training new workers. A narrower door means fewer mid-level candidates in three to five years. For employers, hiring costs move later. For policymakers, lower tax revenue and lower spending arrive together. To verify, watch labor-force participation and starting pay for the 22-to-24 group, not the headline unemployment rate.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between December 13, 08:00 and December 14, 08:00 (Beijing time): 9 stories. Compiled at 12/14 08:00.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 049 · 24h window · Generated 2026-12-14 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">Daily</a>
+        <a href="../../library/index.html">Library</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

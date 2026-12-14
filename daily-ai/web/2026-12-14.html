@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026 年 12 月 14 日</title>
+<meta name="description" content="2026-12-14 AI 日报第 049 期：Codex 持续模式默认关闭，等待输入不烧 token，但一段动画比 Ultra 慢 18 分钟；MiniMax 让 M4 带 DeepSeek Flash 干活，token 成本降 72%；Blacklight 筛查 100 万篇论文，500 篇的数据能用随机种子复现；优必选 Walker S3 进模拟救援现场。">
+<meta property="og:title" content="AI 日报 · 2026 年 12 月 14 日">
+<meta property="og:description" content="2026-12-14 AI 日报第 049 期：Codex 持续模式默认关闭，等待输入不烧 token，但一段动画比 Ultra 慢 18 分钟；MiniMax 让 M4 带 DeepSeek Flash 干活，token 成本降 72%；Blacklight 筛查 100 万篇论文，500 篇的数据能用随机种子复现；优必选 Walker S3 进模拟救援现场。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-14.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-13T08:00:00+08:00/2026-12-14T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-14.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-14.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-14-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "zh"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">跳到正文</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">日报</a>
+      <a href="../../library/index.html">书屋</a>
+      <a href="../../tools.html">工具</a>
+      <a href="../../wish.html">许愿</a>
+      <a class="lang-btn" href="2026-12-14-en.html" hreflang="en">EN</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI 日报</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">第 049 期</span>
+    </div>
+    <h1 class="date">2026 年 12 月 14 日<span class="weekday">MON</span></h1>
+    <p class="deck">OpenAI 把 Codex 的持续模式推到台前，等待输入时不烧 token，但同一段动画比 Ultra 慢 18 分钟。MiniMax 让 M4 带 DeepSeek Flash 干活，token 成本降 72%。研究端，Blacklight 用随机数指纹筛出 500 篇论文，Anthropic 的密码学限制惹来 200 多名专家反对。</p>
+    <div class="metabar"><span class="pill">第 049 期</span>
+      <span class="dot"></span>
+      <span>窗口 12/13 08:00 – 12/14 08:00</span>
+      <span class="dot"></span>
+      <span>9 条</span>
+      <span class="dot"></span>
+      <span>阅读约 12 分钟</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="栏目">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>速览</a>
+        <a href="#models"><span class="n">01</span>模型与能力</a>
+        <a href="#products"><span class="n">02</span>产品与智能体</a>
+        <a href="#research"><span class="n">03</span>研究与安全</a>
+        <a href="#embodied"><span class="n">04</span>具身智能</a>
+        <a href="#capital"><span class="n">05</span>行业与资本</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>Codex 持续模式默认关闭，等待输入时不消耗 token，但同一段纳维-斯托克斯动画跑了约 25 分钟，Ultra 模式只用 7 分钟。</b>OpenAI 提醒，某些任务会消耗更多 token，用户可能更快触及额度上限。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>三星考虑向 Rebellions 投资约 3000 亿韩元，估值或达 5 万亿韩元。</b>双方此前已有晶圆代工合作，交易若落地，关系会从制造扩展到股权。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>Blacklight 筛查超过 100 万篇论文，发现 500 篇的实验数据能用 NumPy 随机数复现；一篇 PLOS ONE 论文的数据用种子 42 可复现到小数点后 14 位。</b>另一项调查用一张 RTX 5090 扫了 800 万篇，标记 419 篇。</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>模型与能力</h2>
+      <span class="cen">Models &amp; Capability</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/13 08:22</span>
+          <a class="src" href="https://www.ithome.com/1/041/080.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>Codex 持续模式默认关闭，等待时不烧 token，一次动画却多花 18 分钟</h3>
+        <p>OpenAI 在 12 月 13 日解释了 Codex 的持续模式。它随 GPT-6.3 Astra 一起推出，默认关闭，要在桌面应用的“设置 &gt; 通用”里手动打开。</p>
+        <p>打开后，模型选择器出现无穷大图标。选中 Astra 再点它，推理强度固定，Codex 会朝一个目标反复迭代，不再每一步等新提示词。</p>
+        <p>等待输入时，Codex 进入休眠。OpenAI 说这个状态不消耗 token。只有检查变化或执行动作时才恢复计费。</p>
+        <p>代价是慢。同一个纳维-斯托克斯方程动画，持续模式跑了约 25 分钟，Ultra 模式只用 7 分钟。OpenAI 也提醒，某些任务会消耗明显更多 token。用户可能更快撞上额度上限。</p>
+        <p>它还支持视觉任务和中途改方向。常规权限与审批流程仍然有效。</p>
+        <p class="why"><b>看点</b>这不是“无人值守”按钮，而是把交互单位从一轮对话换成一个目标。今天能用的部分是多步骤迁移、盯评论、改 3D 场景。差的一步是成本可预测性。25 分钟对 7 分钟说明它在长任务上未必更快，优势只在人不用守着。上线前先量三件事：完成同一任务的总 token、需要人工接管的次数、以及休眠唤醒后的上下文是否还完整。<br><b>另一个视角</b>：按 token 计费的套餐会把“等待”从成本里拿掉，却把“试错”放大。对采购方，持续模式让预算从按时长转向按目标，合同里要写清失败任务怎么算。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>产品与智能体</h2>
+      <span class="cen">Products &amp; Agents</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/13 16:34</span>
+          <a class="src" href="https://www.ithome.com/1/041/188.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>MiniMax 让 M4 带 DeepSeek Flash 干活，token 成本降 72%</h3>
+        <p>12 月 13 日，MiniMax 在 M Plan 订阅里上线了自部署的 DeepSeek-V4.1-Flash。它和自有 M4 并列，所有档位都能用。</p>
+        <p>官方给的用法是分工。复杂任务让 M4 端到端跑。可拆的任务让 M4 做协调者，Flash 做执行者，负责检索、编码和测试。</p>
+        <p>MiniMax 称，常见基础研发任务上，这套组合的效果接近 M4 单独执行。token 成本降低 72%，完成的任务量扩大约 3 倍。官方给出的区间是 72-77%，具体取决于任务组合。</p>
+        <p>API 价格与 DeepSeek 官方刊例价一致，峰谷分时也对齐。MiniMax 还在 DeepInfer 上优化了投机解码、算子和运行时开销。同样卡型和负载下，Prefill 吞吐提升 5%，Decode 提升 15%。</p>
+        <p class="why"><b>看点</b>这是一次模型路由的产品化，不是新模型发布。变量是协调成本。M4 规划得越细，Flash 越省。规划错了，返工把省下的 token 吃回去。要复现，先固定任务集，分别跑 M4 单模型和 M4+Flash，记录成功率、总 token、墙钟时间。72% 是厂商口径，换到长上下文或强推理任务未必成立。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>研究与安全</h2>
+      <span class="cen">Research &amp; Safety</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/14 07:33</span>
+          <a class="src" href="https://www.ithome.com/1/041/280.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>一台 RTX 5090 扫 800 万篇论文，419 篇被标记为疑似随机数</h3>
+        <p>Blacklight 在当地时间 12 月 10 日公布了一项筛查结果。它扫了超过 100 万篇论文，找到 500 篇实验数据能用 NumPy 或 MATLAB 的随机数序列复现。</p>
+        <p>最直接的例子是一篇 2026 年发表于 PLOS ONE 的论文。15 名运动员的耗氧量数据，用 NumPy 默认生成器和种子 42 就能复现到小数点后 14 位。Blacklight 说，纯属巧合的概率约为 10 的 200 次方分之一。</p>
+        <p>500 篇里有 168 篇在 Nature Communications，47 篇在 PLOS ONE，20 篇在 Nature。诺奖得主大卫·贝克共同署名的一篇 Nature 论文，有 150 个数据点能用 NumPy 精确复现。</p>
+        <p>另一项独立调查里，Dan Elton 用一张 RTX 5090，在八九天内筛了约 800 万篇开放获取论文，标记 419 篇。他把检测软件开源了。</p>
+        <p>Blacklight 强调，匹配不等于蓄意造假。占位符数据、未披露的模拟数据也会留下同样的指纹。过去一年，这类论文的比例翻了一倍。</p>
+        <p class="why"><b>看点</b>重点是检测成本已经降到一张消费级显卡。以前查一篇论文要复算实验，现在可以先扫全库再定位。今天能用的是种子和生成器指纹。差的一步是区分“造假”和“占位符没删”。对做数据管道的人，这也是提醒。训练语料里混进的论文，可能连实验数据都是生成的。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/13 08:01</span>
+          <a class="src" href="https://www.ithome.com/1/041/077.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>Anthropic 禁止 Claude 回答密码学数学题，200 多名专家联名反对</h3>
+        <p>Anthropic 本周更新了 Claude 的使用政策，禁止模型回答与密码学相关的数学问题。限制适用于所有用户，包括网络安全验证计划里的成员。</p>
+        <p>200 多名密码学专家和学者签署公开信反对。伯克利副教授 Henry Corrigan-Gibbs 说，就在最需要新密码学的时候，工具被拿走了。</p>
+        <p>Anthropic 联合创始人 Sam McCandlish 说，目标是让 Claude 更难被滥用，同时把更强的 AI 交到防御者手里。研究人员称，OpenAI 也加了类似限制。</p>
+        <p>公开信要求 OpenAI 和 Anthropic 恢复合格研究人员的访问权限，而不是对普通公众一刀切。签署人包括纽约梅隆银行首席密码学家和几位现行互联网加密系统背后的研究者。</p>
+        <p class="why"><b>看点</b>限制的边界画在“数学问题”上，执行时很难只挡攻击者。密码分析、协议审计和教学都会碰到同一类问题。今天能做的替代是本地开源模型，但前沿模型的能力差距仍在。要判断政策是否有效，得看三件事：豁免名单怎么审、被拒请求是否留痕、以及漏洞披露是否变慢。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/13 08:42</span>
+          <a class="src" href="https://www.ithome.com/1/041/085.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>英国 AISI 发布前沿模型安全指南，要求企业给出可验证声明</h3>
+        <p>英国人工智能安全研究所发布了首批《前沿 AI 模型安全开发技术指南》。目前面向社会征求意见。</p>
+        <p>指南覆盖三块：高风险 AI 内部应用监控、自动化 AI 研究透明度，以及重大项目关键阶段前的风险记录。</p>
+        <p>AISI 提出，开发企业应给出明确、可验证的安全声明，并附证据，接受独立专家和政府部门审查。企业还要在启动大型训练前指定一名负责高管。</p>
+        <p>Anthropic、谷歌 DeepMind 和 OpenAI 参与了早期反馈。AISI 特别说明，参与反馈不等于认可指南的具体内容。</p>
+        <p class="why"><b>看点</b>这份指南把“安全承诺”往可审计的方向推了一步。它仍是征求意见稿，没有约束力。真正落地要看三件事：独立审查由谁做、证据披露到什么粒度、以及不达标有没有后果。对模型厂商，提前把训练前风险评估和监控日志做成常规产物，比临到审查再补材料便宜。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/14 07:19</span>
+          <a class="src" href="https://www.ithome.com/1/041/275.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>Anthropic 调查 49 万用户，62% 的提及者已看到过度依赖</h3>
+        <p>Anthropic 在当地时间 12 月 10 日发布了一项覆盖 180 个国家、490,074 名 Claude 用户的调查。</p>
+        <p>其中 215,038 人在没有被直接提问的情况下，主动提到了 AI 依赖。在这部分人里，62% 说已经观察到过度依赖的迹象。30% 只在自身看到，22% 只在他人身上看到，10% 两者都有。</p>
+        <p>受访者最担心的是丧失独立思考能力。一位日本用户说，以前还会先自己想清楚，现在直接问 AI，像小学生说“去问妈妈”。</p>
+        <p>Anthropic 说，AI 公司有加深依赖的经济动机，尤其是让用户在经济上离不开 AI。</p>
+        <p class="why"><b>看点</b>这是一份自愿样本的调查，不能代表所有用户。但 21.5 万条主动提及足够说明问题不在边缘。产品上，减少依赖的设计要做的不是少给功能。它要把“先自己想”做成默认路径：延迟回答、要求用户先写草稿、定期展示使用时长。要验证效果，得看留存和任务完成率会不会一起掉。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>具身智能</h2>
+      <span class="cen">Embodied AI</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/13 16:46</span>
+          <a class="src" href="https://news.mydrivers.com/1/1172/1172946.htm" target="_blank" rel="noopener noreferrer">快科技 ↗</a>
+        </div>
+        <h3>优必选 Walker S3 进模拟救援现场，端侧算力 2070 TOPS</h3>
+        <p>12 月 13 日，优必选发布了新一代人形机器人 Walker S3 的救援训练纪实视频。</p>
+        <p>多台机器人进入狭窄通道、粉尘弥漫、光照剧烈变化的模拟环境。它们完成探路、物资投送和协助人员转运。它还演示了单膝跪地的屈膝顶撑，以及与救援人员一起抬担架。</p>
+        <p>优必选披露，Walker S3 端侧芯片算力 2070 TOPS。另有报道称，这一算力较上一代提升 5 到 6 倍（<a href="https://www.guandian.hk/article/20261213/10097456.html" target="_blank" rel="noopener noreferrer">观点网</a>）。9 目视觉矩阵加自研双目立体视觉，识别精度提升 46%。腰部可旋转 332°，双臂 7 自由度。</p>
+        <p>多机协同由 Co-Agent 群脑网络 3.0 负责，机器人可以拆解和分配任务。优必选说，演练采集的数据会用于后续模型迭代。</p>
+        <p class="why"><b>看点</b>救援场景考的是感知退化时的稳定性，不是单一动作。粉尘、逆光和狭窄空间会同时压低视觉和定位质量。2070 TOPS 只是算力上限，不代表任务成功率。今天能验证的是遥操作和预设流程。要走向自主，得看三个数：连续运行时长、人工接管率、以及换一种地形后的调试时间。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>行业与资本</h2>
+      <span class="cen">Industry &amp; Capital</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/13 15:31</span>
+          <a class="src" href="https://www.ithome.com/1/041/175.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>三星考虑向 Rebellions 投资 3000 亿韩元，估值或达 5 万亿</h3>
+        <p>据韩媒 ChosunBiz 12 月 13 日报道，三星电子正考虑向韩国 AI 芯片设计公司 Rebellions 投资约 3000 亿韩元。这笔钱约合 15.08 亿元人民币，用来获取股权。</p>
+        <p>知情人士称，三星通过美国法人洽谈，交易条款还没最终确定。投资可能把 Rebellions 的估值推到 5 万亿韩元，约合 251.3 亿元人民币。</p>
+        <p>Rebellions 成立于 2020 年，做数据中心 AI 神经网络处理器，采用三星晶圆代工。双方此前已有制造合作。</p>
+        <p>如果投资落地，关系会从代工扩展到股权。</p>
+        <p class="why"><b>看点</b>三星用资本锁客户，和它给外部客户代工的逻辑并行。对 Rebellions，拿到钱也拿到产能优先级。对三星，股权能把 NPU 订单留在自家晶圆代工。要判断这笔交易的分量，得看三点：投资是否附带产能条款、Rebellions 下一代芯片的流片时间、以及韩国云厂商的实际采购量。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/13 09:15</span>
+          <a class="src" href="https://www.ithome.com/1/041/091.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>AI 少雇 15.9 万应届生，美国经济每年损失 110 亿美元</h3>
+        <p>经济分析公司 Implan 本周发布报告。它估算 AI 导致的入门级岗位流失，每年让美国 GDP 少约 110 亿美元，税收少约 25 亿美元。</p>
+        <p>报告引用美国人口普查局的工作论文。自 2022 年底 ChatGPT 发布以来，受 AI 影响的行业少雇了 15.9 万名 22 至 24 岁的员工。</p>
+        <p>Implan 还算了一笔间接账。这些年轻人少消费，又带走约 7.95 万个服务业岗位。AI 相关领域每少两个岗位，就有一个服务岗位跟着消失。</p>
+        <p>纽约联储的数据显示，9 月美国 22 至 27 岁应届毕业生的失业率为 5.2%，高于 2022 年 11 月的 4%。同期就业不足率从 39% 升到 42.5%。</p>
+        <p class="why"><b>看点</b>110 亿美元是模型推算，不是统计口径，但方向值得盯。入门岗位原本是训练新人的入口。入口收窄，三五年后中级人才的供给会变少。对企业，这意味着招聘成本后移。对政策制定者，税收下降和消费下降会同时出现。要验证，得看 22 至 24 岁组的劳动参与率和起薪，而不是总失业率。</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>本期收录 2026 年 12 月 13 日 08:00 至 12 月 14 日 08:00（北京时间）之间发布的报道，共 9 条。检索时间 12/14 08:00。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">AI Daily · Issue 049 · 24h window · Generated 2026-12-14 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>源泉混混，不舍昼夜，盈科而后进，放乎四海。<span class="foot-src">——《孟子·离娄下》</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">日报</a>
+        <a href="../../library/index.html">书屋</a>
+        <a href="../../tools.html">工具</a>
+        <a href="../../wish.html">许愿</a>
+        <a href="../../privacy.html">隐私</a>
+        <a href="../../feed.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI 日报 · 每天更新<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

@@ -6,7 +6,14 @@
     <description>严格 24 小时窗口的 AI 日报，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 13 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 日报 · 2026 年 12 月 14 日</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-14.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-14.html</guid>
+      <pubDate>Mon, 14 Dec 2026 01:00:00 GMT</pubDate>
+      <description>OpenAI 把 Codex 的持续模式推到台前，等待输入时不烧 token，但同一段动画比 Ultra 慢 18 分钟。MiniMax 让 M4 带 DeepSeek Flash 干活，token 成本降 72%。研究端，Blacklight 用随机数指纹筛出 500 篇论文，Anthropic 的密码学限制惹来 200 多名专家反对。 Codex 持续模式默认关闭，等待时不烧 token，一次动画却多花 18 分钟</description>
+    </item>
     <item>
       <title>AI 日报 · 2026 年 12 月 13 日</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-13.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-25.html</guid>
       <pubDate>Wed, 25 Nov 2026 01:00:00 GMT</pubDate>
       <description>小鹏把「一种机器人一套系统」改成了「一套系统多种本体」：WorldGPT 用云端 teacher model 从汽车、机械臂到无人机之间蒸馏通用动作直觉，再让每种本体用少量数据做特化。同一段时间里，混元把第三代翻译模型压到 1.8B 的开源权重，智元的机器人智能体平台一年攒下 3 万个智能体，英国 NCSC 说 AI 辅助攻击已从「可能」变成「正在发生」——而在研究那一侧，一份 1737 万行的机器证明，正被全球开发者接力压到人类能读的厚度。 小鹏发布图灵世界模型 WorldGPT：一个云端 teacher model 覆盖水陆空六类本体，先规划动作再预演世界</description>
-    </item>
-    <item>
-      <title>AI 日报 · 2026 年 11 月 24 日</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-24.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-24.html</guid>
-      <pubDate>Tue, 24 Nov 2026 01:00:00 GMT</pubDate>
-      <description>智谱把「更深」换成了「更久」：GLM-5.4 让一组共享权重的网络层循环执行，在约 7500 亿参数的基座上宣称跑出 2 万亿至 3 万亿参数级的效果，而权重和 API 都还没放出来。同一天，商汤把「自我修正」塞进 8B 开源模型，Google 把钱包和云盘接进搜索，Anthropic 把企业数据的存储权交还给客户，OpenAI 与思科用一层运行时盾牌替掉「等补丁」的时间——而在市场那一侧，黄仁勋的回归一天就换回了 9520 亿美元市值。 智谱发布 GLM-5.4：共享权重层循环执行，7500 亿参数基座宣称达到 2 万亿至 3 万亿参数级</description>
     </item>
   </channel>
 </rss>

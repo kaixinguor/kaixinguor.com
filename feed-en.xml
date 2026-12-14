@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 13 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 14, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-14-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-14-en.html</guid>
+      <pubDate>Mon, 14 Dec 2026 01:00:00 GMT</pubDate>
+      <description>OpenAI put Codex&#39;s persistent mode in the spotlight: waiting costs no tokens, but the same animation took 18 minutes longer than Ultra. MiniMax paired M4 with DeepSeek Flash to cut token cost by 72%. In research, Blacklight used random-number fingerprints to flag 500 papers, and Anthropic&#39;s cryptography limits drew an open letter from more than 200 experts. Codex persistent mode ships off by default, resting for free but 18 minutes slower on one animation</description>
+    </item>
     <item>
       <title>AI Daily · December 13, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-13-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-25-en.html</guid>
       <pubDate>Wed, 25 Nov 2026 01:00:00 GMT</pubDate>
       <description>XPENG replaces &quot;one robot, one stack&quot; with &quot;one stack, many bodies&quot;: WorldGPT is a cloud teacher model that distils shared action intuition out of cars, arms and drones, leaving each body to specialise with a little of its own data.In the same window, Hunyuan pushes a third-generation translation model down to 1.8B of open weights, AGIBOT&#39;s robot-agent platform tallies 30,000 agents in a year, and the UK&#39;s NCSC moves AI-assisted attacks from &quot;possible&quot; to &quot;happening&quot; — while on the research side a 17.37-million-line machine proof is being thinned, in public, to a thickness humans can read. XPENG unveils WorldGPT: one cloud teacher model covers six bodies on land, water and air, planning the action before rolling the world forward</description>
-    </item>
-    <item>
-      <title>AI Daily · November 24, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-24-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-24-en.html</guid>
-      <pubDate>Tue, 24 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Zhipu trades depth for time: GLM-5.4 runs one set of shared-weight layers in a loop and claims 2–3T-class capability from a 750-billion-parameter base — with neither the weights nor the API out the door yet.The same day, SenseTime puts self-correction inside an 8B open model, Google plugs Wallet and Drive into Search, Anthropic hands storage and keys back to the customer, and OpenAI and Cisco replace &quot;wait for the patch&quot; with a runtime shield — while on the market side, Jensen Huang&#39;s return bought back $952 billion of market value in a single session. Zhipu releases GLM-5.4: looping shared weights, a 750B base and a claim of 2–3T-class capability</description>
     </item>
   </channel>
 </rss>
