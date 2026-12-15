@@ -6,7 +6,14 @@
     <description>An economy daily: central banks, growth and the companies that book the profit.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-economy-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 14 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Economic Daily · December 15, 2026</title>
+      <link>https://kaixinguor.com/daily-economy/web/2026-12-15-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-15-en.html</guid>
+      <pubDate>Tue, 15 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Chinese households are paying down debt while companies borrow. Household loans fell RMB 1.8 trillion in January-November, and corporate loans rose RMB 12.8 trillion. Aggregate financing growth came in RMB 3.18 trillion below last year. In the same window, China moved consumption tax on five goods to retail, the PBOC announced RMB 900 billion of repos, and Oracle’s cloud revenue rose 146% while free cash flow turned negative. Chinese households cut loans by RMB 1.8 trillion as companies borrow more</description>
+    </item>
     <item>
       <title>Economic Daily · December 14, 2026</title>
       <link>https://kaixinguor.com/daily-economy/web/2026-12-14-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-11-26-en.html</guid>
       <pubDate>Thu, 26 Nov 2026 01:00:00 GMT</pubDate>
       <description>This issue is about duration. US core PCE inflation rose to 3.3% in October, the highest since November 2023, with headline at 3.8%; the same morning BEA revised third-quarter GDP growth up to a 4.3% annual rate, and markets now treat a 25bp hike on December 8-9 as settled — with a pause off the table, every long-duration asset has to be repriced. The same day, the European Parliament passed the last annual budget of the EU&#39;s 2021-2027 framework: €199.7bn in commitments against €211.5bn in payments, the €11.8bn gap being earlier promises coming due. In corporate finance, the five biggest US cloud providers spent $556.9bn on capex in nine months, more than their $542.9bn of operating cash flow, and funded the difference with debt; S&amp;P put Nvidia&#39;s AA rating on CreditWatch Negative while five-year protection on CoreWeave debt briefly cost 15.34 percentage points a year; and the spot price of compute is falling — SpaceX cut Blackwell cluster rents by 20% to 35%, and the 50,000 H200s Anthropic declined to renew are being marketed about 23% below market. In China, listed public REITs reached 100 with Rmb264.27bn raised as the first private-developer retail REIT listed; Poly Developments took up to Rmb20bn of 10-year unsecured bonds to its board, first use repaying interest-bearing debt; and five ministries wired aid-fund performance grades into next year&#39;s allocation formula.The interest rate is the denominator: whoever lengthens duration pays interest on every year that follows. US core PCE rises to 3.3% in October, a near three-year high, as markets price a December hike</description>
-    </item>
-    <item>
-      <title>Economic Daily · November 25, 2026</title>
-      <link>https://kaixinguor.com/daily-economy/web/2026-11-25-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-11-25-en.html</guid>
-      <pubDate>Wed, 25 Nov 2026 01:00:00 GMT</pubDate>
-      <description>This issue is about the price of money and where it goes. November 25 is a reserve-requirement settlement day, the week&#39;s peak for net government-bond payments, and the day Rmb1tn of MLF and Rmb80bn of treasury cash deposits mature. The central bank meets the short end with Rmb500bn of seven-day reverse repos and the long end with Rmb800bn of MLF against that Rmb1tn — a net Rmb200bn drain of one-year money. Quantity at seven days, shrinkage at one year: one operation re-pairs the maturity of the banking system&#39;s funding. On policy, Brussels will impose provisional safeguard measures on imported hybrid cars from December 1, having opened the case on October 30, and MOFCOM reserves the right to WTO dispute settlement and trade compensation; the National Data Administration writes 12.5% of GDP for core digital industries by 2030 into a five-year plan; MIIT hands a 6G pilot to eight provinces and municipalities. In industry, China Mobile tenders 20,480 AI accelerator cards and one integrator takes 2,048 of them at a Rmb11.666bn bid, while Wall Street reprices AI hardware with a 7.88% one-day fall in the Philadelphia semiconductor index.A reverse repo is a liability, a safeguard is a gate, a tender share is an order: none of the three touches this quarter&#39;s income statement, and all three set next year&#39;s cash flow. PBOC to inject Rmb500bn of seven-day repos and Rmb800bn of MLF on November 25, draining Rmb200bn of long-term liquidity</description>
     </item>
   </channel>
 </rss>

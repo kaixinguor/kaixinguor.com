@@ -6,7 +6,14 @@
     <description>经济日报：央行与利率、增长与结构、产业与公司，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed-economy.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 14 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>经济日报 · 2026 年 12 月 15 日</title>
+      <link>https://kaixinguor.com/daily-economy/web/2026-12-15.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-15.html</guid>
+      <pubDate>Tue, 15 Dec 2026 01:00:00 GMT</pubDate>
+      <description>住户在还贷款，企业在借钱。前 11 个月住户贷款减少 1.8 万亿元，企事业单位贷款增加 12.8 万亿元；社融增量同比少 3.18 万亿元。同一天，五类消费品消费税后移到零售环节，央行一日宣布 9000 亿元逆回购，Oracle 云收入增长 146% 却录得 244 亿美元自由现金流缺口。 前 11 个月住户贷款减少 1.8 万亿元，企业贷款增加 12.8 万亿元</description>
+    </item>
     <item>
       <title>经济日报 · 2026 年 12 月 14 日</title>
       <link>https://kaixinguor.com/daily-economy/web/2026-12-14.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-11-26.html</guid>
       <pubDate>Thu, 26 Nov 2026 01:00:00 GMT</pubDate>
       <description>这一期的主线是久期。美国 10 月核心 PCE 同比升到 3.3%、创 2023 年 11 月以来新高，整体 3.8%；同一天三季度 GDP 环比折年率上修到 4.3%，市场把 12 月 8—9 日加息 25 个基点几乎买成了既定事实——利率不下来，所有长久期资产的定价都要重算。同一天，欧盟通过 2021—2027 框架下最后一份年度预算：承诺拨款 1997 亿欧元，支付拨款 2115 亿欧元，支付比承诺多出的 118 亿是往年承诺的到期。企业这头，美国五大云厂商前 9 个月资本开支 5569 亿美元、已超过同期经营现金流 5429 亿美元，缺口靠债务补；标普把英伟达的 AA 评级列入负面观察，CoreWeave 的五年期违约保护成本一度冲到每年 15.34 个百分点；而算力的现货价格在往下走——SpaceX 把 Blackwell 集群租金下调 20% 至 35%，Anthropic 退掉的 5 万块 H200 正以低于市价约 23% 的价格找新租户。国内这头，公募 REITs 站上 100 只、2642.70 亿元，民营房企第一次把两座商场装进去；保利发展把不超过 200 亿元、期限不超过 10 年的无担保债摆上董事会，第一用途是偿还有息债务；五部门把帮扶资金的绩效评价结果直接接进下一年度的分配公式。利率是分母：谁把久期拉长，谁就在为未来的每一年付利息。 美国 10 月核心 PCE 同比 3.3%、创 2023 年 11 月以来新高，市场把 12 月加息买成定局</description>
-    </item>
-    <item>
-      <title>经济日报 · 2026 年 11 月 25 日</title>
-      <link>https://kaixinguor.com/daily-economy/web/2026-11-25.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-11-25.html</guid>
-      <pubDate>Wed, 25 Nov 2026 01:00:00 GMT</pubDate>
-      <description>这一期讲「钱的价格和钱的去向」。11 月 25 日是银行缴准日，也是当周政府债净缴款的高点，同日 1 万亿元 MLF 与 800 亿元国库现金定存到期：央行用 5000 亿元 7 天期逆回购接住短端，用 8000 亿元 MLF 对掉 1 万亿元到期，中长期净回笼 2000 亿元——短端给量、长端缩量，一次操作把流动性的期限重新配对。政策这头，欧盟把进口混动汽车的临时保障措施定在 12 月 1 日，而立案是 10 月 30 日，商务部说保留诉诸世贸争端解决与要求贸易补偿的权利；国家数据局把 2030 年数字经济核心产业增加值占 GDP 的 12.5% 写成硬目标；工信部把 6G 部省协同试点摊到 8 个省市。产业这头，中国移动 20480 卡的 AI 超节点集采，一家集成商拿到 2048 卡、报价 116.66 亿元；美股则用费城半导体指数 7.88% 的单日跌幅，给 AI 硬件重新定价。逆回购是负债，保障措施是闸门，集采份额是订单：三样东西都不进当期利润表，却决定了明年的现金流。 央行 11 月 25 日投放 5000 亿元 7 天期逆回购与 8000 亿元 MLF，中长期净回笼 2000 亿元</description>
     </item>
   </channel>
 </rss>
