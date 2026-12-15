@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 14 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 15, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-15-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-15-en.html</guid>
+      <pubDate>Tue, 15 Dec 2026 01:00:00 GMT</pubDate>
+      <description>DeepSeek updated V4.1 Flash to build 1214, saying it trained on both Nvidia GPUs and Ascend 950DT and released the weights. OpenAI&#39;s Skydive streams the desktop to the model and cuts one OSWorld task from 11 minutes to 2. Google put a personal Gemini agent on calls, price tracking and checkout, while a bipartisan bill would open a US-China AI hotline. DeepSeek trains V4.1 Flash on Nvidia GPUs and Ascend 950DT, then opens the weights</description>
+    </item>
     <item>
       <title>AI Daily · December 14, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-14-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-26-en.html</guid>
       <pubDate>Thu, 26 Nov 2026 01:00:00 GMT</pubDate>
       <description>Two things moved in opposite directions today. An unreleased OpenAI model produced nine math manuscripts in a day, one claiming to pin the matrix-multiplication exponent at 9/4; at the same time, the spot price of Blackwell compute fell by as much as 35%. In between: ChatGPT merges its chat and work quotas, ByteDance&#39;s Xiaodou agent opens a beta, and 42 attorneys general try to stop Character.AI from auctioning user chats. An unreleased OpenAI model wrote nine math papers in a day, claiming the matrix-multiplication exponent is 9/4</description>
-    </item>
-    <item>
-      <title>AI Daily · November 25, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-25-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-25-en.html</guid>
-      <pubDate>Wed, 25 Nov 2026 01:00:00 GMT</pubDate>
-      <description>XPENG replaces &quot;one robot, one stack&quot; with &quot;one stack, many bodies&quot;: WorldGPT is a cloud teacher model that distils shared action intuition out of cars, arms and drones, leaving each body to specialise with a little of its own data.In the same window, Hunyuan pushes a third-generation translation model down to 1.8B of open weights, AGIBOT&#39;s robot-agent platform tallies 30,000 agents in a year, and the UK&#39;s NCSC moves AI-assisted attacks from &quot;possible&quot; to &quot;happening&quot; — while on the research side a 17.37-million-line machine proof is being thinned, in public, to a thickness humans can read. XPENG unveils WorldGPT: one cloud teacher model covers six bodies on land, water and air, planning the action before rolling the world forward</description>
     </item>
   </channel>
 </rss>

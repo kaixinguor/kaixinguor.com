@@ -83,17 +83,17 @@
           <span class="zh">AI 日报</span>
           <span class="sep"></span>
           <span>Daily AI Brief</span>
-          <span class="issue-tag">第 049 期</span>
+          <span class="issue-tag">第 050 期</span>
         </div>
-        <h1 class="date">2026 年 12 月 14 日<span class="weekday">MON</span></h1>
-        <p class="deck">OpenAI 把 Codex 的持续模式推到台前，等待输入时不烧 token，但同一段动画比 Ultra 慢 18 分钟。MiniMax 让 M4 带 DeepSeek Flash 干活，token 成本降 72%。研究端，Blacklight 用随机数指纹筛出 500 篇论文，Anthropic 的密码学限制惹来 200 多名专家反对。</p>
-        <div class="metabar"><span class="pill">第 049 期</span>
+        <h1 class="date">2026 年 12 月 15 日<span class="weekday">TUE</span></h1>
+        <p class="deck">DeepSeek 把 V4.1 Flash 更新到 1214 版，官方称用英伟达 GPU 和昇腾 950DT 联合训练，权重同时开源。OpenAI 的 Skydive 用持续视频流操控电脑，单项任务从 11 分钟压到 2 分钟。谷歌把 Gemini 做成能打电话、比价和结账的个人智能体，美国两党则提出设美中 AI 安全热线的法案。</p>
+        <div class="metabar"><span class="pill">第 050 期</span>
       <span class="dot"></span>
-      <span>窗口 12/13 08:00 – 12/14 08:00</span>
+      <span>窗口 12/14 08:00 – 12/15 08:00</span>
       <span class="dot"></span>
       <span>9 条</span>
       <span class="dot"></span>
-      <span>阅读约 12 分钟</span></div>
+      <span>阅读约 11 分钟</span></div>
       </div>
     </header>
 
@@ -114,15 +114,15 @@
       <ol class="tldr" id="tldr-zh-ai">
     <li>
       <span class="idx">01</span>
-      <p><b>Codex 持续模式默认关闭，等待输入时不消耗 token，但同一段纳维-斯托克斯动画跑了约 25 分钟，Ultra 模式只用 7 分钟。</b>OpenAI 提醒，某些任务会消耗更多 token，用户可能更快触及额度上限。</p>
+      <p><b>DeepSeek 把 V4.1 Flash 更新到 V4.1-Flash-1214，官方称通过英伟达 GPU 和昇腾 950DT 联合训练，权重在 Hugging Face 和 ModelScope 开源。</b>新版本强调并行工具调用和电脑操作能力，API 调用方式不变。</p>
     </li>
     <li>
       <span class="idx">02</span>
-      <p><b>三星考虑向 Rebellions 投资约 3000 亿韩元，估值或达 5 万亿韩元。</b>双方此前已有晶圆代工合作，交易若落地，关系会从制造扩展到股权。</p>
+      <p><b>英伟达对海外区域云改卖为租，从 Vera Rubin 服务器开始，要求云厂商接受现场审计并确认客户出口许可。</b>StoneX 分析师估算，2028 财年营收因此减少约 246 亿美元，降幅 3.3%。</p>
     </li>
     <li>
       <span class="idx">03</span>
-      <p><b>Blacklight 筛查超过 100 万篇论文，发现 500 篇的实验数据能用 NumPy 随机数复现；一篇 PLOS ONE 论文的数据用种子 42 可复现到小数点后 14 位。</b>另一项调查用一张 RTX 5090 扫了 800 万篇，标记 419 篇。</p>
+      <p><b>美国两党提出《国际人工智能安全法案》，要求国务院与中国谈可核查的 AI 安全标准，并设一条紧急热线。</b>法案授权 2000 万美元给 CAISI 做共同测试与验证标准，专家接触需提前登记。</p>
     </li>
       </ol>
 
@@ -137,16 +137,15 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/13 08:22</span>
-          <a class="src" href="https://www.ithome.com/1/041/080.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+          <span class="d">12/14 21:47</span>
+          <a class="src" href="https://api-docs.deepseek.com/zh-cn/news/news261214/" target="_blank" rel="noopener noreferrer">DeepSeek ↗</a>
         </div>
-        <h3>Codex 持续模式默认关闭，等待时不烧 token，一次动画却多花 18 分钟</h3>
-        <p>OpenAI 在 12 月 13 日解释了 Codex 的持续模式。它随 GPT-6.3 Astra 一起推出，默认关闭，要在桌面应用的“设置 &gt; 通用”里手动打开。</p>
-        <p>打开后，模型选择器出现无穷大图标。选中 Astra 再点它，推理强度固定，Codex 会朝一个目标反复迭代，不再每一步等新提示词。</p>
-        <p>等待输入时，Codex 进入休眠。OpenAI 说这个状态不消耗 token。只有检查变化或执行动作时才恢复计费。</p>
-        <p>代价是慢。同一个纳维-斯托克斯方程动画，持续模式跑了约 25 分钟，Ultra 模式只用 7 分钟。OpenAI 也提醒，某些任务会消耗明显更多 token。用户可能更快撞上额度上限。</p>
-        <p>它还支持视觉任务和中途改方向。常规权限与审批流程仍然有效。</p>
-        <p class="why"><b>看点</b>这不是“无人值守”按钮，而是把交互单位从一轮对话换成一个目标。今天能用的部分是多步骤迁移、盯评论、改 3D 场景。差的一步是成本可预测性。25 分钟对 7 分钟说明它在长任务上未必更快，优势只在人不用守着。上线前先量三件事：完成同一任务的总 token、需要人工接管的次数、以及休眠唤醒后的上下文是否还完整。<br><b>另一个视角</b>：按 token 计费的套餐会把“等待”从成本里拿掉，却把“试错”放大。对采购方，持续模式让预算从按时长转向按目标，合同里要写清失败任务怎么算。</p>
+        <h3>DeepSeek V4.1 Flash 用英伟达和昇腾 950DT 联合训练，权重开源</h3>
+        <p>DeepSeek 把 V4.1 Flash 更新到 V4.1-Flash-1214。官方说这一版通过英伟达 GPU 和昇腾 950DT 联合训练，网页端、App 与 API 已同步切换。调用方式不变。</p>
+        <p>官方称，在总输出长度相近时，新版本靠并行工具调用减少等待工具返回的次数，缩短端到端任务耗时。Coding 和长程任务上的性能与耗时曲线都有改进。</p>
+        <p>这版模型开放权重，可在 Hugging Face 和 ModelScope 下载。电脑操作能力可在多个框架里调用。已支持的包括 DeepSeek Harness 0.3.0-rc2、Codex、Claude Code 和 OpenCode。</p>
+        <p>官方还给出两个内部评测集。一个看分布式并行、RL 基础设施等自训练工程能力，另一个看在昇腾 950DT 上写算子的能力。官方承认整体性能仍与海外顶尖模型有差距。</p>
+        <p class="why"><b>看点</b>今天能直接试的是 API 和开源权重，也能在现有 agent 框架里接电脑操作能力。要判断联合训练的分量，还差三样东西：两种卡的比例、训练吞吐、第三方复现。内部 RSI 和昇腾算子榜单都是厂商自测，不能当成独立结论。对企业采购，真正的问题是同样一条长程任务，在昇腾集群上的完成率和单任务成本能否复现。<br><b>另一个视角</b>：国产算力从推理环节走到训练环节，采购清单会跟着变。若权重和算子基准可复现，企业评估昇腾 950DT 的依据会从参数表变成可下载的模型和公开任务集。官方还没给出两种卡的成本分摊。</p>
       </article>
 
     </div>
@@ -163,15 +162,41 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/13 16:34</span>
-          <a class="src" href="https://www.ithome.com/1/041/188.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+          <span class="d">12/15 02:58</span>
+          <a class="src" href="https://www.163.com/dy/article/LE5J3N4Q05198NMR.html" target="_blank" rel="noopener noreferrer">华尔街见闻 ↗</a>
         </div>
-        <h3>MiniMax 让 M4 带 DeepSeek Flash 干活，token 成本降 72%</h3>
-        <p>12 月 13 日，MiniMax 在 M Plan 订阅里上线了自部署的 DeepSeek-V4.1-Flash。它和自有 M4 并列，所有档位都能用。</p>
-        <p>官方给的用法是分工。复杂任务让 M4 端到端跑。可拆的任务让 M4 做协调者，Flash 做执行者，负责检索、编码和测试。</p>
-        <p>MiniMax 称，常见基础研发任务上，这套组合的效果接近 M4 单独执行。token 成本降低 72%，完成的任务量扩大约 3 倍。官方给出的区间是 72-77%，具体取决于任务组合。</p>
-        <p>API 价格与 DeepSeek 官方刊例价一致，峰谷分时也对齐。MiniMax 还在 DeepInfer 上优化了投机解码、算子和运行时开销。同样卡型和负载下，Prefill 吞吐提升 5%，Decode 提升 15%。</p>
-        <p class="why"><b>看点</b>这是一次模型路由的产品化，不是新模型发布。变量是协调成本。M4 规划得越细，Flash 越省。规划错了，返工把省下的 token 吃回去。要复现，先固定任务集，分别跑 M4 单模型和 M4+Flash，记录成功率、总 token、墙钟时间。72% 是厂商口径，换到长上下文或强推理任务未必成立。</p>
+        <h3>谷歌把 Gemini 做成个人智能体，能代打电话、比价并自动结账</h3>
+        <p>谷歌在 Gemini 应用里上线个人 AI 智能体，先向美国、加拿大、澳大利亚和韩国免费开放。电话拨打和 Google Pay 自动结账目前只限美国。</p>
+        <p>用户可以在一个连续对话里同时派多项任务。智能体会从 Gmail 和日历生成早间简报，提醒重复预约或未付账单。它也能同时给五家轮胎店打电话询价，并附上通话文字记录。</p>
+        <p>购物时，美国用户可以让人盯价格，降价后通过 Google Pay 下单。重要操作需要确认，用户可随时接管。网页浏览经 Google Cloud 完成。登录走 Google Password Manager。</p>
+        <p>谷歌说智能体访问网站时会表明 AI 身份。Gemini Live 同步增加口述任务和摄像头识别。覆盖 70 多个语言区域，英国和欧洲大部分地区除外。</p>
+        <p class="why"><b>看点</b>今天能用的是四国的免费入口，真正稀缺的是跨 Gmail、日历和支付的动作权限。要跑通打电话、比价、结账，代理需要稳定身份、支付授权和失败回滚。谷歌把确认和接管放在默认路径，先卖可信度，再卖自动化率。接下来看三件事：通话成功率、自动结账的纠纷率、商户是否接受它自报 AI 身份。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/15 03:30</span>
+          <a class="src" href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener noreferrer">OpenAI ↗</a>
+        </div>
+        <h3>OpenAI 推出 Skydive，语音操控电脑，单项任务从 11 分钟压到 2 分钟</h3>
+        <p>OpenAI 在 12 月 14 日发布 Skydive。用户可以用语音或文字下指令，让 ChatGPT 看屏幕、切换应用、点击和打字，也能中途改要求。</p>
+        <p>它不再反复截图，而是把桌面实时视频持续送给模型，同时传入语音。OpenAI 说，识别屏幕新信息并点击的速度，默认模式是旧同一模型的 17 倍，最快模式是 26 倍。</p>
+        <p>在 OSWorld 2.1 基准上，准确率基本不变。单项任务耗时从约 11 分钟降到约 2 分钟。它先在 Mac 版 ChatGPT 向 Business Premium 和部分地区 Pro 用户推出。Windows 版还在计划中。</p>
+        <p>Skydive 与 ChatGPT、Codex 共享额度。若全部用在 Skydive，Business Premium 用户每周约 5 小时。Pro 用户每周 5 到 25 小时。用户移动鼠标即可接管，发消息或永久删除文件前会暂停数秒。</p>
+        <p class="why"><b>看点</b>速度来自架构改动，从截图、推理、执行的回合制改成持续看视频流。今天能测的是桌面流程，文档修改、填表、跨应用搬运。差的一步是可靠性与成本。连续视频流吃多少 token，长任务失败后能否回滚，共享额度下每周 5 小时够不够。对开发者，2 分钟是 OSWorld 2.1 的单项任务口径，不等于生产环境成功率。</p>
+      </article>
+
+      <article class="card" data-followup="2026-11-04">
+        <div class="cmeta">
+          <span class="d">12/15 06:00</span>
+          <a class="src" href="https://www.ithome.com/1/041/823.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>国行 Apple 智能今日正式推送，iPhone、iPad 和 Mac 都能调用千问</h3>
+        <p>苹果在 12 月 15 日推送 iOS 27.3、iPadOS 27.3 和 macOS Golden Gate 27.3。首批 Apple 智能功能面向中国用户开放。此前 11 月 4 日只有 iPhone 开发者预览。</p>
+        <p>首批包括实时翻译、写作工具、视觉智能、照片消除、智绘表情、自然语言搜索和回忆影片。邮件摘要、智能回复、通知摘要和通话转录摘要也在更新里。</p>
+        <p>苹果与阿里巴巴合作，在 Siri、写作工具和视觉智能里接入千问。用户可以问照片以及 PDF、演示文稿，也可以登录千问账户或用 Apple 登录。</p>
+        <p>这次更新不包含 Siri AI 以及苹果在 WWDC 2026 上宣布的其他下一代功能。</p>
+        <p class="why"><b>看点</b>对开发者，这是国行设备第一次把系统级写作、视觉和 Siri 入口开放给第三方模型。今天能用的是系统工具和千问账户，还不是完整的 Siri AI。要观察的是默认入口给谁、用户是否要单独启用千问、本地与云端推理怎么分流。如果写作和视觉调用量起来，阿里会拿到一批手机端真实请求，苹果则用现成模型补上国行缺口。</p>
       </article>
 
     </div>
@@ -188,55 +213,28 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/14 07:33</span>
-          <a class="src" href="https://www.ithome.com/1/041/280.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+          <span class="d">12/15 01:41</span>
+          <a class="src" href="https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act" target="_blank" rel="noopener noreferrer">美国众议院 ↗</a>
         </div>
-        <h3>一台 RTX 5090 扫 800 万篇论文，419 篇被标记为疑似随机数</h3>
-        <p>Blacklight 在当地时间 12 月 10 日公布了一项筛查结果。它扫了超过 100 万篇论文，找到 500 篇实验数据能用 NumPy 或 MATLAB 的随机数序列复现。</p>
-        <p>最直接的例子是一篇 2026 年发表于 PLOS ONE 的论文。15 名运动员的耗氧量数据，用 NumPy 默认生成器和种子 42 就能复现到小数点后 14 位。Blacklight 说，纯属巧合的概率约为 10 的 200 次方分之一。</p>
-        <p>500 篇里有 168 篇在 Nature Communications，47 篇在 PLOS ONE，20 篇在 Nature。诺奖得主大卫·贝克共同署名的一篇 Nature 论文，有 150 个数据点能用 NumPy 精确复现。</p>
-        <p>另一项独立调查里，Dan Elton 用一张 RTX 5090，在八九天内筛了约 800 万篇开放获取论文，标记 419 篇。他把检测软件开源了。</p>
-        <p>Blacklight 强调，匹配不等于蓄意造假。占位符数据、未披露的模拟数据也会留下同样的指纹。过去一年，这类论文的比例翻了一倍。</p>
-        <p class="why"><b>看点</b>重点是检测成本已经降到一张消费级显卡。以前查一篇论文要复算实验，现在可以先扫全库再定位。今天能用的是种子和生成器指纹。差的一步是区分“造假”和“占位符没删”。对做数据管道的人，这也是提醒。训练语料里混进的论文，可能连实验数据都是生成的。</p>
+        <h3>美两党提出国际 AI 安全法案，设美中热线并授权 2000 万美元</h3>
+        <p>美国众议员 Sam Liccardo、Kevin Kiley、Nathaniel Moran 和 Yassamin Ansari 提出《国际人工智能安全法案》。法案要在美中之间建立前沿 AI 安全协调。</p>
+        <p>法案要求国务院与中国谈可核查的安全标准，覆盖模型测试、第三方审计、透明度、事件报告和合规验证。谈判重点包括失控与对齐失败、CBRN 威胁和重大网络安全风险。</p>
+        <p>法案还要求设一条美中 AI 紧急热线。它授权 2000 万美元给 AI 标准与创新中心（CAISI），做共同测试与验证标准。</p>
+        <p>技术专家可以在提前登记、美国政府旁听的前提下有限接触。接触中不得分享专有知识产权、可能帮助模型蒸馏的信息或敏感网络安全信息。国务院和商务部需每月向国会汇报。</p>
+        <p class="why"><b>看点</b>这是一份提出中的法案，还不是已生效规则。它把安全对话落到三个可检查的物件：热线、测试标准、专家登记。对实验室，麻烦在边界：哪些评测结果能对外交流，哪些会碰到蒸馏和出口管制。2000 万美元只够做标准协调，不覆盖企业合规成本。下一步看有没有委员会审议和配套文本。</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/13 08:01</span>
-          <a class="src" href="https://www.ithome.com/1/041/077.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+          <span class="d">12/14 08:00</span>
+          <a class="src" href="https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/" target="_blank" rel="noopener noreferrer">CBS News ↗</a>
         </div>
-        <h3>Anthropic 禁止 Claude 回答密码学数学题，200 多名专家联名反对</h3>
-        <p>Anthropic 本周更新了 Claude 的使用政策，禁止模型回答与密码学相关的数学问题。限制适用于所有用户，包括网络安全验证计划里的成员。</p>
-        <p>200 多名密码学专家和学者签署公开信反对。伯克利副教授 Henry Corrigan-Gibbs 说，就在最需要新密码学的时候，工具被拿走了。</p>
-        <p>Anthropic 联合创始人 Sam McCandlish 说，目标是让 Claude 更难被滥用，同时把更强的 AI 交到防御者手里。研究人员称，OpenAI 也加了类似限制。</p>
-        <p>公开信要求 OpenAI 和 Anthropic 恢复合格研究人员的访问权限，而不是对普通公众一刀切。签署人包括纽约梅隆银行首席密码学家和几位现行互联网加密系统背后的研究者。</p>
-        <p class="why"><b>看点</b>限制的边界画在“数学问题”上，执行时很难只挡攻击者。密码分析、协议审计和教学都会碰到同一类问题。今天能做的替代是本地开源模型，但前沿模型的能力差距仍在。要判断政策是否有效，得看三件事：豁免名单怎么审、被拒请求是否留痕、以及漏洞披露是否变慢。</p>
-      </article>
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">12/13 08:42</span>
-          <a class="src" href="https://www.ithome.com/1/041/085.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
-        </div>
-        <h3>英国 AISI 发布前沿模型安全指南，要求企业给出可验证声明</h3>
-        <p>英国人工智能安全研究所发布了首批《前沿 AI 模型安全开发技术指南》。目前面向社会征求意见。</p>
-        <p>指南覆盖三块：高风险 AI 内部应用监控、自动化 AI 研究透明度，以及重大项目关键阶段前的风险记录。</p>
-        <p>AISI 提出，开发企业应给出明确、可验证的安全声明，并附证据，接受独立专家和政府部门审查。企业还要在启动大型训练前指定一名负责高管。</p>
-        <p>Anthropic、谷歌 DeepMind 和 OpenAI 参与了早期反馈。AISI 特别说明，参与反馈不等于认可指南的具体内容。</p>
-        <p class="why"><b>看点</b>这份指南把“安全承诺”往可审计的方向推了一步。它仍是征求意见稿，没有约束力。真正落地要看三件事：独立审查由谁做、证据披露到什么粒度、以及不达标有没有后果。对模型厂商，提前把训练前风险评估和监控日志做成常规产物，比临到审查再补材料便宜。</p>
-      </article>
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">12/14 07:19</span>
-          <a class="src" href="https://www.ithome.com/1/041/275.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
-        </div>
-        <h3>Anthropic 调查 49 万用户，62% 的提及者已看到过度依赖</h3>
-        <p>Anthropic 在当地时间 12 月 10 日发布了一项覆盖 180 个国家、490,074 名 Claude 用户的调查。</p>
-        <p>其中 215,038 人在没有被直接提问的情况下，主动提到了 AI 依赖。在这部分人里，62% 说已经观察到过度依赖的迹象。30% 只在自身看到，22% 只在他人身上看到，10% 两者都有。</p>
-        <p>受访者最担心的是丧失独立思考能力。一位日本用户说，以前还会先自己想清楚，现在直接问 AI，像小学生说“去问妈妈”。</p>
-        <p>Anthropic 说，AI 公司有加深依赖的经济动机，尤其是让用户在经济上离不开 AI。</p>
-        <p class="why"><b>看点</b>这是一份自愿样本的调查，不能代表所有用户。但 21.5 万条主动提及足够说明问题不在边缘。产品上，减少依赖的设计要做的不是少给功能。它要把“先自己想”做成默认路径：延迟回答、要求用户先写草稿、定期展示使用时长。要验证效果，得看留存和任务完成率会不会一起掉。</p>
+        <h3>Amodei 在 60 分钟访谈中称，AI 灭绝风险远低于 10%</h3>
+        <p>CBS《60 分钟》播出对 Anthropic CEO Dario Amodei 的访谈。他说，未来十年 AI 导致人类灭绝的概率比 10% 低得多，并认为用单一概率讨论风险思路不对。</p>
+        <p>Amodei 说，Anthropic 已经开始给递归自我改进限速，上周也公开说了。他主张给研发循环装速度上限，慢到人跟得上、看得懂；如果发现根子上不安全，可以叫停。</p>
+        <p>他把当前一代模型比作还没完全看懂就参与设计下一代。访谈中他确认公司没有已做好但因太危险而压着不发的新模型，延迟发布是为了把安全验证做完。</p>
+        <p>他还提到，Anthropic 发现了一些密码学数学问题上的弱点，已通报 NSA 和其他实验室。公司在争取公开披露问题存在，不公开具体漏洞。</p>
+        <p class="why"><b>看点</b>访谈里可核对的信息不是 10% 这个数，而是三项机制：研发限速、内部使用分级、漏洞披露。限速是否有效，要看训练前评估记录和实际发布间隔，而非公开表态。密码学部分更值得盯。多家实验室先后发现同类问题，说明模型能力已经碰到现有加密的边界。补丁和迁移周期会比评测结果更早影响工程团队。</p>
       </article>
 
     </div>
@@ -253,15 +251,15 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/13 16:46</span>
-          <a class="src" href="https://news.mydrivers.com/1/1172/1172946.htm" target="_blank" rel="noopener noreferrer">快科技 ↗</a>
+          <span class="d">12/14 15:49</span>
+          <a class="src" href="https://www.cnstock.com/commonDetail/842370" target="_blank" rel="noopener noreferrer">上海证券报 ↗</a>
         </div>
-        <h3>优必选 Walker S3 进模拟救援现场，端侧算力 2070 TOPS</h3>
-        <p>12 月 13 日，优必选发布了新一代人形机器人 Walker S3 的救援训练纪实视频。</p>
-        <p>多台机器人进入狭窄通道、粉尘弥漫、光照剧烈变化的模拟环境。它们完成探路、物资投送和协助人员转运。它还演示了单膝跪地的屈膝顶撑，以及与救援人员一起抬担架。</p>
-        <p>优必选披露，Walker S3 端侧芯片算力 2070 TOPS。另有报道称，这一算力较上一代提升 5 到 6 倍（<a href="https://www.guandian.hk/article/20261213/10097456.html" target="_blank" rel="noopener noreferrer">观点网</a>）。9 目视觉矩阵加自研双目立体视觉，识别精度提升 46%。腰部可旋转 332°，双臂 7 自由度。</p>
-        <p>多机协同由 Co-Agent 群脑网络 3.0 负责，机器人可以拆解和分配任务。优必选说，演练采集的数据会用于后续模型迭代。</p>
-        <p class="why"><b>看点</b>救援场景考的是感知退化时的稳定性，不是单一动作。粉尘、逆光和狭窄空间会同时压低视觉和定位质量。2070 TOPS 只是算力上限，不代表任务成功率。今天能验证的是遥操作和预设流程。要走向自主，得看三个数：连续运行时长、人工接管率、以及换一种地形后的调试时间。</p>
+        <h3>子午线光年完成亿元级种子轮，用互联网视频预训练物理 AI 基座</h3>
+        <p>上海证券报 12 月 14 日报道，物理 AI 公司子午线光年完成亿元级种子轮融资。高瓴创投领投，红杉中国、L2F 光源创业者基金跟投，光源资本任独家财务顾问。</p>
+        <p>公司成立于 2026 年 6 月，团队来自北京智源人工智能研究院。公司做面向具身智能、空间智能和自动驾驶的通用物理 AI 基座。创始人王鹏伟此前负责智源具身模型研究中心。</p>
+        <p>公司说行业里带动作标签的数据只有百万小时量级，采集贵，换硬件和场景难复用。他们用海量互联网视频做预训练，在潜在空间里建模物理状态变化和决策后果。</p>
+        <p>今年 7 月团队发布 Orca 1.0，预训练只用互联网视频，没用带动作标签的真机轨迹。公司称在真实机器人泛化测试中接近使用大量真机数据的专用模型。公司已开始和场景方、本体厂商做真实环境验证。</p>
+        <p class="why"><b>看点</b>这条路线赌的是视频里的物理规律能迁移到机器人动作。今天能验证的是 Orca 1.0 的泛化测试，公司没有公开参数规模、视频时长和对照机型的失败率。要判断能不能省掉真机采集，至少要看三组数：同一任务在新本体上的成功率、微调所需轨迹数、推理延迟。种子轮把钱投在基座，商业化的坎在客户现场最后一公里。</p>
       </article>
 
     </div>
@@ -278,28 +276,27 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/13 15:31</span>
-          <a class="src" href="https://www.ithome.com/1/041/175.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+          <span class="d">12/14 15:34</span>
+          <a class="src" href="https://m.cnfin.com/gs-lb//zixun/20261214/4508607_1.html" target="_blank" rel="noopener noreferrer">财联社 ↗</a>
         </div>
-        <h3>三星考虑向 Rebellions 投资 3000 亿韩元，估值或达 5 万亿</h3>
-        <p>据韩媒 ChosunBiz 12 月 13 日报道，三星电子正考虑向韩国 AI 芯片设计公司 Rebellions 投资约 3000 亿韩元。这笔钱约合 15.08 亿元人民币，用来获取股权。</p>
-        <p>知情人士称，三星通过美国法人洽谈，交易条款还没最终确定。投资可能把 Rebellions 的估值推到 5 万亿韩元，约合 251.3 亿元人民币。</p>
-        <p>Rebellions 成立于 2020 年，做数据中心 AI 神经网络处理器，采用三星晶圆代工。双方此前已有制造合作。</p>
-        <p>如果投资落地，关系会从代工扩展到股权。</p>
-        <p class="why"><b>看点</b>三星用资本锁客户，和它给外部客户代工的逻辑并行。对 Rebellions，拿到钱也拿到产能优先级。对三星，股权能把 NPU 订单留在自家晶圆代工。要判断这笔交易的分量，得看三点：投资是否附带产能条款、Rebellions 下一代芯片的流片时间、以及韩国云厂商的实际采购量。</p>
+        <h3>英伟达对海外区域云改卖为租，分析师估算下财年少收约 246 亿美元</h3>
+        <p>英伟达 CEO 黄仁勋日前宣布，对海外区域性云服务商改卖为租。新规从下一代 Vera Rubin 服务器开始。GPU 在使用期间仍归英伟达所有。</p>
+        <p>新规要求云厂商接受定期现场审计，允许英伟达持续验证 GPU 位置。云厂商还要披露最终用户数据，确认客户拿到美国商务部出口许可。美国大型科技公司不在适用范围内。</p>
+        <p>StoneX 分析师 Cody Acree 估算，英伟达 2028 财年约 310 亿美元收入会从一次性硬件销售转成租赁收入。该财年营收因此少约 246 亿美元，降幅 3.3%。增速从预估的 76% 降到 70.2%。</p>
+        <p>Acree 预计到 2033 财年相关租赁收入累计约 530 亿美元。英伟达则要承担旧卡贬值和维护成本，资本开支与合规成本会上升。</p>
+        <p class="why"><b>看点</b>这项变化把收入确认和风险一起从客户转回英伟达。今天能确认的是规则方向，适用名单还没公布。对租赁算力的团队，短期看两件事。区域云会不会把审计和合规成本转进报价，Vera Rubin 的交付排期会不会变。对英伟达，租赁收入累计更慢，但能持续验证卡的位置。246 亿美元是单一分析师的估算，不是公司指引。</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/13 09:15</span>
-          <a class="src" href="https://www.ithome.com/1/041/091.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+          <span class="d">12/15 05:44</span>
+          <a class="src" href="https://www.163.com/dy/article/LE5SJ2MH05198CJN.html" target="_blank" rel="noopener noreferrer">财联社 ↗</a>
         </div>
-        <h3>AI 少雇 15.9 万应届生，美国经济每年损失 110 亿美元</h3>
-        <p>经济分析公司 Implan 本周发布报告。它估算 AI 导致的入门级岗位流失，每年让美国 GDP 少约 110 亿美元，税收少约 25 亿美元。</p>
-        <p>报告引用美国人口普查局的工作论文。自 2022 年底 ChatGPT 发布以来，受 AI 影响的行业少雇了 15.9 万名 22 至 24 岁的员工。</p>
-        <p>Implan 还算了一笔间接账。这些年轻人少消费，又带走约 7.95 万个服务业岗位。AI 相关领域每少两个岗位，就有一个服务岗位跟着消失。</p>
-        <p>纽约联储的数据显示，9 月美国 22 至 27 岁应届毕业生的失业率为 5.2%，高于 2022 年 11 月的 4%。同期就业不足率从 39% 升到 42.5%。</p>
-        <p class="why"><b>看点</b>110 亿美元是模型推算，不是统计口径，但方向值得盯。入门岗位原本是训练新人的入口。入口收窄，三五年后中级人才的供给会变少。对企业，这意味着招聘成本后移。对政策制定者，税收下降和消费下降会同时出现。要验证，得看 22 至 24 岁组的劳动参与率和起薪，而不是总失业率。</p>
+        <h3>Anthropic 为 TeraWulf 数据中心债券分担利息，融资 52.5 亿美元</h3>
+        <p>Anthropic 同意承担 TeraWulf 一笔 52.5 亿美元融资的部分利息。这笔钱用于建设一座 Anthropic 向 TeraWulf 租赁的数据中心。</p>
+        <p>知情人士说，TeraWulf 已告知投资者，垃圾债发行中公司承担的收益率不超过约 8.6%。超出部分由 Anthropic 补。</p>
+        <p>这是目前已知首个 AI 算力客户为数据中心出租方分担借贷成本的案例。</p>
+        <p class="why"><b>看点</b>这说明高利率环境下，AI 客户开始给数据中心信用增信。对 Anthropic，利息补贴换的是长期算力锁定。对 TeraWulf，融资成本被压到 8.6% 附近，债券更容易卖。真正的成本要算进租约总价：若利率继续上行，Anthropic 承担的利息会跟着涨。后续要看租赁年限、担保条款和提前终止罚则。</p>
       </article>
 
     </div>
@@ -308,9 +305,9 @@
 
     <footer class="issue-footer">
       <div class="wrap">
-        <p>本期收录 2026 年 12 月 13 日 08:00 至 12 月 14 日 08:00（北京时间）之间发布的报道，共 9 条。检索时间 12/14 08:00。</p>
+        <p>本期收录 2026 年 12 月 14 日 08:00 至 12 月 15 日 08:00（北京时间）之间发布的报道，共 9 条。检索时间 12/15 08:00。</p>
     <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
-    <p class="sig">AI Daily · Issue 049 · 24h window · Generated 2026-12-14 08:00</p>
+    <p class="sig">AI Daily · Issue 050 · 24h window · Generated 2026-12-15 08:00</p>
       </div>
     </footer>
       </div>
@@ -321,17 +318,17 @@
           <span class="zh">AI DAILY</span>
           <span class="sep"></span>
           <span>Daily AI Brief</span>
-          <span class="issue-tag">Issue 049</span>
+          <span class="issue-tag">Issue 050</span>
         </div>
-        <h1 class="date">December 14, 2026<span class="weekday">MON</span></h1>
-        <p class="deck">OpenAI put Codex's persistent mode in the spotlight: waiting costs no tokens, but the same animation took 18 minutes longer than Ultra. MiniMax paired M4 with DeepSeek Flash to cut token cost by 72%. In research, Blacklight used random-number fingerprints to flag 500 papers, and Anthropic's cryptography limits drew an open letter from more than 200 experts.</p>
-        <div class="metabar"><span class="pill">Issue 049</span>
+        <h1 class="date">December 15, 2026<span class="weekday">TUE</span></h1>
+        <p class="deck">DeepSeek updated V4.1 Flash to build 1214, saying it trained on both Nvidia GPUs and Ascend 950DT and released the weights. OpenAI&#39;s Skydive streams the desktop to the model and cuts one OSWorld task from 11 minutes to 2. Google put a personal Gemini agent on calls, price tracking and checkout, while a bipartisan bill would open a US-China AI hotline.</p>
+        <div class="metabar"><span class="pill">Issue 050</span>
       <span class="dot"></span>
-      <span>Window Dec 13, 08:00 – Dec 14, 08:00</span>
+      <span>Window Dec 14, 08:00 – Dec 15, 08:00</span>
       <span class="dot"></span>
       <span>9 stories</span>
       <span class="dot"></span>
-      <span>12 min read</span></div>
+      <span>11 min read</span></div>
       </div>
     </header>
 
@@ -352,15 +349,15 @@
       <ol class="tldr" id="tldr-en-ai">
     <li>
       <span class="idx">01</span>
-      <p><b>Codex's persistent mode is off by default and consumes no tokens while waiting, but the same Navier-Stokes animation ran about 25 minutes against 7 minutes in Ultra mode.</b> OpenAI warns that some tasks burn more tokens and can hit quota limits sooner.</p>
+      <p><b>DeepSeek updated V4.1 Flash to V4.1-Flash-1214, saying it was trained jointly on Nvidia GPUs and Ascend 950DT, with weights released on Hugging Face and ModelScope.</b> The release emphasizes parallel tool calls and computer use, and the API stays unchanged.</p>
     </li>
     <li>
       <span class="idx">02</span>
-      <p><b>Samsung is weighing a roughly 300 billion won investment in Rebellions at a valuation that could reach 5 trillion won.</b> The two already work together on foundry manufacturing; a deal would add equity to the relationship.</p>
+      <p><b>Nvidia will rent rather than sell GPUs to overseas regional clouds, starting with Vera Rubin servers, and will require on-site audits plus proof of export licenses.</b> StoneX analyst Cody Acree estimates a $24.6 billion revenue cut in fiscal 2028, or 3.3%.</p>
     </li>
     <li>
       <span class="idx">03</span>
-      <p><b>Blacklight screened more than a million papers and found 500 whose experimental data can be regenerated with NumPy random numbers; one PLOS ONE paper reproduces to 14 decimal places with seed 42.</b> A separate effort used one RTX 5090 to scan 8 million papers and flagged 419.</p>
+      <p><b>A bipartisan US bill would have the State Department negotiate verifiable AI safety standards with China and set up an emergency hotline.</b> The International AI Safety Act authorizes $20 million for CAISI and requires advance registration for expert exchanges.</p>
     </li>
       </ol>
 
@@ -375,16 +372,15 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/13 08:22</span>
-          <a class="src" href="https://www.ithome.com/1/041/080.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+          <span class="d">12/14 21:47</span>
+          <a class="src" href="https://api-docs.deepseek.com/zh-cn/news/news261214/" target="_blank" rel="noopener noreferrer">DeepSeek ↗</a>
         </div>
-        <h3>Codex persistent mode ships off by default, resting for free but 18 minutes slower on one animation</h3>
-        <p>OpenAI explained Codex's persistent mode on December 13. It ships with GPT-6.3 Astra, is off by default, and must be enabled under Settings &gt; General in the desktop app.</p>
-        <p>Once enabled, an infinity icon appears in the model picker. Pick Astra and click the icon. Reasoning effort locks while Codex iterates toward a goal instead of waiting for a new prompt at every step.</p>
-        <p>While waiting for input, Codex enters a resting state. OpenAI says that state consumes no tokens. Billing resumes only when it checks for changes or acts on them.</p>
-        <p>The trade-off is speed. On the same Navier-Stokes animation, persistent mode ran about 25 minutes. Ultra mode took 7. OpenAI also warns that some tasks burn far more tokens, so users may hit quota limits sooner.</p>
-        <p>The mode handles visual work and accepts mid-run guidance. Normal permissions and approvals still apply.</p>
-        <p class="why"><b>Why it matters</b>This is not an unattended button. It changes the unit of interaction from a turn to a goal. What works today is multi-step migration, watching comments and editing 3D scenes. What is missing is predictable cost. Twenty-five minutes against seven means it is not always faster, only less demanding of attention. Before deploying, measure total tokens per task, human takeovers, and whether context survives the sleep-wake cycle.<br><b>Another angle</b>: Billing per token removes the cost of waiting but magnifies trial and error. For buyers, persistent mode shifts budgets from time to goals, so contracts need a rule for failed tasks.</p>
+        <h3>DeepSeek trains V4.1 Flash on Nvidia GPUs and Ascend 950DT, then opens the weights</h3>
+        <p>DeepSeek moved V4.1 Flash to version 1214. It says the model was trained jointly on Nvidia GPUs and Ascend 950DT, and that web, app and API traffic already runs the new version with no API changes.</p>
+        <p>At similar output lengths, the company says parallel tool calls cut the number of waits for tool results and shorten end-to-end task time. The performance-versus-wall-clock curves improve on coding and long-horizon tasks.</p>
+        <p>The weights are open on Hugging Face and ModelScope. Computer use is available through DeepSeek Harness 0.3.0-rc2, Codex, Claude Code and OpenCode, among other frameworks.</p>
+        <p>DeepSeek also published two internal benchmarks for self-training work: distributed parallelism, RL infrastructure and related engineering, plus kernel writing on Ascend 950DT. It acknowledges a gap to leading overseas models.</p>
+        <p class="why"><b>Why it matters</b>What can be tried today is the API, the open weights and computer use inside existing agent frameworks. Three numbers are still missing: the mix of chips in training, throughput, and third-party reproduction. The RSI and Ascend kernel scores are vendor-run, not independent evidence. For buyers, the real question is whether the same long task reaches the same completion rate and cost per task on an Ascend cluster.<br><b>Another angle</b>: Domestic accelerators just moved from inference into training, which changes procurement lists. If the weights and kernel benchmarks reproduce, buyers will judge Ascend 950DT by downloadable models and public task sets rather than datasheets. DeepSeek has not disclosed how training cost splits between the two chip lines.</p>
       </article>
 
     </div>
@@ -401,15 +397,41 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/13 16:34</span>
-          <a class="src" href="https://www.ithome.com/1/041/188.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+          <span class="d">12/15 02:58</span>
+          <a class="src" href="https://www.163.com/dy/article/LE5J3N4Q05198NMR.html" target="_blank" rel="noopener noreferrer">华尔街见闻 ↗</a>
         </div>
-        <h3>MiniMax pairs M4 with DeepSeek Flash and cuts token cost by 72%</h3>
-        <p>On December 13, MiniMax added a self-hosted DeepSeek-V4.1-Flash to its M Plan subscription. It sits alongside the company's own M4 and is available on every tier.</p>
-        <p>The intended pattern is a split. M4 runs complex tasks end to end. For decomposable work, M4 acts as coordinator and Flash as worker, handling retrieval, coding and test execution.</p>
-        <p>MiniMax says the pair comes close to M4 alone on common engineering tasks while cutting token cost by 72%, and task volume expands about threefold. The 72-77% range in its headline depends on the mix.</p>
-        <p>API prices match DeepSeek's list prices, including peak and off-peak rates. MiniMax also optimized speculative decoding, kernels and runtime overhead on DeepInfer. On the same cards and load, prefill throughput rose 5% and decode 15%.</p>
-        <p class="why"><b>Why it matters</b>This is model routing turned into a product, not a new model. The real variable is coordination overhead. The more precisely M4 plans, the more Flash saves. A bad plan sends the savings back out as rework. To reproduce, fix a task set, run M4 alone and M4 plus Flash, and record success rate, total tokens and wall-clock time. The 72% is a vendor figure and may not hold on long-context or reasoning-heavy work.</p>
+        <h3>Google turns Gemini into a personal agent that calls shops, tracks prices and checks out</h3>
+        <p>Google launched a personal AI agent inside the Gemini app, free first in the US, Canada, Australia and South Korea. Phone calls and Google Pay checkout are US-only for now.</p>
+        <p>Users can run several tasks in one continuous conversation. The agent builds a morning brief from Gmail and Calendar, flags repeated bookings or unpaid bills, and can call five tire shops at once, returning a transcript for each call.</p>
+        <p>For shopping, US users can have it watch a price and pay through Google Pay when the price drops. Important actions need confirmation, and users can take over at any time. Browsing runs through Google Cloud, and sign-ins use Google Password Manager.</p>
+        <p>Google says the agent identifies itself as AI when visiting sites. Gemini Live adds spoken tasks and camera recognition in more than 70 languages and regions, excluding the UK and most of Europe.</p>
+        <p class="why"><b>Why it matters</b>The free entry points are live in four countries. The scarce part is permission to act across Gmail, Calendar and payments. Calling, comparing and checking out requires a stable identity, payment authorization and a rollback path. Google puts confirmation and takeover on the default path, selling trust before automation. Watch three numbers next: call success rate, checkout dispute rate, and whether merchants accept its self-declared AI identity.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/15 03:30</span>
+          <a class="src" href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener noreferrer">OpenAI ↗</a>
+        </div>
+        <h3>OpenAI launches Skydive, voice control for the desktop that cuts one task from 11 minutes to 2</h3>
+        <p>OpenAI released Skydive on December 14. Users give spoken or typed instructions and ChatGPT reads the screen, switches apps, clicks and types, while accepting changes mid-task.</p>
+        <p>Instead of taking repeated screenshots, Skydive streams live desktop video to the model alongside voice. OpenAI says spotting new on-screen information and clicking is 17 times faster in default mode and 26 times faster in its fastest mode than the same earlier model.</p>
+        <p>On the OSWorld 2.1 benchmark, accuracy stays roughly flat while a single task drops from about 11 minutes to about 2. It starts on ChatGPT for Mac for Business Premium and Pro users in some regions, with Windows planned.</p>
+        <p>Skydive shares quota with ChatGPT and Codex. If all quota goes to Skydive, Business Premium users get about 5 hours a week and Pro users 5 to 25 hours. Moving the mouse takes back control, and sending messages or permanently deleting files triggers a pause of several seconds.</p>
+        <p class="why"><b>Why it matters</b>The speedup comes from architecture: the screenshot-reason-act loop becomes a continuous video stream. What can be tested today is desktop work such as editing documents, filling forms and moving data across apps. Reliability and cost remain open: tokens per video hour, rollback after a failed task, and whether 5 hours a week is enough under shared quota. For developers, the 2 minutes is one task on OSWorld 2.1, not a production success rate.</p>
+      </article>
+
+      <article class="card" data-followup="2026-11-04">
+        <div class="cmeta">
+          <span class="d">12/15 06:00</span>
+          <a class="src" href="https://www.ithome.com/1/041/823.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>Apple Intelligence goes live in China, bringing Qwen to iPhone, iPad and Mac</h3>
+        <p>Apple released iOS 27.3, iPadOS 27.3 and macOS Golden Gate 27.3 on December 15. The first batch of Apple Intelligence features is now live for users in China. Before this, the November 4 build was a developer preview on iPhone only.</p>
+        <p>The first batch includes Live Translation, Writing Tools, Visual Intelligence, Clean Up, Genmoji, natural-language photo search and Memory Movies. Mail summaries, Smart Replies, notification summaries and call transcript summaries also ship.</p>
+        <p>Apple partnered with Alibaba to put Qwen inside Siri, Writing Tools and Visual Intelligence. Users can ask about photos, PDFs and presentations, and sign in with a Qwen account or Apple sign-in.</p>
+        <p>The update does not include Siri AI or the other next-generation Apple Intelligence features announced at WWDC 2026.</p>
+        <p class="why"><b>Why it matters</b>For developers, this is the first time China-market devices expose system-level writing, vision and Siri entry points to a third-party model. What works today is system tools plus a Qwen account, not the full Siri AI. Watch who owns the default entry point, whether Qwen needs a separate opt-in, and how inference splits between device and cloud. If writing and vision volume grows, Alibaba gets real phone-side requests while Apple fills its China gap with a ready model.</p>
       </article>
 
     </div>
@@ -426,55 +448,28 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/14 07:33</span>
-          <a class="src" href="https://www.ithome.com/1/041/280.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+          <span class="d">12/15 01:41</span>
+          <a class="src" href="https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act" target="_blank" rel="noopener noreferrer">US House ↗</a>
         </div>
-        <h3>One RTX 5090 scans 8 million papers and flags 419 for random-number data</h3>
-        <p>Blacklight published a screening result on December 10, local time. It scanned more than a million papers and found 500 whose experimental data could be regenerated from NumPy or MATLAB random-number sequences.</p>
-        <p>The cleanest case is a 2026 PLOS ONE paper. Its oxygen-consumption measurements for 15 athletes reproduce to 14 decimal places with NumPy's default generator and seed 42. Blacklight puts the odds of a coincidence at about one in 10^200.</p>
-        <p>Of the 500, 168 appeared in Nature Communications, 47 in PLOS ONE and 20 in Nature. A Nature paper co-authored by Nobel laureate David Baker had 150 data points that NumPy could reproduce exactly.</p>
-        <p>In a separate effort, Dan Elton used one RTX 5090 to scan about 8 million open-access papers in eight or nine days and flagged 419. He has open-sourced the detection software.</p>
-        <p>Blacklight stresses that a match is not proof of fabrication. Leftover placeholder data or undisclosed simulated data leaves the same fingerprint. The share of papers with such data doubled over the past year.</p>
-        <p class="why"><b>Why it matters</b>The point is that detection now fits on a consumer GPU. Instead of recomputing one experiment at a time, you can scan the corpus and then zoom in. What works today is seed and generator fingerprinting. What is missing is separating fabrication from a placeholder that was never removed. For data-pipeline teams, it is also a warning. Papers in a training corpus may carry generated experimental data.</p>
+        <h3>Bipartisan bill sets a US-China AI hotline and $20 million for common safety tests</h3>
+        <p>US Representatives Sam Liccardo, Kevin Kiley, Nathaniel Moran and Yassamin Ansari introduced the International AI Safety Act to set up US-China coordination on frontier AI safety.</p>
+        <p>The bill directs the State Department to negotiate verifiable standards covering model testing, third-party audits, transparency, incident reporting and compliance checks. Talks would focus on loss of control, alignment failures, CBRN threats and major cyber risks.</p>
+        <p>It calls for a direct emergency hotline between the two governments and authorizes $20 million for the Center for AI Standards and Innovation to work on common testing and verification standards.</p>
+        <p>Technical experts could engage under advance registration and US government observation, but cannot share proprietary IP, information that could aid model distillation, or sensitive cyber and national security data. State and Commerce would report to Congress monthly.</p>
+        <p class="why"><b>Why it matters</b>This is a proposed bill, not a rule in force. It turns safety dialogue into three checkable objects: a hotline, common tests and an expert registry. For labs, the hard part is the boundary between evaluation results they can share and material that touches distillation or export controls. The $20 million covers standards work, not company compliance costs. Next watch committee action and whether companion text appears.</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/13 08:01</span>
-          <a class="src" href="https://www.ithome.com/1/041/077.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+          <span class="d">12/14 08:00</span>
+          <a class="src" href="https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/" target="_blank" rel="noopener noreferrer">CBS News ↗</a>
         </div>
-        <h3>Anthropic blocks cryptography math on Claude, and 200 experts push back</h3>
-        <p>Anthropic updated Claude's usage policy this week to bar the model from answering mathematics questions tied to cryptography. The limit applies to all users, including members of its cybersecurity verification program.</p>
-        <p>More than 200 cryptography experts and academics signed an open letter against the change. Henry Corrigan-Gibbs, an associate professor at Berkeley, said the tool was taken away just when new cryptography is most needed.</p>
-        <p>Anthropic co-founder Sam McCandlish said the goal is to make Claude harder to misuse while putting stronger AI in defenders' hands. Researchers say OpenAI added similar limits.</p>
-        <p>The letter asks OpenAI and Anthropic to restore access for qualified researchers rather than blocking the general public. Signatories include the chief cryptographer at BNY Mellon and several researchers behind today's internet encryption.</p>
-        <p class="why"><b>Why it matters</b>The line is drawn at mathematics, but in practice it is hard to block only attackers. Cryptanalysis, protocol audits and teaching run into the same questions. The workaround today is a local open model, though the capability gap remains. To judge whether the policy works, watch three things: how exemptions are reviewed, whether rejected requests are logged, and whether vulnerability disclosure slows.</p>
-      </article>
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">12/13 08:42</span>
-          <a class="src" href="https://www.ithome.com/1/041/085.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
-        </div>
-        <h3>UK AISI issues frontier-safety guidance and asks for verifiable claims</h3>
-        <p>Britain's AI Security Institute published its first technical guidance for safe development of frontier AI models. The document is out for public comment.</p>
-        <p>It covers monitoring high-risk internal uses of AI, transparency in automated AI research, and risk records before a project enters a critical phase.</p>
-        <p>AISI asks developers to make clear, verifiable safety claims backed by evidence and reviewed by independent experts and government. Companies must also name an accountable executive before starting a large training run.</p>
-        <p>Anthropic, Google DeepMind and OpenAI gave feedback on early drafts. AISI stresses that feedback does not mean they endorse the guidance.</p>
-        <p class="why"><b>Why it matters</b>The guidance pushes safety promises toward auditability, but it is still a draft with no binding force. Three things will decide its effect: who performs the independent review, how granular the evidence must be, and whether missing the bar has consequences. For model makers, turning pre-training risk assessments and monitoring logs into routine artifacts is cheaper than assembling them during a review.</p>
-      </article>
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">12/14 07:19</span>
-          <a class="src" href="https://www.ithome.com/1/041/275.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
-        </div>
-        <h3>Anthropic surveys 490,000 users and 62% of those who raised dependence see over-reliance</h3>
-        <p>Anthropic published a survey of 490,074 Claude users across 180 countries on December 10 local time.</p>
-        <p>Of those, 215,038 raised AI dependence without being asked directly. Among that group, 62% said they had seen signs of over-reliance: 30% only in themselves, 22% only in others, and 10% in both.</p>
-        <p>The fear users named most often was losing independent thought. One respondent in Japan said they used to think through a problem before asking AI. Now they just ask, like a child saying 'let's ask mom.'</p>
-        <p>Anthropic says AI companies have an economic incentive to deepen dependence, especially financial dependence.</p>
-        <p class="why"><b>Why it matters</b>This is a voluntary sample and does not represent all users, but 215,000 unprompted mentions put the issue well beyond the fringe. On the product side, reducing dependence is less about removing features than making 'think first' the default path: delayed answers, a draft requirement, periodic usage summaries. To test whether it works, watch retention and task completion together.</p>
+        <h3>Amodei tells 60 Minutes the risk of AI extinction is far below 10%</h3>
+        <p>CBS aired its 60 Minutes interview with Anthropic CEO Dario Amodei. He said the chance of AI causing human extinction in the next decade is far below 10%, and that a single probability is the wrong frame.</p>
+        <p>Amodei said Anthropic has already put speed limits on recursive self-improvement and disclosed that last week. He wants a cap slow enough for people to follow and understand, with a stop if the process turns out unsafe at the root.</p>
+        <p>He described current models as designing the next generation before anyone fully understands them. He confirmed the company has no finished model held back solely as too dangerous, and that delays are for finishing safety checks.</p>
+        <p>He also said Anthropic found weaknesses in some cryptographic math, notified the NSA and other labs, and is pushing to disclose that the flaws exist without publishing specifics.</p>
+        <p class="why"><b>Why it matters</b>The checkable part of the interview is not the 10% number but three mechanisms: a speed limit on research, tiered internal access and vulnerability disclosure. Whether the limit works will show up in pre-training evaluations and release intervals, not statements. The cryptography disclosure matters more for engineers: several labs found similar problems, meaning model capability has reached the edge of deployed encryption, and patching and migration timelines will hit teams before benchmark scores do.</p>
       </article>
 
     </div>
@@ -491,15 +486,15 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/13 16:46</span>
-          <a class="src" href="https://news.mydrivers.com/1/1172/1172946.htm" target="_blank" rel="noopener noreferrer">快科技 ↗</a>
+          <span class="d">12/14 15:49</span>
+          <a class="src" href="https://www.cnstock.com/commonDetail/842370" target="_blank" rel="noopener noreferrer">上海证券报 ↗</a>
         </div>
-        <h3>UBTech's Walker S3 takes on a simulated rescue with 2,070 TOPS on board</h3>
-        <p>UBTech released a rescue-training video for its next-generation Walker S3 humanoid on December 13.</p>
-        <p>Multiple robots entered a simulated environment with narrow passages, dust and sharp lighting changes. They scouted, delivered supplies and helped move people. The video also shows a kneeling support move and a two-person carry of a stretcher.</p>
-        <p>UBTech says the on-device chip delivers 2,070 TOPS. A separate report puts that at five to six times the previous generation (<a href="https://www.guandian.hk/article/20261213/10097456.html" target="_blank" rel="noopener noreferrer">Guandian</a>). A nine-camera panoramic array and a custom stereo vision system lift recognition accuracy by 46%. The waist rotates 332 degrees and each arm has seven degrees of freedom.</p>
-        <p>A Co-Agent swarm network 3.0 handles multi-robot task splitting. UBTech says data from the drill will feed later model iterations.</p>
-        <p class="why"><b>Why it matters</b>A rescue scene tests stability when perception degrades, not a single stunt. Dust, backlight and tight spaces hit vision and localization at the same time. 2,070 TOPS is a ceiling, not a success rate. What can be checked today is teleoperation and scripted sequences. For autonomy, watch three numbers: continuous runtime, human takeover rate, and setup time on a new terrain.</p>
+        <h3>Meridian Light Year raises a nine-figure seed round to pretrain physical AI on internet video</h3>
+        <p>Shanghai Securities News reported on December 14 that physical AI startup Meridian Light Year closed a seed round in the hundreds of millions of yuan. Hillhouse Ventures led, with Sequoia China and L2F participating and Lighthouse Capital as adviser.</p>
+        <p>Founded in June 2026, the team comes from the Beijing Academy of Artificial Intelligence and builds a general physical AI foundation model for embodied AI, spatial intelligence and autonomous driving. Founder Wang Pengwei previously led BAAI&#39;s embodied model center.</p>
+        <p>The company says industry data with action labels totals only about a million hours, is expensive to collect and does not transfer across hardware or scenes. It pretrains on internet video and models physical state changes and decision outcomes in latent space.</p>
+        <p>Its Orca 1.0 model shipped in July, pretrained only on internet video with no action-labeled robot trajectories. The company says it approaches specialized models trained on large real-robot datasets in generalization tests and has started live validation with partners.</p>
+        <p class="why"><b>Why it matters</b>The bet is that physics learned from video transfers to robot actions. What can be checked today is Orca 1.0&#39;s generalization test. The company has not published parameter count, video hours or failure rates against baselines. To know whether real-robot collection can shrink, watch three numbers: success on a new body, trajectories needed for fine-tuning, and inference latency. The seed money goes to the foundation model; the last mile is still at customer sites.</p>
       </article>
 
     </div>
@@ -516,28 +511,27 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/13 15:31</span>
-          <a class="src" href="https://www.ithome.com/1/041/175.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+          <span class="d">12/14 15:34</span>
+          <a class="src" href="https://m.cnfin.com/gs-lb//zixun/20261214/4508607_1.html" target="_blank" rel="noopener noreferrer">财联社 ↗</a>
         </div>
-        <h3>Samsung weighs a 300 billion won stake in Rebellions at a 5 trillion won valuation</h3>
-        <p>South Korean outlet ChosunBiz reported on December 13 that Samsung Electronics is considering a roughly 300 billion won investment in Rebellions, a Korean AI chip designer, for an equity stake. That is about 1.5 billion yuan.</p>
-        <p>People familiar with the matter say Samsung is negotiating through its US entity and terms are not final. The investment could value Rebellions at 5 trillion won, about 25.1 billion yuan.</p>
-        <p>Rebellions was founded in 2020 and designs AI neural processors for data centers. Its chips are made on Samsung's foundry process, and the two already have a manufacturing relationship.</p>
-        <p>If the deal closes, the relationship would extend from manufacturing to equity.</p>
-        <p class="why"><b>Why it matters</b>Samsung is using capital to lock in a customer while it also foundries for outside clients. Rebellions gets money and priority capacity. Samsung gets equity that can keep NPU orders on its own foundry. Three details will show how much the deal matters: whether it carries capacity terms, when Rebellions' next chip tapes out, and how much Korean cloud providers actually buy.</p>
+        <h3>Nvidia switches overseas regional clouds from buying to renting GPUs, a $24.6 billion revenue drag</h3>
+        <p>Nvidia CEO Jensen Huang said the company will rent rather than sell AI chips to overseas regional cloud providers, starting with next-generation Vera Rubin servers. Nvidia keeps ownership while the GPUs are in use.</p>
+        <p>The rules require regular on-site audits, continuous verification of GPU location, disclosure of end users, and proof that customers hold US Commerce Department export licenses. Large US tech companies are excluded.</p>
+        <p>StoneX analyst Cody Acree estimates about $31 billion of fiscal 2028 revenue shifts from one-time hardware sales to rental income, cutting that year&#39;s revenue by about $24.6 billion, or 3.3%, with growth slowing from an estimated 76% to 70.2%.</p>
+        <p>Acree expects cumulative rental revenue to reach about $53 billion by fiscal 2033. Nvidia takes on depreciation and maintenance risk on older chips, plus higher capital spending and compliance costs.</p>
+        <p class="why"><b>Why it matters</b>The change moves both revenue timing and risk from customers back to Nvidia. The direction is confirmed, but the list of covered clouds is not. For teams renting compute, watch two things: whether regional clouds pass audit and compliance costs into prices, and whether Vera Rubin delivery dates move. For Nvidia, rental revenue accumulates more slowly but keeps GPU locations verifiable. The $24.6 billion is one analyst&#39;s estimate, not company guidance.</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/13 09:15</span>
-          <a class="src" href="https://www.ithome.com/1/041/091.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+          <span class="d">12/15 05:44</span>
+          <a class="src" href="https://www.163.com/dy/article/LE5SJ2MH05198CJN.html" target="_blank" rel="noopener noreferrer">财联社 ↗</a>
         </div>
-        <h3>AI cuts 159,000 entry-level hires and costs the US $11 billion a year</h3>
-        <p>Economic analysis firm Implan published a report this week. It estimates that AI-driven losses of entry-level jobs cost the US about $11 billion in GDP and $2.5 billion in tax revenue each year.</p>
-        <p>The report cites a US Census Bureau working paper. Since ChatGPT launched in late 2022, AI-exposed industries have hired 159,000 fewer workers aged 22 to 24.</p>
-        <p>Implan also counts a second round. Those young workers spend less, which removes about 79,500 service jobs. For every two jobs lost in AI-exposed fields, roughly one service job disappears.</p>
-        <p>New York Fed data show unemployment for 22-to-27-year-old college graduates at 5.2% in September, up from 4% in November 2022. Underemployment rose from 39% to 42.5% over the same period.</p>
-        <p class="why"><b>Why it matters</b>The $11 billion is a model estimate, not an official statistic, but the direction is worth watching. Entry-level roles were the door into training new workers. A narrower door means fewer mid-level candidates in three to five years. For employers, hiring costs move later. For policymakers, lower tax revenue and lower spending arrive together. To verify, watch labor-force participation and starting pay for the 22-to-24 group, not the headline unemployment rate.</p>
+        <h3>Anthropic covers part of the interest on TeraWulf&#39;s $5.25 billion data-center debt</h3>
+        <p>Anthropic agreed to cover part of the interest on a $5.25 billion financing for TeraWulf, which will build a data center leased to Anthropic.</p>
+        <p>People familiar with the matter said TeraWulf told investors its yield on the junk-bond sale would be capped at about 8.6%, with Anthropic paying anything above that.</p>
+        <p>It is the first known case of an AI compute customer absorbing borrowing costs for a data-center landlord.</p>
+        <p class="why"><b>Why it matters</b>In a high-rate market, AI tenants are now credit-enhancing their landlords. For Anthropic, the subsidy buys long-term compute lock-in. For TeraWulf, a yield near 8.6% makes the bond easier to place. The real cost belongs in the lease: if rates rise further, Anthropic&#39;s interest share grows. Watch the lease term, guarantee terms and early-termination penalties when they are disclosed.</p>
       </article>
 
     </div>
@@ -546,9 +540,9 @@
 
     <footer class="issue-footer">
       <div class="wrap">
-        <p>This issue covers reports published between December 13, 08:00 and December 14, 08:00 (Beijing time): 9 stories. Compiled at 12/14 08:00.</p>
+        <p>This issue covers reports published between December 14, 08:00 and December 15, 08:00 (Beijing time): 9 stories. Compiled at 12/15 08:00.</p>
     <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
-    <p class="sig">AI Daily · Issue 049 · 24h window · Generated 2026-12-14 08:00</p>
+    <p class="sig">AI Daily · Issue 050 · 24h window · Generated 2026-12-15 08:00</p>
       </div>
     </footer>
       </div>
@@ -1659,8 +1653,12 @@
       <div class="archive-section" data-archive-section="ai">
         <div class="archive-lang" data-lang="zh">
       <details class="archive-month" open>
-        <summary><span>2026 年 12 月</span><span class="am-count">14</span></summary>
-        <a class="archive-link is-current" href="daily-ai/web/2026-12-14.html" title="Codex 持续模式默认关闭，等待时不烧 token，一次动画却多花 18 分钟">
+        <summary><span>2026 年 12 月</span><span class="am-count">15</span></summary>
+        <a class="archive-link is-current" href="daily-ai/web/2026-12-15.html" title="DeepSeek V4.1 Flash 用英伟达和昇腾 950DT 联合训练，权重开源">
+          <span class="a-date">2026.12.15 <em>TUE</em></span>
+          <span class="a-head">DeepSeek V4.1 Flash 用英伟达和昇腾 950DT 联合训练，权重开源</span>
+        </a>
+        <a class="archive-link" href="daily-ai/web/2026-12-14.html" title="Codex 持续模式默认关闭，等待时不烧 token，一次动画却多花 18 分钟">
           <span class="a-date">2026.12.14 <em>MON</em></span>
           <span class="a-head">Codex 持续模式默认关闭，等待时不烧 token，一次动画却多花 18 分钟</span>
         </a>
@@ -1866,8 +1864,12 @@
         </div>
         <div class="archive-lang" data-lang="en" hidden>
       <details class="archive-month" open>
-        <summary><span>December 2026</span><span class="am-count">14</span></summary>
-        <a class="archive-link is-current" href="daily-ai/web/2026-12-14-en.html" title="Codex persistent mode ships off by default, resting for free but 18 minutes slower on one animation">
+        <summary><span>December 2026</span><span class="am-count">15</span></summary>
+        <a class="archive-link is-current" href="daily-ai/web/2026-12-15-en.html" title="DeepSeek trains V4.1 Flash on Nvidia GPUs and Ascend 950DT, then opens the weights">
+          <span class="a-date">2026.12.15 <em>TUE</em></span>
+          <span class="a-head">DeepSeek trains V4.1 Flash on Nvidia GPUs and Ascend 950DT, then opens the weights</span>
+        </a>
+        <a class="archive-link" href="daily-ai/web/2026-12-14-en.html" title="Codex persistent mode ships off by default, resting for free but 18 minutes slower on one animation">
           <span class="a-date">2026.12.14 <em>MON</em></span>
           <span class="a-head">Codex persistent mode ships off by default, resting for free but 18 minutes slower on one animation</span>
         </a>

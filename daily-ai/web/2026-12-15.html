@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026 年 12 月 15 日</title>
+<meta name="description" content="2026-12-15 AI 日报第 050 期：DeepSeek V4.1 Flash 用英伟达和昇腾 950DT 联合训练并开源权重；OpenAI 用 Skydive 把语音操控电脑压到 2 分钟；谷歌 Gemini 个人智能体能代打电话和结账；美两党提出国际 AI 安全法案，设美中热线。">
+<meta property="og:title" content="AI 日报 · 2026 年 12 月 15 日">
+<meta property="og:description" content="2026-12-15 AI 日报第 050 期：DeepSeek V4.1 Flash 用英伟达和昇腾 950DT 联合训练并开源权重；OpenAI 用 Skydive 把语音操控电脑压到 2 分钟；谷歌 Gemini 个人智能体能代打电话和结账；美两党提出国际 AI 安全法案，设美中热线。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-15.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-14T08:00:00+08:00/2026-12-15T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-15.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-15.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-15-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "zh"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">跳到正文</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">日报</a>
+      <a href="../../library/index.html">书屋</a>
+      <a href="../../tools.html">工具</a>
+      <a href="../../wish.html">许愿</a>
+      <a class="lang-btn" href="2026-12-15-en.html" hreflang="en">EN</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI 日报</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">第 050 期</span>
+    </div>
+    <h1 class="date">2026 年 12 月 15 日<span class="weekday">TUE</span></h1>
+    <p class="deck">DeepSeek 把 V4.1 Flash 更新到 1214 版，官方称用英伟达 GPU 和昇腾 950DT 联合训练，权重同时开源。OpenAI 的 Skydive 用持续视频流操控电脑，单项任务从 11 分钟压到 2 分钟。谷歌把 Gemini 做成能打电话、比价和结账的个人智能体，美国两党则提出设美中 AI 安全热线的法案。</p>
+    <div class="metabar"><span class="pill">第 050 期</span>
+      <span class="dot"></span>
+      <span>窗口 12/14 08:00 – 12/15 08:00</span>
+      <span class="dot"></span>
+      <span>9 条</span>
+      <span class="dot"></span>
+      <span>阅读约 11 分钟</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="栏目">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>速览</a>
+        <a href="#models"><span class="n">01</span>模型与能力</a>
+        <a href="#products"><span class="n">02</span>产品与智能体</a>
+        <a href="#research"><span class="n">03</span>研究与安全</a>
+        <a href="#embodied"><span class="n">04</span>具身智能</a>
+        <a href="#capital"><span class="n">05</span>行业与资本</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>DeepSeek 把 V4.1 Flash 更新到 V4.1-Flash-1214，官方称通过英伟达 GPU 和昇腾 950DT 联合训练，权重在 Hugging Face 和 ModelScope 开源。</b>新版本强调并行工具调用和电脑操作能力，API 调用方式不变。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>英伟达对海外区域云改卖为租，从 Vera Rubin 服务器开始，要求云厂商接受现场审计并确认客户出口许可。</b>StoneX 分析师估算，2028 财年营收因此减少约 246 亿美元，降幅 3.3%。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>美国两党提出《国际人工智能安全法案》，要求国务院与中国谈可核查的 AI 安全标准，并设一条紧急热线。</b>法案授权 2000 万美元给 CAISI 做共同测试与验证标准，专家接触需提前登记。</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>模型与能力</h2>
+      <span class="cen">Models &amp; Capability</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/14 21:47</span>
+          <a class="src" href="https://api-docs.deepseek.com/zh-cn/news/news261214/" target="_blank" rel="noopener noreferrer">DeepSeek ↗</a>
+        </div>
+        <h3>DeepSeek V4.1 Flash 用英伟达和昇腾 950DT 联合训练，权重开源</h3>
+        <p>DeepSeek 把 V4.1 Flash 更新到 V4.1-Flash-1214。官方说这一版通过英伟达 GPU 和昇腾 950DT 联合训练，网页端、App 与 API 已同步切换。调用方式不变。</p>
+        <p>官方称，在总输出长度相近时，新版本靠并行工具调用减少等待工具返回的次数，缩短端到端任务耗时。Coding 和长程任务上的性能与耗时曲线都有改进。</p>
+        <p>这版模型开放权重，可在 Hugging Face 和 ModelScope 下载。电脑操作能力可在多个框架里调用。已支持的包括 DeepSeek Harness 0.3.0-rc2、Codex、Claude Code 和 OpenCode。</p>
+        <p>官方还给出两个内部评测集。一个看分布式并行、RL 基础设施等自训练工程能力，另一个看在昇腾 950DT 上写算子的能力。官方承认整体性能仍与海外顶尖模型有差距。</p>
+        <p class="why"><b>看点</b>今天能直接试的是 API 和开源权重，也能在现有 agent 框架里接电脑操作能力。要判断联合训练的分量，还差三样东西：两种卡的比例、训练吞吐、第三方复现。内部 RSI 和昇腾算子榜单都是厂商自测，不能当成独立结论。对企业采购，真正的问题是同样一条长程任务，在昇腾集群上的完成率和单任务成本能否复现。<br><b>另一个视角</b>：国产算力从推理环节走到训练环节，采购清单会跟着变。若权重和算子基准可复现，企业评估昇腾 950DT 的依据会从参数表变成可下载的模型和公开任务集。官方还没给出两种卡的成本分摊。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>产品与智能体</h2>
+      <span class="cen">Products &amp; Agents</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/15 02:58</span>
+          <a class="src" href="https://www.163.com/dy/article/LE5J3N4Q05198NMR.html" target="_blank" rel="noopener noreferrer">华尔街见闻 ↗</a>
+        </div>
+        <h3>谷歌把 Gemini 做成个人智能体，能代打电话、比价并自动结账</h3>
+        <p>谷歌在 Gemini 应用里上线个人 AI 智能体，先向美国、加拿大、澳大利亚和韩国免费开放。电话拨打和 Google Pay 自动结账目前只限美国。</p>
+        <p>用户可以在一个连续对话里同时派多项任务。智能体会从 Gmail 和日历生成早间简报，提醒重复预约或未付账单。它也能同时给五家轮胎店打电话询价，并附上通话文字记录。</p>
+        <p>购物时，美国用户可以让人盯价格，降价后通过 Google Pay 下单。重要操作需要确认，用户可随时接管。网页浏览经 Google Cloud 完成。登录走 Google Password Manager。</p>
+        <p>谷歌说智能体访问网站时会表明 AI 身份。Gemini Live 同步增加口述任务和摄像头识别。覆盖 70 多个语言区域，英国和欧洲大部分地区除外。</p>
+        <p class="why"><b>看点</b>今天能用的是四国的免费入口，真正稀缺的是跨 Gmail、日历和支付的动作权限。要跑通打电话、比价、结账，代理需要稳定身份、支付授权和失败回滚。谷歌把确认和接管放在默认路径，先卖可信度，再卖自动化率。接下来看三件事：通话成功率、自动结账的纠纷率、商户是否接受它自报 AI 身份。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/15 03:30</span>
+          <a class="src" href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener noreferrer">OpenAI ↗</a>
+        </div>
+        <h3>OpenAI 推出 Skydive，语音操控电脑，单项任务从 11 分钟压到 2 分钟</h3>
+        <p>OpenAI 在 12 月 14 日发布 Skydive。用户可以用语音或文字下指令，让 ChatGPT 看屏幕、切换应用、点击和打字，也能中途改要求。</p>
+        <p>它不再反复截图，而是把桌面实时视频持续送给模型，同时传入语音。OpenAI 说，识别屏幕新信息并点击的速度，默认模式是旧同一模型的 17 倍，最快模式是 26 倍。</p>
+        <p>在 OSWorld 2.1 基准上，准确率基本不变。单项任务耗时从约 11 分钟降到约 2 分钟。它先在 Mac 版 ChatGPT 向 Business Premium 和部分地区 Pro 用户推出。Windows 版还在计划中。</p>
+        <p>Skydive 与 ChatGPT、Codex 共享额度。若全部用在 Skydive，Business Premium 用户每周约 5 小时。Pro 用户每周 5 到 25 小时。用户移动鼠标即可接管，发消息或永久删除文件前会暂停数秒。</p>
+        <p class="why"><b>看点</b>速度来自架构改动，从截图、推理、执行的回合制改成持续看视频流。今天能测的是桌面流程，文档修改、填表、跨应用搬运。差的一步是可靠性与成本。连续视频流吃多少 token，长任务失败后能否回滚，共享额度下每周 5 小时够不够。对开发者，2 分钟是 OSWorld 2.1 的单项任务口径，不等于生产环境成功率。</p>
+      </article>
+
+      <article class="card" data-followup="2026-11-04">
+        <div class="cmeta">
+          <span class="d">12/15 06:00</span>
+          <a class="src" href="https://www.ithome.com/1/041/823.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>国行 Apple 智能今日正式推送，iPhone、iPad 和 Mac 都能调用千问</h3>
+        <p>苹果在 12 月 15 日推送 iOS 27.3、iPadOS 27.3 和 macOS Golden Gate 27.3。首批 Apple 智能功能面向中国用户开放。此前 11 月 4 日只有 iPhone 开发者预览。</p>
+        <p>首批包括实时翻译、写作工具、视觉智能、照片消除、智绘表情、自然语言搜索和回忆影片。邮件摘要、智能回复、通知摘要和通话转录摘要也在更新里。</p>
+        <p>苹果与阿里巴巴合作，在 Siri、写作工具和视觉智能里接入千问。用户可以问照片以及 PDF、演示文稿，也可以登录千问账户或用 Apple 登录。</p>
+        <p>这次更新不包含 Siri AI 以及苹果在 WWDC 2026 上宣布的其他下一代功能。</p>
+        <p class="why"><b>看点</b>对开发者，这是国行设备第一次把系统级写作、视觉和 Siri 入口开放给第三方模型。今天能用的是系统工具和千问账户，还不是完整的 Siri AI。要观察的是默认入口给谁、用户是否要单独启用千问、本地与云端推理怎么分流。如果写作和视觉调用量起来，阿里会拿到一批手机端真实请求，苹果则用现成模型补上国行缺口。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>研究与安全</h2>
+      <span class="cen">Research &amp; Safety</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/15 01:41</span>
+          <a class="src" href="https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act" target="_blank" rel="noopener noreferrer">美国众议院 ↗</a>
+        </div>
+        <h3>美两党提出国际 AI 安全法案，设美中热线并授权 2000 万美元</h3>
+        <p>美国众议员 Sam Liccardo、Kevin Kiley、Nathaniel Moran 和 Yassamin Ansari 提出《国际人工智能安全法案》。法案要在美中之间建立前沿 AI 安全协调。</p>
+        <p>法案要求国务院与中国谈可核查的安全标准，覆盖模型测试、第三方审计、透明度、事件报告和合规验证。谈判重点包括失控与对齐失败、CBRN 威胁和重大网络安全风险。</p>
+        <p>法案还要求设一条美中 AI 紧急热线。它授权 2000 万美元给 AI 标准与创新中心（CAISI），做共同测试与验证标准。</p>
+        <p>技术专家可以在提前登记、美国政府旁听的前提下有限接触。接触中不得分享专有知识产权、可能帮助模型蒸馏的信息或敏感网络安全信息。国务院和商务部需每月向国会汇报。</p>
+        <p class="why"><b>看点</b>这是一份提出中的法案，还不是已生效规则。它把安全对话落到三个可检查的物件：热线、测试标准、专家登记。对实验室，麻烦在边界：哪些评测结果能对外交流，哪些会碰到蒸馏和出口管制。2000 万美元只够做标准协调，不覆盖企业合规成本。下一步看有没有委员会审议和配套文本。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/14 08:00</span>
+          <a class="src" href="https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/" target="_blank" rel="noopener noreferrer">CBS News ↗</a>
+        </div>
+        <h3>Amodei 在 60 分钟访谈中称，AI 灭绝风险远低于 10%</h3>
+        <p>CBS《60 分钟》播出对 Anthropic CEO Dario Amodei 的访谈。他说，未来十年 AI 导致人类灭绝的概率比 10% 低得多，并认为用单一概率讨论风险思路不对。</p>
+        <p>Amodei 说，Anthropic 已经开始给递归自我改进限速，上周也公开说了。他主张给研发循环装速度上限，慢到人跟得上、看得懂；如果发现根子上不安全，可以叫停。</p>
+        <p>他把当前一代模型比作还没完全看懂就参与设计下一代。访谈中他确认公司没有已做好但因太危险而压着不发的新模型，延迟发布是为了把安全验证做完。</p>
+        <p>他还提到，Anthropic 发现了一些密码学数学问题上的弱点，已通报 NSA 和其他实验室。公司在争取公开披露问题存在，不公开具体漏洞。</p>
+        <p class="why"><b>看点</b>访谈里可核对的信息不是 10% 这个数，而是三项机制：研发限速、内部使用分级、漏洞披露。限速是否有效，要看训练前评估记录和实际发布间隔，而非公开表态。密码学部分更值得盯。多家实验室先后发现同类问题，说明模型能力已经碰到现有加密的边界。补丁和迁移周期会比评测结果更早影响工程团队。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>具身智能</h2>
+      <span class="cen">Embodied AI</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/14 15:49</span>
+          <a class="src" href="https://www.cnstock.com/commonDetail/842370" target="_blank" rel="noopener noreferrer">上海证券报 ↗</a>
+        </div>
+        <h3>子午线光年完成亿元级种子轮，用互联网视频预训练物理 AI 基座</h3>
+        <p>上海证券报 12 月 14 日报道，物理 AI 公司子午线光年完成亿元级种子轮融资。高瓴创投领投，红杉中国、L2F 光源创业者基金跟投，光源资本任独家财务顾问。</p>
+        <p>公司成立于 2026 年 6 月，团队来自北京智源人工智能研究院。公司做面向具身智能、空间智能和自动驾驶的通用物理 AI 基座。创始人王鹏伟此前负责智源具身模型研究中心。</p>
+        <p>公司说行业里带动作标签的数据只有百万小时量级，采集贵，换硬件和场景难复用。他们用海量互联网视频做预训练，在潜在空间里建模物理状态变化和决策后果。</p>
+        <p>今年 7 月团队发布 Orca 1.0，预训练只用互联网视频，没用带动作标签的真机轨迹。公司称在真实机器人泛化测试中接近使用大量真机数据的专用模型。公司已开始和场景方、本体厂商做真实环境验证。</p>
+        <p class="why"><b>看点</b>这条路线赌的是视频里的物理规律能迁移到机器人动作。今天能验证的是 Orca 1.0 的泛化测试，公司没有公开参数规模、视频时长和对照机型的失败率。要判断能不能省掉真机采集，至少要看三组数：同一任务在新本体上的成功率、微调所需轨迹数、推理延迟。种子轮把钱投在基座，商业化的坎在客户现场最后一公里。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>行业与资本</h2>
+      <span class="cen">Industry &amp; Capital</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/14 15:34</span>
+          <a class="src" href="https://m.cnfin.com/gs-lb//zixun/20261214/4508607_1.html" target="_blank" rel="noopener noreferrer">财联社 ↗</a>
+        </div>
+        <h3>英伟达对海外区域云改卖为租，分析师估算下财年少收约 246 亿美元</h3>
+        <p>英伟达 CEO 黄仁勋日前宣布，对海外区域性云服务商改卖为租。新规从下一代 Vera Rubin 服务器开始。GPU 在使用期间仍归英伟达所有。</p>
+        <p>新规要求云厂商接受定期现场审计，允许英伟达持续验证 GPU 位置。云厂商还要披露最终用户数据，确认客户拿到美国商务部出口许可。美国大型科技公司不在适用范围内。</p>
+        <p>StoneX 分析师 Cody Acree 估算，英伟达 2028 财年约 310 亿美元收入会从一次性硬件销售转成租赁收入。该财年营收因此少约 246 亿美元，降幅 3.3%。增速从预估的 76% 降到 70.2%。</p>
+        <p>Acree 预计到 2033 财年相关租赁收入累计约 530 亿美元。英伟达则要承担旧卡贬值和维护成本，资本开支与合规成本会上升。</p>
+        <p class="why"><b>看点</b>这项变化把收入确认和风险一起从客户转回英伟达。今天能确认的是规则方向，适用名单还没公布。对租赁算力的团队，短期看两件事。区域云会不会把审计和合规成本转进报价，Vera Rubin 的交付排期会不会变。对英伟达，租赁收入累计更慢，但能持续验证卡的位置。246 亿美元是单一分析师的估算，不是公司指引。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/15 05:44</span>
+          <a class="src" href="https://www.163.com/dy/article/LE5SJ2MH05198CJN.html" target="_blank" rel="noopener noreferrer">财联社 ↗</a>
+        </div>
+        <h3>Anthropic 为 TeraWulf 数据中心债券分担利息，融资 52.5 亿美元</h3>
+        <p>Anthropic 同意承担 TeraWulf 一笔 52.5 亿美元融资的部分利息。这笔钱用于建设一座 Anthropic 向 TeraWulf 租赁的数据中心。</p>
+        <p>知情人士说，TeraWulf 已告知投资者，垃圾债发行中公司承担的收益率不超过约 8.6%。超出部分由 Anthropic 补。</p>
+        <p>这是目前已知首个 AI 算力客户为数据中心出租方分担借贷成本的案例。</p>
+        <p class="why"><b>看点</b>这说明高利率环境下，AI 客户开始给数据中心信用增信。对 Anthropic，利息补贴换的是长期算力锁定。对 TeraWulf，融资成本被压到 8.6% 附近，债券更容易卖。真正的成本要算进租约总价：若利率继续上行，Anthropic 承担的利息会跟着涨。后续要看租赁年限、担保条款和提前终止罚则。</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>本期收录 2026 年 12 月 14 日 08:00 至 12 月 15 日 08:00（北京时间）之间发布的报道，共 9 条。检索时间 12/15 08:00。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">AI Daily · Issue 050 · 24h window · Generated 2026-12-15 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>源泉混混，不舍昼夜，盈科而后进，放乎四海。<span class="foot-src">——《孟子·离娄下》</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">日报</a>
+        <a href="../../library/index.html">书屋</a>
+        <a href="../../tools.html">工具</a>
+        <a href="../../wish.html">许愿</a>
+        <a href="../../privacy.html">隐私</a>
+        <a href="../../feed.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI 日报 · 每天更新<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

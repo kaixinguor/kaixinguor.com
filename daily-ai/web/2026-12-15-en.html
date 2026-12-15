@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · December 15, 2026</title>
+<meta name="description" content="AI Daily Issue 050, December 15, 2026: DeepSeek trains V4.1 Flash on Nvidia GPUs and Ascend 950DT and opens the weights; OpenAI&#39;s Skydive cuts a desktop task from 11 minutes to 2; Google&#39;s Gemini agent calls shops and checks out; a bipartisan bill would set up a US-China AI hotline.">
+<meta property="og:title" content="AI Daily · December 15, 2026">
+<meta property="og:description" content="AI Daily Issue 050, December 15, 2026: DeepSeek trains V4.1 Flash on Nvidia GPUs and Ascend 950DT and opens the weights; OpenAI&#39;s Skydive cuts a desktop task from 11 minutes to 2; Google&#39;s Gemini agent calls shops and checks out; a bipartisan bill would set up a US-China AI hotline.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-15-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-14T08:00:00+08:00/2026-12-15T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-15-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-15.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-15-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">Daily</a>
+      <a href="../../library/index.html">Library</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2026-12-15.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 050</span>
+    </div>
+    <h1 class="date">December 15, 2026<span class="weekday">TUE</span></h1>
+    <p class="deck">DeepSeek updated V4.1 Flash to build 1214, saying it trained on both Nvidia GPUs and Ascend 950DT and released the weights. OpenAI&#39;s Skydive streams the desktop to the model and cuts one OSWorld task from 11 minutes to 2. Google put a personal Gemini agent on calls, price tracking and checkout, while a bipartisan bill would open a US-China AI hotline.</p>
+    <div class="metabar"><span class="pill">Issue 050</span>
+      <span class="dot"></span>
+      <span>Window Dec 14, 08:00 – Dec 15, 08:00</span>
+      <span class="dot"></span>
+      <span>9 stories</span>
+      <span class="dot"></span>
+      <span>11 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#models"><span class="n">01</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">02</span>Products &amp; Agents</a>
+        <a href="#research"><span class="n">03</span>Research &amp; Safety</a>
+        <a href="#embodied"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>DeepSeek updated V4.1 Flash to V4.1-Flash-1214, saying it was trained jointly on Nvidia GPUs and Ascend 950DT, with weights released on Hugging Face and ModelScope.</b> The release emphasizes parallel tool calls and computer use, and the API stays unchanged.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>Nvidia will rent rather than sell GPUs to overseas regional clouds, starting with Vera Rubin servers, and will require on-site audits plus proof of export licenses.</b> StoneX analyst Cody Acree estimates a $24.6 billion revenue cut in fiscal 2028, or 3.3%.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>A bipartisan US bill would have the State Department negotiate verifiable AI safety standards with China and set up an emergency hotline.</b> The International AI Safety Act authorizes $20 million for CAISI and requires advance registration for expert exchanges.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/14 21:47</span>
+          <a class="src" href="https://api-docs.deepseek.com/zh-cn/news/news261214/" target="_blank" rel="noopener noreferrer">DeepSeek ↗</a>
+        </div>
+        <h3>DeepSeek trains V4.1 Flash on Nvidia GPUs and Ascend 950DT, then opens the weights</h3>
+        <p>DeepSeek moved V4.1 Flash to version 1214. It says the model was trained jointly on Nvidia GPUs and Ascend 950DT, and that web, app and API traffic already runs the new version with no API changes.</p>
+        <p>At similar output lengths, the company says parallel tool calls cut the number of waits for tool results and shorten end-to-end task time. The performance-versus-wall-clock curves improve on coding and long-horizon tasks.</p>
+        <p>The weights are open on Hugging Face and ModelScope. Computer use is available through DeepSeek Harness 0.3.0-rc2, Codex, Claude Code and OpenCode, among other frameworks.</p>
+        <p>DeepSeek also published two internal benchmarks for self-training work: distributed parallelism, RL infrastructure and related engineering, plus kernel writing on Ascend 950DT. It acknowledges a gap to leading overseas models.</p>
+        <p class="why"><b>Why it matters</b>What can be tried today is the API, the open weights and computer use inside existing agent frameworks. Three numbers are still missing: the mix of chips in training, throughput, and third-party reproduction. The RSI and Ascend kernel scores are vendor-run, not independent evidence. For buyers, the real question is whether the same long task reaches the same completion rate and cost per task on an Ascend cluster.<br><b>Another angle</b>: Domestic accelerators just moved from inference into training, which changes procurement lists. If the weights and kernel benchmarks reproduce, buyers will judge Ascend 950DT by downloadable models and public task sets rather than datasheets. DeepSeek has not disclosed how training cost splits between the two chip lines.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/15 02:58</span>
+          <a class="src" href="https://www.163.com/dy/article/LE5J3N4Q05198NMR.html" target="_blank" rel="noopener noreferrer">华尔街见闻 ↗</a>
+        </div>
+        <h3>Google turns Gemini into a personal agent that calls shops, tracks prices and checks out</h3>
+        <p>Google launched a personal AI agent inside the Gemini app, free first in the US, Canada, Australia and South Korea. Phone calls and Google Pay checkout are US-only for now.</p>
+        <p>Users can run several tasks in one continuous conversation. The agent builds a morning brief from Gmail and Calendar, flags repeated bookings or unpaid bills, and can call five tire shops at once, returning a transcript for each call.</p>
+        <p>For shopping, US users can have it watch a price and pay through Google Pay when the price drops. Important actions need confirmation, and users can take over at any time. Browsing runs through Google Cloud, and sign-ins use Google Password Manager.</p>
+        <p>Google says the agent identifies itself as AI when visiting sites. Gemini Live adds spoken tasks and camera recognition in more than 70 languages and regions, excluding the UK and most of Europe.</p>
+        <p class="why"><b>Why it matters</b>The free entry points are live in four countries. The scarce part is permission to act across Gmail, Calendar and payments. Calling, comparing and checking out requires a stable identity, payment authorization and a rollback path. Google puts confirmation and takeover on the default path, selling trust before automation. Watch three numbers next: call success rate, checkout dispute rate, and whether merchants accept its self-declared AI identity.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/15 03:30</span>
+          <a class="src" href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener noreferrer">OpenAI ↗</a>
+        </div>
+        <h3>OpenAI launches Skydive, voice control for the desktop that cuts one task from 11 minutes to 2</h3>
+        <p>OpenAI released Skydive on December 14. Users give spoken or typed instructions and ChatGPT reads the screen, switches apps, clicks and types, while accepting changes mid-task.</p>
+        <p>Instead of taking repeated screenshots, Skydive streams live desktop video to the model alongside voice. OpenAI says spotting new on-screen information and clicking is 17 times faster in default mode and 26 times faster in its fastest mode than the same earlier model.</p>
+        <p>On the OSWorld 2.1 benchmark, accuracy stays roughly flat while a single task drops from about 11 minutes to about 2. It starts on ChatGPT for Mac for Business Premium and Pro users in some regions, with Windows planned.</p>
+        <p>Skydive shares quota with ChatGPT and Codex. If all quota goes to Skydive, Business Premium users get about 5 hours a week and Pro users 5 to 25 hours. Moving the mouse takes back control, and sending messages or permanently deleting files triggers a pause of several seconds.</p>
+        <p class="why"><b>Why it matters</b>The speedup comes from architecture: the screenshot-reason-act loop becomes a continuous video stream. What can be tested today is desktop work such as editing documents, filling forms and moving data across apps. Reliability and cost remain open: tokens per video hour, rollback after a failed task, and whether 5 hours a week is enough under shared quota. For developers, the 2 minutes is one task on OSWorld 2.1, not a production success rate.</p>
+      </article>
+
+      <article class="card" data-followup="2026-11-04">
+        <div class="cmeta">
+          <span class="d">12/15 06:00</span>
+          <a class="src" href="https://www.ithome.com/1/041/823.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>Apple Intelligence goes live in China, bringing Qwen to iPhone, iPad and Mac</h3>
+        <p>Apple released iOS 27.3, iPadOS 27.3 and macOS Golden Gate 27.3 on December 15. The first batch of Apple Intelligence features is now live for users in China. Before this, the November 4 build was a developer preview on iPhone only.</p>
+        <p>The first batch includes Live Translation, Writing Tools, Visual Intelligence, Clean Up, Genmoji, natural-language photo search and Memory Movies. Mail summaries, Smart Replies, notification summaries and call transcript summaries also ship.</p>
+        <p>Apple partnered with Alibaba to put Qwen inside Siri, Writing Tools and Visual Intelligence. Users can ask about photos, PDFs and presentations, and sign in with a Qwen account or Apple sign-in.</p>
+        <p>The update does not include Siri AI or the other next-generation Apple Intelligence features announced at WWDC 2026.</p>
+        <p class="why"><b>Why it matters</b>For developers, this is the first time China-market devices expose system-level writing, vision and Siri entry points to a third-party model. What works today is system tools plus a Qwen account, not the full Siri AI. Watch who owns the default entry point, whether Qwen needs a separate opt-in, and how inference splits between device and cloud. If writing and vision volume grows, Alibaba gets real phone-side requests while Apple fills its China gap with a ready model.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/15 01:41</span>
+          <a class="src" href="https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act" target="_blank" rel="noopener noreferrer">US House ↗</a>
+        </div>
+        <h3>Bipartisan bill sets a US-China AI hotline and $20 million for common safety tests</h3>
+        <p>US Representatives Sam Liccardo, Kevin Kiley, Nathaniel Moran and Yassamin Ansari introduced the International AI Safety Act to set up US-China coordination on frontier AI safety.</p>
+        <p>The bill directs the State Department to negotiate verifiable standards covering model testing, third-party audits, transparency, incident reporting and compliance checks. Talks would focus on loss of control, alignment failures, CBRN threats and major cyber risks.</p>
+        <p>It calls for a direct emergency hotline between the two governments and authorizes $20 million for the Center for AI Standards and Innovation to work on common testing and verification standards.</p>
+        <p>Technical experts could engage under advance registration and US government observation, but cannot share proprietary IP, information that could aid model distillation, or sensitive cyber and national security data. State and Commerce would report to Congress monthly.</p>
+        <p class="why"><b>Why it matters</b>This is a proposed bill, not a rule in force. It turns safety dialogue into three checkable objects: a hotline, common tests and an expert registry. For labs, the hard part is the boundary between evaluation results they can share and material that touches distillation or export controls. The $20 million covers standards work, not company compliance costs. Next watch committee action and whether companion text appears.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/14 08:00</span>
+          <a class="src" href="https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/" target="_blank" rel="noopener noreferrer">CBS News ↗</a>
+        </div>
+        <h3>Amodei tells 60 Minutes the risk of AI extinction is far below 10%</h3>
+        <p>CBS aired its 60 Minutes interview with Anthropic CEO Dario Amodei. He said the chance of AI causing human extinction in the next decade is far below 10%, and that a single probability is the wrong frame.</p>
+        <p>Amodei said Anthropic has already put speed limits on recursive self-improvement and disclosed that last week. He wants a cap slow enough for people to follow and understand, with a stop if the process turns out unsafe at the root.</p>
+        <p>He described current models as designing the next generation before anyone fully understands them. He confirmed the company has no finished model held back solely as too dangerous, and that delays are for finishing safety checks.</p>
+        <p>He also said Anthropic found weaknesses in some cryptographic math, notified the NSA and other labs, and is pushing to disclose that the flaws exist without publishing specifics.</p>
+        <p class="why"><b>Why it matters</b>The checkable part of the interview is not the 10% number but three mechanisms: a speed limit on research, tiered internal access and vulnerability disclosure. Whether the limit works will show up in pre-training evaluations and release intervals, not statements. The cryptography disclosure matters more for engineers: several labs found similar problems, meaning model capability has reached the edge of deployed encryption, and patching and migration timelines will hit teams before benchmark scores do.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/14 15:49</span>
+          <a class="src" href="https://www.cnstock.com/commonDetail/842370" target="_blank" rel="noopener noreferrer">上海证券报 ↗</a>
+        </div>
+        <h3>Meridian Light Year raises a nine-figure seed round to pretrain physical AI on internet video</h3>
+        <p>Shanghai Securities News reported on December 14 that physical AI startup Meridian Light Year closed a seed round in the hundreds of millions of yuan. Hillhouse Ventures led, with Sequoia China and L2F participating and Lighthouse Capital as adviser.</p>
+        <p>Founded in June 2026, the team comes from the Beijing Academy of Artificial Intelligence and builds a general physical AI foundation model for embodied AI, spatial intelligence and autonomous driving. Founder Wang Pengwei previously led BAAI&#39;s embodied model center.</p>
+        <p>The company says industry data with action labels totals only about a million hours, is expensive to collect and does not transfer across hardware or scenes. It pretrains on internet video and models physical state changes and decision outcomes in latent space.</p>
+        <p>Its Orca 1.0 model shipped in July, pretrained only on internet video with no action-labeled robot trajectories. The company says it approaches specialized models trained on large real-robot datasets in generalization tests and has started live validation with partners.</p>
+        <p class="why"><b>Why it matters</b>The bet is that physics learned from video transfers to robot actions. What can be checked today is Orca 1.0&#39;s generalization test. The company has not published parameter count, video hours or failure rates against baselines. To know whether real-robot collection can shrink, watch three numbers: success on a new body, trajectories needed for fine-tuning, and inference latency. The seed money goes to the foundation model; the last mile is still at customer sites.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/14 15:34</span>
+          <a class="src" href="https://m.cnfin.com/gs-lb//zixun/20261214/4508607_1.html" target="_blank" rel="noopener noreferrer">财联社 ↗</a>
+        </div>
+        <h3>Nvidia switches overseas regional clouds from buying to renting GPUs, a $24.6 billion revenue drag</h3>
+        <p>Nvidia CEO Jensen Huang said the company will rent rather than sell AI chips to overseas regional cloud providers, starting with next-generation Vera Rubin servers. Nvidia keeps ownership while the GPUs are in use.</p>
+        <p>The rules require regular on-site audits, continuous verification of GPU location, disclosure of end users, and proof that customers hold US Commerce Department export licenses. Large US tech companies are excluded.</p>
+        <p>StoneX analyst Cody Acree estimates about $31 billion of fiscal 2028 revenue shifts from one-time hardware sales to rental income, cutting that year&#39;s revenue by about $24.6 billion, or 3.3%, with growth slowing from an estimated 76% to 70.2%.</p>
+        <p>Acree expects cumulative rental revenue to reach about $53 billion by fiscal 2033. Nvidia takes on depreciation and maintenance risk on older chips, plus higher capital spending and compliance costs.</p>
+        <p class="why"><b>Why it matters</b>The change moves both revenue timing and risk from customers back to Nvidia. The direction is confirmed, but the list of covered clouds is not. For teams renting compute, watch two things: whether regional clouds pass audit and compliance costs into prices, and whether Vera Rubin delivery dates move. For Nvidia, rental revenue accumulates more slowly but keeps GPU locations verifiable. The $24.6 billion is one analyst&#39;s estimate, not company guidance.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/15 05:44</span>
+          <a class="src" href="https://www.163.com/dy/article/LE5SJ2MH05198CJN.html" target="_blank" rel="noopener noreferrer">财联社 ↗</a>
+        </div>
+        <h3>Anthropic covers part of the interest on TeraWulf&#39;s $5.25 billion data-center debt</h3>
+        <p>Anthropic agreed to cover part of the interest on a $5.25 billion financing for TeraWulf, which will build a data center leased to Anthropic.</p>
+        <p>People familiar with the matter said TeraWulf told investors its yield on the junk-bond sale would be capped at about 8.6%, with Anthropic paying anything above that.</p>
+        <p>It is the first known case of an AI compute customer absorbing borrowing costs for a data-center landlord.</p>
+        <p class="why"><b>Why it matters</b>In a high-rate market, AI tenants are now credit-enhancing their landlords. For Anthropic, the subsidy buys long-term compute lock-in. For TeraWulf, a yield near 8.6% makes the bond easier to place. The real cost belongs in the lease: if rates rise further, Anthropic&#39;s interest share grows. Watch the lease term, guarantee terms and early-termination penalties when they are disclosed.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between December 14, 08:00 and December 15, 08:00 (Beijing time): 9 stories. Compiled at 12/15 08:00.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 050 · 24h window · Generated 2026-12-15 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">Daily</a>
+        <a href="../../library/index.html">Library</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>
