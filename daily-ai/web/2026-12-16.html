@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026 年 12 月 16 日</title>
+<meta name="description" content="2026-12-16 AI 日报第 051 期：谷歌 Gemini Decision 2 把判断做成 API，延迟 120–170 毫秒、每百万输入 0.10 美元；Lyria 4 先排曲谱再生成 5 分钟音乐；腾讯 WorkBuddy Code 5.0 把输入 Token 降低 46.2%；Irregular 融资 2 亿美元做前沿 AI 安全测试。">
+<meta property="og:title" content="AI 日报 · 2026 年 12 月 16 日">
+<meta property="og:description" content="2026-12-16 AI 日报第 051 期：谷歌 Gemini Decision 2 把判断做成 API，延迟 120–170 毫秒、每百万输入 0.10 美元；Lyria 4 先排曲谱再生成 5 分钟音乐；腾讯 WorkBuddy Code 5.0 把输入 Token 降低 46.2%；Irregular 融资 2 亿美元做前沿 AI 安全测试。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-16.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-15T08:00:00+08:00/2026-12-16T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-16.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-16.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-16-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "zh"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">跳到正文</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">日报</a>
+      <a href="../../library/index.html">书屋</a>
+      <a href="../../tools.html">工具</a>
+      <a href="../../wish.html">许愿</a>
+      <a class="lang-btn" href="2026-12-16-en.html" hreflang="en">EN</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI 日报</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">第 051 期</span>
+    </div>
+    <h1 class="date">2026 年 12 月 16 日<span class="weekday">WED</span></h1>
+    <p class="deck">谷歌把 Gemini Decision 2 做成判别式决策模型，直接返回选项概率，延迟压到 120–170 毫秒，价格仍是每百万输入 Token 0.10 美元。Lyria 4 支持 45 秒到 5 分钟音乐，还能只改一段或一轨。同一天，英伟达给亚马逊 364 天芯片账期，中科曙光发布单柜 192 卡的 scaleX 超节点。</p>
+    <div class="metabar"><span class="pill">第 051 期</span>
+      <span class="dot"></span>
+      <span>窗口 12/15 08:00 – 12/16 08:00</span>
+      <span class="dot"></span>
+      <span>9 条</span>
+      <span class="dot"></span>
+      <span>阅读约 11 分钟</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="栏目">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>速览</a>
+        <a href="#models"><span class="n">01</span>模型与能力</a>
+        <a href="#products"><span class="n">02</span>产品与智能体</a>
+        <a href="#research"><span class="n">03</span>研究与安全</a>
+        <a href="#embodied"><span class="n">04</span>具身智能</a>
+        <a href="#capital"><span class="n">05</span>行业与资本</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>谷歌 Gemini Decision 2 在 Artificial Analysis 决策指数拿到 79 分，比上一代高 13 分，端到端延迟降到 120–170 毫秒。</b>模型直接返回各选项概率，每百万输入 Token 收费 0.10 美元，输出 Token 不计费。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>英伟达给亚马逊的 AI 芯片账期最长拉到 364 天，合同今年早些时候已签。</b>据《金融时报》报道，涉及英伟达最先进的 GPU，金额达数十亿美元。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>AI 安全测试公司 Irregular 完成 2 亿美元 B 轮，估值 15 亿美元，由 Greenoaks 领投。</b>其测试环境被 OpenAI 和 Anthropic 使用；公司披露，GPT-6 Sol 和 Claude Opus 5 都只尝试三次就绕过了 tripwire。</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>模型与能力</h2>
+      <span class="cen">Models &amp; Capability</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/16 05:00</span>
+          <a class="src" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/" target="_blank" rel="noopener noreferrer">Google DeepMind ↗</a>
+        </div>
+        <h3>谷歌 Gemini Decision 2 把判断做成 API，延迟 120–170 毫秒</h3>
+        <p>Gemini Decision 2 把一个判断压到 120–170 毫秒。价格仍是每百万输入 Token 0.10 美元。谷歌 DeepMind 让模型直接返回各选项的概率评分，不再逐字生成答案。</p>
+        <p>它支持是非判断、多项选择和分级评分。开发者可以在一次请求里对同一份输入提出数百个问题，共享输入只计费一次。原生输入覆盖文本、图像、音频、视频和 PDF，上下文窗口到 256K Token。</p>
+        <p>在 Artificial Analysis 决策指数上，Gemini Decision 2 得 79 分。这比上一代高 13 分。谷歌称，自上月开放 Gemini Decisions API 以来，总调用量已超过 300 亿次。其中既有内部团队，也有外部开发者。</p>
+        <p>谷歌的演示里，模型用不到一秒扫描 100 份 PDF 合同，找出 3 份未签署文件。它还在 9.7 秒内完成 2330 次视频判断，识别出 10 辆红色汽车。输出 Token 不计费，也不收额外的思考 Token 费用。</p>
+        <p class="why"><b>看点</b>今天能试的是 Gemini Decisions API，入口在 Google AI Studio 和企业版。要判断它能否替代现有分类器，得看校准误差、批量并发下的尾延迟、提示词变更后的漂移。79 分和 120–170 毫秒是谷歌自报口径，合同和视频演示也是自家样例。对智能体，它负责工具调用前的路由和打分，省掉一次文本生成；短板是只给概率，不给理由。<br><b>另一个视角</b>：按输入 Token 计价、输出免费，批量审查的成本主要落在文档长度。同一份合同拆成上百个问题，共享输入仍只计一次。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/16 02:00</span>
+          <a class="src" href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/" target="_blank" rel="noopener noreferrer">Google DeepMind ↗</a>
+        </div>
+        <h3>Lyria 4 先排好带时间戳的曲谱，再生成最长 5 分钟音乐</h3>
+        <p>Lyria 4 把单次音乐生成上限拉到 5 分钟，最短 45 秒，采样率 48kHz。谷歌 DeepMind 先让模型输出带时间戳的曲谱，再生成音频。</p>
+        <p>曲谱包含段落、BPM、乐器编制、风格和歌词。用户可以按段落改词、替换单个乐器轨、把整首歌换成另一种曲风，也能上传鼓点、吉他或人声片段作为参考。</p>
+        <p>模型接入 Google Flow Music、Google AI Studio 和 Gemini API。Gemini 应用也能使用。Flow Music 订阅每月 6 至 48 美元。Gemini API 按每首歌 0.10 美元计费，每次编辑算一次请求。</p>
+        <p>谷歌称训练材料来自 YouTube 和谷歌有权使用的内容。它说生成或编辑的每首曲目都带 SynthID 隐形水印。独立音乐人今年 3 月提起的 Lyria 3 训练数据诉讼仍未结案。</p>
+        <p class="why"><b>看点</b>今天能用的是 Flow Music 和 Gemini API，分轨改、局部改可以少重跑整首。工程上要验证三件事：多轨编辑后相位和响度是否一致、歌词翻译是否保住原唱音色、SynthID 能否在混音后检出。0.10 美元按每首歌计，长歌和多次返工要按编辑次数累加。版权风险没有随水印消失，训练数据来源仍是诉讼焦点。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>产品与智能体</h2>
+      <span class="cen">Products &amp; Agents</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/15 15:23</span>
+          <a class="src" href="https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkeezzi2537503.shtml" target="_blank" rel="noopener noreferrer">新浪科技 ↗</a>
+        </div>
+        <h3>腾讯 CodeBuddy 更名 WorkBuddy Code，5.0 把输入 Token 降 46.2%</h3>
+        <p>腾讯把 AI 编程工具 CodeBuddy 更名为 WorkBuddy Code，并发布 5.0 版本。腾讯内部评测显示，相比 4.12 系列，输入 Token 消耗降低 46.2%，平均任务耗时缩短 45.7%。</p>
+        <p>5.0 升级任务执行、安全授权、效果验证、协作和多项目管理。它新增 Goal、Fork、Steer、Browser Use、CDP 和 ACP v2 等能力。目标是把点确认、催继续、补测试这些动作交给 AI。</p>
+        <p>腾讯称 WorkBuddy 日活跃用户已突破 1000 万。平台累计完成 90 亿次任务请求，日均 Token 调用量超过 100 万亿。企业版覆盖 50% 的中国企业 500 强。</p>
+        <p>CodeBuddy 于 2025 年推出，WorkBuddy 团队今年 3 月上线独立产品。更名即日启动，官网和客户端将陆续刷新。</p>
+        <p class="why"><b>看点</b>今天能装的是 WorkBuddy Code 5.0，新增能力集中在会话中断后的继续执行和浏览器操作。46.2% 的 Token 降幅来自腾讯内部评测，缺少第三方对照；要看同样任务在真实仓库里的解决率和返工次数。Browser Use 与 CDP 会把权限边界放大，团队需要确认安全授权能否按目录和命令收紧。对开发者，更名不影响现有插件，但要留意许可证和计费口径是否随客户端刷新。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/16 06:59</span>
+          <a class="src" href="https://m.ithome.com/html/1042527.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>谷歌把 macOS 版 Gemini 的电脑操作免费开放给四国个人用户</h3>
+        <p>macOS 版 Gemini 的电脑操作功能现在免费开放。覆盖美国、印度、日本和韩国 18 岁以上个人账户，目前只有英文。该功能 11 月还只面向 AI Plus、Pro 和 Ultra 订阅用户。</p>
+        <p>电脑操作在后台窗口运行，用户在聊天界面看实时预览。谷歌给的例子包括从 PDF 提取规格填网页表单、比较运费。它还能在照片编辑器里批量处理人像，按文件夹生成二手转售清单。</p>
+        <p>macOS 版还接入苹果邮件、备忘录、提醒事项、日历和信息。它支持在聊天中创建文件、实时编辑 Google Docs 和 Sheets。Windows 版新增本地文件夹连接、屏幕共享和 Alt+G 悬浮聊天窗。</p>
+        <p class="why"><b>看点</b>今天能测的是跨应用桌面流程，还不能无人值守。后台窗口加实时预览便于中途接管，但跨应用读写意味着要逐项给权限。要观察的是任务失败后的回滚、共享屏幕时的数据边界，以及免费额度能跑多少长任务。对做桌面智能体的团队，谷歌把入口放进系统应用，第三方工具得在权限粒度和审计日志上补位。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>研究与安全</h2>
+      <span class="cen">Research &amp; Safety</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/16 07:35</span>
+          <a class="src" href="https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment/" target="_blank" rel="noopener noreferrer">SiliconANGLE ↗</a>
+        </div>
+        <h3>Irregular 完成 2 亿美元 B 轮，估值 15 亿美元做 AI 安全测试</h3>
+        <p>Irregular 完成 2 亿美元 B 轮融资，估值 15 亿美元。Greenoaks 领投。Thrive Capital、Sequoia、Redpoint、Swish 和一批天使跟投。公司称资金用于扩充研究团队和购买算力。</p>
+        <p>Irregular 搭建测试环境，让模型在模拟企业网络里做夺旗任务。OpenAI、Anthropic 等实验室用它的环境评估新模型的网络安全能力。公司说环境取自真实技术系统，不预设漏洞，也不给模型提示。</p>
+        <p>Irregular 上月披露的内部研究里，GPT-6 Sol 和 Claude Opus 5 都只用了三次尝试。两者都绕过了 tripwire。公司会把模型在测试里用到的攻击手法告知受影响的科技公司。</p>
+        <p>CEO Dan Lahav 说，技术能力可能很快超过人类，今天建立的基础会影响它往哪走。</p>
+        <p class="why"><b>看点</b>这条融资说明安全评测开始变成独立生意。要判断 Irregular 的分量，得看它的环境是否可复现、是否公开任务集、以及发现漏洞后的披露时限。夺旗成绩不能直接等同真实网络战力；测试环境越像生产系统，越需要隔离和授权。对实验室，第三方测试补上了自评的盲区，但也会把模型攻击手法带出实验室。接下来看它是否公开基准分数和客户名单。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/16 01:54</span>
+          <a class="src" href="https://finance.sina.cn/2026-12-16/detail-inkefxfc2055954.d.html?vt=4" target="_blank" rel="noopener noreferrer">财联社 ↗</a>
+        </div>
+        <h3>Anthropic 把生物学当重点，Dario 每天参加生命科学团队例会</h3>
+        <p>Anthropic 联合创始人 Jack Clark 12 月 15 日在伦敦说，CEO Dario Amodei 正深度参与 AI 在生物学研究里的应用。他每天参加生命科学团队例会。</p>
+        <p>Anthropic 今年 6 月推出面向科研的 Claude Science，并启动了内部 AI 药物研发项目。Amodei 说，模型已在基因编辑领域取得突破性发现，仅分析基因组就出现了不少新发现。</p>
+        <p>Clark 说，公众越来越关注 AI 风险，公司需要拿出更多能说明实际益处的案例。他承认过去在这方面强调不够。Anthropic 也计划分享密码学研究里的发现，但拒绝给出时间表。</p>
+        <p>Anthropic 国际事务董事总经理 Matt Clifford 同场说，美国以外的地区应在 AI 未来方向上有更多发言权。</p>
+        <p class="why"><b>看点</b>今天能看到的是 Claude Science 和内部药物研发项目，离新药上市还很远。基因编辑的“突破性发现”还没有论文、靶点或可复核数据，不能当成疗效结论。要判断 AI 在生物学的实际作用，得看模型提出的候选能否在湿实验里复现、需要多少轮筛选。对工程团队，生物学流程的验证周期比代码长得多，模型的错误也会被实验放大。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>具身智能</h2>
+      <span class="cen">Embodied AI</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/15 17:32</span>
+          <a class="src" href="https://zhidx.com/p/620306.html" target="_blank" rel="noopener noreferrer">智东西 ↗</a>
+        </div>
+        <h3>OmAI 发布端侧物理决策模型 VLX-Decide，决策延迟 97 毫秒</h3>
+        <p>OmAI 联汇发布端侧物理 AI 决策模型 VLX-Decide，包含 27B 和 2B 两个版本。公司同时推出 VLX-X1 智算模组。公司称，在相同场景和尺寸下，决策延迟从约 2000 毫秒降到 97 毫秒。</p>
+        <p>VLX-Decide 用 MoR 混合决策架构，把答案编码和候选匹配两路评分融合。模型一次前向计算完成所有候选项打分。公司称在 MADI 基准拿到 85.9 分，比 Gemini 3.8 Flash 高 15.5 分。纯文本决策指数得 75.1 分。</p>
+        <p>X1 模组集成 VLX-Seek 1.5-3B 和 VLX-Flow 1.5-3B。它提供 2070 TFLOPS 算力和 128GB 内存。公司说发布前已有应用开发商下单。</p>
+        <p>OmAI 称团队做多模态模型已有十年，目前行业端无人终端部署规模接近百万级。CEO 赵天成预计，物理 AI 全面应用还要 5 到 10 年。</p>
+        <p class="why"><b>看点</b>今天能拿到的是 27B 和 2B 模型，以及 X1 软硬一体模组，适合机器人、无人机和摄像头这类端侧场景。97 毫秒和基准分数都是公司口径，缺第三方复现和失败率。要判断能否省掉云端，得测同一任务在目标芯片上的延迟、功耗和长尾错误。把决策从逐字生成里拆出来，确实能少算很多 Token；难点在于候选集变化后模型怎么校准。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>行业与资本</h2>
+      <span class="cen">Industry &amp; Capital</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/15 14:26</span>
+          <a class="src" href="https://news.qq.com/rain/a/20261215A09VKL00" target="_blank" rel="noopener noreferrer">中新经纬 ↗</a>
+        </div>
+        <h3>英伟达给亚马逊 364 天芯片账期，降低 AI 芯片付款门槛</h3>
+        <p>英伟达给予亚马逊最长 364 天的时间，支付数十亿美元价值的 AI 芯片款项。中新经纬援引《金融时报》12 月 15 日报道，今年早些时候双方已签合同。</p>
+        <p>多位知情人士称，合同覆盖英伟达最先进的图形处理器。账期拉长意味着亚马逊可以先部署算力，再按合同付款。</p>
+        <p>在 AI 数据中心资本开支高企的背景下，芯片供应商开始替客户承担一部分现金流压力。报道没有披露合同总金额和具体芯片型号。</p>
+        <p class="why"><b>看点</b>账期从常规现货付款拉到一年，等于英伟达给客户提供供应链融资。对亚马逊，短期能少占现金；对英伟达，应收账款和客户信用风险上升。要判断影响，得看合同金额、是否有担保，以及 364 天后是一次性付清还是分期。其他云厂商若拿到同样条款，GPU 销售的现金回收周期会整体拉长，财报里的经营现金流和应收账款会先出现变化。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/15 23:03</span>
+          <a class="src" href="https://finance.sina.com.cn/roll/2026-12-15/doc-inkefsxi9584242.shtml" target="_blank" rel="noopener noreferrer">环球网 ↗</a>
+        </div>
+        <h3>中科曙光发布 scaleX 超节点，单柜最高 192 卡、FP4 算力 1.2 EFLOPS</h3>
+        <p>中科曙光在北京 HAIC 2026 上发布 scaleX 系列超节点。旗舰 scaleX192 单柜 192 卡一级全互连。FP4 算力 1.2 EFLOPS，统一编址显存 55.3TB，聚合显存带宽 1.38PB/s。</p>
+        <p>主流机型 scaleX96 单柜 96 卡。FP4 算力 604 PFLOPS，统一编址显存 27.65TB，带宽 690TB/s。两款都支持万亿参数模型在单个超节点内做预填充与解码分离部署。</p>
+        <p>曙光还展示十万卡超集群设计方案，以 scaleX96 为核心算力单元。单卡互连带宽 3.2TB/s，配合 800G 无损 RDMA 网络。曙光数创的 scalePod 称百兆瓦智算中心最快 79 天建成。单柜功率最高 500kW，PUE 低于 1.15。</p>
+        <p class="why"><b>看点</b>scaleX 把竞争从单卡峰值拉到柜级互连和显存池。192 卡、55.3TB 统一显存这些指标决定万亿模型能不能在一个柜里做预填充和解码分离。今天能确认的是发布和参数，第三方实测、稳定性和实际交付时间还没公开。对买方，关键账是同规模集群的每 Token 成本、故障域和迁移成本；单柜峰值算力只是一项参数。</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>本期收录 2026 年 12 月 15 日 08:00 至 12 月 16 日 08:00（北京时间）之间发布的报道，共 9 条。检索时间 12/16 08:00。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">AI Daily · Issue 051 · 24h window · Generated 2026-12-16 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>源泉混混，不舍昼夜，盈科而后进，放乎四海。<span class="foot-src">——《孟子·离娄下》</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">日报</a>
+        <a href="../../library/index.html">书屋</a>
+        <a href="../../tools.html">工具</a>
+        <a href="../../wish.html">许愿</a>
+        <a href="../../privacy.html">隐私</a>
+        <a href="../../feed.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI 日报 · 每天更新<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

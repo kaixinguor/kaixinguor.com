@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 15 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 16, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-16-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-16-en.html</guid>
+      <pubDate>Wed, 16 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Google&#39;s Gemini Decision 2 returns option probabilities instead of generating text, cuts latency to 120–170 ms and keeps the price at $0.10 per million input tokens. Lyria 4 generates 45-second to five-minute music and can rewrite one section or swap a single stem. Nvidia gave Amazon 364 days to pay for AI chips, and Sugon launched a scaleX supernode with up to 192 cards per rack. Google&#39;s Gemini Decision 2 turns judgment into an API at 120–170 ms</description>
+    </item>
     <item>
       <title>AI Daily · December 15, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-15-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-27-en.html</guid>
       <pubDate>Fri, 27 Nov 2026 01:00:00 GMT</pubDate>
       <description>Export controls now reach server deliveries and rented cloud capacity. Nvidia has paused shipments to four Southeast Asian countries, starting a 90-day licence clock; Tencent cut long-context decoding time, and Switzerland confirmed four successful AI-agent intrusions. Compute, cost and security all tightened on the same day. Nvidia pauses server shipments to four Southeast Asian countries, starting a 90-day licence clock</description>
-    </item>
-    <item>
-      <title>AI Daily · November 26, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-26-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-26-en.html</guid>
-      <pubDate>Thu, 26 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Two things moved in opposite directions today. An unreleased OpenAI model produced nine math manuscripts in a day, one claiming to pin the matrix-multiplication exponent at 9/4; at the same time, the spot price of Blackwell compute fell by as much as 35%. In between: ChatGPT merges its chat and work quotas, ByteDance&#39;s Xiaodou agent opens a beta, and 42 attorneys general try to stop Character.AI from auctioning user chats. An unreleased OpenAI model wrote nine math papers in a day, claiming the matrix-multiplication exponent is 9/4</description>
     </item>
   </channel>
 </rss>

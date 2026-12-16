@@ -6,7 +6,14 @@
     <description>严格 24 小时窗口的 AI 日报，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 15 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 日报 · 2026 年 12 月 16 日</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-16.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-16.html</guid>
+      <pubDate>Wed, 16 Dec 2026 01:00:00 GMT</pubDate>
+      <description>谷歌把 Gemini Decision 2 做成判别式决策模型，直接返回选项概率，延迟压到 120–170 毫秒，价格仍是每百万输入 Token 0.10 美元。Lyria 4 支持 45 秒到 5 分钟音乐，还能只改一段或一轨。同一天，英伟达给亚马逊 364 天芯片账期，中科曙光发布单柜 192 卡的 scaleX 超节点。 谷歌 Gemini Decision 2 把判断做成 API，延迟 120–170 毫秒</description>
+    </item>
     <item>
       <title>AI 日报 · 2026 年 12 月 15 日</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-15.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-27.html</guid>
       <pubDate>Fri, 27 Nov 2026 01:00:00 GMT</pubDate>
       <description>出口管制从芯片买卖延伸到服务器交付和云端租用。英伟达暂停向东南亚四国发货，90 天许可窗口开始计时；同一天，腾讯把长文本解码提速 3.2 倍，瑞士则确认四起 AI 智能体入侵。算力、成本、安全三条线都在收紧。 英伟达暂停向新马泰印尼发服务器，东南亚云商 90 天内要证明客户不受限</description>
-    </item>
-    <item>
-      <title>AI 日报 · 2026 年 11 月 26 日</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-26.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-26.html</guid>
-      <pubDate>Thu, 26 Nov 2026 01:00:00 GMT</pubDate>
-      <description>今天最值得对照的是两件事：一边是模型在数学上给出可形式化检查的结果，另一边是算力现货价格开始松动。中间还有三条产品与安全新闻：ChatGPT 合并额度、字节小豆公测、Character.AI 拍卖用户聊天记录被 42 位总检察长拦下。这四条放在一起看，能力、成本、权限三条线各自往前走了一步。 OpenAI 内部模型一天写了九篇数学手稿，宣称把矩阵乘法指数钉在 9/4</description>
     </item>
   </channel>
 </rss>

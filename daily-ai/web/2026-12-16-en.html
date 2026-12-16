@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · December 16, 2026</title>
+<meta name="description" content="AI Daily Issue 051, December 16, 2026: Google&#39;s Gemini Decision 2 turns decisions into an API at 120–170 ms and $0.10 per million input tokens; Lyria 4 plans a timestamped song before audio; Tencent&#39;s WorkBuddy Code 5.0 cuts input tokens 46.2%; Irregular raises $200 million for frontier AI security testing.">
+<meta property="og:title" content="AI Daily · December 16, 2026">
+<meta property="og:description" content="AI Daily Issue 051, December 16, 2026: Google&#39;s Gemini Decision 2 turns decisions into an API at 120–170 ms and $0.10 per million input tokens; Lyria 4 plans a timestamped song before audio; Tencent&#39;s WorkBuddy Code 5.0 cuts input tokens 46.2%; Irregular raises $200 million for frontier AI security testing.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-16-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-15T08:00:00+08:00/2026-12-16T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-16-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-16.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-16-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">Daily</a>
+      <a href="../../library/index.html">Library</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2026-12-16.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 051</span>
+    </div>
+    <h1 class="date">December 16, 2026<span class="weekday">WED</span></h1>
+    <p class="deck">Google&#39;s Gemini Decision 2 returns option probabilities instead of generating text, cuts latency to 120–170 ms and keeps the price at $0.10 per million input tokens. Lyria 4 generates 45-second to five-minute music and can rewrite one section or swap a single stem. Nvidia gave Amazon 364 days to pay for AI chips, and Sugon launched a scaleX supernode with up to 192 cards per rack.</p>
+    <div class="metabar"><span class="pill">Issue 051</span>
+      <span class="dot"></span>
+      <span>Window Dec 15, 08:00 – Dec 16, 08:00</span>
+      <span class="dot"></span>
+      <span>9 stories</span>
+      <span class="dot"></span>
+      <span>11 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#models"><span class="n">01</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">02</span>Products &amp; Agents</a>
+        <a href="#research"><span class="n">03</span>Research &amp; Safety</a>
+        <a href="#embodied"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>Google&#39;s Gemini Decision 2 scored 79 on the Artificial Analysis Decision Index, up 13 points, and cut end-to-end latency to 120–170 ms.</b> It returns probabilities for each option, charges $0.10 per million input tokens and does not bill output tokens.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>Nvidia gave Amazon up to 364 days to pay for advanced AI chips, under a contract signed earlier this year.</b> The Financial Times reported the deal covers billions of dollars of Nvidia&#39;s most advanced GPUs.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>AI testing startup Irregular raised $200 million at a $1.5 billion valuation, led by Greenoaks.</b> Its environments are used by OpenAI and Anthropic; Irregular said GPT-6 Sol and Claude Opus 5 each bypassed tripwires after three attempts.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/16 05:00</span>
+          <a class="src" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/" target="_blank" rel="noopener noreferrer">Google DeepMind ↗</a>
+        </div>
+        <h3>Google&#39;s Gemini Decision 2 turns judgment into an API at 120–170 ms</h3>
+        <p>Gemini Decision 2 returns a decision in 120–170 milliseconds while keeping the price at $0.10 per million input tokens. Google DeepMind&#39;s model outputs probability scores for each option instead of generating text token by token.</p>
+        <p>It handles yes/no judgments, multiple-choice questions and graded scoring. Developers can ask hundreds of questions about one shared input in a single request and are billed once for that input. Native inputs cover text, images, audio, video and PDFs, with a 256K-token context window.</p>
+        <p>On the Artificial Analysis Decision Index, Gemini Decision 2 scored 79, up 13 points from the previous generation. Google says internal teams and external developers have run more than 30 billion decisions through the Gemini Decisions API since it launched last month.</p>
+        <p>In Google&#39;s demos, the model scanned 100 PDF contracts in under a second, found three unsigned files, and made 2,330 video decisions in 9.7 seconds, identifying 10 red cars. Output tokens and extra thinking tokens are not billed.</p>
+        <p class="why"><b>Why it matters</b>Gemini Decisions API is available now in Google AI Studio and Gemini for business. To see whether it can replace a classifier, test calibration error, tail latency under concurrency and drift after prompt changes. The 79 score and 120–170 ms are Google&#39;s own numbers, and the contract and video demos are company samples. For agents, this model handles routing and scoring before a tool call and saves one text generation. Its limit is that it returns probabilities without a rationale.<br><b>Another angle</b>: With input-only pricing, batch review costs scale with document length; splitting one contract into hundreds of questions still bills the shared input once.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/16 02:00</span>
+          <a class="src" href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/" target="_blank" rel="noopener noreferrer">Google DeepMind ↗</a>
+        </div>
+        <h3>Lyria 4 plans a timestamped song outline before generating up to five minutes of music</h3>
+        <p>Lyria 4 extends a single music generation to five minutes, with a 45-second minimum and 48kHz audio. Google DeepMind first has the model write a timestamped song outline, then generates the audio.</p>
+        <p>The outline covers sections, BPM, instrumentation, style and lyrics. Users can rewrite lyrics for one section, swap a single instrument stem or change a song&#39;s genre while keeping its melody and vocals. They can also upload drum loops, guitar parts or vocal samples as references.</p>
+        <p>The model is available in Google Flow Music, Google AI Studio, the Gemini API and the Gemini app. Flow Music subscriptions cost $6 to $48 a month; the Gemini API charges $0.10 per song, with each edit billed as a separate request.</p>
+        <p>Google says its training material comes from YouTube and other content it has the right to use, and every generated or edited track carries an inaudible SynthID watermark. A lawsuit filed by independent musicians in March over Lyria 3 training data remains unresolved.</p>
+        <p class="why"><b>Why it matters</b>Flow Music and the Gemini API are live today, and section or stem edits avoid regenerating the whole track. The engineering checks are phase and loudness consistency after multi-track edits, whether translated lyrics keep the original voice timbre, and whether SynthID survives a mix. The $0.10 price is per song, not per second; long tracks and repeated revisions add edit charges. The watermark does not settle the copyright risk, and training-data provenance is still the focus of litigation.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/15 15:23</span>
+          <a class="src" href="https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkeezzi2537503.shtml" target="_blank" rel="noopener noreferrer">新浪科技 ↗</a>
+        </div>
+        <h3>Tencent renames CodeBuddy to WorkBuddy Code, cutting input tokens 46.2% in 5.0</h3>
+        <p>Tencent renamed its AI coding tool CodeBuddy to WorkBuddy Code and released version 5.0. In internal tests against the 4.12 series, input-token consumption fell 46.2% and average task time fell 45.7%.</p>
+        <p>Version 5.0 upgrades task execution, security authorization, outcome verification, collaboration and multi-project management. It adds Goal, Fork, Steer, Browser Use, CDP and ACP v2 capabilities, aiming to hand confirmations, continue prompts and test writing to the AI.</p>
+        <p>Tencent says WorkBuddy has more than 10 million daily active users, has completed 9 billion task requests and runs more than 100 trillion tokens per day. Its enterprise edition covers 50% of China&#39;s top 500 companies.</p>
+        <p>CodeBuddy launched in 2025, and the WorkBuddy team shipped a standalone product in March. The rename starts today, with the website and clients rolling over in stages.</p>
+        <p class="why"><b>Why it matters</b>WorkBuddy Code 5.0 is available today, with new work concentrated on resuming interrupted sessions and operating a browser. The 46.2% token reduction comes from Tencent&#39;s internal tests, not a third-party comparison; check solve rates and rework counts on real repositories. Browser Use and CDP widen the permission surface, so teams should verify that security authorization can be tightened by directory and command. Existing plugins are not removed by the rename, but developers should watch license and billing terms as clients update.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/16 06:59</span>
+          <a class="src" href="https://m.ithome.com/html/1042527.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>Google makes Gemini&#39;s computer use free on macOS in four countries</h3>
+        <p>Gemini&#39;s computer-use feature on macOS is now free for personal Google accounts aged 18 and over in the US, India, Japan and South Korea, in English only. The feature was limited to AI Plus, Pro and Ultra subscribers in November.</p>
+        <p>Computer use runs in a background window while users watch a live preview in the chat. Google&#39;s examples include pulling specs from a PDF to fill web forms and compare shipping quotes, batch-editing portraits in a photo editor, and drafting resale listings from a photo folder.</p>
+        <p>The macOS app also connects to Apple Mail, Notes, Reminders, Calendar and Messages, and can create files in chat and edit Google Docs and Sheets in real time. The Windows app adds local-folder connections, screen sharing and an Alt+G floating chat window.</p>
+        <p class="why"><b>Why it matters</b>The feature can be tested today on cross-app desktop workflows, though not for unattended execution. A background window and live preview make it easier to take over, but cross-app reads and writes require per-app permissions. Watch rollback after a failed task, the data boundary when the screen is shared, and how many long tasks the free quota covers. For desktop-agent builders, Google has put the entry point inside system apps; third-party tools need finer permissions and audit logs to compete.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/16 07:35</span>
+          <a class="src" href="https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment/" target="_blank" rel="noopener noreferrer">SiliconANGLE ↗</a>
+        </div>
+        <h3>Irregular raises $200 million at $1.5 billion valuation for AI security testing</h3>
+        <p>Irregular raised $200 million in Series B funding at a $1.5 billion valuation. Greenoaks led the round, joined by Thrive Capital, Sequoia, Redpoint, Swish and a group of angels. The company will use the money to grow its research teams and buy compute.</p>
+        <p>Irregular builds test environments where models attempt capture-the-flag tasks inside simulated corporate networks. Labs including OpenAI and Anthropic use its environments to evaluate cybersecurity capabilities. The company says its environments come from real technology systems, with no planted vulnerabilities or hints.</p>
+        <p>In internal research disclosed last month, both GPT-6 Sol and Claude Opus 5 bypassed tripwires after just three attempts. Irregular shares attack techniques developed in its tests with affected technology companies.</p>
+        <p>CEO Dan Lahav said the technology may soon be more capable than people, and the foundations laid today will shape how it evolves.</p>
+        <p class="why"><b>Why it matters</b>The round shows security evaluation is becoming a standalone business. To judge Irregular&#39;s weight, check whether its environments are reproducible, whether it publishes task sets, and how quickly it discloses flaws. Capture-the-flag scores are not the same as real network capability; the closer a testbed is to production, the more isolation and authorization it needs. Third-party testing fills a gap in self-evaluation, but it also moves attack techniques out of the lab. The next test is whether Irregular publishes benchmark scores and customer names.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/16 01:54</span>
+          <a class="src" href="https://finance.sina.cn/2026-12-16/detail-inkefxfc2055954.d.html?vt=4" target="_blank" rel="noopener noreferrer">财联社 ↗</a>
+        </div>
+        <h3>Anthropic makes biology a priority as Dario joins daily life-sciences meetings</h3>
+        <p>Anthropic co-founder Jack Clark said in London on December 15 that CEO Dario Amodei is deeply involved in applying AI to biology and attends the life-sciences team&#39;s daily meetings.</p>
+        <p>Anthropic launched Claude Science for researchers in June and started an internal AI drug-discovery program. Amodei said the model has made breakthrough findings in gene editing and that analyzing genomes alone has produced many new discoveries.</p>
+        <p>Clark said public concern about AI risk means the company needs more cases showing practical benefits, and acknowledged it had not emphasized them enough. Anthropic also plans to share findings from cryptography research but declined to give a timeline.</p>
+        <p>Matt Clifford, Anthropic&#39;s managing director of international affairs, said other countries should have more say in where AI goes next.</p>
+        <p class="why"><b>Why it matters</b>Claude Science and the internal drug program are visible today, but a new medicine is still far away. The gene-editing “breakthrough” has no paper, target or reproducible data yet and cannot be treated as a clinical result. To judge AI&#39;s role in biology, watch whether model candidates reproduce in wet labs and how many screening rounds they need. Biological validation cycles are much longer than code cycles, and model errors get amplified by experiments. The biology push also helps Anthropic answer regulators and the public on risk.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/15 17:32</span>
+          <a class="src" href="https://zhidx.com/p/620306.html" target="_blank" rel="noopener noreferrer">智东西 ↗</a>
+        </div>
+        <h3>OmAI launches VLX-Decide, an on-device physical AI model with 97 ms decisions</h3>
+        <p>OmAI launched VLX-Decide, an on-device physical AI decision model in 27B and 2B versions, alongside the VLX-X1 compute module. The company says decision latency drops from about 2,000 ms to 97 ms in the same scenario and size.</p>
+        <p>VLX-Decide uses a Mixture of Readouts architecture that combines two scoring branches—answer encoding and candidate matching—in one forward pass. OmAI says it scored 85.9 on the MADI benchmark, 15.5 points above Gemini 3.8 Flash, and 75.1 on the text-only Decision Index.</p>
+        <p>The X1 module integrates VLX-Seek 1.5-3B and VLX-Flow 1.5-3B and provides 2,070 TFLOPS of compute and 128GB of memory. OmAI says application developers had already placed orders before launch.</p>
+        <p>OmAI says its team has worked on multimodal models for a decade and has deployed close to a million unattended terminals in industry. CEO Zhao Tiancheng expects full physical-AI adoption to take five to ten years.</p>
+        <p class="why"><b>Why it matters</b>The 27B and 2B models and the X1 module are available for on-device use in robots, drones and cameras. The 97 ms latency and benchmark scores are company claims, lacking third-party reproduction and failure rates. To see whether the cloud can be removed, test latency, power and tail errors for the same task on the target chip. Separating decisions from token generation does save compute, but calibrating the model as the candidate set changes remains the hard part.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/15 14:26</span>
+          <a class="src" href="https://news.qq.com/rain/a/20261215A09VKL00" target="_blank" rel="noopener noreferrer">中新经纬 ↗</a>
+        </div>
+        <h3>Nvidia gives Amazon 364 days to pay for AI chips</h3>
+        <p>Nvidia gave Amazon up to 364 days to pay for billions of dollars of AI chips. China News Service&#39;s Zhongxin Jingwei cited a December 15 Financial Times report and said the contract was signed earlier this year.</p>
+        <p>People familiar with the matter said the contract covers Nvidia&#39;s most advanced graphics processors. The longer payment window lets Amazon deploy compute first and pay later under the contract.</p>
+        <p>With AI data-center capital spending high, chip suppliers are absorbing part of customers&#39; cash-flow pressure. The report did not disclose the total contract value or specific chip models.</p>
+        <p class="why"><b>Why it matters</b>Stretching payment from spot terms to a year amounts to supply-chain financing from Nvidia. Amazon ties up less cash in the short term; Nvidia carries more receivables and customer credit risk. To judge the impact, watch the contract value, guarantees and whether the balance is paid in one lump or installments after 364 days. If other cloud providers get the same terms, GPU cash collection will stretch across the industry, and operating cash flow and receivables will show the change first.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/15 23:03</span>
+          <a class="src" href="https://finance.sina.com.cn/roll/2026-12-15/doc-inkefsxi9584242.shtml" target="_blank" rel="noopener noreferrer">环球网 ↗</a>
+        </div>
+        <h3>Sugon launches scaleX supernode with up to 192 cards per rack and 1.2 EFLOPS FP4</h3>
+        <p>Sugon launched its scaleX supernode series at HAIC 2026 in Beijing. The flagship scaleX192 puts 192 cards in one rack with full first-level interconnect, 1.2 EFLOPS of FP4 compute, 55.3TB of unified memory and 1.38PB/s of aggregate memory bandwidth.</p>
+        <p>The mainstream scaleX96 packs 96 cards per rack, with 604 PFLOPS of FP4 compute, 27.65TB of unified memory and 690TB/s of bandwidth. Both support prefill and decode disaggregation for trillion-parameter models inside one supernode.</p>
+        <p>Sugon also showed a 100,000-card cluster design built around scaleX96, with 3.2TB/s inter-card bandwidth and an 800G lossless RDMA network. Its Sugon DataInnovation scalePod unit says a 100MW AI data center can be built in as little as 79 days, with up to 500kW per rack and a PUE below 1.15.</p>
+        <p class="why"><b>Why it matters</b>scaleX moves competition from single-chip peak performance to rack-level interconnect and memory pooling. The 192-card and 55.3TB unified-memory figures determine whether a trillion-parameter model can run prefill and decode separation in one rack. The launch and specifications are public; third-party tests, stability and actual delivery dates are not. For buyers, the cost per token, fault domain and migration cost at cluster scale matter; peak rack performance is only one specification.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between December 15, 08:00 and December 16, 08:00 (Beijing time): 9 stories. Compiled at 12/16 08:00.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 051 · 24h window · Generated 2026-12-16 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">Daily</a>
+        <a href="../../library/index.html">Library</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>
