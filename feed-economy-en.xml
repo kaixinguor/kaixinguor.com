@@ -6,7 +6,14 @@
     <description>An economy daily: central banks, growth and the companies that book the profit.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-economy-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 15 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Economic Daily · December 16, 2026</title>
+      <link>https://kaixinguor.com/daily-economy/web/2026-12-16-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-16-en.html</guid>
+      <pubDate>Wed, 16 Dec 2026 01:00:00 GMT</pubDate>
+      <description>The 10-year Chinese government bond yield fell to 1.4915% and the 30-year yield to 1.8955%, while the PBOC injected a net RMB 262.5 billion. Fixed-asset investment fell 8.9% in January-November, property investment dropped 22.1%, and November retail sales grew just 0.5%. On the same day, tier-one new home prices turned positive after 35 months of declines, Yuanjie Technology signed a RMB 1.78 billion laser chip order, and Shanghai-listed companies paid out more than RMB 638 billion of interim dividends. China’s 10-year government bond yield falls to 1.4915% as PBOC injects RMB 262.5 billion</description>
+    </item>
     <item>
       <title>Economic Daily · December 15, 2026</title>
       <link>https://kaixinguor.com/daily-economy/web/2026-12-15-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-11-27-en.html</guid>
       <pubDate>Fri, 27 Nov 2026 01:00:00 GMT</pubDate>
       <description>This issue starts with two balance sheets. The Bank of England cut bank capital requirements by another 30 basis points on November 26, taking system-wide Tier 1 requirements to 12.8% from 13.1% and saying the package could free about £100bn of lending capacity. Its Financial Stability Report also warned that AI-related financing has become complex, circular and opaque, with hyperscaler bond issuance set to exceed $305bn in 2026, or 8% of global investment-grade supply. Across the Atlantic, the US proposed Section 301 tariffs on 14 economies on November 25, with a stacked 20% on China that could rise to 40% and an earliest effective date of January 2027. At home, two price lines moved: fuel prices fell Rmb440 and Rmb425 a tonne from midnight, the seventh cut this year, and the new services-trade plan split producer and consumer services into two tracks, with 25 tasks. In industry, an attack on Saudi Arabia&#39;s Jizan refinery lifted Brent by 2.07% to $96.57; Kelai Mechatronics got an exchange letter after five limit-ups; and China Merchants Shekou moved Rmb19bn of its own cash into Nanyou.Capital rules, tariffs and oil: three balance sheets repriced on the same day. Bank of England cuts bank capital requirements by 30bp and says it can free about £100bn for lending</description>
-    </item>
-    <item>
-      <title>Economic Daily · November 26, 2026</title>
-      <link>https://kaixinguor.com/daily-economy/web/2026-11-26-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-11-26-en.html</guid>
-      <pubDate>Thu, 26 Nov 2026 01:00:00 GMT</pubDate>
-      <description>This issue is about duration. US core PCE inflation rose to 3.3% in October, the highest since November 2023, with headline at 3.8%; the same morning BEA revised third-quarter GDP growth up to a 4.3% annual rate, and markets now treat a 25bp hike on December 8-9 as settled — with a pause off the table, every long-duration asset has to be repriced. The same day, the European Parliament passed the last annual budget of the EU&#39;s 2021-2027 framework: €199.7bn in commitments against €211.5bn in payments, the €11.8bn gap being earlier promises coming due. In corporate finance, the five biggest US cloud providers spent $556.9bn on capex in nine months, more than their $542.9bn of operating cash flow, and funded the difference with debt; S&amp;P put Nvidia&#39;s AA rating on CreditWatch Negative while five-year protection on CoreWeave debt briefly cost 15.34 percentage points a year; and the spot price of compute is falling — SpaceX cut Blackwell cluster rents by 20% to 35%, and the 50,000 H200s Anthropic declined to renew are being marketed about 23% below market. In China, listed public REITs reached 100 with Rmb264.27bn raised as the first private-developer retail REIT listed; Poly Developments took up to Rmb20bn of 10-year unsecured bonds to its board, first use repaying interest-bearing debt; and five ministries wired aid-fund performance grades into next year&#39;s allocation formula.The interest rate is the denominator: whoever lengthens duration pays interest on every year that follows. US core PCE rises to 3.3% in October, a near three-year high, as markets price a December hike</description>
     </item>
   </channel>
 </rss>
