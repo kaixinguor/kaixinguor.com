@@ -6,7 +6,14 @@
     <description>严格 24 小时窗口的 AI 日报，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 16 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 日报 · 2026 年 12 月 17 日</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-17.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-17.html</guid>
+      <pubDate>Thu, 17 Dec 2026 01:00:00 GMT</pubDate>
+      <description>谷歌发布 Gemini Live 1 和 Gemini Live Duplex 1，后者能同时看、听、说，在 Artificial Analysis 语音对话指数拿到第一。Meta 的 Muse Video 2 单段视频拉到 30 秒，声音和画面一起生成。火山引擎把 Seedance 2.6 和 Seed-World 1.0 摆上台，豆包日均 Token 到 400 万亿。美国四州把 OpenAI、Anthropic、谷歌等告上联邦法院，要求先证明安全再训练下一代模型。 谷歌发布 Gemini Live 1 和 Duplex 1，全双工语音模型能边看边听边说</description>
+    </item>
     <item>
       <title>AI 日报 · 2026 年 12 月 16 日</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-16.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-28.html</guid>
       <pubDate>Sat, 28 Nov 2026 01:00:00 GMT</pubDate>
       <description>OpenAI 把苹果告上法庭，争的是离职员工能带走什么。日本则把前沿 AI 的安全义务写进修正案，违反命令要受罚。腾讯的 3D 模型开始生成 PBR 贴图，中国把遥感专家模块接进通用大模型。能力、数据与责任正在被重新划线。 OpenAI 反诉苹果，称离职员工被设局</description>
-    </item>
-    <item>
-      <title>AI 日报 · 2026 年 11 月 27 日</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-27.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-27.html</guid>
-      <pubDate>Fri, 27 Nov 2026 01:00:00 GMT</pubDate>
-      <description>出口管制从芯片买卖延伸到服务器交付和云端租用。英伟达暂停向东南亚四国发货，90 天许可窗口开始计时；同一天，腾讯把长文本解码提速 3.2 倍，瑞士则确认四起 AI 智能体入侵。算力、成本、安全三条线都在收紧。 英伟达暂停向新马泰印尼发服务器，东南亚云商 90 天内要证明客户不受限</description>
     </item>
   </channel>
 </rss>
