@@ -6,7 +6,14 @@
     <description>A psychology daily: social and behavioural science, clinical care and the technology of the mind.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-psychology-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 17 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Psychology Daily · December 18, 2026</title>
+      <link>https://kaixinguor.com/daily-psychology/web/2026-12-18-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-12-18-en.html</guid>
+      <pubDate>Fri, 18 Dec 2026 01:00:00 GMT</pubDate>
+      <description>A short video of a similar peer did more than a page of mental-health statistics. In a randomised experiment with 5,001 Spaniards aged 16–34, those who watched a testimonial were 42% more likely to have seen a psychologist a month later. In the same window, a 788-person stepped-care trial of Chinese medicine lowered insomnia, depression and anxiety scores by about one point each, and a 55-student app pilot proved feasible while most users spent under two hours in the app. Among 5,001 young Spaniards, a peer video lifted one-month psychologist visits by 42%</description>
+    </item>
     <item>
       <title>Psychology Daily · December 17, 2026</title>
       <link>https://kaixinguor.com/daily-psychology/web/2026-12-17-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-11-29-en.html</guid>
       <pubDate>Sun, 29 Nov 2026 01:00:00 GMT</pubDate>
       <description>In a national survey of 15,893 Australians, people who felt they needed professional help for housing or money had 10.76 times the adjusted odds of a past-year mental disorder. Among 9,903 middle-aged and older Chinese adults, each additional child tracked a 2 per cent higher hazard of depression, while co-residence and weekly contact pointed the other way. A South African model puts lifetime depression at 70.6 per cent, with antidepressant use at 11.0 per cent in the private sector and 0.9 per cent elsewhere. Of 504 court-referred Turkish youth, 47.8 per cent never reached a psychiatric evaluation. A six-item trauma screener tracks referral odds, and three AI sleep studies lift engagement without lifting sleep outcomes. First ask what the number measures, then ask whom it lands on. In 15,893 Australians, a perceived need for help with housing or money tracks 10.76 times the odds of a past-year mental disorder</description>
-    </item>
-    <item>
-      <title>Psychology Daily · November 28, 2026</title>
-      <link>https://kaixinguor.com/daily-psychology/web/2026-11-28-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-11-28-en.html</guid>
-      <pubDate>Sat, 28 Nov 2026 01:00:00 GMT</pubDate>
-      <description>A registry of 52,536 London women links non-UK birth to emergency referral into specialist mental health care, with an adjusted odds ratio of 1.19. A four-year study of 274 cannabis users ties frequency to psychotic-like symptoms and cessation to improvement. In 17,099 young Finns, low-dose antipsychotics mark an 11.95 per cent psychosis risk, but instrumental-variable estimates do not support cause. Treatment data from 8,870 anxiety patients put worry back in the mechanism. Twenty Hong Kong adolescents call chatbots &#39;safe but soulless,&#39; while a 21-child VR trial holds attention but not symptom advantage. First ask what the number measures, then ask who carries it. In 52,536 London records, non-UK birth is linked to more emergency entries into psychiatric care</description>
     </item>
   </channel>
 </rss>
