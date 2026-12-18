@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 17 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 18, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-18-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-18-en.html</guid>
+      <pubDate>Fri, 18 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Open-weight Mistral 5 Nano and Flash arrive with 95B and 422B total parameters and API input pricing from 1.05 cents per million tokens. Meta opened Muse Realtime Voice to developers, scoring 87 on Artificial Analysis&#39; speech-to-speech index at 2 cents per minute. Anthropic published 270 Claude-generated biology conjectures and pledged up to $100 million for experiments. The issue also covers Claude&#39;s desktop dictation beta, Kakao&#39;s government-backed agent, XRZero-G1, Seres&#39;s Brio robot and Ellipsis Health&#39;s new funding. Mistral releases open-weight Mistral 5 Nano and Flash, with API input pricing from 1.05 cents per million tokens</description>
+    </item>
     <item>
       <title>AI Daily · December 17, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-17-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-29-en.html</guid>
       <pubDate>Sun, 29 Nov 2026 01:00:00 GMT</pubDate>
       <description>China Telecom trained a 285-billion-parameter model on 8,192 Ascend 910C chips and released the weights, API and a 32-page playbook. Xiaomi aimed a causal world model at driving and robotics, while TSMC turned process know-how into an AI design kit. The weekend compute trade kept moving: Musk said Google wants more SpaceX capacity, and the Riemann proof passed two independent builds. China Telecom trains a 285B model on 8,192 Ascend chips and opens the weights</description>
-    </item>
-    <item>
-      <title>AI Daily · November 28, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-28-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-28-en.html</guid>
-      <pubDate>Sat, 28 Nov 2026 01:00:00 GMT</pubDate>
-      <description>OpenAI countersued Apple over what departing employees can take with them. Japan moved to attach penalties to AI safety duties. Tencent&#39;s new 3D model generates PBR textures, and China wired remote-sensing experts into a general LLM. Capability, data and liability are being redrawn at the same time. OpenAI countersues Apple, saying departing employees are set up</description>
     </item>
   </channel>
 </rss>

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · December 18, 2026</title>
+<meta name="description" content="AI Daily Issue 053, December 18, 2026: Mistral releases open-weight Mistral 5 Nano and Flash with API input pricing from 1.05 cents per million tokens; Meta opens Muse Realtime Voice; Anthropic publishes 270 Claude-generated biology conjectures with up to $100 million in grants; Amazon and Microsoft join the White House AI safety accord.">
+<meta property="og:title" content="AI Daily · December 18, 2026">
+<meta property="og:description" content="AI Daily Issue 053, December 18, 2026: Mistral releases open-weight Mistral 5 Nano and Flash with API input pricing from 1.05 cents per million tokens; Meta opens Muse Realtime Voice; Anthropic publishes 270 Claude-generated biology conjectures with up to $100 million in grants; Amazon and Microsoft join the White House AI safety accord.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-18-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-17T08:00:00+08:00/2026-12-18T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-18-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-18.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-18-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">Daily</a>
+      <a href="../../library/index.html">Library</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2026-12-18.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 053</span>
+    </div>
+    <h1 class="date">December 18, 2026<span class="weekday">FRI</span></h1>
+    <p class="deck">Open-weight Mistral 5 Nano and Flash arrive with 95B and 422B total parameters and API input pricing from 1.05 cents per million tokens. Meta opened Muse Realtime Voice to developers, scoring 87 on Artificial Analysis&#39; speech-to-speech index at 2 cents per minute. Anthropic published 270 Claude-generated biology conjectures and pledged up to $100 million for experiments. The issue also covers Claude&#39;s desktop dictation beta, Kakao&#39;s government-backed agent, XRZero-G1, Seres&#39;s Brio robot and Ellipsis Health&#39;s new funding.</p>
+    <div class="metabar"><span class="pill">Issue 053</span>
+      <span class="dot"></span>
+      <span>Window Dec 17, 08:00 – Dec 18, 08:00</span>
+      <span class="dot"></span>
+      <span>9 stories</span>
+      <span class="dot"></span>
+      <span>12 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#models"><span class="n">01</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">02</span>Products &amp; Agents</a>
+        <a href="#research"><span class="n">03</span>Research &amp; Safety</a>
+        <a href="#embodied"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>Mistral released open-weight Mistral 5 Nano and Flash.</b>Nano has 95B total parameters and 7B active; Flash has 422B total and 24B active. API input pricing starts at 1.05 cents per million tokens.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>Ellipsis Health raised a $70 million Series B co-led by CVS Health Ventures and Salesforce.</b>The money expands Sage, its phone and text AI care manager; the company has raised more than $140 million.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>Anthropic published 270 Claude-generated biology conjectures and pledged up to $100 million in grants.</b>Each conjecture includes evidence and proposed experiments; applicants must be at academic or nonprofit institutions and publish results within six months.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/18 04:25</span>
+          <a class="src" href="https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/" target="_blank" rel="noopener noreferrer">SiliconANGLE ↗</a>
+        </div>
+        <h3>Mistral releases open-weight Mistral 5 Nano and Flash, with API input pricing from 1.05 cents per million tokens</h3>
+        <p>Mistral released Nano and Flash, the first two models in its Mistral 5 family, with open weights and a preview available today. The company calls them the strongest open models at their weight and trained them with Nvidia and the Nemotron Coalition.</p>
+        <p>Nano has 95 billion total parameters and 7 billion active per token. Flash has 422 billion total and 24 billion active. Mistral says Flash matches the intelligence of DeepSeek, GLM and Qwen at a much smaller weight.</p>
+        <p>On Artificial Analysis&#39; Intelligence Index, Nano scores 35.6, one point above Anthropic&#39;s Claude Haiku 5.5. Mistral also claims Nano performs well on vulnerability patching and has the industry&#39;s highest refusal rate for malicious requests.</p>
+        <p>API pricing per million tokens is 21 cents input and 60 cents output for Flash, and 1.05 cents input and 30 cents output for Nano. Mistral pretrained the models with Nvidia on its DSX AI Factory platform and did the post-training itself.</p>
+        <p class="why"><b>Why it matters</b>What builders get today is a preview under an open-weight license, so production decisions still depend on the license terms, context length and memory use after quantization. Nano activates only 7B parameters, which fits a single GPU or edge deployment. Flash activates 24B and targets general-purpose work. The 35.6 score and refusal rate are company submissions to Artificial Analysis, and patching claims need tests on your own codebase. Start by running Nano on cheap classification and extraction, then try Flash against expensive closed models. If quality drops after quantization, retry costs can erase the input-price savings.<br><b>Another angle</b>: Open weights shift bargaining power to buyers, but the price war will hit API resellers and smaller inference clouds first. Mistral&#39;s tie-up with Nvidia also makes Europe&#39;s sovereign-model compute bill depend on one supplier.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/18 05:23</span>
+          <a class="src" href="https://siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model/" target="_blank" rel="noopener noreferrer">SiliconANGLE ↗</a>
+        </div>
+        <h3>Meta opens Muse Realtime Voice to developers, scoring 87 at 2 cents per minute</h3>
+        <p>Meta opened Muse Realtime Voice to developers. The model takes spoken instructions and generates speech, starts replying in a few hundred milliseconds and already powers voice calls in Meta&#39;s personal agent Muse.</p>
+        <p>It scores 87 on Artificial Analysis&#39; Speech-to-Speech Index. Meta says Google&#39;s Gemini Live 1 and Duplex score slightly higher but cost about two and five times as much. Complex requests go to a background LLM while the voice conversation continues.</p>
+        <p>The model offers more than 200 preset voices and was trained on more than 70 languages. Only 11 languages are production-grade at launch, including English, Chinese, Japanese, Korean, French and German. Developers can choose the background model, adjust latency and carry context across sessions.</p>
+        <p>According to <a href="https://9to5mac.com/2026/12/17/meta-muse-realtime-voice-developers/" target="_blank" rel="noopener noreferrer">9to5Mac</a>, Meta charges 2 cents per minute of connection time and bills the reasoning model separately. Developers can reach the model through the Meta Model API and partners including LiveKit and Pipecat.</p>
+        <p class="why"><b>Why it matters</b>The few-hundred-millisecond latency, 200-plus voices and 11 production languages decide whether this can go into customer support today. Test long sessions first: voice is billed per connected minute, so pauses still cost money, and reasoning calls add a separate bill. The 87 score comes from Meta&#39;s submission to Artificial Analysis; Gemini Live 1 and Duplex score higher, and the price comparison is also Meta&#39;s. For builders, start with English or Chinese inside the 11 production languages as a filter before human handoff. Keep payment and medical workflows out until the smaller languages leave beta.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/18 03:08</span>
+          <a class="src" href="https://claude.com/resources/articles/talk-instead-of-type" target="_blank" rel="noopener noreferrer">Anthropic ↗</a>
+        </div>
+        <h3>Anthropic launches quick write in the Claude desktop app, letting users dictate into almost any app</h3>
+        <p>Anthropic launched quick write in beta in the Claude desktop app. On Mac, Windows or Linux, users hold a shortcut and speak into another app or website, and the text appears at the cursor.</p>
+        <p>It cleans up spoken corrections into written sentences and can rewrite selected text on command. It listens only while the shortcut is held and takes no screenshots; it asks before reading unselected window text. Audio is not stored, but requests and cleaned-up dictations are saved as text.</p>
+        <p>The feature is available on Free, Pro, Max and Ultra plans, but not Team or Enterprise yet. It does not work in terminals or password fields, and it stays off on managed devices until an administrator enables it.</p>
+        <p>The same update expands dictation from 23 to 60 languages and voice mode from 15 to 50. Live translation is in beta on iPhone and Android for Pro, Max and Ultra, and voice mode can now assign tasks such as building slides, writing documents or updating spreadsheets.</p>
+        <p class="why"><b>Why it matters</b>Individuals on paid plans can try it today; teams need an administrator to enable it. Check three boundaries before using it at work: it listens only while the shortcut is held, but the cleaned-up text is saved; reading window content requires a second permission; terminals and password fields are excluded, so never dictate secrets into them. Non-English languages in the 60-language list are still in beta, and recognition errors go straight into code, email and tickets. For knowledge workers, the gain is avoiding copy and paste. For companies, the real gate is whether device and data policies allow a desktop app to keep text records.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/17 15:16</span>
+          <a class="src" href="https://en.yna.co.kr/view/AEN20261217008200320" target="_blank" rel="noopener noreferrer">Yonhap ↗</a>
+        </div>
+        <h3>Kakao&#39;s government-backed AI agent tops 1 million sign-ups in two days, while SK Telecom reports 342,000 daily users</h3>
+        <p>Kakao&#39;s AI agent Dr.TalkTalk, launched under South Korea&#39;s "AI for all" program, passed 1 million registered users two days after launch. Kakao says the figure counts people who agreed to the terms of service, not daily active users.</p>
+        <p>Dr.TalkTalk launched on Tuesday. The program aims to give the public access to homegrown AI services, which the government promotes as alternatives to global platforms such as ChatGPT. SK Telecom and KT also launched agents under the same program.</p>
+        <p>Mobileindex put daily active users for SK Telecom&#39;s A.ll at 342,089 on Tuesday. Daily users for KT&#39;s eeumcube have not been compiled. Kakao CEO Chung Shin-a introduced Dr.TalkTalk at a launch event in Seoul on December 14.</p>
+        <p class="why"><b>Why it matters</b>One million sign-ups measure the entrance and user acquisition, not retention. Kakao pushed Dr.TalkTalk through KakaoTalk accounts and chat surfaces, and its two-day term-agreement count is not comparable with SK Telecom&#39;s 342,000 daily users. To judge whether government-backed agents can replace ChatGPT, watch daily actives a week out, sessions per user and service availability. For developers, three carriers plus Kakao building local agents will create demand for local payments, identity and customer-support connectors. Reliability matters more than the launch number.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/18 06:29</span>
+          <a class="src" href="https://www.anthropic.com/conjectures" target="_blank" rel="noopener noreferrer">Anthropic ↗</a>
+        </div>
+        <h3>Anthropic publishes 270 Claude biology conjectures with up to $100 million in grants</h3>
+        <p>Anthropic published Claude Conjectures, a catalog of hundreds of biology leads found by Claude agents in public genomic data, starting with 270 entries. The company also set up up to $100 million in grants for scientists to test them.</p>
+        <p>The entries are called conjectures: claims with strong evidence but no experimental confirmation yet. They include genetic codes read eight or 16 letters at a time, a previously overlooked gene active in the human brain, natural gene editors and a new family of shark smell receptors.</p>
+        <p>Over two months, Anthropic&#39;s molecular biology team ran thousands of Claude agents. One method, "genome gazing," gives the model up to 64,000 letters of raw DNA without specialist software. Other agents critique the lead, check the literature and try to reproduce the analysis.</p>
+        <p>Each accepted project gets $120,000 in cash, including up to $20,000 for indirect costs, plus $100,000 in Claude credits. Applicants must be at academic or nonprofit institutions; labs keep their results and are asked to publish within six months, including null results. Review starts in the first week of January.</p>
+        <p class="why"><b>Why it matters</b>None of these is a confirmed finding; every entry still needs an experiment. For AI-for-science teams, the reusable part is the workflow: agents split up to propose leads, critique each other, search the literature and reproduce analyses, then human scientists select what advances. The 64,000-letter raw DNA input and the open-source VIA-align tool matter more than the headline count of 270. Judge output quality by the validation rate over the next year and by whether failures are published. The $100 million pledge ultimately buys wet-lab capacity, and that is the bottleneck. Anthropic says its own lab has preliminary evidence for four conjectures, which still needs outside replication.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/17 17:57</span>
+          <a class="src" href="https://www.cnbcafrica.com/2026/microsoft-and-amazon-join-trumps-voluntary-ai-safety-pact" target="_blank" rel="noopener noreferrer">CNBC Africa ↗</a>
+        </div>
+        <h3>Amazon and Microsoft join the White House super-intelligence safety accord, with internal-control plans due by year-end</h3>
+        <p>Amazon and Microsoft joined the White House&#39;s voluntary AI safety accord as new signatories beyond the original six. President Trump announced the move on Truth Social but did not say whether the two would follow the same timetable.</p>
+        <p>Google, Anthropic, Meta, OpenAI, Nvidia and SpaceX&#39;s AI unit signed the original accord on September 29. It calls for monitoring safety risks during training and deployment, internal teams, independent auditors and oversight by a board committee.</p>
+        <p>The original six agreed on December 3 to set up internal safety teams, hire outside auditors and publish implementation plans by December 31. They also committed to minimum internal-control standards by January 31 and to aim for independent board committees to review compliance by then.</p>
+        <p>Microsoft President and Vice Chair Brad Smith called on Congress on December 8 to pass AI safety legislation in the first half of 2027. He proposed letting the federal government delay the release of dangerous models and letting government testing complement the industry accord. Amazon said it will work through the Frontier Model Forum on standards.</p>
+        <p class="why"><b>Why it matters</b>The accord is voluntary; its leverage comes from public deadlines and board audits, not licenses or fines. The original six put two dates on the calendar, December 31 and January 31, and Amazon and Microsoft have not confirmed whether they will match them. The test is whether verifiable control documents appear by year-end. For model companies, independent auditors and board committees turn safety work into inspectable compliance records. For developers, the bigger access question is Smith&#39;s proposed federal delay power. If it becomes law, frontier release schedules will depend on government test slots.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/17 10:25</span>
+          <a class="src" href="https://stcn.com/article/detail/4384773.html" target="_blank" rel="noopener noreferrer">Securities Times ↗</a>
+        </div>
+        <h3>X Square releases XRZero-G1, with 80% average success on tactile contact tasks</h3>
+        <p>X Square released XRZero-G1, a system covering robot-free data collection, automated quality control, task-specific post-training and cross-embodiment deployment. It includes the portable QUANXTA Zero-G1 collection kit, an automated Data Agent and the unified embodied foundation model WALL-OSS-1.0.</p>
+        <p>The company says the pipeline runs from everyday human demonstrations to closed-loop execution on real robots. Across 18 real tasks and 740 robot evaluations, tactile contact tasks averaged 80% success.</p>
+        <p>Desktop tasks peaked at 93.3% average success across three heterogeneous robot bodies. Eight continuous whole-body loco-manipulation tasks averaged 63.75%.</p>
+        <p>The report did not disclose the kit price, data volume per task or the license for WALL-OSS-1.0 weights.</p>
+        <p class="why"><b>Why it matters</b>The 80% figure is an average for tactile contact tasks, 93.3% is a peak across desktop tasks, and 63.75% is an average for continuous whole-body loco-manipulation. Those three numbers measure different things. Replication depends on the task mix behind 740 evaluations and on whether the portable kit can bring real-site data back to the lab. Robot-free collection lowers the need to own a robot before collecting data, but portable-kit data still has to pass quality control and cross-body transfer. Reproduce the 80% result on your own task set before judging how far 63.75% on mobile tasks is from a home or a production line.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/17 16:27</span>
+          <a class="src" href="https://www.ithome.com/1/043/534.htm" target="_blank" rel="noopener noreferrer">IT Home ↗</a>
+        </div>
+        <h3>Seres AIROB shows Brio, its first consumer quadruped robot, running on Doubao models</h3>
+        <p>Seres AIROB showed Brio, its first consumer quadruped robot, at the AI and embodied AI forum of the 2026 Volcano Engine FORCE conference. Brio uses wheeled legs, has two small eye displays on its head and supports voice dialogue.</p>
+        <p>Brio runs on Doubao models and was built with Volcano Engine. The device handles sensing, state tracking, actions and motion control locally; when a trigger condition is met, complex requests go to Volcano Engine&#39;s cloud brain.</p>
+        <p>The company says Brio has eight trainable personalities and five privacy rules: no listening to casual conversation, no memory saved by default, permission before memory, refusal to store sensitive data such as bank passwords, and deletable memories.</p>
+        <p>Pricing and launch timing were not announced, and specifications were not disclosed. Seres introduced its physical AI brand AIROB on December 14; its AIROB humanoid is already working on real production tasks in Seres&#39; super factory.</p>
+        <p class="why"><b>Why it matters</b>Today&#39;s reveal showed the shape and interaction design; price, battery life, degrees of freedom and safety certification are still missing. The device-cloud split depends on the latency of local triggers and motion control, and on how much still works offline. Eight personalities and shared family memories are consumer features, but they also widen the privacy and false-trigger test matrix. The five privacy rules are commitments for now; default settings and audit logs will show whether they hold. For suppliers, Seres is moving automotive engineering into robots, starting with a humanoid in its own factory. Brio&#39;s path to mass production depends on the launch date and missing specifications.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/18 07:25</span>
+          <a class="src" href="https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/" target="_blank" rel="noopener noreferrer">SiliconANGLE ↗</a>
+        </div>
+        <h3>Ellipsis Health raises $70 million to expand Sage, its phone and text AI care manager</h3>
+        <p>Ellipsis Health, a San Francisco healthcare AI startup, raised $70 million in a Series B to expand its AI care manager Sage into more patient-care settings. The company has raised more than $140 million to date.</p>
+        <p>CVS Health Ventures and Salesforce co-led the round. Khosla Ventures, Green Sands Equity, AME Cloud Ventures, E12 Venture Capital, Mitsui &amp; Co. Global Investment and Nemours Children&#39;s Hospital also participated.</p>
+        <p>Sage contacts patients by phone and text, learns their needs and barriers, closes care gaps, supports care transitions and alerts clinicians when needed. Customers include CVS Health and Duke Health, and the company says its business grew eightfold over the past 12 months.</p>
+        <p>Ellipsis acquired AI care-navigation startup Kouper Health last month, adding electronic health record integrations and a patient identity layer. The new money will go to care management, post-discharge follow-up, patient access and chronic condition support, plus agents for risk stratification and medication titration under established protocols. Clinicians keep final judgment.</p>
+        <p class="why"><b>Why it matters</b>Sage&#39;s pitch is reaching patients whom conventional outreach misses. The company says its outreach reaches more than 60% of patients on lists and that satisfaction exceeds 90%, both company-reported figures. In healthcare, the barrier is not the model but EHR integration, compliance and who is accountable for errors; the Kouper deal fills those layers. Medication titration under protocols is the riskiest new use and needs clinician confirmation and audit trails. Payers should check whether it lowers readmissions and nursing hours. Patients get a low-friction phone or text entry point, but explanations, consent and opt-out rules need scrutiny.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between December 17, 08:00 and December 18, 08:00 (Beijing time): 9 stories. Compiled at 12/18 08:00.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 053 · 24h window · Generated 2026-12-18 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">Daily</a>
+        <a href="../../library/index.html">Library</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>
