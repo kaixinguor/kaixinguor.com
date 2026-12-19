@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 18 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 19, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-19-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-19-en.html</guid>
+      <pubDate>Sat, 19 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Google released Gemini Helium, a high-volume model that uses over 40% fewer output tokens than Gemini Hydrogen at its default thinking level. API pricing is $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window. OpenAI made GPT-Live-1.2 the default voice model in ChatGPT and added full-duplex live video and screen sharing. An OpenAI study found researchers answered 45% of attempted questions about their agents&#39; decisions correctly, and objected to about 6% of decisions after the fact. China&#39;s nine departments issued a humanoid robot standards guide targeting at least 100 key standards by 2028. The issue also covers Perplexity&#39;s engineering agent, MiniMax M4 on Fireworks, Lingxin Qiaoshou&#39;s DexRUA, GCL Energy&#39;s DeepSeek investment and Savitar&#39;s funding. Google releases Gemini Helium with over 40% fewer output tokens and $1.50 input pricing</description>
+    </item>
     <item>
       <title>AI Daily · December 18, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-18-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-30-en.html</guid>
       <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
       <description>XPeng put cars, boats, drones and three kinds of robot arms on one world action model and claims 12 benchmark firsts; the technical report is not out, and every score is self-reported. Claude named 55% of anonymous peer reviewers from a single review, while a new robotics exam scored nine frontier models at zero on complete jobs. Ant Group also open-sourced a 6B image model, and Tencent turned voice input into an AI-native assistant. XPeng puts six robot bodies on one world model, claims 12 benchmark firsts</description>
-    </item>
-    <item>
-      <title>AI Daily · November 29, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-11-29-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-11-29-en.html</guid>
-      <pubDate>Sun, 29 Nov 2026 01:00:00 GMT</pubDate>
-      <description>China Telecom trained a 285-billion-parameter model on 8,192 Ascend 910C chips and released the weights, API and a 32-page playbook. Xiaomi aimed a causal world model at driving and robotics, while TSMC turned process know-how into an AI design kit. The weekend compute trade kept moving: Musk said Google wants more SpaceX capacity, and the Riemann proof passed two independent builds. China Telecom trains a 285B model on 8,192 Ascend chips and opens the weights</description>
     </item>
   </channel>
 </rss>
