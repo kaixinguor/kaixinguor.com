@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · December 20, 2026</title>
+<meta name="description" content="AI Daily Issue 055, December 20, 2026: DeepSeek publishes a 3FS paper with 100 PiB of inference cache and a 97.6% KV-cache hit rate; Beijing Humanoid unveils a five-year, 3 billion yuan plan and Tianyi 3.0; DeepMind interpretability lead Neel Nanda resigns; Fields Medalist Manjul Bhargava posts three AI-assisted math papers in one day.">
+<meta property="og:title" content="AI Daily · December 20, 2026">
+<meta property="og:description" content="AI Daily Issue 055, December 20, 2026: DeepSeek publishes a 3FS paper with 100 PiB of inference cache and a 97.6% KV-cache hit rate; Beijing Humanoid unveils a five-year, 3 billion yuan plan and Tianyi 3.0; DeepMind interpretability lead Neel Nanda resigns; Fields Medalist Manjul Bhargava posts three AI-assisted math papers in one day.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-20-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-19T08:00:00+08:00/2026-12-20T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-20-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-20.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-20-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">Daily</a>
+      <a href="../../library/index.html">Library</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2026-12-20.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 055</span>
+    </div>
+    <h1 class="date">December 20, 2026<span class="weekday">SUN</span></h1>
+    <p class="deck">DeepSeek published a system paper for its 3FS file system, reporting 100 PiB of inference cache and weekly KV-cache hit rates of 95.0% to 97.6% for its V4 models. Beijing Humanoid Robot Innovation Center announced a five-year, 3 billion yuan support plan and launched Tianyi 3.0 plus three embodied models. Neel Nanda, DeepMind's interpretability lead, resigned and warned of an “AI Chernobyl” if the industry keeps moving faster than safety work. The issue also covers GPT-6.3 Astra's audio fault diagnosis, Manjul Bhargava's AI-assisted math papers, Moxin Technology, Shengwu Pharma and the World AI Cooperation Organization.</p>
+    <div class="metabar"><span class="pill">Issue 055</span>
+      <span class="dot"></span>
+      <span>Window Dec 19, 08:00 – Dec 20, 08:00</span>
+      <span class="dot"></span>
+      <span>8 stories</span>
+      <span class="dot"></span>
+      <span>11 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#models"><span class="n">01</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">02</span>Products &amp; Agents</a>
+        <a href="#research"><span class="n">03</span>Research &amp; Safety</a>
+        <a href="#embodied"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>DeepSeek published a paper on 3FS, with 100 PiB of inference cache and a 95%–97.6% KV-cache hit rate.</b>The paper says its clusters hold about 1 EiB of data and serve more than 100 trillion tokens a day; lifting the hit rate from 95% to 99% would cut input cost for users by about 57% more.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>Beijing Humanoid Robot Innovation Center announced a five-year, 3 billion yuan plan and launched Tianyi 3.0.</b>Tianyi 3.0 has an 11 kg maximum single-arm payload and a 2-meter working envelope; the center also showed Pelican-VL 3.0, TG-WGI and Pelican-Unify 2.0.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>DeepMind interpretability lead Neel Nanda resigned, warning of an “AI Chernobyl”.</b>He worried that model capabilities could outstrip safety mechanisms and produce out-of-control agents whose goals are not aligned with humanity.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/19 14:49</span>
+          <a class="src" href="https://www.ithome.com/1/044/502.htm" target="_blank" rel="noopener noreferrer">ITHome ↗</a>
+        </div>
+        <h3>DeepSeek publishes 3FS paper, reporting 100 PiB of inference cache and a 97.6% KV-cache hit rate</h3>
+        <p>DeepSeek updated its open-source 3FS distributed file system on December 18 and moved the GitHub default branch to vnext. A 15-page system paper published on December 19 gives the first detailed numbers on the storage behind its training and online inference.</p>
+        <p>The paper says multiple 3FS clusters hold about 1 EiB of data in total, with roughly 100 PiB set aside for inference cache. DeepSeek serves more than 100 trillion tokens a day.</p>
+        <p>More than 10% of online requests carry contexts longer than 150,000 tokens. The cache pool runs on 300 all-flash storage servers. Peak daily read bandwidth reached 10.8 TiB/s, with a median read latency of 14.7 milliseconds per request.</p>
+        <p>In a one-week production run, V4-Flash averaged a 95.0% hit rate and V4-Pro averaged 97.6%. Cache entries last at least 2.7 days for API traffic and 7.7 days for chat traffic.</p>
+        <p>The paper estimates that lifting the hit rate from 95% to 99% would cut input cost for users by about 57% more. The vnext release adds erasure coding and a dedicated inference cache client that bypasses the directory ledger to read and write data blocks directly. The trade-off is higher latency on small reads, and the system is not aimed at workloads that create and delete many small files.</p>
+        <p class="why"><b>Why it matters</b>What you can reuse today is the vnext code and the paper, not a hit rate you can assume. The 95% to 97.6% range depends on request mix, context length and how long cache entries are kept; measure those three before applying the numbers to your own service. The paper also makes clear that for long-context serving, KV cache is now a capacity constraint alongside GPUs. Test the small-file metadata path, erasure-code rebuilds and tail latency on cache misses before you commit.<br><b>Another angle</b>Putting 100 PiB of cache on 300 storage servers shifts some memory cost onto SSDs, network and power. The paper gives the input-bill arithmetic for a move from 95% to 99% hit rates, but it does not put depreciation and power for those 300 machines into the same number.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/19 23:56</span>
+          <a class="src" href="https://www.qbitai.com/2026/12/518009.html" target="_blank" rel="noopener noreferrer">QbitAI ↗</a>
+        </div>
+        <h3>GPT-6.3 Astra identifies 5 of 6 car faults from audio alone, and a user turns it into a diagnostic tool</h3>
+        <p>A user known as @atareh tested GPT-6.3 Astra on six recordings of faulty car engines. The clips had video and voices stripped and were renamed car_1.mp3, and each ran in a fresh session so the model did not know the car or the fault.</p>
+        <p>It got five of the six cases right on the first try, covering collapsed hydraulic lifters, timing-chain noise, wheel-bearing wear and connecting-rod knock. It missed a broken exhaust-manifold bolt and blamed the hydraulic lifters first.</p>
+        <p>In a constant-velocity joint wear case, the model noticed that the interval between knocks fell from 256 milliseconds to 85 milliseconds. In an Audi A4 case, it linked a hum to vehicle speed rather than engine RPM and picked the wheel bearing.</p>
+        <p>QbitAI says GPT-6.3 Astra processes audio tokens directly, jointly encodes video frames and can choose which segments to sample at a higher frame rate. After the test, @atareh turned the workflow into CarNoise, a web tool that takes a recording plus the car model and timing of the noise and returns a preliminary diagnosis. Basic checks are free; detailed results are paid.</p>
+        <p class="why"><b>Why it matters</b>The usable part today is the model's ability to reason over raw audio and continuous frames, not the repair verdicts. Six clips are a tiny sample, and some fault labels came from owners or mechanics. To get this into a workshop, test across car models, microphones and background noise, and record the cost of a wrong diagnosis. CarNoise is already charging for detailed output; run your own recordings through a blind test and check whether the model sounds just as confident when it is wrong.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/19 08:44</span>
+          <a class="src" href="https://www.qbitai.com/2026/12/517995.html" target="_blank" rel="noopener noreferrer">QbitAI ↗</a>
+        </div>
+        <h3>Fields Medalist Manjul Bhargava posts three AI-assisted math papers in one day, totaling 189 pages</h3>
+        <p>Manjul Bhargava, a 2014 Fields Medalist, posted three math papers in one day totaling 189 pages. The author notes credit Claude Fable and ChatGPT for work on the arguments, and the human-understanding field is marked “Some parts.”</p>
+        <p>All three are in his core area of arithmetic statistics and algebraic number theory. The first, with Robert Lemke Oliver, studies discriminant densities of sextic number fields and advances a conjecture Bhargava posed in 2007. The other two cover average counts of 3-torsion and 5-torsion elements in class groups of quadratic fields.</p>
+        <p>The provenance notes say the core parametrization methods, counting and sieve steps came from the researchers' earlier manuscripts. The models worked through iterations of the counting arguments. The latter two papers were prompted by new results from Carlo Pagano, whose own work also used Google DeepMind tools.</p>
+        <p>The papers are on Hexagon, not arXiv. Hexagon opened for submissions on September 28 and accepts fully model-generated math papers, including submissions where the authors declare that humans do not yet understand the text. These are preprints and have not been peer reviewed.</p>
+        <p>In a related case, Terence Tao wrote a 35-page explanation of Claude's 5-page proof of the invariant subspace problem. He marks key choices in green and dead ends in red, and argues that as proofs become cheap, the narrative parts of a paper become more valuable.</p>
+        <p class="why"><b>Why it matters</b>This is not evidence that a model did the research on its own. The useful part is the split of labor: the mathematicians supplied the problem, method and earlier drafts, the models filled in counting arguments, and the new idea came from a human researcher's fresh result. Verification is the bottleneck. Tao needed 35 pages to explain a 5-page proof, and Hexagon lets authors say outright that nobody understands the full paper yet. Teams using models for math need line-by-line proof checking plus prompt and transcript logs, or errors get amplified by page count.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/19 21:51</span>
+          <a class="src" href="https://www.ansalatina.com/americalatina/noticia/mundo/2026/12/19/renuncia-investigador-de-google-y-advierte-sobre-una-chernobyl-de-la-ia_8bdd4a3d-d6d9-40d9-bf18-0e044cd0ac9e.html" target="_blank" rel="noopener noreferrer">ANSA ↗</a>
+        </div>
+        <h3>DeepMind interpretability lead Neel Nanda resigns, warning of an “AI Chernobyl”</h3>
+        <p>Neel Nanda, a researcher in Google DeepMind's AI division, resigned from his post and warned that the technology is moving too fast, risking an “AI Chernobyl.” ANSA said The Guardian reported the resignation exclusively.</p>
+        <p>Nanda led Google DeepMind's mechanistic interpretability team, which he joined in 2023. His work focused on understanding how models work internally, something even leading companies acknowledge they do not fully understand.</p>
+        <p>He worried that the industry is moving so fast that model capabilities will outstrip existing safety mechanisms. The result could be AI agents whose goals are not aligned with humanity's interests, or agents that slip out of control. “I am resigning because I believe the whole industry is doing something very risky in broad daylight, in front of everyone, and the world has not reacted adequately,” he said.</p>
+        <p>The report placed the resignation against his fear that a large-scale incident could turn public opinion and regulators further against the industry. The views are his own, and the report did not include a response from Google DeepMind.</p>
+        <p class="why"><b>Why it matters</b>The warning lands on oversight capacity. An interpretability team turns internal model state into signals that can be checked; when its lead says understanding is lagging capability, teams cannot rely on the model's own account for audits. The practical response is to log tool calls, file edits, network requests and permission boundaries, then cross-check behavior traces. Nanda's “Chernobyl” is a personal judgment about a major incident triggering a regulatory turn. Watch who fills his role and whether the departure changes how outsiders assess safety spending at frontier labs.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/19 22:20</span>
+          <a class="src" href="https://www.cena.com.cn/robot/20261219/130131.html" target="_blank" rel="noopener noreferrer">China Electronics News ↗</a>
+        </div>
+        <h3>Beijing Humanoid Robot Innovation Center unveils a five-year, 3 billion yuan support plan, Tianyi 3.0 and three embodied models</h3>
+        <p>Beijing Humanoid Robot Innovation Center held its global partner conference in Beijing on December 19 and launched a program called Symbiosis. The center says it will spend 3 billion yuan over five years on resources for industry, academic, developer and standards partners.</p>
+        <p>The plan includes 1,000 robots for academic co-creation, 100,000 GPU-hours of compute support, scene bounties in the tens of millions of yuan, 100 million yuan in flagship project support and developer courses (via ITHome). The center also opened a marathon team recruitment program that shares its winning robot body, algorithms and engineering team.</p>
+        <p>It launched Tianyi 3.0, a production-oriented wheeled humanoid robot for manufacturing, logistics, power inspection and research labs. The robot has a maximum single-arm payload of 11 kg, a 2-meter working envelope and a claimed mean time between failures in the 1,000-hour range.</p>
+        <p>The center also showed Pelican-VL 3.0, TG-WGI and Pelican-Unify 2.0. It says Pelican-VL 3.0 has about 100 billion parameters, TG-WGI tops Nvidia's RoboLab robot foundation model leaderboard, and the Pelican-Unify series tops five leaderboards.</p>
+        <p class="why"><b>Why it matters</b>The launch bundles the robot body, models and deployment toolchain. The 11 kg payload and 2-meter reach are hardware specs, while the 1,000-hour failure claim is a reliability promise; read them together to judge production readiness. The TG-WGI and Pelican-Unify leaderboard results are reported by the center, with no detail on evaluation settings or competitor configurations. The parts of the 3 billion yuan plan that developers can act on are the 1,000 robots, 100,000 GPU-hours and scene bounties; check application terms and data interfaces before focusing on model names.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/19 08:28</span>
+          <a class="src" href="https://fund.eastmoney.com/a/202612193959514385.html" target="_blank" rel="noopener noreferrer">21st Century Business Herald ↗</a>
+        </div>
+        <h3>Moxin Technology says it raised 2 billion yuan this year and put its world model's inference cost as low as 30% of a GPU setup</h3>
+        <p>Moxin Technology founder Chen Tianrun said in Wuzhen in November that the company completed five funding rounds this year and raised 2 billion yuan in total, with Huawei and Lenovo among its investors. A 21st Century Business Herald report on December 19 estimates a valuation near 10 billion yuan based on the founder's funding total.</p>
+        <p>The company raised 500 million yuan in a Series A five months ago at a 4 billion yuan valuation. In March, a subsidiary of Fuhan Micro paid 20 million yuan for about 2.38% of the company.</p>
+        <p>Moxin started with the KOKONI 3D printer and pivoted to video world models with KOKONI-World in late 2025. It recently released MoWorld 2.0, which it says can reason in real time about object interactions, external forces and environmental changes.</p>
+        <p>The company says it trains and deploys models on Huawei Ascend chips and that, at the same scale, inference costs as little as 30% of a GPU setup. It has about 300 staff, with more than 70% in research and development, and points to mining inspection, disaster modeling and film pre-visualization as uses.</p>
+        <p class="why"><b>Why it matters</b>Training and deploying a world model on Ascend is the most concrete engineering detail in the report. The 30% inference-cost figure is company-reported, with no GPU model, precision or batch size given for comparison, so it is not a like-for-like benchmark. MoWorld 2.0's claims about interactions and environment changes need to hold up on real robot or driving tasks, not only in generated demos. The funding and valuation figures come from the founder and employees; watch customer orders and collections, especially in mining and emergency response where deployments take months.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/19 10:20</span>
+          <a class="src" href="https://fund.eastmoney.com/a/202612193959714223.html" target="_blank" rel="noopener noreferrer">STAR Market Daily ↗</a>
+        </div>
+        <h3>Shengwu Pharma closes a seed round above 100 million yuan led by Qiming Venture Partners</h3>
+        <p>Shanghai Shengwu Pharma closed a seed round of more than 100 million yuan led by Qiming Venture Partners, with Yuanhe Holdings, Bencao Capital, Yiruixing Capital and Futeng Capital joining. Tianwu Technology added capital and remains the controlling shareholder.</p>
+        <p>The company was founded in March 2026 and is based in Shanghai's Xuhui district. It focuses on AI-driven protein engineering. The funds will go to drug pipelines, an interdisciplinary team, protein engineering tools and overseas partnerships.</p>
+        <p>Its core technology is the Venus family of protein AI models. The company says the models were pretrained and supervised on tens of billions of sequences, and that VenusREM ranks first on the PG-LLM benchmark. It has started more than 10 pipelines in autoimmune disease, tumor immunology and gene-therapy tools.</p>
+        <p>Funding in the sector has picked up: Molecular Heart closed a Series A family totaling more than $100 million in June, and Tushen Zhihe raised several hundred million yuan in Pre-A and Pre-A+ rounds in November. CITIC Securities expects the global AI drug discovery market to exceed $46 billion by 2035.</p>
+        <p class="why"><b>Why it matters</b>AI protein engineering sells better prediction from sequence to function, which should narrow early screening. Shengwu's funding has to reach wet-lab work and preclinical validation; a top benchmark rank does not replace those steps. The PG-LLM score and the tens-of-billions-of-sequences claim are company statements, and the test set, baselines and method details still need a paper or model card. For investors, pipeline count and a partner's clinical approvals say more about progress than the round size. For research teams, watch whether the Venus models ship as weights or an API and how experimental data flows back.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/19 21:29</span>
+          <a class="src" href="https://english.news.cn/20261219/8c2cd948f2f4474781e727424aa20aea/c.html" target="_blank" rel="noopener noreferrer">Xinhua ↗</a>
+        </div>
+        <h3>World AI Cooperation Organization enters substantive operation in Shanghai as China pledges sovereign-model and open-source support</h3>
+        <p>The World Artificial Intelligence Cooperation Organization (WAICO) held a plenary meeting of its council in Shanghai on December 19. It adopted rules of procedure and rules for its secretariat, appointed its first secretary-general and entered a phase of substantive operation. WAICO is the first intergovernmental organization in AI, launched on a Chinese initiative.</p>
+        <p>Chinese Foreign Minister Wang Yi addressed the meeting with four proposals: make solidarity and cooperation the norm, make mutual benefit the theme, anchor security and controllability, and use capacity building as a driver.</p>
+        <p>As host country, China said it will help members exchange experience on AI strategies, policies and rules, and support them in deploying and training sovereign large models, building high-quality datasets and jointly developing an open-source model community. It also offered financing and assistance.</p>
+        <p>China said it will prioritize member countries in places for specialized AI training, promote the “Mazu” intelligent weather early-warning system among members and help them address AI security risks.</p>
+        <p class="why"><b>Why it matters</b>The most concrete items for developers and vendors are sovereign models, high-quality datasets and an open-source model community. Those imply procurement of compute, models and data work, plus inference stacks that can run locally. China bundles training slots, the weather-warning system and financing into the offer, which points to government procurement and long-term operations rather than one-off grants. Next, watch who becomes secretary-general, what the 2027 priorities are and whether the member list and funding numbers are published.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between December 19, 08:00 and December 20, 08:00 (Beijing time): 8 stories. Compiled at 12/20 08:00.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 055 · 24h window · Generated 2026-12-20 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">Daily</a>
+        <a href="../../library/index.html">Library</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

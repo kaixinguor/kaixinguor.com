@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026 年 12 月 20 日</title>
+<meta name="description" content="2026-12-20 AI 日报第 055 期：DeepSeek 公开 3FS 论文，100 PiB 推理缓存、KV 命中率最高 97.6%；北京人形公布 5 年 30 亿元计划并发布天轶 3.0；DeepMind 可解释性负责人 Neel Nanda 辞职；菲尔兹奖得主 Bhargava 一天上传 3 篇 AI 辅助数学论文。">
+<meta property="og:title" content="AI 日报 · 2026 年 12 月 20 日">
+<meta property="og:description" content="2026-12-20 AI 日报第 055 期：DeepSeek 公开 3FS 论文，100 PiB 推理缓存、KV 命中率最高 97.6%；北京人形公布 5 年 30 亿元计划并发布天轶 3.0；DeepMind 可解释性负责人 Neel Nanda 辞职；菲尔兹奖得主 Bhargava 一天上传 3 篇 AI 辅助数学论文。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-20.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-19T08:00:00+08:00/2026-12-20T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-20.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-20.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-20-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "zh"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">跳到正文</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">日报</a>
+      <a href="../../library/index.html">书屋</a>
+      <a href="../../tools.html">工具</a>
+      <a href="../../wish.html">许愿</a>
+      <a class="lang-btn" href="2026-12-20-en.html" hreflang="en">EN</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI 日报</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">第 055 期</span>
+    </div>
+    <h1 class="date">2026 年 12 月 20 日<span class="weekday">SUN</span></h1>
+    <p class="deck">DeepSeek 公开 3FS 系统论文，100 PiB 推理缓存把 V4 系列一周平均 KV 命中率做到 95.0% 到 97.6%。北京人形机器人创新中心公布 5 年 30 亿元支持计划，发布天轶 3.0 和三款具身模型。DeepMind 可解释性负责人 Neel Nanda 辞职，警告行业加速可能引发「AI 切尔诺贝利」。今天还收录 GPT-6.3 Astra 语音诊断、Bhargava 的 AI 辅助数学论文、魔芯科技、生鹜医药和世界人工智能合作组织。</p>
+    <div class="metabar"><span class="pill">第 055 期</span>
+      <span class="dot"></span>
+      <span>窗口 12/19 08:00 – 12/20 08:00</span>
+      <span class="dot"></span>
+      <span>8 条</span>
+      <span class="dot"></span>
+      <span>阅读约 11 分钟</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="栏目">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>速览</a>
+        <a href="#models"><span class="n">01</span>模型与能力</a>
+        <a href="#products"><span class="n">02</span>产品与智能体</a>
+        <a href="#research"><span class="n">03</span>研究与安全</a>
+        <a href="#embodied"><span class="n">04</span>具身智能</a>
+        <a href="#capital"><span class="n">05</span>行业与资本</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>DeepSeek 公开 3FS 论文，100 PiB 推理缓存把 KV 命中率做到 95%–97.6%。</b>论文称多套集群合计存约 1 EiB 数据，每天处理超 100 万亿 Token；命中率从 95% 提到 99% 可为用户再省约 57% 输入成本。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>北京人形机器人创新中心公布 5 年 30 亿元计划，并发布天轶 3.0。</b>天轶 3.0 单臂最高负载 11 kg，全空间作业覆盖 2 米；同期发布 Pelican-VL 3.0、TG-WGI 和 Pelican-Unify 2.0。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>DeepMind 可解释性负责人 Neel Nanda 辞职，警告行业加速可能引发「AI 切尔诺贝利」。</b>他担心模型能力超出安全机制，出现目标与人类不一致的失控智能体。</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>模型与能力</h2>
+      <span class="cen">Models &amp; Capability</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/19 14:49</span>
+          <a class="src" href="https://www.ithome.com/1/044/502.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>DeepSeek 公开 3FS 论文，100 PiB 推理缓存把 KV 命中率做到 97.6%</h3>
+        <p>DeepSeek 12 月 18 日更新开源分布式文件系统 3FS，并把 GitHub 默认分支切到 vnext。12 月 19 日公开的 15 页系统论文首次给出训练与在线推理的存储规模。</p>
+        <p>论文称，多套 3FS 集群合计存约 1 EiB 数据，其中约 100 PiB 划给推理缓存。DeepSeek 每天处理的 Token 超过 100 万亿。</p>
+        <p>在线请求里超过 10% 的上下文长于 15 万 Token。缓存池由 300 台全闪存服务器组成，单日读带宽峰值 10.8 TiB/s，单请求中位读延迟 14.7 毫秒。</p>
+        <p>一周生产数据显示，V4-Flash 平均命中率 95.0%，V4-Pro 平均 97.6%。API 场景缓存至少保留 2.7 天，聊天场景至少 7.7 天。</p>
+        <p>论文测算，命中率从 95% 提到 99%，可为用户再省约 57% 输入成本。vnext 引入纠删码，并新增推理缓存客户端，绕开目录账本直接读写数据块。代价是小读写延迟变差，也不适合高频增删海量小文件。</p>
+        <p class="why"><b>看点</b>今天能复用的是 3FS vnext 的代码和论文，没法直接套用那组命中率。95% 到 97.6% 取决于请求分布、上下文长度和缓存留存时间；换到自己的业务，要先量清楚这三项。论文把推理成本拆到存储层，说明长上下文服务里 KV 缓存已经和 GPU 一样是容量约束。复测时看小文件元数据、纠删码重建和缓存未命中的尾延迟。<br><b>另一个视角</b>把 100 PiB 缓存放进 300 台存储服务器，等于把部分显存成本转成 SSD、网络和电费。命中率从 95% 到 99% 对应多少输入账单，论文给了测算；这 300 台机器的折旧和功耗没有算进同一个数字。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>产品与智能体</h2>
+      <span class="cen">Products &amp; Agents</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/19 23:56</span>
+          <a class="src" href="https://www.qbitai.com/2026/12/518009.html" target="_blank" rel="noopener noreferrer">量子位 ↗</a>
+        </div>
+        <h3>GPT-6.3 Astra 只听汽车异响答对 5 道故障题，网友把它做成诊断工具</h3>
+        <p>海外网友 @atareh 用 6 段汽车故障录像考 GPT-6.3 Astra。录像去掉画面和人声，只留声音，文件名改成 car_1.mp3。每段单独开新会话，模型事先不知道车型和故障。</p>
+        <p>6 道题里第一次就答对 5 道，覆盖液压挺柱塌陷、正时链条异响、车轮轴承磨损和连杆敲击。唯一答错的是排气歧管螺栓断裂，模型先怀疑液压挺柱。</p>
+        <p>以等速万向节磨损为例，模型注意到连续敲击声的间隔从 256 毫秒缩到 85 毫秒。另一道奥迪 A4 的题里，它根据嗡鸣随车速变化、与发动机转速关系弱，判断是车轮轴承。</p>
+        <p>量子位称，GPT-6.3 Astra 可以直接处理音频 Token，对视频多帧联合编码。模型还能自行决定哪些片段提高采样帧率。测试结束后，@atareh 把流程做成 CarNoise 网页工具。用户输入异响录音、车型和出现时机，就能拿到初步诊断；基础检测免费，详细结果付费。</p>
+        <p class="why"><b>看点</b>今天能拿来用的是模型直接听音频、看连续帧的能力，汽车维修结论还要往后放。6 段录音样本很小，部分故障标签来自车主或维修人员，答对 5 道只能说明方向值得试。要判断能否进维修流程，得看不同车型、麦克风和环境噪声下的复现率，以及错误诊断的代价。CarNoise 已经按付费工具在做；接入前先拿自己的录音跑一轮盲测，记录模型答错时会不会仍然给出确定语气。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>研究与安全</h2>
+      <span class="cen">Research &amp; Safety</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/19 08:44</span>
+          <a class="src" href="https://www.qbitai.com/2026/12/517995.html" target="_blank" rel="noopener noreferrer">量子位 ↗</a>
+        </div>
+        <h3>菲尔兹奖得主一天上传 3 篇 AI 辅助数学论文，合计 189 页</h3>
+        <p>2014 年菲尔兹奖得主 Manjul Bhargava 一天内上传 3 篇数学论文，合计 189 页。署名说明里写 Claude Fable 和 ChatGPT 参与了推导，人类理解程度一栏标注为「部分理解」。</p>
+        <p>三篇都在他熟悉的算术统计与代数数论领域。第一篇与 Robert Lemke Oliver 合作，研究六次数域的判别式密度。它推进了 Bhargava 在 2007 年提出的猜想。另两篇分别讨论二次数域类群中 3-挠和 5-挠元素的平均数量。</p>
+        <p>论文的溯源声明说，核心参数化方法、计数和筛法来自研究者此前的手稿。AI 参与的是多轮迭代中的计数论证；后两篇还受到 Carlo Pagano 新结果的启发。</p>
+        <p>这批论文发在 Hexagon，没有发在 arXiv。Hexagon 9 月 28 日开放投稿，接受完全由大模型生成的论文，也允许作者声明人类尚未理解全文。它们目前都是预印本，还没有经过同行评审。</p>
+        <p>同一时期，陶哲轩用一篇 35 页文章解释 Claude 对不变子空间问题的 5 页证明。他标出关键路径和走错的岔路，认为生成证明变便宜后，论文里的叙事部分会更值钱。</p>
+        <p class="why"><b>看点</b>这还不能证明模型能独立做研究。值得看的是分工。数学家给出问题、方法和已有手稿，模型补计数推导，新的灵感仍来自人类研究者。真正卡住的是验证和理解，陶哲轩花 35 页解释 5 页证明，Hexagon 允许作者直接标注「部分理解」。要把 AI 用在数学研究里，先得有能逐行检查证明、记录 prompt 和对话的工具链，否则错误会被页数放大。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/19 21:51</span>
+          <a class="src" href="https://www.ansalatina.com/americalatina/noticia/mundo/2026/12/19/renuncia-investigador-de-google-y-advierte-sobre-una-chernobyl-de-la-ia_8bdd4a3d-d6d9-40d9-bf18-0e044cd0ac9e.html" target="_blank" rel="noopener noreferrer">安莎社 ↗</a>
+        </div>
+        <h3>DeepMind 可解释性负责人 Neel Nanda 辞职，警告行业加速可能引发「AI 切尔诺贝利」</h3>
+        <p>Google DeepMind 人工智能部门研究员 Neel Nanda 辞去职务。他警告技术发展过快，可能引发一场「AI 切尔诺贝利」。安莎社称，《卫报》独家报道了这次辞职。</p>
+        <p>Nanda 是 Google DeepMind 可解释性团队负责人，2023 年加入公司。他的工作是理解模型内部如何运作，而包括头部公司在内的业内承认，对这一点仍未完全弄清。</p>
+        <p>他担心，行业推进速度太快，模型能力会超过现有安全机制。后果可能是智能体的目标和人类利益不一致，甚至出现失控的智能体。他在报道中说：「我辞职，是因为我认为整个行业正在光天化日之下做一件非常冒险的事，而世界还没有作出足够反应。」</p>
+        <p>报道把这次辞职放在一个背景下：他担心一场大规模事故会让公众和监管机构更强烈地反对这个行业。上述判断来自他个人，报道没有给出 Google DeepMind 的回应。</p>
+        <p class="why"><b>看点</b>这条人事变动对工程师的提醒落在监督能力上。可解释性团队负责的事，是把模型内部状态翻成可检查的信号。连负责人都说理解速度跟不上能力速度，团队就不能只靠模型自述来做审计。更实际的做法是把工具调用、文件改动、网络请求和权限边界都记进日志，用行为轨迹交叉验证。Nanda 说的「切尔诺贝利」是一次大事故导致监管转向的风险，属于个人判断。接下来看 DeepMind 如何补位。这轮辞职会不会改变外界对前沿实验室安全投入的评估，也要继续看。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>具身智能</h2>
+      <span class="cen">Embodied AI</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/19 22:20</span>
+          <a class="src" href="https://www.cena.com.cn/robot/20261219/130131.html" target="_blank" rel="noopener noreferrer">中国电子报 ↗</a>
+        </div>
+        <h3>北京人形公布 5 年 30 亿元支持计划，发布天轶 3.0 和三款具身模型</h3>
+        <p>北京人形机器人创新中心 12 月 19 日在北京举行全球伙伴大会，发布「共生计划」。该中心称未来 5 年投入 30 亿元资源，覆盖产业、学术、开发者和标准四类伙伴。</p>
+        <p>计划包括千台本体供学术共创和十万 GPU 小时算力支持。另有千万元级场景悬赏、亿元标杆项目扶持和开发者课程（据<a href="https://www.ithome.com/1/044/595.htm" target="_blank" rel="noopener noreferrer">IT之家</a>）。中心还启动马拉松联队招募，开放冠军本体、算法和团队支持。</p>
+        <p>现场发布量产级轮式人形机器人天轶 3.0。它面向工业制造、物流仓储、电力运检和科研实验。单臂最高负载 11 kg，全空间作业覆盖 2 米，平均无故障工作时间宣称达到千小时级。</p>
+        <p>同期发布 Pelican-VL 3.0、TG-WGI 和 Pelican-Unify 2.0 三项技术。中心称 Pelican-VL 3.0 参数规模在百 B 级。TG-WGI 登顶英伟达 RoboLab 机器人基础模型榜单，Pelican-Unify 系列在五个榜单登顶。</p>
+        <p class="why"><b>看点</b>这次发布把本体、模型和部署工具放在一起说。天轶 3.0 的 11 kg 负载和 2 米作业范围是硬件规格，千小时级无故障时间是可靠性承诺；两者要一起看，才能判断能否进产线。TG-WGI 和 Pelican-Unify 的榜单成绩由中心自己公布，评测配置和对手设置没有展开。30 亿元计划里能落地的是千台本体、十万 GPU 小时和场景悬赏；开发者现在可以先看申请条件和数据接口，再决定要不要押注模型。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/19 08:28</span>
+          <a class="src" href="https://fund.eastmoney.com/a/202612193959514385.html" target="_blank" rel="noopener noreferrer">21世纪经济报道 ↗</a>
+        </div>
+        <h3>魔芯科技称年内募资 20 亿元，世界模型推理成本最低为 GPU 方案三成</h3>
+        <p>魔芯科技创始人陈天润 11 月在乌镇说，公司今年完成 5 轮融资，共募集 20 亿元，投资方包括华为和联想。21 世纪经济报道 12 月 19 日报道，按创始人的融资总额推算，公司估值接近百亿元。</p>
+        <p>公司 5 个月前完成 5 亿元 A 轮，当时估值 40 亿元。今年 3 月，富瀚微子公司出资 2000 万元，拿到约 2.38% 股权。</p>
+        <p>魔芯原本卖 3D 打印机 KOKONI。2025 年底它转向视频世界模型 KOKONI-World，最近发布 MoWorld 2.0。它称新模型能对物体交互、外力和环境变化做实时推理。</p>
+        <p>公司说模型在华为昇腾芯片上训练和部署，同等规模下推理成本最低只有 GPU 方案的 30%。团队约 300 人，研发占七成以上；应用包括矿区巡检、灾后建模和影视预演。</p>
+        <p class="why"><b>看点</b>把世界模型放到昇腾上训练和部署，是这篇报道里最具体的工程信息。30% 的推理成本来自公司自报，没有给出对照的 GPU 型号、精度和批大小，不能直接当成同条件比较。MoWorld 2.0 讲的交互和环境变化，需要看它能否在真实机器人或自动驾驶任务里稳定复现，光有生成演示不够。融资与估值来自创始人和员工转述，下一步要看客户订单和回款，尤其是矿山、应急这些场景的交付周期。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>行业与资本</h2>
+      <span class="cen">Industry &amp; Capital</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/19 10:20</span>
+          <a class="src" href="https://fund.eastmoney.com/a/202612193959714223.html" target="_blank" rel="noopener noreferrer">科创板日报 ↗</a>
+        </div>
+        <h3>生鹜医药完成超亿元种子轮，启明创投领投</h3>
+        <p>上海生鹜医药完成超亿元人民币种子轮融资，由启明创投领投，元禾控股、本草资本、医睿星资本和孚腾资本跟投。天鹜科技追加投资，融资后仍是控股股东。</p>
+        <p>公司 2026 年 3 月成立，总部在上海徐汇，主打 AI 驱动的蛋白质工程。资金将用于推进创新药管线、扩充跨学科团队、提升 AI 蛋白质工程能力和拓展海外合作。</p>
+        <p>技术底座是 Venus 系列蛋白质 AI 模型。公司称用数百亿条序列做预训练和监督学习，VenusREM 模型在 PG-LLM 评测中排第一。团队已启动十余条管线，覆盖自身免疫、肿瘤免疫和基因治疗工具。</p>
+        <p>同赛道近期融资活跃。分子之心 6 月完成 A 轮系列融资，累计逾亿美元；途深智合 11 月完成数亿元 Pre-A 和 Pre-A+ 轮。中信建投预计全球 AI 制药市场 2035 年突破 460 亿美元。</p>
+        <p class="why"><b>看点</b>AI 蛋白质工程的卖点是把序列到功能的预测做得更准，再缩短早期筛选。生鹜医药拿到的钱要落到湿实验和临床前验证，模型榜单第一替代不了这些步骤。VenusREM 的 PG-LLM 成绩和数百亿条序列训练是公司说法，评测集、基线和方法细节还需要论文或模型卡。对投资人，管线数量和合作方的临床批件比融资额更能说明进度。对研发团队，接下来要看 Venus 系列是否开放权重或 API，以及湿实验数据怎么回流。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/19 21:29</span>
+          <a class="src" href="https://english.news.cn/20261219/8c2cd948f2f4474781e727424aa20aea/c.html" target="_blank" rel="noopener noreferrer">新华社 ↗</a>
+        </div>
+        <h3>世界人工智能合作组织在上海进入实体化运行，中国提出支持主权模型与开源社区</h3>
+        <p>世界人工智能合作组织（WAICO）理事会 12 月 19 日在上海举行全体会议。会议通过理事会议事规则和秘书处工作条例，并任命首任秘书长。组织由此进入实体化运行阶段。WAICO 是人工智能领域首个政府间国际组织。</p>
+        <p>中国外长王毅在会上提出四点主张。他提出把团结合作作为常态、把互利共赢作为主题、把安全可控作为底线、把能力建设作为动力。</p>
+        <p>作为东道国，中国表示将支持成员国交流 AI 发展战略、政策和法规。中国还表示将帮助成员国部署和训练主权大模型、建设高质量数据集，共同发展开源模型社区，并提供资金和援助。</p>
+        <p>中国还承诺在 AI 专项培训名额上优先照顾成员国。中国将推动「妈祖」智能气象预警方案在成员国的应用，并帮助应对 AI 安全风险。</p>
+        <p class="why"><b>看点</b>这份会议公报里对开发者和厂商最具体的是三件事：主权大模型、高质量数据集、开源模型社区。它们意味着成员国会采购算力、模型和数据集建设服务，也会需要可本地部署的推理栈。中国把培训名额、气象预警方案和资金援助打包进来，落点是政府采购和长期运维，并非一次性捐赠。接下来要看首任秘书长人选、2027 年优先事项和成员国名单如何落地，以及资金规模是否有公开数字。</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>本期收录 2026 年 12 月 19 日 08:00 至 12 月 20 日 08:00（北京时间）之间发布的报道，共 8 条。检索时间 12/20 08:00。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">AI Daily · Issue 055 · 24h window · Generated 2026-12-20 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>源泉混混，不舍昼夜，盈科而后进，放乎四海。<span class="foot-src">——《孟子·离娄下》</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">日报</a>
+        <a href="../../library/index.html">书屋</a>
+        <a href="../../tools.html">工具</a>
+        <a href="../../wish.html">许愿</a>
+        <a href="../../privacy.html">隐私</a>
+        <a href="../../feed.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI 日报 · 每天更新<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>
