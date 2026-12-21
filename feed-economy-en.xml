@@ -6,7 +6,14 @@
     <description>An economy daily: central banks, growth and the companies that book the profit.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-economy-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 20 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Economic Daily · December 21, 2026</title>
+      <link>https://kaixinguor.com/daily-economy/web/2026-12-21-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-21-en.html</guid>
+      <pubDate>Mon, 21 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Beijing has set hard deadlines for its debt cleanup: hidden local-government debt must be cleared by the end of 2028, and financing platforms must exit by June 2027. The commerce ministry put domestic demand and jobs first for 2027, while the securities regulator moved to fine a fraudulent acquisition RMB 390 million. In industry, Visionox lit a RMB 55 billion AMOLED line in Hefei, and Cambridge Technology cut the fixed cash portion of a RMB 1.52 billion chip deal. Han Wenxiu sets 2028 deadline to clear hidden local-government debt</description>
+    </item>
     <item>
       <title>Economic Daily · December 20, 2026</title>
       <link>https://kaixinguor.com/daily-economy/web/2026-12-20-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-02-en.html</guid>
       <pubDate>Wed, 02 Dec 2026 01:00:00 GMT</pubDate>
       <description>Euro-area inflation fell to 3.7% in November from 4.0%, the first drop in five months, with core at 2.4%, Eurostat’s flash estimate showed. The People’s Bank of China injected 1.397 trillion yuan of overnight funds, a net 313.5 billion yuan. U.S. manufacturing PMI was 55.4 in November, with employment at 54.2. Japanese capital spending rose 5.4% in the third quarter. Warren Buffett died on December 1 at 96. Euro-area inflation falls to 3.7% as energy costs retreat</description>
-    </item>
-    <item>
-      <title>Economic Daily · December 1, 2026</title>
-      <link>https://kaixinguor.com/daily-economy/web/2026-12-01-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-01-en.html</guid>
-      <pubDate>Tue, 01 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Bank of Japan Governor Kazuo Ueda said on November 30 that the 1.25% policy rate still sits below 2.0–2.5% core inflation, leaving another hike for the December 17–18 meeting to decide. The ECB put the gap between 4.0% headline and 2.6% core inflation down to energy. Korea’s November exports doubled to a record $121.64bn, with chips at 51.8% of the total. China’s manufacturing PMI was 49.4 as production returned to expansion but factory-gate prices fell to 46.3. Ueda keeps the BOJ on a hiking path, with the policy rate at 1.25%</description>
     </item>
   </channel>
 </rss>
