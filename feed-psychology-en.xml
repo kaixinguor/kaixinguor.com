@@ -6,7 +6,14 @@
     <description>A psychology daily: social and behavioural science, clinical care and the technology of the mind.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-psychology-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 20 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Psychology Daily · December 21, 2026</title>
+      <link>https://kaixinguor.com/daily-psychology/web/2026-12-21-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-12-21-en.html</guid>
+      <pubDate>Mon, 21 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Among 3,991 U.S. adults with at least three chronic conditions, 62.97% had a low current depressive symptom burden. Not smoking, recommended activity, 7–9 hours of sleep and food security were each linked to a prevalence 4.90 to 12.47 percentage points higher. The data are cross-sectional, so order is unknown. Guangzhou opened a municipal psychological health center with nearly 100 psychotherapists; the Lingxi lab open-sourced a mental-health AI model and a dataset of nearly 5,000 psychiatric visits, with clinical validation still missing. In 3,991 U.S. adults with high multimorbidity, 62.97% had a low depressive symptom burden</description>
+    </item>
     <item>
       <title>Psychology Daily · December 20, 2026</title>
       <link>https://kaixinguor.com/daily-psychology/web/2026-12-20-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-12-02-en.html</guid>
       <pubDate>Wed, 02 Dec 2026 01:00:00 GMT</pubDate>
       <description>Across 64 reports and 60 study clusters, performance anxiety tracks how musicians rate themselves; observers barely see the difference. Among 158 parents of autistic children in Istanbul, affiliate stigma goes with lower life satisfaction. In a Norwegian clinic, 289 patients tied negative experiences to unmet expectations more than to worsening symptoms. Fifty-nine burned-out workers finished nine ACT group sessions, with effects of 0.62 to 0.87 and no control arm. And 3,268 Talkspace clinicians generated nearly 80,000 AI session summaries; 87% were satisfied, while client outcomes were absent. Across 64 reports and 60 clusters, performance anxiety tracks musicians&#39; self-ratings, while observers barely see it</description>
-    </item>
-    <item>
-      <title>Psychology Daily · December 1, 2026</title>
-      <link>https://kaixinguor.com/daily-psychology/web/2026-12-01-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-12-01-en.html</guid>
-      <pubDate>Tue, 01 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Thirty studies covering 14,168 asylum seekers put pooled PTSD prevalence in camps at 68.2%, with a confidence interval that runs from 24.6% to 99.3%. In 36.3 million English primary-care records, personality disorder diagnoses were almost five times more common in 2021 than in 2007, and 40.8% of patients had a prior adult self-harm record. Loneliness turns into extra GP visits only under one type of health system. Zhejiang has a psychological clinic in every county. A 61-sample meta-analysis gives digital mindfulness an average effect of 0.34 SD, with a prediction interval that crosses zero. Each story asks who the number lands on, and how far it travels. In 30 studies and 14,168 asylum seekers, pooled PTSD prevalence in camps reaches 68.2%</description>
     </item>
   </channel>
 </rss>
