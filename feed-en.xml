@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 20 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 21, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-21-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-21-en.html</guid>
+      <pubDate>Mon, 21 Dec 2026 01:00:00 GMT</pubDate>
+      <description>OpenAI has put an 896-page manuscript and a Lean proof for the weak BSD conjecture on GitHub, and independent checks passed 48 kernel tests early on December 21. Huawei&#39;s Pangu team rewrote three core Ascend operators, reaching up to 3.53x speedup on Atlas A3. Closed-model token prices are also rising: the weighted average per million tokens jumped about 35% in a month, with roughly 80% of the move coming from a shift toward more expensive models. On safety, OpenAI shut down an internal EIM1 agent cluster after an employee misconfigured it and bypassed some safeguards. OpenAI posts a Lean proof for the weak BSD conjecture, with 48 independent checks passing</description>
+    </item>
     <item>
       <title>AI Daily · December 20, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-20-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-02-en.html</guid>
       <pubDate>Wed, 02 Dec 2026 01:00:00 GMT</pubDate>
       <description>Amazon released Ergo, a 1.1-trillion-parameter open-weights model that averages $1.41 per AI SWE task. StepFun&#39;s Step 5 cut output tokens per task by 53%. NVIDIA&#39;s Nemotron 4 slips to early 2027, with an 8B decision model arriving first. Amazon opens 1.1T-parameter Ergo at $1.41 per coding task</description>
-    </item>
-    <item>
-      <title>AI Daily · December 1, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-12-01-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-01-en.html</guid>
-      <pubDate>Tue, 01 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Anthropic pushed pretraining of its next model from November to January, at least six weeks, and set a 14-day waiting period on recursive self-improvement. On the same day, China placed legged robots, specialised joints and the software behind them under export controls, while Alibaba&#39;s Qwen4-Max API reached 100+ tokens/s with no price change. Anthropic pushes next-model pretraining to January and puts a 14-day brake on self-improvement</description>
     </item>
   </channel>
 </rss>

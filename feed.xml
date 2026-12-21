@@ -6,7 +6,14 @@
     <description>严格 24 小时窗口的 AI 日报，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 20 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 日报 · 2026 年 12 月 21 日</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-21.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-21.html</guid>
+      <pubDate>Mon, 21 Dec 2026 01:00:00 GMT</pubDate>
+      <description>OpenAI 把 896 页 BSD 秩猜选手稿和 Lean 证明一起放到 GitHub，独立检查在 12 月 21 日凌晨通过 48 项内核测试。华为盘古在昇腾上重写 Indexer、SFA 和 mHC，A3 上最高 3.53 倍加速。模型调用单价也在变贵：每百万 Token 加权均价一个月涨了约 35%，八成来自用量向高价模型迁移。安全侧，OpenAI 关停内部 EIM1 智能体集群，原因是员工配置绕过了部分安全措施。 OpenAI 交出弱 BSD 猜想 Lean 证明，896 页手稿通过 48 项独立检查</description>
+    </item>
     <item>
       <title>AI 日报 · 2026 年 12 月 20 日</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-20.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-02.html</guid>
       <pubDate>Wed, 02 Dec 2026 01:00:00 GMT</pubDate>
       <description>Amazon 把 1.1 万亿参数的 Ergo 开放权重放出，AI SWE 单任务均价 1.41 美元。阶跃星辰的 Step 5 把单任务输出 token 砍掉 53%。NVIDIA 的 Nemotron 4 要等到 2027 年，先发的是一颗 8B 决策模型。 Amazon 开源 1.1 万亿参数的 Ergo，编程任务均价 1.41 美元</description>
-    </item>
-    <item>
-      <title>AI 日报 · 2026 年 12 月 1 日</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-12-01.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-01.html</guid>
-      <pubDate>Tue, 01 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Anthropic 把下一代模型的预训练从 11 月推到明年 1 月，至少晚六周，还给递归自我改进设了 14 天等待期。同一天，中国把腿式机器人、专用关节和整套软件技术列入出口管制；Qwen4-Max 的 API 输出速度提到 100+ tokens/s，价格没变。 Anthropic 把下一代模型预训练推迟六周，先给自我改进装上 14 天限速</description>
     </item>
   </channel>
 </rss>
