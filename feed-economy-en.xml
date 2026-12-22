@@ -6,7 +6,14 @@
     <description>An economy daily: central banks, growth and the companies that book the profit.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-economy-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 21 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Economic Daily · December 22, 2026</title>
+      <link>https://kaixinguor.com/daily-economy/web/2026-12-22-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-22-en.html</guid>
+      <pubDate>Tue, 22 Dec 2026 01:00:00 GMT</pubDate>
+      <description>China&#39;s LPR stays at 3.0% and 3.5% for a 19th month as bank margins sit at 1.41% and the PBOC&#39;s next move is pushed into 2027. The World Bank lifts 2026 growth to 4.5% but sees 4.3% in 2027. Dahua&#39;s unit wins a RMB 3.694 billion China Mobile AI supernode order, and the PBOC will sell RMB 60 billion of bills in Hong Kong. China leaves LPR at 3.0% and 3.5% for a 19th straight month</description>
+    </item>
     <item>
       <title>Economic Daily · December 21, 2026</title>
       <link>https://kaixinguor.com/daily-economy/web/2026-12-21-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-03-en.html</guid>
       <pubDate>Thu, 03 Dec 2026 01:00:00 GMT</pubDate>
       <description>The U.S. 10-year Treasury yield returned to 5.06% on December 1 as swaps priced at least three hikes by the end of 2027. The People’s Bank of China drained a net 200 billion yuan through MLF in November and filled the gap with structural tools and bond purchases. Euro-area unemployment rose to 6.6%, and U.S. private payrolls added 76,000 jobs. Salesforce revenue rose 13% while free cash flow fell 33%; European power prices returned to 2022 highs, and Brent settled at $95.33. Ten-year Treasury yield climbs back to 5.06% as swaps price three hikes</description>
-    </item>
-    <item>
-      <title>Economic Daily · December 2, 2026</title>
-      <link>https://kaixinguor.com/daily-economy/web/2026-12-02-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-02-en.html</guid>
-      <pubDate>Wed, 02 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Euro-area inflation fell to 3.7% in November from 4.0%, the first drop in five months, with core at 2.4%, Eurostat’s flash estimate showed. The People’s Bank of China injected 1.397 trillion yuan of overnight funds, a net 313.5 billion yuan. U.S. manufacturing PMI was 55.4 in November, with employment at 54.2. Japanese capital spending rose 5.4% in the third quarter. Warren Buffett died on December 1 at 96. Euro-area inflation falls to 3.7% as energy costs retreat</description>
     </item>
   </channel>
 </rss>
