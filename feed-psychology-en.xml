@@ -6,7 +6,14 @@
     <description>A psychology daily: social and behavioural science, clinical care and the technology of the mind.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-psychology-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 21 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Psychology Daily · December 22, 2026</title>
+      <link>https://kaixinguor.com/daily-psychology/web/2026-12-22-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-12-22-en.html</guid>
+      <pubDate>Tue, 22 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Across 352,556 people in 58 countries, loneliness was consistently linked to worse self-rated mental and physical health, while the link with living alone varied by culture. Meta&#39;s $16.8 billion teen mental health settlement is moving into state spending, and only 8 of 47 states pledged in the deal to spend on teen programmes. Clinically, Mount Sinai built an experimental mRNA therapy around a rare GRIA3 mutation linked to schizophrenia, with mouse data only, and a UK survey found 6-point lower satisfaction among 1,009 service users with a personality disorder diagnosis. On the technology side, three LLMs crossed safety boundaries in more than 87% of 300 multi-turn therapy dialogues, and the FDA approved the first generic esketamine nasal spray. Loneliness is linked to worse health in 58 nations; living alone varies by culture</description>
+    </item>
     <item>
       <title>Psychology Daily · December 21, 2026</title>
       <link>https://kaixinguor.com/daily-psychology/web/2026-12-21-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-12-03-en.html</guid>
       <pubDate>Thu, 03 Dec 2026 01:00:00 GMT</pubDate>
       <description>Among 8,427 older Chinese adults, the offline-only 26.5% was the only group with elevated depressive symptoms. In 130 depressed inpatients, pharmacogenetic testing did not separate 28-day response rates; patients with one or no prior drug trial moved favourably, but p=0.35. Sixty-six women after pregnancy loss finished four weeks of online mindfulness, with grief scores falling 14.81 points more than usual care. And a brain-connectivity classifier reached 77.2% accuracy across seven sites, where patients were only 32.9% of the sample. Among 8,427 older Chinese adults, the offline-only group was the only one with elevated depressive symptoms</description>
-    </item>
-    <item>
-      <title>Psychology Daily · December 2, 2026</title>
-      <link>https://kaixinguor.com/daily-psychology/web/2026-12-02-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-12-02-en.html</guid>
-      <pubDate>Wed, 02 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Across 64 reports and 60 study clusters, performance anxiety tracks how musicians rate themselves; observers barely see the difference. Among 158 parents of autistic children in Istanbul, affiliate stigma goes with lower life satisfaction. In a Norwegian clinic, 289 patients tied negative experiences to unmet expectations more than to worsening symptoms. Fifty-nine burned-out workers finished nine ACT group sessions, with effects of 0.62 to 0.87 and no control arm. And 3,268 Talkspace clinicians generated nearly 80,000 AI session summaries; 87% were satisfied, while client outcomes were absent. Across 64 reports and 60 clusters, performance anxiety tracks musicians&#39; self-ratings, while observers barely see it</description>
     </item>
   </channel>
 </rss>
