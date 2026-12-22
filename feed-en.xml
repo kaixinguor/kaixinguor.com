@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 21 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 22, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-22-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-22-en.html</guid>
+      <pubDate>Tue, 22 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Anthropic released Claude Opus 5.6 and Sonnet 5.6 at unchanged API prices, made Sonnet 5.6 the free-plan default and reported 57.6% on FrontierCode 2.0 Main. OpenAI opened its Voyager program to invited enterprises, with GPT-Ada designing a 64-bit RISC-V CPU core from scratch and cutting a $100 million inference hardware bill to as little as $28 million. On the capital side, Zhongke Diwuji closed A3 and Pre-B rounds to become a unicorn, while DeepSeek V4.1-Flash reached 110 trillion tokens on OpenRouter last week. On safety, Anthropic published the second version of Claude&#39;s constitution with new rules for multi-agent work and autonomy. Anthropic ships Opus 5.6 and Sonnet 5.6, with Sonnet 5.6 as the new free default</description>
+    </item>
     <item>
       <title>AI Daily · December 21, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-21-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-03-en.html</guid>
       <pubDate>Thu, 03 Dec 2026 01:00:00 GMT</pubDate>
       <description>Google cut Gemini 4 Live&#39;s first-audio latency to 0.39 seconds and pushed live translation under two seconds. Z.ai&#39;s GLM-5.4 opened an API on Volcano Engine with a 1M-token context and a 200 tokens/s claim. Claude can now run inside a customer&#39;s own data center, OpenAI put Dots on ChatGPT Plus, and Qoder launched a 24/7 team of coding agents. Google cuts Gemini 4 Live&#39;s first-audio latency to 0.39 seconds</description>
-    </item>
-    <item>
-      <title>AI Daily · December 2, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-12-02-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-02-en.html</guid>
-      <pubDate>Wed, 02 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Amazon released Ergo, a 1.1-trillion-parameter open-weights model that averages $1.41 per AI SWE task. StepFun&#39;s Step 5 cut output tokens per task by 53%. NVIDIA&#39;s Nemotron 4 slips to early 2027, with an 8B decision model arriving first. Amazon opens 1.1T-parameter Ergo at $1.41 per coding task</description>
     </item>
   </channel>
 </rss>

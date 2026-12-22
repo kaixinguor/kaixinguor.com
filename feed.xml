@@ -6,7 +6,14 @@
     <description>严格 24 小时窗口的 AI 日报，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 21 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 日报 · 2026 年 12 月 22 日</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-22.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-22.html</guid>
+      <pubDate>Tue, 22 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Anthropic 把 Opus 5.6 和 Sonnet 5.6 按原价放出，Sonnet 5.6 直接成为免费版默认模型，FrontierCode 2.0 Main 拿到 57.6%。OpenAI 同一天通过 Voyager 计划让受邀企业用上 GPT-Ada，后者从零设计了 64 位 RISC-V CPU 核心，并把 1 亿美元推理硬件账单压到最低 2800 万美元。产业侧，中科第五纪完成 A3 和 Pre-B 两轮融资进入独角兽行列，DeepSeek V4.1-Flash 在 OpenRouter 上周调用量达到 110 万亿 Token。安全侧，Anthropic 发布第二版 Claude 行为准则，补上多智能体协作和自主边界。 Anthropic 发布 Opus 5.6 和 Sonnet 5.6，Sonnet 5.6 成为免费版默认</description>
+    </item>
     <item>
       <title>AI 日报 · 2026 年 12 月 21 日</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-21.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-03.html</guid>
       <pubDate>Thu, 03 Dec 2026 01:00:00 GMT</pubDate>
       <description>Google 把 Gemini 4 Live 的首字音频延迟压到 0.39 秒，实时翻译的等待降到 2 秒以内。智谱的 GLM-5.4 在火山方舟开出 API，1M 上下文下标称 200 tokens/s。同一天，Claude 第一次能跑进客户自己的机房，OpenAI 把 Dots 推到 Plus，Qoder 把多个 coding agent 串成 24 小时在线的团队。 Google 把语音首字延迟压到 0.39 秒，Gemini 4 Live 还能主动看画面</description>
-    </item>
-    <item>
-      <title>AI 日报 · 2026 年 12 月 2 日</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-12-02.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-02.html</guid>
-      <pubDate>Wed, 02 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Amazon 把 1.1 万亿参数的 Ergo 开放权重放出，AI SWE 单任务均价 1.41 美元。阶跃星辰的 Step 5 把单任务输出 token 砍掉 53%。NVIDIA 的 Nemotron 4 要等到 2027 年，先发的是一颗 8B 决策模型。 Amazon 开源 1.1 万亿参数的 Ergo，编程任务均价 1.41 美元</description>
     </item>
   </channel>
 </rss>

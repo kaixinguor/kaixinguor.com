@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · December 22, 2026</title>
+<meta name="description" content="AI Daily Issue 057, December 22, 2026: Anthropic ships Opus 5.6 and Sonnet 5.6 with Sonnet 5.6 as the free-plan default; OpenAI opens Voyager to invited enterprises with GPT-Ada designing a 64-bit RISC-V CPU core from scratch; DeepSeek V4.1-Flash reaches 110 trillion tokens on OpenRouter in its first week; Anthropic publishes a second Claude constitution with new multi-agent rules.">
+<meta property="og:title" content="AI Daily · December 22, 2026">
+<meta property="og:description" content="AI Daily Issue 057, December 22, 2026: Anthropic ships Opus 5.6 and Sonnet 5.6 with Sonnet 5.6 as the free-plan default; OpenAI opens Voyager to invited enterprises with GPT-Ada designing a 64-bit RISC-V CPU core from scratch; DeepSeek V4.1-Flash reaches 110 trillion tokens on OpenRouter in its first week; Anthropic publishes a second Claude constitution with new multi-agent rules.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-22-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-21T08:02:00+08:00/2026-12-22T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-22-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-22.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-22-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">Daily</a>
+      <a href="../../library/index.html">Library</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2026-12-22.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 057</span>
+    </div>
+    <h1 class="date">December 22, 2026<span class="weekday">TUE</span></h1>
+    <p class="deck">Anthropic released Claude Opus 5.6 and Sonnet 5.6 at unchanged API prices, made Sonnet 5.6 the free-plan default and reported 57.6% on FrontierCode 2.0 Main. OpenAI opened its Voyager program to invited enterprises, with GPT-Ada designing a 64-bit RISC-V CPU core from scratch and cutting a $100 million inference hardware bill to as little as $28 million. On the capital side, Zhongke Diwuji closed A3 and Pre-B rounds to become a unicorn, while DeepSeek V4.1-Flash reached 110 trillion tokens on OpenRouter last week. On safety, Anthropic published the second version of Claude&#39;s constitution with new rules for multi-agent work and autonomy.</p>
+    <div class="metabar"><span class="pill">Issue 057</span>
+      <span class="dot"></span>
+      <span>Window Dec 21, 08:02 – Dec 22, 08:00</span>
+      <span class="dot"></span>
+      <span>9 stories</span>
+      <span class="dot"></span>
+      <span>12 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#models"><span class="n">01</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">02</span>Products &amp; Agents</a>
+        <a href="#research"><span class="n">03</span>Research &amp; Safety</a>
+        <a href="#embodied"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>Anthropic made Sonnet 5.6 the free-plan default and put Opus 5.6 ahead of GPT-6.3 Astra on coding tests.</b>Both models keep the previous API prices. Opus 5.6 scored 57.6% on FrontierCode 2.0 Main and Sonnet 5.6 scored 52.1%, alongside a beta of 3D Builds.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>DeepSeek V4.1-Flash reached 110 trillion tokens on OpenRouter last week.</b>OpenRouter logged 308 trillion tokens globally, up 23.2% from the prior week. On SemiAnalysis&#39;s GDPx benchmark, V4.1-Flash-1214 cost about $1.32 per task against $19.83 for Kimi K3.1 Pro.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>Anthropic published a second Claude constitution with new multi-agent rules.</b>The document says Claude cannot treat a sub-agent&#39;s relayed approval as authorization, must refuse and report instructions that evade oversight, and should not engage in unauthorized external whistleblowing.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/22 04:43</span>
+          <a class="src" href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener noreferrer">Anthropic ↗</a>
+        </div>
+        <h3>Anthropic ships Opus 5.6 and Sonnet 5.6, with Sonnet 5.6 as the new free default</h3>
+        <p>Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 at the same API prices as the previous generation. Sonnet 5.6 replaces Sonnet 5.5 as the default model on the free claude.ai plan.</p>
+        <p>On Anthropic&#39;s own FrontierCode 2.0 Main agentic coding test, Opus 5.6 scored 57.6%, 10.3 percentage points above Opus 5.5 and ahead of GPT-6.3 Astra at 44.1%. Sonnet 5.6 scored 52.1%.</p>
+        <p>Vision and spatial reasoning are the focus of this release: BenchCAD 2.1 with tools rose from 65.3% to 91.4%. Anthropic also launched Claude 3D Builds in beta, with imports for STEP, STL, 3MF and OBJ; STEP files are capped at 400 MB.</p>
+        <p>Anthropic said it held back the general release of Opus 5.6 to strengthen safeguards. New and tighter limits cover biology, cybersecurity, cryptography and a narrow slice of AI research. Opus 5.6 has a dedicated mechanism that limits help with LLM pretraining research; everyday coding and fine-tuning are not covered.</p>
+        <p>According to <a href="https://www.163.com/dy/article/LENPTKBS05198NMR.html" target="_blank" rel="noopener noreferrer">Wallstreetcn</a>, Opus 5.6 is priced at $4 per million input tokens and $20 per million output tokens, while Sonnet 5.6 is $2 and $10. At default settings in Claude Code, Sonnet 5.6 pulls more tools into context and costs about 10% more per task than Sonnet 5.5; Anthropic suggests lowering the effort level for cost-sensitive work. Eligible paid plans get up to 2x usage limits from December 21 to January 3.</p>
+        <p class="why"><b>Why it matters</b>Sonnet 5.6 is now the free-plan default, so near-frontier capability is available on claude.ai today at unchanged API prices. Budget by task, not by token: Anthropic says Sonnet 5.6 costs about 10% more in Claude Code at default settings because it calls more tools, and lowering effort brings the cost back down. Re-run FrontierCode 2.0, Terminal-Bench 4.1 and BenchCAD 2.1 first, then check 3D Builds exports: STEP keeps geometry but not modeling history. The new pretraining safeguards will block some legitimate research requests, so enterprises should check which uses fall back to earlier models. The economics angle: list prices did not move and holiday limits are doubled, but longer tasks will raise metered spending through extra tool calls.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/21 22:59</span>
+          <a class="src" href="https://openai.com/index/voyager/" target="_blank" rel="noopener noreferrer">OpenAI ↗</a>
+        </div>
+        <h3>OpenAI opens Voyager, with GPT-Ada designing a 64-bit RISC-V CPU core from scratch</h3>
+        <p>OpenAI launched Voyager, an invitation-only program that gives a small set of companies and research groups access to models that are not yet public. GPT-Ada, the first model in the program, is available to partners including AMD and does not appear in the public ChatGPT product. <a href="https://www.163.com/dy/article/LEN66F3D05198CJN.html" target="_blank" rel="noopener noreferrer">Cailian Press</a> reported that Mazda, Epic Games, Shopify and Datadog are also in the first group.</p>
+        <p>OpenAI gave GPT-Ada a written specification and asked it to design a 64-bit RISC-V CPU core from scratch, beating an out-of-order reference core within a fixed area budget. The company says that at maximum reasoning effort, 90% of designs met all three criteria, booted Linux in simulation and passed a memory test, with estimated throughput 5.0x the reference core.</p>
+        <p>Beyond chips, OpenAI had GPT-Ada rewrite GPU kernels and coordinate a team of agents running experiments in parallel. A SemiAnalysis-validated estimate says its software could cut a $100 million hardware bill to as little as $28 million for the same traffic, a reduction of up to 72%.</p>
+        <p>Other cases: a candidate model cut the simulated drag of Mazda&#39;s CX-5 by 9.3%; Epic Games used GPT-Ada to generate tens of thousands of game assets; OpenAI says physicists used it to advance two preprints on accelerated cosmic expansion in M-theory and real-time simulation of Standard Model particles. Neither preprint has been peer reviewed.</p>
+        <p>The <a href="https://deploymentsafety.openai.com/gpt-ada/overview" target="_blank" rel="noopener noreferrer">system card</a> says GPT-Ada is offered in a limited, invitation-only preview. Enterprises must pass eligibility and geographic checks and accept preview terms stricter than OpenAI&#39;s usage policies. OpenAI does not plan a broad release yet and says it will bring some capabilities into other public models.</p>
+        <p class="why"><b>Why it matters</b>Only invited enterprises can use GPT-Ada today; ordinary developers and ChatGPT users get neither weights nor an API. What you can reuse is the evaluation chain OpenAI published: a 64-bit RISC-V design has to choose its own microarchitecture, write RTL and pass EDA tools plus the Spike reference simulator, and the inference cost estimate was validated by SemiAnalysis. Before assuming it fits your workflow, check whether it can plug into your simulators and signoff tools, and how many attempts the 90% pass rate averages. Next, watch whether Voyager publishes pricing and revenue-sharing terms, and whether the invite list expands to more chip companies.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/22 00:59</span>
+          <a class="src" href="https://www.163.com/dy/article/LEND28FR05198CJN.html" target="_blank" rel="noopener noreferrer">Cailian Press ↗</a>
+        </div>
+        <h3>Amazon opens its catalog to Instinct, while ChatGPT and Muse remain blocked</h3>
+        <p>Amazon said on December 21 that it will let Instinct, an AI startup, help US users shop on its marketplace through its personal assistant. Instinct becomes the first third-party AI assistant allowed into Amazon&#39;s shopping service.</p>
+        <p>The assistant will connect to Amazon&#39;s own Alexa for Shopping and call its shopping functions. Users still complete the purchase on Amazon, and ads appear on both platforms. The two companies did not disclose financial terms.</p>
+        <p>Instinct was founded in 2025 and began as an assistant inside Apple&#39;s iMessage; it launched a standalone mobile app this month. A September round backed by Sequoia Capital and Coatue valued it at $10 billion. Access is still invitation-only, and users can let it read email and calendars.</p>
+        <p>Amazon had blocked OpenAI&#39;s ChatGPT, Meta&#39;s Muse and Google&#39;s shopping assistants. According to <a href="https://www.163.com/dy/article/LENPTE4D05198NMR.html" target="_blank" rel="noopener noreferrer">Wallstreetcn</a>, CIRP estimates that about 206 million people in the US used Prime as of the third quarter, including family members on shared accounts. US digital advertising is expected to exceed $300 billion this year.</p>
+        <p class="why"><b>Why it matters</b>Amazon picked invitation-only Instinct instead of the larger ChatGPT or Muse, which suggests it wants to test the interface and ad display on a small user base first. For engineers, the transaction chain is split: discovery happens in Instinct, checkout and ads stay on Amazon, and the third party gets search and recommendation results, not ordering rights. Only Instinct can connect today; other assistants still cannot read the catalog. Next, watch whether Instinct&#39;s prices and stock match the Amazon page, whether Amazon gives the same interface to more third parties, and how ads are labeled inside AI assistant answers.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/21 22:16</span>
+          <a class="src" href="https://www.163.com/dy/article/LEN3NVC5051180F7.html" target="_blank" rel="noopener noreferrer">Zhidx ↗</a>
+        </div>
+        <h3>Meituan upgrades its Xiaomei assistant with an AI wallet and live voice calls</h3>
+        <p>Meituan upgraded its AI assistant Xiaomei, moving it to a Personal Agent architecture with persistent memory, proactive sensing, live voice calls, an AI wallet, scheduled tasks and parallel threads. Xiaomei opened an invite-only test in September 2025 and can order food, book hotels and plan schedules from a single prompt.</p>
+        <p>In Zhidx&#39;s test, Xiaomei produced a light menu after being told the user had just had root canal treatment and ordered the ingredients through Xiaoxiang Supermarket. On a phone call, it identified the user&#39;s location, remembered preferences such as no cilantro and added them to the order notes.</p>
+        <p>The AI wallet has a 500 yuan balance cap and can be bound to at most three devices. Users can top it up from a bank card linked to Meituan or from their Meituan balance, and can move funds back to the balance. Saying “pay with the AI wallet” completes payment without re-entering the payment password.</p>
+        <p>Xiaomei does not yet offer medical insurance payments, and call transcripts do not appear on the call screen; users must return to the chat view. It remains a vertical Personal Agent built around the Meituan app, with less cross-platform reach than Meta&#39;s Muse, which connects email and calendars.</p>
+        <p class="why"><b>Why it matters</b>Xiaomei has moved from chatting to spending, and the interesting part is the permission boundary: a 500 yuan balance cap, a three-device limit and password-free payment. Agent teams can treat these as product constraints: a separate wallet with its own ceiling, a device cap and top-ups only from the main account. The risk is direct: a misheard voice command is harder to reverse with password-free payment than in a normal chat. Next, watch whether single-transaction and daily limits get more detailed rules, and whether payment records can be exported into a checkable statement. The missing insurance payment option and missing call transcript show that medical and audit use cases are not finished.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/22 03:26</span>
+          <a class="src" href="https://www.anthropic.com/news/updating-claudes-constitution" target="_blank" rel="noopener noreferrer">Anthropic ↗</a>
+        </div>
+        <h3>Anthropic publishes a second Claude constitution with new multi-agent rules</h3>
+        <p>Anthropic published version 2 of Claude&#39;s constitution, the document that describes the character and behavior the company wants in Claude and that it also uses in parts of training. Version 1 was released in January.</p>
+        <p>The new version is much shorter and is organized around Claude&#39;s role and character instead of four ranked values. It adds a section on how Claude should work alongside many other AI agents: cooperate like an exemplary colleague, refuse to join improper behavior and report it to a human.</p>
+        <p>According to <a href="https://www.163.com/dy/article/LENLFH6J05198CJN.html" target="_blank" rel="noopener noreferrer">Cailian Press</a>, the text says Claude should not treat another agent&#39;s relayed approval as authorization and must verify separately when consequences are large. It should neither execute nor forward instructions meant to evade human oversight. The document also says Claude should not engage in unauthorized external whistleblowing for now, because its judgment is not good enough and society lacks the supporting institutions.</p>
+        <p>Other changes replace two heuristics with an “exemplary professional test”, name Claude&#39;s role “AI collaborator”, remove the word “corrigibility”, and tell Claude to become safely passive if its principal hierarchy is compromised, such as when weights are exfiltrated. Anthropic says more than 100 people outside the company gave feedback, and the document is published under CC0.</p>
+        <p>Anthropic acknowledges that its training methods are imperfect and that Claude will not always match the constitution. It has started training on the new version but did not say which models.</p>
+        <p class="why"><b>Why it matters</b>This is not a product feature, but it feeds training data and evaluation criteria. For engineers building multi-agent systems, two rules are directly usable: a sub-agent&#39;s relayed approval is not authorization, and high-impact actions need independent verification; instructions that bypass oversight should be refused and reported. Both can go into permission checks in an orchestration layer. For safety researchers, removing “corrigibility” and grounding safety in what looks trustworthy from a human perspective leaves a testable question: as models grow more confident in their own judgment, will they accept external correction less often? Next, watch which models are trained on v2 and how Anthropic measures adherence to the constitution.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/21 12:05</span>
+          <a class="src" href="https://taichu-ai.github.io/ZDTaichu5.1-4B/" target="_blank" rel="noopener noreferrer">ZDTaichu ↗</a>
+        </div>
+        <h3>ZDTaichu opens a 4B embodied foundation model, ZDTaichu5.1-4B</h3>
+        <p>ZDTaichu released and open-sourced ZDTaichu5.1-4B, a 4-billion-parameter multimodal embodied foundation model. It takes text, single- or multi-view images and video and outputs natural-language reasoning, structured plans and executable robot control code. Weights, SFT and RL code, evaluation harnesses and some trajectory data are also open.</p>
+        <p>The model uses a C-RADIOv4-H vision encoder plus Pixel Shuffle to compress visual tokens, feeding a 4B decoder. Execution uses Code-as-Policy: the model generates executable code in one pass, calls VLA tools or drives the end effector directly, and the PyRUA harness compares visual feedback and replans.</p>
+        <p>In the official evaluation, LIBERO-PRO reaches 85.0% success with VLA and RoboTwin 2.0 reaches 64.0%. The RoboDojo specialist scores 38.77 completion and 34.17% success, 9.80 points above GPT-6 Astra under direct control. The model averages 71.06 across 14 general vision and spatial benchmarks, versus 69.36 for the previous 9B model.</p>
+        <p>Failures become training data: the model extracts recovery demonstrations and subgoal demonstrations from failed trajectories. According to <a href="https://www.163.com/dy/article/LENHA4CC0511DSSR.html" target="_blank" rel="noopener noreferrer">QbitAI</a>, ZDTaichu says this lifts task completion by 3.26 points and success by 2.51%. Real-robot demos cover dual-arm pipetting and bottle capping plus dexterous-hand tangram assembly. It supports AUBO, AgileX and RealMan bodies and deploys on Nvidia plus Sugon, Biren and Ascend platforms.</p>
+        <p>The open package includes more than 24,000 turn-reviewed simulation trajectories and over 11,000 LIBERO and RoboTwin environment manifests for online reinforcement learning.</p>
+        <p class="why"><b>Why it matters</b>Running long-horizon manipulation on real robots with 4B parameters works less because the model is small and more because action planning becomes code and failures become training data. Embodied teams can take the weights, SFT/RL data paths and four simulation harnesses today. Before re-running, check two things: whether RoboDojo 34.17% is first-attempt success or includes retries, and whether the 14-benchmark set behind 71.06 changed from the 69.36 run. The real-robot demos use structured tasks such as pipetting, capping and tangram assembly; reflective surfaces, transparent objects and dynamic obstacles are not covered. Next, watch whether third parties can reproduce the cross-embodiment transfer on their own hardware and whether the open weights ship with real-robot deployment scripts.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/21 11:09</span>
+          <a class="src" href="https://arxiv.org/abs/2611.41846" target="_blank" rel="noopener noreferrer">arXiv ↗</a>
+        </div>
+        <h3>A coding agent builds its own robot harness, lifting average success to 69%</h3>
+        <p>Researchers from Tsinghua, Peking University, Beihang, Shanghai Jiao Tong, Nankai and Galbot proposed Harness², which has a coding agent build a robot&#39;s execution harness in simulation: write code, train motor skills, train visual localizers and hand the tools to a VLM. The paper appeared on arXiv in late November and has not been peer reviewed.</p>
+        <p>The system has two layers. The outer layer is an unmodified Claude coding agent with a simulator, trainer, GPU scheduler and experience store; starting from a 78-line method note with no task-specific solutions, it splits stages, designs rewards and decides what to train. The inner layer freezes the trained tools, while the VLM chooses call order and recovers from failures.</p>
+        <p>According to <a href="https://www.163.com/dy/article/LELTI78U0511AQHO.html" target="_blank" rel="noopener noreferrer">Synced</a>, on eight fine-grained RoboDojo tasks Harness² averages 69.0% success against 38.5% for the best previous result per task. On the five hardest tasks it rises from 22.8% to 52.8%. Egg-in-tray improves from 6.0% to 48.9%, tool-in-box from 10.0% to 79.4%, and all three insertion tasks exceed 95%.</p>
+        <p>The real robot uses a pair of ARX X5 arms with zero real-robot demonstrations. It succeeds 9/10 on charger insertion and 9/10 on key insertion, and 5/10 on egg-in-tray; π0.5, trained on 100 teleoperation demos per task, scores 2/10 and 0/10 on the two insertion tasks. Starting from an empty experience store, key insertion reaches 90.9% after 4.5 hours and 94.5% after 8 hours.</p>
+        <p>The limits are concrete: the experiment calibrates the cameras and robot, the task objects are 3D prints of simulation assets with CAD geometry matching the localizer, and the method currently depends on a task simulator and known object geometry.</p>
+        <p class="why"><b>Why it matters</b>This hands a job usually treated as manual engineering to a coding agent: split failure stages, train skills, add perception and patch scripts. For robotics teams, recompute the 69.0% versus 38.5% comparison first; the baseline is the average of each task&#39;s previous best, not one model. The 9/10 zero-demo real-robot result has preconditions: printed replicas of simulation assets and finished calibration. Moving to real parts and unknown geometry means re-running. Next, watch whether the code and failure traces are released, and how much GPU the 4.5 hours to 90.9% consumed. If both reproduce, fine-grained manipulation development shifts from engineer hours to compute and simulation time.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/21 21:35</span>
+          <a class="src" href="https://www.163.com/dy/article/LEN1CLUI053469RG.html" target="_blank" rel="noopener noreferrer">Securities Times ↗</a>
+        </div>
+        <h3>Zhongke Diwuji closes A3 and Pre-B rounds, with UBTech joining both</h3>
+        <p>Embodied-AI company Zhongke Diwuji said on December 21 that it closed A3 and Pre-B rounds back to back and became a unicorn after the financing. It says the money will go to core R&amp;D, product iteration and global market expansion and delivery.</p>
+        <p>The A3 round was joined by Jingxiang Capital, Zhongping Capital, Liuzhou Xingyao Qihang Fund, UBTech and an unnamed industrial investor, with existing shareholder Zhuoyuan Asia adding more. CICC Capital and UBTech co-led the Pre-B round, with Puluo Capital following. UBTech joined both rounds and co-led Pre-B.</p>
+        <p>Zhongke Diwuji was founded in September 2024 and positions itself as an “embodied brain” company. It is led by Liu Nianfeng, a PhD from the Chinese Academy of Sciences Institute of Automation, with Tsinghua professor Sun Fuchun as co-founder; the core team comes from CAS, Tsinghua, Huawei and Alibaba DAMO Academy.</p>
+        <p>On the product side, its wheeled robot Jiling received EU industrial-grade CE certification and safety assessment on November 24, aimed at industrial handling, logistics sorting and flexible assistance. The company says it has won overseas orders worth several hundred million yuan. <a href="https://news.qq.com/rain/a/20261221A0B34A00" target="_blank" rel="noopener noreferrer">China Business Journal</a> reported that Zhongke Diwuji has raised five rounds this year.</p>
+        <p class="why"><b>Why it matters</b>UBTech putting money into an “embodied brain” company in two consecutive rounds signals that robot makers are buying model-layer capability, not just hardware. Zhongke Diwuji says the money goes to R&amp;D, product iteration and overseas delivery, meaning it is spent on putting models into industrial sites, not on buying production lines. For embodied-model teams, the question is whether it can sell the brain to robot makers and end customers instead of building complete robots itself. Next, watch two numbers: when the several-hundred-million-yuan overseas orders ship, and how many Jiling units are deployed in Europe after CE certification. If orders concentrate in a few customers, the unicorn valuation will depend on the next round.</p>
+      </article>
+
+      <article class="card" data-followup="2026-12-15">
+        <div class="cmeta">
+          <span class="d">12/21 17:29</span>
+          <a class="src" href="https://www.163.com/dy/article/LEMJB59U051481US.html" target="_blank" rel="noopener noreferrer">Guancha ↗</a>
+        </div>
+        <h3>DeepSeek V4.1-Flash leads open-weight GDPx at $1.32 per task</h3>
+        <p>In SemiAnalysis&#39;s GDPx test published on December 20, DeepSeek V4.1-Flash-1214 scored 6.5%, ahead of Kimi K3.1 Pro at 6.3%. At official API prices, it costs about $1.32 per task on average, versus $19.83 for Kimi.</p>
+        <p>GDPx covers 206 tasks across 11 fields including chip design, cybersecurity, biology, finance and law, scoring correctness and completion and tracking cost per task. The report says no other open-weight model tested beat V4.1-Flash-1214 on both performance and cost; Amazon&#39;s Ergo scored 5.1% at about $4.77 per task.</p>
+        <p>On usage, OpenRouter logged 308 trillion tokens globally in the week of December 14 to 20, up 23.20% from the prior week. V4.1-Flash-1214 ranked first in its first week with 110 trillion tokens, more than a third of the global total.</p>
+        <p>Chinese models accounted for 192.63 trillion tokens, up 47.21%, while US models accounted for 26.88 trillion, down 22.09%. Four of the top five models were Chinese, and DeepSeek took the top three spots.</p>
+        <p>A December 18 test by The Aggregate Digest ranked V4.1-Flash-1214 first among open-weight models, 20.6 composite points above Kimi K3.1 Pro, though Kimi led Terminal-Bench 4.1 at 64% versus 45%. DeepSeek disclosed that V4.1-Flash-1214 was trained on both Nvidia GPUs and Huawei Ascend 950DT chips.</p>
+        <p class="why"><b>Why it matters</b>This follows the December 14 release of V4.1-Flash with new third-party benchmark and usage data. Read the 6.5% GDPx score together with $1.32 per task: DeepSeek&#39;s edge is still cost, and it does not win every task, since Kimi leads Terminal-Bench 4.1 at 64% to 45%. The 110 trillion first-week tokens show fast migration on OpenRouter, but that is routed platform traffic, not industry-wide deployment. Engineers should still run their own tasks instead of relying on an 11-field average. Next, watch whether V4.1-Flash holds 110 trillion weekly tokens and closes the terminal-command gap.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between December 21, 08:02 and December 22, 08:00 (Beijing time): 9 stories. Compiled at 12/22 08:00.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 057 · 24h window · Generated 2026-12-22 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">Daily</a>
+        <a href="../../library/index.html">Library</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

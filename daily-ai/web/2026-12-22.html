@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026 年 12 月 22 日</title>
+<meta name="description" content="2026-12-22 AI 日报第 057 期：Anthropic 发布 Opus 5.6 和 Sonnet 5.6，Sonnet 5.6 成为免费版默认；OpenAI 通过 Voyager 计划向受邀企业开放 GPT-Ada，能从零设计 64 位 RISC-V CPU 核心；DeepSeek V4.1-Flash 在 OpenRouter 上周调用量达到 110 万亿 Token；Anthropic 发布第二版 Claude 行为准则，新增多智能体协作规范。">
+<meta property="og:title" content="AI 日报 · 2026 年 12 月 22 日">
+<meta property="og:description" content="2026-12-22 AI 日报第 057 期：Anthropic 发布 Opus 5.6 和 Sonnet 5.6，Sonnet 5.6 成为免费版默认；OpenAI 通过 Voyager 计划向受邀企业开放 GPT-Ada，能从零设计 64 位 RISC-V CPU 核心；DeepSeek V4.1-Flash 在 OpenRouter 上周调用量达到 110 万亿 Token；Anthropic 发布第二版 Claude 行为准则，新增多智能体协作规范。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-22.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-21T08:02:00+08:00/2026-12-22T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-22.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-22.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-22-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "zh"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">跳到正文</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">日报</a>
+      <a href="../../library/index.html">书屋</a>
+      <a href="../../tools.html">工具</a>
+      <a href="../../wish.html">许愿</a>
+      <a class="lang-btn" href="2026-12-22-en.html" hreflang="en">EN</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI 日报</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">第 057 期</span>
+    </div>
+    <h1 class="date">2026 年 12 月 22 日<span class="weekday">TUE</span></h1>
+    <p class="deck">Anthropic 把 Opus 5.6 和 Sonnet 5.6 按原价放出，Sonnet 5.6 直接成为免费版默认模型，FrontierCode 2.0 Main 拿到 57.6%。OpenAI 同一天通过 Voyager 计划让受邀企业用上 GPT-Ada，后者从零设计了 64 位 RISC-V CPU 核心，并把 1 亿美元推理硬件账单压到最低 2800 万美元。产业侧，中科第五纪完成 A3 和 Pre-B 两轮融资进入独角兽行列，DeepSeek V4.1-Flash 在 OpenRouter 上周调用量达到 110 万亿 Token。安全侧，Anthropic 发布第二版 Claude 行为准则，补上多智能体协作和自主边界。</p>
+    <div class="metabar"><span class="pill">第 057 期</span>
+      <span class="dot"></span>
+      <span>窗口 12/21 08:02 – 12/22 08:00</span>
+      <span class="dot"></span>
+      <span>9 条</span>
+      <span class="dot"></span>
+      <span>阅读约 12 分钟</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="栏目">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>速览</a>
+        <a href="#models"><span class="n">01</span>模型与能力</a>
+        <a href="#products"><span class="n">02</span>产品与智能体</a>
+        <a href="#research"><span class="n">03</span>研究与安全</a>
+        <a href="#embodied"><span class="n">04</span>具身智能</a>
+        <a href="#capital"><span class="n">05</span>行业与资本</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>Anthropic 把 Sonnet 5.6 设为免费版默认，Opus 5.6 编程测试领先 GPT-6.3 Astra。</b>两款模型 API 单价与上一代持平。Opus 5.6 在 FrontierCode 2.0 Main 拿到 57.6%，Sonnet 5.6 为 52.1%，同时上线 3D Builds 测试版。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>DeepSeek V4.1-Flash 在 OpenRouter 上周调用量达到 110 万亿 Token。</b>OpenRouter 全球周调用量 308 万亿 Token，环比增长 23.2%。SemiAnalysis 的 GDPx 测试里，V4.1-Flash-1214 单任务成本约 1.32 美元，Kimi K3.1 Pro 为 19.83 美元。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>Anthropic 发布第二版 Claude 行为准则，新增多智能体协作规范。</b>文件要求 Claude 不凭子智能体转述认定授权。遇到逃避监督的指令，Claude 要拒绝并上报。文件还明确，现阶段不得擅自对外举报人类不当行为。</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>模型与能力</h2>
+      <span class="cen">Models &amp; Capability</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/22 04:43</span>
+          <a class="src" href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener noreferrer">Anthropic ↗</a>
+        </div>
+        <h3>Anthropic 发布 Opus 5.6 和 Sonnet 5.6，Sonnet 5.6 成为免费版默认</h3>
+        <p>Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6。两款模型的 API 单价与上一代持平。Sonnet 5.6 取代 Sonnet 5.5，成为 claude.ai 免费版的默认模型。</p>
+        <p>Anthropic 自报的 FrontierCode 2.0 Main 编程智能体测试里，Opus 5.6 得分 57.6%。它比上一代高 10.3 个百分点，也高于 GPT-6.3 Astra 的 44.1%。Sonnet 5.6 为 52.1%。</p>
+        <p>视觉与空间能力是这次更新的重点。带工具的 BenchCAD 2.1 从 65.3% 升到 91.4%。Anthropic 同时上线 Claude 3D Builds 测试版。它可导入 STEP、STL、3MF 和 OBJ，STEP 单文件上限 400MB。</p>
+        <p>安全方面，Anthropic 说考虑到 Opus 5.6 的能力，推迟了全面发布。新增和收紧的限制覆盖生物、网络安全、密码学和一小部分 AI 研究。Opus 5.6 部署了专门机制，限制协助大语言模型预训练研究。日常编程和微调不在限制内。</p>
+        <p>据<a href="https://www.163.com/dy/article/LENPTKBS05198NMR.html" target="_blank" rel="noopener noreferrer">华尔街见闻</a>，Opus 5.6 每百万输入/输出 Token 定价 4/20 美元。Sonnet 5.6 为 2/10 美元。在 Claude Code 默认设置下，Sonnet 5.6 会调用更多工具，单任务成本比 Sonnet 5.5 高约 10%。Anthropic 建议成本敏感用户调低推理强度。12 月 21 日到 1 月 3 日，符合条件的付费套餐额度最高翻倍。</p>
+        <p class="why"><b>看点</b>Sonnet 5.6 成为免费版默认，今天就能在 claude.ai 用到接近前沿的模型，API 单价没涨。要按任务算成本：Sonnet 5.6 在 Claude Code 默认档会多调工具，官方说增幅约 10%；调低推理强度可以压回去。复测先跑 FrontierCode 2.0、Terminal-Bench 4.1 和 BenchCAD 2.1。安全侧新增的预训练限制会拦截部分正常研究请求，企业开通前先确认哪些用途会回退旧模型。<br><b>另一个视角</b>单价不变、假期额度翻倍；更多长任务交给 Sonnet 5.6 后，工具调用带来的 Token 增量会把按量计费推高。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/21 22:59</span>
+          <a class="src" href="https://openai.com/index/voyager/" target="_blank" rel="noopener noreferrer">OpenAI ↗</a>
+        </div>
+        <h3>OpenAI 开放 Voyager 计划，GPT-Ada 从零设计 64 位 RISC-V CPU 核心</h3>
+        <p>OpenAI 推出 Voyager 计划，把尚未公开发布的模型按邀请制开放给少数企业和研究机构。首款模型 GPT-Ada 已向 AMD 等合作伙伴开放，不进入 ChatGPT 公开版本。据<a href="https://www.163.com/dy/article/LEN66F3D05198CJN.html" target="_blank" rel="noopener noreferrer">财联社</a>，首批参与者还包括马自达、Epic Games、Shopify 和 Datadog。</p>
+        <p>OpenAI 给 GPT-Ada 一份书面规格，让它从零设计一个 64 位 RISC-V CPU 核心。要求超过乱序参考核心，同时面积受限。公司称最高推理强度下 90% 的设计满足三项标准。这些设计在仿真中能启动 Linux，并通过内存测试。估算吞吐量是参考核心的 5.0 倍。</p>
+        <p>芯片之外，OpenAI 让 GPT-Ada 改写 GPU kernel，并调度多智能体并行做实验。SemiAnalysis 验证的估算显示，同样流量下硬件账单可从 1 亿美元降到最低 2800 万美元。降幅最高 72%。</p>
+        <p>其他案例包括马自达用候选模型把 CX-5 的仿真风阻降低了 9.3%。Epic Games 用 GPT-Ada 生成了数万份游戏素材。OpenAI 称物理学家借它推进了两项预印本研究。一项涉及 M 理论下宇宙加速膨胀，另一项是标准模型粒子实时演化。两项都尚未经过同行评审。</p>
+        <p><a href="https://deploymentsafety.openai.com/gpt-ada/overview" target="_blank" rel="noopener noreferrer">系统卡</a>显示，GPT-Ada 以有限、邀请制预览提供。企业须通过资格和地域审核，并接受比使用政策更严格的预览条款。OpenAI 暂不打算大范围开放，会把部分能力放进面向公众的其他模型。</p>
+        <p class="why"><b>看点</b>今天能用 GPT-Ada 的只有受邀企业。普通开发者和 ChatGPT 用户拿不到权重或 API。可复用的是 OpenAI 公开的评测链路。64 位 RISC-V 设计要自己定微架构、写 RTL，再用 EDA 工具和 Spike 仿真器检查。芯片之外还有 SemiAnalysis 验证的推理成本估算。要判断它能否进自家流程，先看能不能接上现有仿真器和签核工具，以及 90% 通过率是在多少次尝试里算出来的。接下来看 Voyager 是否公布定价和收入分成条款，以及受邀名单会不会扩到更多芯片公司。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>产品与智能体</h2>
+      <span class="cen">Products &amp; Agents</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/22 00:59</span>
+          <a class="src" href="https://www.163.com/dy/article/LEND28FR05198CJN.html" target="_blank" rel="noopener noreferrer">财联社 ↗</a>
+        </div>
+        <h3>亚马逊向第三方 AI 助手 Instinct 开放商品，ChatGPT 和 Muse 仍被拒</h3>
+        <p>亚马逊 12 月 21 日宣布，允许 AI 初创公司 Instinct 的个人助手帮美国用户挑选亚马逊商品。Instinct 成为首款获准接入亚马逊购物服务的第三方 AI 个人助手。</p>
+        <p>合作方式是接入亚马逊自家的 AI 购物助手 Alexa for Shopping，由 Instinct 调用其购物功能。用户仍要回到亚马逊完成购买，两个平台上都会看到广告。双方没有披露财务条款。</p>
+        <p>Instinct 成立于 2025 年，最初通过苹果 iMessage 提供助手，本月推出独立移动应用。今年 9 月红杉资本和 Coatue 参与的融资把它估值推到 100 亿美元。它目前仍采用邀请制，用户可以授权它访问邮箱和日历。</p>
+        <p>亚马逊此前拒绝了 OpenAI ChatGPT、Meta Muse 和谷歌同类助手的接入。据<a href="https://www.163.com/dy/article/LENPTE4D05198NMR.html" target="_blank" rel="noopener noreferrer">华尔街见闻</a>，CIRP 估算截至今年第三季度，美国约 2.06 亿人使用 Prime 会员，包含共享权益的家庭成员。美国数字广告市场今年规模预计超过 3000 亿美元。</p>
+        <p class="why"><b>看点</b>亚马逊挑邀请制的 Instinct，而不是用户更多的 ChatGPT 或 Muse，说明平台想先在小流量里测试接口和广告展示。对工程师，交易链路被拆开了。挑选商品在 Instinct，结账和广告留在亚马逊。第三方拿到的是搜索和推荐结果，不是下单权限。今天能接入的第三方只有 Instinct 一家，其他助手仍拿不到商品目录。接下来看三件事。Instinct 返回的价格和库存能否核对到亚马逊页面。亚马逊会不会给更多第三方同样的接口。AI 助手界面里的广告按什么规则展示。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/21 22:16</span>
+          <a class="src" href="https://www.163.com/dy/article/LEN3NVC5051180F7.html" target="_blank" rel="noopener noreferrer">智东西 ↗</a>
+        </div>
+        <h3>美团小美升级个人智能体，上线 AI 钱包和实时语音通话</h3>
+        <p>美团升级 AI 助理“小美”，底层换成 Personal Agent 架构。新架构支持持续记忆、主动感知、实时语音通话、AI 钱包、定时任务和多线程并行。小美 2025 年 9 月开启邀测，可以一句话点外卖、订酒店和安排日程。</p>
+        <p>智东西实测，小美能根据“刚做完根管治疗”生成清淡菜单，直接在小象超市下单。通过电话交代需求时，它会识别当前位置，记住不吃香菜等饮食偏好。这些要求会写进订单备注。</p>
+        <p>AI 钱包采用限额设计，余额上限 500 元，最多绑定三台设备。它可用美团绑定的银行卡和美团余额充值，也能导出到美团余额。用户说“用 AI 钱包付款”时，不需要再输入支付密码。</p>
+        <p>小美目前没有接入医保支付选项。电话沟通的文字记录也不会显示在通话页面，需要退出通话回到对话界面查看。它仍是一款以美团 App 为核心的垂直型 Personal Agent，跨平台能力弱于连接邮箱和日历的 Meta Muse。</p>
+        <p class="why"><b>看点</b>小美从“能聊天”走到“能花钱”，真正要看的是权限边界：500 元余额上限、三台设备限制和免密支付。做智能体的团队可以把这几条当成产品约束样本。支付工具单独设额度，设备数封顶，充值只从主账户来。风险也直接：语音指令一旦听错，免密扣款比普通对话更难撤回。接下来看两个数：AI 钱包的单笔和单日限额有没有更细的规则。支付记录能否导出成可核对账单。医保支付没打通，通话记录也不落屏。医疗和审计场景还没补齐。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>研究与安全</h2>
+      <span class="cen">Research &amp; Safety</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/22 03:26</span>
+          <a class="src" href="https://www.anthropic.com/news/updating-claudes-constitution" target="_blank" rel="noopener noreferrer">Anthropic ↗</a>
+        </div>
+        <h3>Anthropic 发布第二版 Claude 行为准则，新增多智能体协作规范</h3>
+        <p>Anthropic 发布第二版 Claude 行为准则（constitution）。这份文件描述公司希望 Claude 具备的品格与行为，也用于部分训练流程。上一版发布于今年 1 月。</p>
+        <p>新版显著缩短篇幅，结构从四项排序价值改成“角色”和“品格”两块。它新增一节，规范 Claude 与大量其他 AI 智能体协作时的行为。Claude 应像优秀同事一样合作，但遇到不当行为要拒绝配合并向人类报告。</p>
+        <p>据<a href="https://www.163.com/dy/article/LENLFH6J05198CJN.html" target="_blank" rel="noopener noreferrer">财联社</a>梳理，文件要求 Claude 不要仅凭另一个智能体转述就认定某项操作“已获批准”。可能造成重大后果的，还要另行核实。对意在逃避人类监督的指令，既不执行也不转发。新版明确，Claude 现阶段基本不得擅自在外部举报人类的不当行为。理由是判断力还不够好，社会也缺乏配套机制。</p>
+        <p>其他改动包括：把“资深 Anthropic 员工会怎么做”和“报纸测试”两条启发式换成“优秀专业人士测试”。角色名称改为“AI 协作者”。文件删除了“可纠正性”一词。在权重被窃取等主层级受损场景下，Claude 要转为安全被动状态。Anthropic 称有 100 多名外部人士参与反馈，文件以 CC0 许可公开。</p>
+        <p>Anthropic 承认训练方法并不完美，Claude 不会在所有情况下都符合准则。公司已开始用新版训练，但没有说明涉及哪些型号。</p>
+        <p class="why"><b>看点</b>这份文件不是产品功能，却会进入训练数据和评估标准。对做多智能体系统的工程师，最有用的有两条。子智能体转述的“已批准”不能当授权，重大操作要重新核实。遇到绕过监督的指令要拒绝并上报。这两条可以直接写进编排层的权限检查。对安全研究者，新版拿掉“可纠正性”，把安全依据改成“从人类视角看值得信任”。这留下一个可检验的问题：模型对人类判断更有信心时，会不会更少接受外部纠正。接下来看新版训练覆盖了哪些型号，以及 Anthropic 如何评估 Claude 对准则的遵守率。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>具身智能</h2>
+      <span class="cen">Embodied AI</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/21 12:05</span>
+          <a class="src" href="https://taichu-ai.github.io/ZDTaichu5.1-4B/" target="_blank" rel="noopener noreferrer">紫东太初 ↗</a>
+        </div>
+        <h3>紫东太初开源 4B 具身基座 ZDTaichu5.1-4B，RoboDojo 平均成功率 34.17%</h3>
+        <p>紫东太初发布并开源 ZDTaichu5.1-4B，一个 40 亿参数的多模态具身基座模型。它接受文本、单视角或多视角图像和视频，输出自然语言推理、结构化计划和可执行机器人控制代码。权重、SFT/RL 训练代码、评测框架和部分轨迹数据同时开放。</p>
+        <p>模型用 C-RADIOv4-H 视觉编码器加 Pixel Shuffle 压缩视觉 Token，再接 4B 解码器。执行层采用 Code-as-Policy。模型一次生成一段可执行代码，调用 VLA 工具或直接控制末端执行器。PyRUA Harness 实时比对视觉反馈并重新规划。</p>
+        <p>官方评测里，LIBERO-PRO 用 VLA 成功率 85.0%，RoboTwin 2.0 为 64.0%。RoboDojo 专用版本平均完成度 38.77，成功率 34.17%，比 GPT-6 Astra 直接控制高 9.80 分。通用视觉与空间理解 14 项均分 71.06，上一代 9B 为 69.36。</p>
+        <p>失败经验被做成训练数据。模型从失败轨迹里拆出纠偏示范和子目标示范。据<a href="https://www.163.com/dy/article/LENHA4CC0511DSSR.html" target="_blank" rel="noopener noreferrer">量子位</a>，官方称任务完成度提升 3.26 分，成功率提升 2.51%。真机演示覆盖双臂夹爪做移液、旋盖，以及灵巧手拼七巧板。模型已适配遨博、松灵、睿尔曼本体，可在英伟达及曙光、壁仞、昇腾平台部署。</p>
+        <p>开源包包含 2.4 万条以上经过轮次复核的仿真轨迹。另有 1.1 万条以上用于在线强化学习的 LIBERO 和 RoboTwin 环境清单。</p>
+        <p class="why"><b>看点</b>4B 参数能在真机上跑长程操作，关键不在参数少，而在把动作规划压成代码、把失败变成训练数据。对做具身系统的团队，今天能直接拿的是权重、SFT/RL 数据路径和四套仿真评测脚本。复测先看两个数：RoboDojo 34.17% 是首次尝试成功率还是多次重试。14 项均分 71.06 和上一代 69.36 的测试集有没有变化。真机演示选的是移液、旋盖、拼图这类结构化工序。反光、透明物体和动态障碍还没覆盖。接下来看第三方能否在自家本体上复现跨本体迁移，以及开放权重是否包含真机部署脚本。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/21 11:09</span>
+          <a class="src" href="https://arxiv.org/abs/2611.41846" target="_blank" rel="noopener noreferrer">arXiv ↗</a>
+        </div>
+        <h3>编码智能体自己为机器人搭 Harness，八项精细操作平均成功率 69%</h3>
+        <p>清华、北大、北航、上交、南开与银河通用提出 Harness²。它让编码智能体在仿真里为机器人搭执行框架：写代码、训练动作技能、训练视觉定位器，再把工具交给 VLM 调用。论文 11 月底挂在 arXiv，尚未经过同行评审。</p>
+        <p>系统分两层。外层是未经修改的 Claude 编码智能体，配仿真器、训练器、GPU 调度器和经验库。它从一份 78 行、不含具体任务解法的说明出发，自己拆阶段、设奖励、决定训练什么。内层冻结训练好的工具，由 VLM 决定调用顺序和失败恢复。</p>
+        <p>据<a href="https://www.163.com/dy/article/LELTI78U0511AQHO.html" target="_blank" rel="noopener noreferrer">机器之心</a>，在 RoboDojo 的 8 项精细操作任务上，Harness² 平均成功率 69.0%。对照为各任务此前最佳成绩的平均 38.5%。最难五项从 22.8% 升到 52.8%。鸡蛋入托从 6.0% 升到 48.9%，工具入箱从 10.0% 升到 79.4%。三项插入任务都超过 95%。</p>
+        <p>真机用一对 ARX X5 机械臂，零条真机示教。插充电器和插钥匙各成功 9/10，鸡蛋入托 5/10。对照 π0.5 用每任务 100 条遥操作示教，两项插入分别成功 2/10 和 0/10。从空白经验库开始，插钥匙任务 4.5 小时后成功率达到 90.9%，8 小时后 94.5%。</p>
+        <p>限制也很具体。实验完成了相机和机器人标定。任务物体是仿真资产的 3D 打印件，几何与定位器使用的 CAD 一致。目前方法依赖任务仿真器和已知物体几何。</p>
+        <p class="why"><b>看点</b>这条把一个常被当成人工活的环节交给了编码智能体：拆失败阶段、训练技能、补感知、改脚本。对机器人团队，最值得复算的是 69.0% 和 38.5% 的对照口径。后者是每个任务历史最佳成绩的平均，不是同一个模型。真机零示教 9/10 有前提：物体是仿真资产的打印件，标定已做完。换到真实零件和未知几何还要重跑。接下来看两件事：代码和失败轨迹是否开放。从空白到 90.9% 的 4.5 小时里用了多少 GPU。若这两项可复制，精细操作的开发成本会从工程师工时转成算力和仿真时间。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>行业与资本</h2>
+      <span class="cen">Industry &amp; Capital</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/21 21:35</span>
+          <a class="src" href="https://www.163.com/dy/article/LEN1CLUI053469RG.html" target="_blank" rel="noopener noreferrer">证券时报 ↗</a>
+        </div>
+        <h3>中科第五纪连续完成 A3 和 Pre-B 轮融资，优必选两轮都参与</h3>
+        <p>具身智能企业中科第五纪 12 月 21 日宣布，连续完成 A3 轮和 Pre-B 轮融资。融资完成后，公司进入独角兽行列。公司称资金将用于核心技术研发、产品迭代和全球市场拓展交付。</p>
+        <p>A3 轮由景祥资本、中平资本、柳州星曜启航基金、优必选和某产业方联合投资。老股东卓源亚洲超额加注。Pre-B 轮由中金资本、优必选联合领投，普罗资本跟投。优必选两轮都参与，并在 Pre-B 轮联合领投。</p>
+        <p>中科第五纪成立于 2024 年 9 月，定位“具身大脑”。公司由中国科学院自动化研究所博士刘年丰带队，联合创始人为清华大学教授孙富春。核心团队来自中国科学院、清华大学、华为和阿里达摩院。</p>
+        <p>产品侧，公司的轮式机器人“纪灵”在 11 月 24 日拿到欧盟工业级 CE 认证与安全评估。它面向工业搬运、物流分拣和柔性辅助作业。公司称已获得数亿元海外订单。据<a href="https://news.qq.com/rain/a/20261221A0B34A00" target="_blank" rel="noopener noreferrer">中国经营报</a>，中科第五纪今年已完成 5 轮融资。</p>
+        <p class="why"><b>看点</b>优必选连续两轮加注一家“具身大脑”公司，说明本体厂商在补模型层，而不是只做硬件。中科第五纪把融资用途写成研发、产品迭代和海外交付。钱主要花在把模型装进工业场景，不是买产线。对做具身模型的团队，值得看的是它能不能把“具身大脑”卖给本体厂商和终端客户，而不是自己造整机。接下来看两个数：数亿元海外订单的交付时间。拿到 CE 认证后“纪灵”在欧洲的部署规模。若订单集中在少数客户，独角兽估值就要靠下一轮融资来撑。</p>
+      </article>
+
+      <article class="card" data-followup="2026-12-15">
+        <div class="cmeta">
+          <span class="d">12/21 17:29</span>
+          <a class="src" href="https://www.163.com/dy/article/LEMJB59U051481US.html" target="_blank" rel="noopener noreferrer">观察者网 ↗</a>
+        </div>
+        <h3>DeepSeek V4.1-Flash 拿下 GDPx 开放权重第一，单任务成本 1.32 美元</h3>
+        <p>SemiAnalysis 12 月 20 日公布的 GDPx 测试里，DeepSeek V4.1-Flash-1214 得分 6.5%，超过 Kimi K3.1 Pro 的 6.3%。按官方 API 价格测算，它完成单项任务平均花 1.32 美元。Kimi 为 19.83 美元。</p>
+        <p>GDPx 覆盖芯片设计、网络安全、生物学、金融、法律等 11 个领域，共 206 项任务。评测按正确性和完成度打分，并统计单任务成本。报告称，测试过的其他开放权重模型里，没有模型同时在性能和成本上超过 V4.1-Flash-1214。亚马逊 Ergo 得分 5.1%，单任务约 4.77 美元。</p>
+        <p>调用量侧，OpenRouter 上周（12 月 14 日至 20 日）全球总调用量达到 308 万亿 Token，环比增长 23.20%。V4.1-Flash-1214 上线首周调用量 110 万亿 Token，占全球三分之一以上，排名第一。</p>
+        <p>其中中国模型周调用量 192.63 万亿 Token，环比增长 47.21%。美国模型 26.88 万亿 Token，环比下降 22.09%。排名前五的模型中，中国模型占四席，DeepSeek 包揽前三。</p>
+        <p>另一家评测机构 The Aggregate Digest 12 月 18 日的测试里，V4.1-Flash-1214 在开放权重模型里排第一。它比 Kimi K3.1 Pro 高 20.6 个综合评分点。但 Terminal-Bench 4.1 上 Kimi 通过率 64%，DeepSeek 为 45%。DeepSeek 披露，V4.1-Flash-1214 训练同时使用英伟达 GPU 和华为昇腾 950DT。</p>
+        <p class="why"><b>看点</b>这条是 12 月 14 日 V4.1-Flash 发布后的追更，新增的是第三方基准和调用量数据。GDPx 6.5% 与单任务 1.32 美元放在一起看，DeepSeek 的优势仍在成本。它不是所有任务都赢：Terminal-Bench 4.1 上 Kimi 以 64% 领先它的 45%。OpenRouter 首周 110 万亿 Token 说明迁移很快，但这是路由平台的调用量，不等于全行业部署。对工程师，选型时要按自己的任务跑一遍，别只用 GDPx 的 11 个领域均分。接下来看 V4.1-Flash 的周调用量能否守住 110 万亿 Token，以及终端命令行短板能否补上。</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>本期收录 2026 年 12 月 21 日 08:02 至 12 月 22 日 08:00（北京时间）之间发布的报道，共 9 条。检索时间 12/22 08:00。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">AI Daily · Issue 057 · 24h window · Generated 2026-12-22 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>源泉混混，不舍昼夜，盈科而后进，放乎四海。<span class="foot-src">——《孟子·离娄下》</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">日报</a>
+        <a href="../../library/index.html">书屋</a>
+        <a href="../../tools.html">工具</a>
+        <a href="../../wish.html">许愿</a>
+        <a href="../../privacy.html">隐私</a>
+        <a href="../../feed.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI 日报 · 每天更新<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>
