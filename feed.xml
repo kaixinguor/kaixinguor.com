@@ -6,7 +6,14 @@
     <description>严格 24 小时窗口的 AI 日报，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 22 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 日报 · 2026 年 12 月 23 日</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-23.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-23.html</guid>
+      <pubDate>Wed, 23 Dec 2026 01:00:00 GMT</pubDate>
+      <description>月之暗面把 Kimi K3.2 Flash 推到全量产品，100 万上下文、图片和视频输入，API 输入每百万 0.30 美元。OpenAI 把 GPT-6.3 Astra 接进金融版 ChatGPT，单任务成本自报 12.95 美元。Meta 让不同用户的 Muse 直接对话，日程在授权范围内自行协商。安全侧两条线同时收紧：METR 在 Anthropic 内部红队测试中注入 861 条绕过监控的轨迹，人工复核一条都没标记；OpenAI 说三个月里至少暂停模型输出 41 次。产业侧，美国国会通过三项芯片出口管制法案，正等白宫签署；元戎启行回应裁员争议，称近一年累计融资超过 30 亿元。 月之暗面发布 Kimi K3.2 Flash，100 万上下文，API 输入每百万 0.30 美元</description>
+    </item>
     <item>
       <title>AI 日报 · 2026 年 12 月 22 日</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-22.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-04.html</guid>
       <pubDate>Fri, 04 Dec 2026 01:00:00 GMT</pubDate>
       <description>开放权重今天有两种写法。MiniMax 把 2.74 万亿参数的 M4 仓库放出来，权重却写着「稍后发布」；Google 把 MedGemma 2 的权重直接挂上 Hugging Face，26B MoE 每个 token 只激活 4B。一个在换显存层级，一个在换医疗工作流。 MiniMax 把 2.74 万亿参数的 M4 放上 GitHub，权重仍写着「稍后发布」</description>
-    </item>
-    <item>
-      <title>AI 日报 · 2026 年 12 月 3 日</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-12-03.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-03.html</guid>
-      <pubDate>Thu, 03 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Google 把 Gemini 4 Live 的首字音频延迟压到 0.39 秒，实时翻译的等待降到 2 秒以内。智谱的 GLM-5.4 在火山方舟开出 API，1M 上下文下标称 200 tokens/s。同一天，Claude 第一次能跑进客户自己的机房，OpenAI 把 Dots 推到 Plus，Qoder 把多个 coding agent 串成 24 小时在线的团队。 Google 把语音首字延迟压到 0.39 秒，Gemini 4 Live 还能主动看画面</description>
     </item>
   </channel>
 </rss>

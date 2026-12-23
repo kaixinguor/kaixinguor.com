@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 22 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 23, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-23-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-23-en.html</guid>
+      <pubDate>Wed, 23 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Moonshot rolled Kimi K3.2 Flash into all its products, with a 1M context window, native image and video input, and $0.30 per million input tokens. OpenAI put GPT-6.3 Astra inside ChatGPT for Financial Services and reported a $12.95 cost per task. Meta let Muse agents of different users talk directly and negotiate schedules within permissions. On safety, METR injected 861 monitoring-bypass trajectories at Anthropic and human reviewers flagged none; OpenAI said it paused model output at least 41 times in three months. In policy, Congress passed three chip export control bills and sent them to the White House. Yuanrong Qixing denied that layoffs signaled trouble, saying it raised more than RMB 3 billion in the past year. Moonshot ships Kimi K3.2 Flash with a 1M context window and $0.30 input pricing</description>
+    </item>
     <item>
       <title>AI Daily · December 22, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-22-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-04-en.html</guid>
       <pubDate>Fri, 04 Dec 2026 01:00:00 GMT</pubDate>
       <description>Open weights came in two flavors today. MiniMax published a repository for M4, a 2.74-trillion-parameter model, but wrote that the weights will arrive later. Google put MedGemma 2 on Hugging Face, a 26B mixture-of-experts health model that activates 4B parameters per token. One moves memory to SSDs; the other moves clinical work into the model. MiniMax puts a 2.74T-parameter M4 on GitHub, but the weights are &quot;coming soon&quot;</description>
-    </item>
-    <item>
-      <title>AI Daily · December 3, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-12-03-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-03-en.html</guid>
-      <pubDate>Thu, 03 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Google cut Gemini 4 Live&#39;s first-audio latency to 0.39 seconds and pushed live translation under two seconds. Z.ai&#39;s GLM-5.4 opened an API on Volcano Engine with a 1M-token context and a 200 tokens/s claim. Claude can now run inside a customer&#39;s own data center, OpenAI put Dots on ChatGPT Plus, and Qoder launched a 24/7 team of coding agents. Google cuts Gemini 4 Live&#39;s first-audio latency to 0.39 seconds</description>
     </item>
   </channel>
 </rss>
