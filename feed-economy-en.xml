@@ -6,7 +6,14 @@
     <description>An economy daily: central banks, growth and the companies that book the profit.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-economy-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 22 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Economic Daily · December 23, 2026</title>
+      <link>https://kaixinguor.com/daily-economy/web/2026-12-23-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-23-en.html</guid>
+      <pubDate>Wed, 23 Dec 2026 01:00:00 GMT</pubDate>
+      <description>The PBOC drained RMB 149 billion through overnight repos on Dec 22, yet DR001 fell to 1.2563%; money-market rates barely moved. S&amp;P cut Nvidia&#39;s long-term issuer rating to AA- from AA, and the stock fell 4.6% as the Philadelphia semiconductor index lost 4.57%. Eight ministries opened national projects in AI, integrated circuits and embodied intelligence to private capital. Charging guns reached 26.07 million, parcel volume passed 200 billion, Yuanjie won another RMB 2.46 billion order and Tongwei secured an RMB 1.8 billion buyback loan. PBOC drains RMB 149 billion, yet DR001 falls to 1.2563%</description>
+    </item>
     <item>
       <title>Economic Daily · December 22, 2026</title>
       <link>https://kaixinguor.com/daily-economy/web/2026-12-22-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-04-en.html</guid>
       <pubDate>Fri, 04 Dec 2026 01:00:00 GMT</pubDate>
       <description>The People’s Bank of China will conduct 800 billion yuan of three-month outright reverse repos on December 4, adding a net 300 billion yuan that covers year-end and Spring Festival funding. The yuan midpoint rose to 6.7052, the strongest since July 2022, even as the dollar index held above 105. Services PMI rose to 51.4 in November, but hiring fell for the first time since April. Services trade reached 6.4 trillion yuan in January-October, the deficit narrowed by 108.7 billion yuan, EU gas storage dropped to 63.94%, HKEX opened a consultation on longer trading hours, and the EU preliminarily found Meta in breach of the DSA over scam ads. PBoC to conduct 800 billion yuan of three-month repos, adding 300 billion net</description>
-    </item>
-    <item>
-      <title>Economic Daily · December 3, 2026</title>
-      <link>https://kaixinguor.com/daily-economy/web/2026-12-03-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-03-en.html</guid>
-      <pubDate>Thu, 03 Dec 2026 01:00:00 GMT</pubDate>
-      <description>The U.S. 10-year Treasury yield returned to 5.06% on December 1 as swaps priced at least three hikes by the end of 2027. The People’s Bank of China drained a net 200 billion yuan through MLF in November and filled the gap with structural tools and bond purchases. Euro-area unemployment rose to 6.6%, and U.S. private payrolls added 76,000 jobs. Salesforce revenue rose 13% while free cash flow fell 33%; European power prices returned to 2022 highs, and Brent settled at $95.33. Ten-year Treasury yield climbs back to 5.06% as swaps price three hikes</description>
     </item>
   </channel>
 </rss>
