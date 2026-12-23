@@ -6,7 +6,14 @@
     <description>A psychology daily: social and behavioural science, clinical care and the technology of the mind.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-psychology-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 22 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Psychology Daily · December 23, 2026</title>
+      <link>https://kaixinguor.com/daily-psychology/web/2026-12-23-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-12-23-en.html</guid>
+      <pubDate>Wed, 23 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Two studies published on December 22 link childhood adversity and chronic stress to physical health in adulthood: in 8,899 Canadian adults, severe childhood sexual violence was associated with self-reported arthritis (adjusted odds ratio 1.42); among 991 women with familial cancer risk, minority groups showed higher allostatic load. Across 763 UK workplaces, wider wellbeing gaps were linked to lower performance and more conflict, and 32% of 2,201 US adults in an APA poll expect more holiday stress than last year. Kunming reported 7.13 psychiatrists per 100,000 residents and 2,378 hotline calls from minors since 2024. On the technology side, survey behavior from 20,825 people can estimate cognitive function at high frequency. Severe childhood sexual violence is linked to arthritis decades later in 8,899 Canadians</description>
+    </item>
     <item>
       <title>Psychology Daily · December 22, 2026</title>
       <link>https://kaixinguor.com/daily-psychology/web/2026-12-22-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-12-04-en.html</guid>
       <pubDate>Fri, 04 Dec 2026 01:00:00 GMT</pubDate>
       <description>The interns with the heaviest depressive symptoms spent 12.3% of their time outside home and the hospital; those with the lightest burden spent 21.2%. In 1.43 million Israeli recruits, pre-service ADHD did not predict service-related PTSD. A six-week theta-burst stimulation trial in 60 patients with bipolar I depression did not separate from sham. And among 80 women veterans analysed, a tailored alcohol app was linked to 11.6 fewer units a week. In 410 interns, heavier depressive symptoms tracked with about 9 percentage points less time in third places</description>
-    </item>
-    <item>
-      <title>Psychology Daily · December 3, 2026</title>
-      <link>https://kaixinguor.com/daily-psychology/web/2026-12-03-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-12-03-en.html</guid>
-      <pubDate>Thu, 03 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Among 8,427 older Chinese adults, the offline-only 26.5% was the only group with elevated depressive symptoms. In 130 depressed inpatients, pharmacogenetic testing did not separate 28-day response rates; patients with one or no prior drug trial moved favourably, but p=0.35. Sixty-six women after pregnancy loss finished four weeks of online mindfulness, with grief scores falling 14.81 points more than usual care. And a brain-connectivity classifier reached 77.2% accuracy across seven sites, where patients were only 32.9% of the sample. Among 8,427 older Chinese adults, the offline-only group was the only one with elevated depressive symptoms</description>
     </item>
   </channel>
 </rss>
