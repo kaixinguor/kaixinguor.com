@@ -6,7 +6,14 @@
     <description>An economy daily: central banks, growth and the companies that book the profit.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-economy-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 23 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Economic Daily · December 24, 2026</title>
+      <link>https://kaixinguor.com/daily-economy/web/2026-12-24-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-24-en.html</guid>
+      <pubDate>Thu, 24 Dec 2026 01:00:00 GMT</pubDate>
+      <description>US core PCE inflation rose to 3.4% in November, the highest since November 2023, while Q3 GDP growth held at 4.3%. The PBOC drained a net RMB 130 billion on Dec 23, yet DR001 fell to 1.2438%. November interbank RMB derivatives turnover jumped 94.6%. The NDRC pitched 46 projects worth RMB 193.1 billion to private investors. January–November retail sales reached RMB 46.1 trillion, with service retail up 4.9%. Baotou Steel plans to buy RMB 600 million to 1.2 billion of Northern Rare Earth, Injoinic is buying 65% of Yixinyuan for RMB 648 million, and Hua Hong is injecting RMB 7.5 billion into two units. US core PCE rises to 3.4%, highest since November 2023</description>
+    </item>
     <item>
       <title>Economic Daily · December 23, 2026</title>
       <link>https://kaixinguor.com/daily-economy/web/2026-12-23-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-05-en.html</guid>
       <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
       <description>U.S. payrolls fell by 6,000 in November, defying forecasts for a gain of about 90,000, while the unemployment rate dropped to 4.0%. Markets still fully price a quarter-point Fed hike next week. TSMC added $100 billion in Arizona, with President Trump citing a $365 billion total and the company insisting it is $265 billion. Bitcoin fell below $43,000, down more than 16% on the day. Xiamen will require completed-home sales on newly released land, with full escrow of presale proceeds; the logistics index held at 50.9 even as couriers’ profit index sat at 40.4. Payrolls fall by 6,000, but the Fed is still priced to hike</description>
-    </item>
-    <item>
-      <title>Economic Daily · December 4, 2026</title>
-      <link>https://kaixinguor.com/daily-economy/web/2026-12-04-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-04-en.html</guid>
-      <pubDate>Fri, 04 Dec 2026 01:00:00 GMT</pubDate>
-      <description>The People’s Bank of China will conduct 800 billion yuan of three-month outright reverse repos on December 4, adding a net 300 billion yuan that covers year-end and Spring Festival funding. The yuan midpoint rose to 6.7052, the strongest since July 2022, even as the dollar index held above 105. Services PMI rose to 51.4 in November, but hiring fell for the first time since April. Services trade reached 6.4 trillion yuan in January-October, the deficit narrowed by 108.7 billion yuan, EU gas storage dropped to 63.94%, HKEX opened a consultation on longer trading hours, and the EU preliminarily found Meta in breach of the DSA over scam ads. PBoC to conduct 800 billion yuan of three-month repos, adding 300 billion net</description>
     </item>
   </channel>
 </rss>
