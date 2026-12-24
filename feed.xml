@@ -6,7 +6,14 @@
     <description>严格 24 小时窗口的 AI 日报，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 23 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 日报 · 2026 年 12 月 24 日</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-24.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-24.html</guid>
+      <pubDate>Thu, 24 Dec 2026 01:00:00 GMT</pubDate>
+      <description>智谱把 GLM-5.4 权重放上 ModelScope 和 Hugging Face，754B 总参数，采用 Loop Transformer 架构。面壁智能发布 MiniCPM-o 5.5，35B 总参数，主打全双工全模态交互，端侧原型还没补齐工具调用。百度称百度搭子已进入 70 多个行业，推小搭 PC 内测和秒哒联合版。研究侧，南大与 LogicOrigin 的预印本不用重训改权重，0.42 秒让宇树 G1 学会后空翻；微软、OpenAI、Anthropic 就美国 AI 监管提出主张。具身与资本侧，DIC 战略投资瑞士力觉公司 Enact，英伟达 2026 年投资至少 700 亿美元。 智谱开放 GLM-5.4 权重，754B 总参数，ModelScope 与 Hugging Face 可直接下载</description>
+    </item>
     <item>
       <title>AI 日报 · 2026 年 12 月 23 日</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-23.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-05.html</guid>
       <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
       <description>今天最能用的是权重。Qwen4-35B-A3B 把 35B 总参数、3B 激活和 100 万 token 上下文放到 Apache 2.0 下。3-bit 量化后 18GB 显存加内存就能跑。另一边是算力账本：英伟达在 SEC 文件里承认内控重大缺陷，10-Q 延期，还要重查台湾受控产品出货。 Qwen4 放出 35B 权重，3B 激活、100 万上下文</description>
-    </item>
-    <item>
-      <title>AI 日报 · 2026 年 12 月 4 日</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-12-04.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-04.html</guid>
-      <pubDate>Fri, 04 Dec 2026 01:00:00 GMT</pubDate>
-      <description>开放权重今天有两种写法。MiniMax 把 2.74 万亿参数的 M4 仓库放出来，权重却写着「稍后发布」；Google 把 MedGemma 2 的权重直接挂上 Hugging Face，26B MoE 每个 token 只激活 4B。一个在换显存层级，一个在换医疗工作流。 MiniMax 把 2.74 万亿参数的 M4 放上 GitHub，权重仍写着「稍后发布」</description>
     </item>
   </channel>
 </rss>

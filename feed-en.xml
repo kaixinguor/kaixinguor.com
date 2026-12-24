@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 23 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 24, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-24-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-24-en.html</guid>
+      <pubDate>Thu, 24 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Zhipu released the GLM-5.4 weights on ModelScope and Hugging Face, a 754B-parameter flagship built on its Loop Transformer. ModelBest showed MiniCPM-o 5.5, a 35B MoE omni model that handles full-duplex speech, vision and tool calls, though the on-device demo still lacks full tool support. Baidu said its enterprise agent has reached more than 70 industries and launched a PC beta and a joint edition with Miaoda. In research, a Nanjing University and LogicOrigin preprint edits model weights without retraining, making a Unitree G1 walk policy learn a backflip in 0.42 seconds. Nvidia invested at least $70 billion in 2026, and five US tech companies sent regulators competing proposals on pre-release safety tests. On the embodied side, DIC backed Swiss force-sensing startup Enact, and Beijing&#39;s humanoid pilot line showed a robot assembling Tiangong 3.0 parts. Zhipu opens GLM-5.4 weights with 754B parameters on ModelScope and Hugging Face</description>
+    </item>
     <item>
       <title>AI Daily · December 23, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-23-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-05-en.html</guid>
       <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
       <description>The most usable release today is a set of weights. Qwen4-35B-A3B puts 35B total parameters, 3B active and a 1M-token context under Apache 2.0; a 3-bit quant runs in 18GB of combined VRAM and RAM. The other story is the compute ledger. Nvidia told the SEC it has material weaknesses in internal control, will delay its 10-Q, and is re-checking controlled shipments to Taiwan. Qwen4 opens 35B weights: 3B active, 1M context</description>
-    </item>
-    <item>
-      <title>AI Daily · December 4, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-12-04-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-04-en.html</guid>
-      <pubDate>Fri, 04 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Open weights came in two flavors today. MiniMax published a repository for M4, a 2.74-trillion-parameter model, but wrote that the weights will arrive later. Google put MedGemma 2 on Hugging Face, a 26B mixture-of-experts health model that activates 4B parameters per token. One moves memory to SSDs; the other moves clinical work into the model. MiniMax puts a 2.74T-parameter M4 on GitHub, but the weights are &quot;coming soon&quot;</description>
     </item>
   </channel>
 </rss>

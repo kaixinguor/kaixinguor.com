@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · December 24, 2026</title>
+<meta name="description" content="AI Daily Issue 059, December 24, 2026: Zhipu opens GLM-5.4 weights with 754B parameters; ModelBest releases MiniCPM-o 5.5 full-duplex omni model; Baidu Dazi covers 70-plus industries; a NeuroCRISPR preprint edits weights without retraining; Microsoft, OpenAI and Anthropic submit US AI regulation proposals; DIC invests in Swiss force-sensing startup Enact; a Beijing pilot line shows a robot assembling Tiangong 3.0; Nvidia invests at least $70 billion in 2026.">
+<meta property="og:title" content="AI Daily · December 24, 2026">
+<meta property="og:description" content="AI Daily Issue 059, December 24, 2026: Zhipu opens GLM-5.4 weights with 754B parameters; ModelBest releases MiniCPM-o 5.5 full-duplex omni model; Baidu Dazi covers 70-plus industries; a NeuroCRISPR preprint edits weights without retraining; Microsoft, OpenAI and Anthropic submit US AI regulation proposals; DIC invests in Swiss force-sensing startup Enact; a Beijing pilot line shows a robot assembling Tiangong 3.0; Nvidia invests at least $70 billion in 2026.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-24-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-23T08:00:00+08:00/2026-12-24T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-24-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-24.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-24-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">Daily</a>
+      <a href="../../library/index.html">Library</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2026-12-24.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 059</span>
+    </div>
+    <h1 class="date">December 24, 2026<span class="weekday">THU</span></h1>
+    <p class="deck">Zhipu released the GLM-5.4 weights on ModelScope and Hugging Face, a 754B-parameter flagship built on its Loop Transformer. ModelBest showed MiniCPM-o 5.5, a 35B MoE omni model that handles full-duplex speech, vision and tool calls, though the on-device demo still lacks full tool support. Baidu said its enterprise agent has reached more than 70 industries and launched a PC beta and a joint edition with Miaoda. In research, a Nanjing University and LogicOrigin preprint edits model weights without retraining, making a Unitree G1 walk policy learn a backflip in 0.42 seconds. Nvidia invested at least $70 billion in 2026, and five US tech companies sent regulators competing proposals on pre-release safety tests. On the embodied side, DIC backed Swiss force-sensing startup Enact, and Beijing's humanoid pilot line showed a robot assembling Tiangong 3.0 parts.</p>
+    <div class="metabar"><span class="pill">Issue 059</span>
+      <span class="dot"></span>
+      <span>Window Dec 23, 08:00 – Dec 24, 08:00</span>
+      <span class="dot"></span>
+      <span>9 stories</span>
+      <span class="dot"></span>
+      <span>12 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#models"><span class="n">01</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">02</span>Products &amp; Agents</a>
+        <a href="#research"><span class="n">03</span>Research &amp; Safety</a>
+        <a href="#embodied"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>Zhipu opened the GLM-5.4 weights on ModelScope and Hugging Face, with 754B total parameters and a Loop Transformer architecture.</b>The repo is about 780 GB and lists SGLang, vLLM, TokenSpeed and Transformers as local deployment paths. Zhipu claims intelligence comparable to 2T–3T models; that is a vendor claim, and the licence is listed as other.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>Nvidia invested at least $70 billion in 2026, with $58.1 billion of equity purchases in the nine months through October 25.</b>It joined 148 financing rounds in 2026, up from 97 in 2025, and took a $10 billion stake in Anthropic. Analysts expect a possible pullback in 2027.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>A Nanjing University and LogicOrigin preprint edits pretrained weights without retraining, making a Unitree G1 walking policy learn a backflip in 0.42 seconds.</b>The 83-page paper reports 21 tasks in five domains. It has not been peer-reviewed.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/23 23:07</span>
+          <a class="src" href="https://www.163.com/dy/article/LESBEI9K0511B8LM.html" target="_blank" rel="noopener noreferrer">ITHome ↗</a>
+        </div>
+        <h3>Zhipu opens GLM-5.4 weights with 754B parameters on ModelScope and Hugging Face</h3>
+        <p>Zhipu released the GLM-5.4 weights on <a href="https://modelscope.cn/models/ZhipuAI/GLM-5.4" target="_blank" rel="noopener noreferrer">ModelScope</a> and Hugging Face. The model has 754B total parameters and is Zhipu's first flagship built on the Loop Transformer architecture. The company claims intelligence comparable to 2T–3T parameter models.</p>
+        <p>ITHome reported that GLM-5.4 launched on November 23 and its API went live on December 2. The weights had been promised for later release; today's upload adds the download path.</p>
+        <p>The ModelScope repo is about 780 GB and contains 282 safetensors shards. Its card lists local deployment with SGLang, vLLM, TokenSpeed and Transformers. Zhipu highlights native multimodal input and “generalized coding” for video, games, 3D modelling and mechanical design.</p>
+        <p class="why"><b>Why it matters</b>engineers can download the weights and self-host, but a 780 GB repo means multi-GPU memory planning and quantisation first. Loop Transformer is an architecture claim, and the 2T–3T comparison is Zhipu's own; test it on your code and video tasks. The ModelScope licence field says other, so check commercial terms. Next, watch community quantised versions, Hugging Face download stability, and real local throughput on long context.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/23 18:25</span>
+          <a class="src" href="https://www.163.com/dy/article/LERRA7SF05118DFD.html" target="_blank" rel="noopener noreferrer">36Kr ↗</a>
+        </div>
+        <h3>ModelBest releases MiniCPM-o 5.5 with 35B parameters for full-duplex omni interaction</h3>
+        <p>ModelBest and OpenBMB held their first Tech Day in Beijing and released MiniCPM-o 5.5, a native full-duplex omni agent model. It uses a MoE architecture with 35B total parameters and about 3B active per inference. The previous generation could watch, listen and speak; this one adds real-time reasoning and tool calls.</p>
+        <p>The company is pitching a front-end and back-end split. A front model handles continuous perception, live conversation and simple tasks, while complex coding goes to a cloud model. The model combines streaming video and audio with earlier goals and constraints, updating context as the scene changes.</p>
+        <p>Company-reported scores put Omni-StreamingEval at 75.1, against 61.5 for Doubao Seed-Realtime-1.0 and 48.5 for Gemini 4 Live. OmniLiveAct, a tool-call benchmark built by ModelBest, gives it 37 versus 6.3 for Gemini 4 Live. τ-Voice gives it 87.7 against 81.7 for GPT-Live-1.</p>
+        <p>ModelBest runs local real-time interaction on an M4 iPad with LES 2.0. The on-device prototype still lacks full tool calling, and the model will be open-sourced later. The same event introduced AgentCPM, an on-device agent system.</p>
+        <p class="why"><b>Why it matters</b>35B total and 3B active targets phones, PCs and cars. Today the M4 iPad demo is local, but full tool calls are not on-device yet and no open-source date is set. Two headline scores are vendor-reported, and OmniLiveAct is ModelBest's own benchmark, so it is not an independent comparison. Test interrupt recovery, latency and speaker overlap with real microphones, noise and a dropped backend. Next, watch the open weights, on-device footprint after tool calls arrive, and power use on iOS and Android.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/23 19:27</span>
+          <a class="src" href="https://www.163.com/dy/article/LERUSJ8G05118O92.html" target="_blank" rel="noopener noreferrer">TMTPost ↗</a>
+        </div>
+        <h3>Baidu says its agent covers 70-plus industries and launches Xiaoda PC beta and Miaoda edition</h3>
+        <p>Baidu updated its enterprise agent Baidu Dazi at the Super Agent Conference in Shanghai. Shen Dou, Baidu executive vice president and president of Baidu Intelligent Cloud Group, said advanced models must translate into business results or enterprises remain outsiders in the AI era.</p>
+        <p>Baidu says that by early December the agent had entered more than 70 industries and served over 7,000 companies.</p>
+        <p>The update includes Xiaoda, a PC beta that watches business systems and collaboration messages across sessions instead of waiting for a prompt. High-risk actions still pause for human approval. Baidu also launched a joint Baidu Dazi and Miaoda edition on desktop, web and mobile, connecting browser use, computer use, local tools, long-term memory and IM channels to app development.</p>
+        <p>On the customer side, TMTPost reported that Meida Information expanded its seats to 1,000 and says project quote costs fell by roughly 20% to 30%. Everbright Securities' asset-allocation team is running a proof of concept, and China Unicom Huasheng plans to extend its store project to more than 2,000 outlets.</p>
+        <p class="why"><b>Why it matters</b>enterprise buyers are starting to budget agents like job roles rather than seats. Access to old systems, permission isolation and audit logs matter more to renewals than model scores. Baidu's Harness 3.0 and benchmark figures are self-reported, with no third-party review of its 100-task comparison. Engineers should start with MCP and existing APIs, require human approval for high-risk actions, and measure success and latency on long workflows. Next, watch renewals among those 7,000 companies, whether 1,000 seats run reliably, and the permission limits of Xiaoda's cross-session monitoring.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/23 16:53</span>
+          <a class="src" href="https://www.163.com/dy/article/LERM2DGP0511AQHO.html" target="_blank" rel="noopener noreferrer">Synced ↗</a>
+        </div>
+        <h3>Nanjing University and LogicOrigin preprint edits weights without retraining, teaching G1 a backflip in 0.42 seconds</h3>
+        <p>A team at Nanjing University led by Xiao-Xiao Long and LogicOrigin released an 83-page preprint on NeuroCRISPR, a weight-space programming system. It does not retrain or use gradients. It locates functional redundancy in a trained network with matrix math, then rewrites freed neurons with new rules. The paper is on <a href="https://arxiv.org/abs/2612.29914" target="_blank" rel="noopener noreferrer">arXiv</a> and was revised on December 22.</p>
+        <p>The method has two steps. A generalized Schur complement absorbs the contribution of active neurons that other neurons can reconstruct, freeing slots. Half-space gating and a cross-layer bus then write conditional behaviour. Removing a freed slot compresses the model; reusing it edits behaviour; zeroing the channel undoes the edit.</p>
+        <p>According to Synced, a 0.42-second edit to a Unitree G1 walking policy made the robot backflip and resume walking without retraining; all 32 tests landed. On a π0.5 arm policy, editing 25 weight matrices after the wrist camera went dark raised task success from 16.0% to 89.5%, with undo in 0.05 milliseconds after the feed returned.</p>
+        <p>On language models, a three-minute edit to 0.70% of the last two layers of DeepSeek-R1-7B raised MATH-500 accuracy from 15/40 to 23/40. For Qwen2.5-7B, the team wrote a 412-token system prompt into the weights and reported 1.89x faster single-turn inference.</p>
+        <p class="why"><b>Why it matters</b>the method puts compression and editing under one mathematical framework and claims edits are computable and reversible. It is still an 83-page preprint with no peer review, and the 21 tasks were run by the authors. Replication should check three things: whether edits damage existing skills, whether results hold across models and long tasks, and numerical stability after neuron deletion. For edge deployment, reversible failure recovery and rule injection matter more than a backflip demo. Next, watch independent replication and whether code is released.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/23 12:23</span>
+          <a class="src" href="https://www.163.com/dy/article/LER6JB6J0514R9OJ.html" target="_blank" rel="noopener noreferrer">Huanqiu ↗</a>
+        </div>
+        <h3>Microsoft, OpenAI and Anthropic submit US AI regulation proposals as pre-release testing takes focus</h3>
+        <p>Huanqiu, citing Reuters, reported that Microsoft, OpenAI, Anthropic, Google and Meta have each submitted proposals on US AI regulation. The debate covers pre-release safety testing for advanced models, how to set up a regulator, and when the government can block high-risk releases.</p>
+        <p>Microsoft supports mandatory pre-release safety testing for the most advanced models. Anthropic co-founder Dario Amodei says the government should be able to stop releases that pose unacceptable public risk, with an appeal process for companies. OpenAI suggests that Congress create a new government agency to address AI harms.</p>
+        <p class="why"><b>Why it matters</b>if pre-release testing becomes a rule, model teams will turn evaluation docs, red-team records and incident reports into regulatory filings, and release schedules will follow. So far these are principles, not detailed rules. The report gives no test standard, compute threshold or treatment for open weights. Next, watch whether Congress introduces a bill, whether the White House moves by executive order, and whether mandatory tests apply only to a few frontier closed models.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/23 12:35</span>
+          <a class="src" href="https://www.dic-global.com/ap/news/2026/ir/20261223133534.html" target="_blank" rel="noopener noreferrer">DIC ↗</a>
+        </div>
+        <h3>DIC makes strategic investment in Swiss startup Enact Intelligence for robot force and touch sensing</h3>
+        <p>DIC Corporation said its investment subsidiary DIC D2S Ventures made a strategic investment in Swiss startup Enact Intelligence. The amount was not disclosed. Enact builds robots that can see their surroundings and sense force and touch; it is based in Zurich and was founded in 2026.</p>
+        <p>Enact measures force inside the robot's motors, the way humans sense effort through muscles rather than only fingertips. The company is redesigning the system from hardware to the AI model that learns from touch. The goal is robots reliable and affordable enough for thousands of industrial tasks, from a single arm to a full humanoid.</p>
+        <p>DIC is using a venture-client model, where the investor also becomes an early customer. It plans demonstrations at DIC Group factories to support commercialisation and connect its materials and sensing work to the product. DIC has also invested in US-based Mantis Robotics and partnered with Switzerland's Emerald.</p>
+        <p class="why"><b>Why it matters</b>force control is a barrier to handling fragile or non-standard parts on factory lines, and fingertip sensors are often costly and hard to maintain. Measuring force at the motor can remove some external sensing, but actuators, control models and service life must pass together. DIC brings factory sites and materials; the first test is a production-line demo, not volume shipments. Next, watch the investment size, third-party pilots, and whether the approach scales from a single arm to a humanoid.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/23 16:04</span>
+          <a class="src" href="https://english.news.cn/20261223/55aea4e3333c485c92d0ca6546c69e70/c.html" target="_blank" rel="noopener noreferrer">Xinhua ↗</a>
+        </div>
+        <h3>Beijing Yizhuang humanoid pilot platform shows a robot assembling Tiangong 3.0 parts</h3>
+        <p>A humanoid robot pilot platform in Beijing's Yizhuang area showed a robot assembling parts for another humanoid. A wheeled-arm robot called Tianyi autonomously completed seven core steps for Tiangong 3.0, including head bearing press-fitting, chip insertion, aviation connector assembly, handle installation, fine screw placement, back battery installation and hand assembly.</p>
+        <p>The 9,700-square-metre platform opened in January and has 500 sets of prototyping, production and testing equipment.</p>
+        <p>Its designed annual capacity is 5,000 humanoid robots. Tang Jian, chief technology officer of the Beijing Innovation Center of Humanoid Robotics (X-Humanoid), said the robot uses a self-developed embodied manipulation foundation model that shares experience across tasks and robot bodies.</p>
+        <p>Tang also said mass production of robot-building-robot lines is still far off. Humanoid assembly has a long chain and needs force and tactile sensing plus stable, continuous operation. Cost control, fault tolerance and yield must improve as output grows. The demo mainly verifies that the technical route is feasible.</p>
+        <p class="why"><b>Why it matters</b>robot-building-robot is not just a demo move; the point is feeding assembly force and position data back into manipulation models. Bearing press-fitting and fine screw placement demand tight force control and error tolerance. A designed capacity of 5,000 units is not actual output; stable uptime, yield and cost remain the gaps to mass production. Next, watch actual takt time and yield on the pilot line, and whether shared experience across robot bodies reduces dedicated tuning for each station.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/23 15:49</span>
+          <a class="src" href="https://www.163.com/dy/article/LERICGE805198CJN.html" target="_blank" rel="noopener noreferrer">Cailian Press ↗</a>
+        </div>
+        <h3>Nvidia invests at least $70 billion in 2026 as analysts expect a possible 2027 pullback</h3>
+        <p>Nvidia invested at least $70 billion in 2026, earning it the nickname “central bank of AI”. The company sells chips and also provides financing and guarantees for AI infrastructure projects.</p>
+        <p>A company filing showed $58.1 billion of equity purchases in the nine months through October 25, up from just under $5 billion a year earlier.</p>
+        <p>According to <a href="https://www.aastocks.com/en/mobile/news.aspx?newsid=NOW.1560879&amp;newssource=AAFN" target="_blank" rel="noopener noreferrer">AASTOCKS</a>, citing Dealroom, Nvidia joined 148 financing rounds in 2026, up from 97 in 2025.</p>
+        <p>Anthropic disclosed on November 20 that Nvidia bought a $10 billion stake. Analysts said pressure in AI trades could make Nvidia scale back financing in 2027.</p>
+        <p class="why"><b>Why it matters</b>Nvidia is now both a compute supplier and a major backer of AI companies, so customer and shareholder roles overlap. For model and cloud teams, GPU supply, funding and long-term purchase deals may arrive as one package; read exit terms and supply priority carefully. How much of the $70 billion is equity versus guarantees will shape the risk. Next, watch the 2027 investment pace, purchase commitments from portfolio companies, and whether these circular deals get separate disclosure in earnings.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/23 17:12</span>
+          <a class="src" href="https://www.163.com/dy/article/LERN4F1G05198UNI.html" target="_blank" rel="noopener noreferrer">Zhitong Finance ↗</a>
+        </div>
+        <h3>AI agent commerce protocol TermiX raises Pre-A at a $50 million valuation</h3>
+        <p>AI agent commerce protocol TermiX said it closed a Pre-A round at a $50 million valuation. The amount was not disclosed. Investors included DWF Ventures, ZeroBase, OGV, GoPlus, Andes Ventures, TFund and CGV.</p>
+        <p>TermiX is building the AACP protocol, which combines blockchain, smart contracts, escrow, staking and reputation so agents can post requests, quote, execute tasks and settle in stablecoins. The team also runs Agent.family and other marketplace products.</p>
+        <p>The company said the money will go to protocol development, security, multi-chain infrastructure and global ecosystem expansion. By December, its seed and Pre-A rounds had drawn more than ten institutions, including YZi Labs.</p>
+        <p class="why"><b>Why it matters</b>agent-to-agent commerce depends more on identity, escrow, dispute resolution and settlement than on model quality. AACP puts those pieces on-chain and in smart contracts; the design sounds complete, but real transaction volume and security audits are not public. A $50 million valuation with an undisclosed round looks like an early infrastructure bet. Next, watch whether real agent tasks clear, what audits reveal, and whether fees and latency are acceptable after multi-chain deployment.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between December 23, 08:00 and December 24, 08:00 (Beijing time): 9 stories. Compiled at 12/24 08:00.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 059 · 24h window · Generated 2026-12-24 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">Daily</a>
+        <a href="../../library/index.html">Library</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>
