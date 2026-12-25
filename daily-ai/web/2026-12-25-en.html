@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · December 25, 2026</title>
+<meta name="description" content="AI Daily Issue 060, December 25, 2026: Tencent opens Hy4.1 flash weights with 220B parameters and 12B active; Shanghai AI Lab open-sources Sage-NCP-Preview-9B; Tencent launches the Rena financial agent beta; Alibaba&#39;s HappyShrimp 2.0 adds voice cloning and local edits; MoleculeMind&#39;s MMFold reports 82.0% top-1 antibody-antigen prediction; Light Origins releases LightManip-0; X Square Robot open-sources XR-Harness; Sudo Tech raises at a valuation above $3.5 billion; Silicon Prospect raises a near-RMB-100-million angel round.">
+<meta property="og:title" content="AI Daily · December 25, 2026">
+<meta property="og:description" content="AI Daily Issue 060, December 25, 2026: Tencent opens Hy4.1 flash weights with 220B parameters and 12B active; Shanghai AI Lab open-sources Sage-NCP-Preview-9B; Tencent launches the Rena financial agent beta; Alibaba&#39;s HappyShrimp 2.0 adds voice cloning and local edits; MoleculeMind&#39;s MMFold reports 82.0% top-1 antibody-antigen prediction; Light Origins releases LightManip-0; X Square Robot open-sources XR-Harness; Sudo Tech raises at a valuation above $3.5 billion; Silicon Prospect raises a near-RMB-100-million angel round.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-25-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-24T08:00:00+08:00/2026-12-25T08:02:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-25-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-25.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-25-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">Daily</a>
+      <a href="../../library/index.html">Library</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2026-12-25.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 060</span>
+    </div>
+    <h1 class="date">December 25, 2026<span class="weekday">FRI</span></h1>
+    <p class="deck">Tencent released Hy4.1 flash weights on GitHub, ModelScope and Hugging Face, with 220B total parameters, 12B active and unchanged API prices. Shanghai AI Laboratory open-sourced Sage-NCP-Preview-9B, a latent-space model that claims 9B-class ability at near-5B compute. In products, Tencent's financial agent Rena is in web beta and Alibaba's HappyShrimp 2.0 is coming. MoleculeMind published the MMFold white paper. Light Origins released LightManip-0, and X Square Robot open-sourced XR-Harness. Sudo Tech is raising at a valuation above $3.5 billion, and Silicon Prospect raised a near-RMB-100-million angel round.</p>
+    <div class="metabar"><span class="pill">Issue 060</span>
+      <span class="dot"></span>
+      <span>Window Dec 24, 08:00 – Dec 25, 08:02</span>
+      <span class="dot"></span>
+      <span>9 stories</span>
+      <span class="dot"></span>
+      <span>12 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#models"><span class="n">01</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">02</span>Products &amp; Agents</a>
+        <a href="#research"><span class="n">03</span>Research &amp; Safety</a>
+        <a href="#embodied"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>Tencent opened Hy4.1 flash weights with 220B total parameters, 12B active per token and unchanged API prices.</b>The model has 64B Engram parameters and a 1M-token context window. Input costs RMB 0.5 per million tokens, output RMB 2, and cache hits RMB 0.02. Tencent reports 74.9% success on OSWorld 2.1, 25% faster output and over 30% lower total token use in beta.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>Sudo Tech is raising a new round at a valuation above $3.5 billion, with CATL's Puquan Capital increasing its stake.</b>The report says the money will fund embodied foundation model R&amp;D and an embodied training pipeline on domestic compute. The round size and investor list were not disclosed.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>MoleculeMind's MMFold white paper reports 82.0% top-1 success on antibody-antigen prediction.</b>Across all 172 FoldBench interfaces, 43.6% of predictions were high quality. On 160 shared interfaces, top-1 success was 83.8%. The figures come from the company's white paper, with no independent blind test.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/24 12:31</span>
+          <a class="src" href="https://modelscope.cn/models/Tencent-Hunyuan/Hy4.1-flash" target="_blank" rel="noopener noreferrer">Tencent Hunyuan ↗</a>
+        </div>
+        <h3>Tencent opens Hy4.1 flash weights with 220B parameters and 12B active, API prices unchanged</h3>
+        <p>Tencent Hunyuan published Hy4.1 flash and an INT4 version on GitHub, ModelScope and Hugging Face. The model has 220B total parameters, including 64B Engram parameters, and activates 12B per token. It accepts text and images and supports a 1M-token context window.</p>
+        <p>The language backbone has 42 layers: one dense layer and 41 MoE layers. Attention interleaves sparse IndexPool and sliding-window attention at a 1:3 ratio. Routed experts compute in a lower-dimensional latent space, with 16 of 512 experts active per token. A 0.85B DFly2.1 drafter reuses the KV cache for speculative decoding.</p>
+        <p>In a post from <a href="https://news.qq.com/rain/a/20261224A09H9500" target="_blank" rel="noopener noreferrer">Tencent Hunyuan's official account</a>, API pricing matches Hy4 flash: RMB 0.5 per million input tokens, RMB 2 per million output tokens, and RMB 0.02 for cache hits. Tencent reports 74.9% success on OSWorld 2.1, up 6.8 points from Hy4 flash. Public beta tests show 25% faster output and more than 30% lower total token use.</p>
+        <p>The model card notes gains in WorkBuddy integration, slide, document and spreadsheet editing, and front-end generation. It also warns that synthetic instruction data in mid-training can distort few-shot formats. The licence is the Tencent Hy Licence.</p>
+        <p class="why"><b>Why it matters</b>Engineers can pull the weights today; INT4 weights and vLLM and SGLang recipes are included. Only 12B of 220B parameters activate, but the 64B Engram table still consumes memory, so plan multi-GPU capacity first. OSWorld and speed figures are vendor-reported; retest on your own web and spreadsheet tasks. Flat pricing with 30% lower token use cuts effective API cost.<br><b>Another angle</b>Tencent holds list prices, so the saving sits on its platform first. WorkBuddy is free through January 31, 2027, trading revenue for office distribution.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/24 18:57</span>
+          <a class="src" href="https://jnzstatic.cs.com.cn/zzb/htmlInfo/141636.html" target="_blank" rel="noopener noreferrer">China Securities Journal ↗</a>
+        </div>
+        <h3>Shanghai AI Lab open-sources Sage-NCP-Preview-9B at near-5B compute cost</h3>
+        <p>Shanghai AI Laboratory released Sage-NCP-Preview-9B on December 24. Weights, fine-tuning code and inference code are open-sourced. The model uses NCP, or Next Concept Prediction. Instead of predicting one token at a time, it groups text into higher-level concepts, predicts semantic direction in latent space, then emits words.</p>
+        <p>The lab says the model reaches the overall ability of a mainstream 9B model with the compute cost of a model near 5B. It claims advantages in code generation and agent tasks. Three fine-tuned versions target general coding, agents and 3D modelling.</p>
+        <p>The work is part of the lab's architecture research, alongside a Memory Decoder that separates knowledge from reasoning. The official notice says training and inference code support Ascend hardware. Weights and model cards are on <a href="https://modelscope.cn/models/InternLM/Sage-NCP-Preview-9B-Instruct" target="_blank" rel="noopener noreferrer">ModelScope</a> and AtomGit.</p>
+        <p class="why"><b>Why it matters</b>Developers can download the weights and test NCP now. The goal is to cut the compute wasted by token-by-token prediction. The near-5B compute, 9B ability claim needs a closer read: compute, memory and throughput are different measures. The coding and agent variants matter more than the base model for daily use. Ascend support adds another domestic chip option. Next, watch independent replication, long-context behaviour and training stability against a standard Transformer.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/24 22:37</span>
+          <a class="src" href="https://www.163.com/dy/article/LEUS4FAC05198NMR.html" target="_blank" rel="noopener noreferrer">Wallstreetcn ↗</a>
+        </div>
+        <h3>Tencent's financial Personal Agent Rena enters beta, with gaps in overseas sources and history</h3>
+        <p>Yang Chunxue, a Tencent FinTech agent product lead, said Tencent's first financial Personal Agent, Rena, will launch by the end of December. The web version is already in free public beta. It targets individual investors' research needs and connects to Tencent's WorkBuddy office agent through MCP.</p>
+        <p>Quan Tianhou Technology tested Rena against WorkBuddy on December 23 using Zijin Mining as the sample. When checking overseas partner risk, WorkBuddy found Ivanhoe Mines' November 3 quarterly report that cut its 2027 copper guidance. Rena's first answer stopped at July 30. After follow-up questions it reached October 8, left the 2027 guidance blank, and corrected only after receiving the report link.</p>
+        <p>Both products returned accurate A-share closing price, turnover and turnover-rate data. For international gold, oil, the dollar index and US Treasury yields, Rena's market tool returned only latest quotes and could not fetch March 2 history. WorkBuddy assembled the cross-market moves from public web pages.</p>
+        <p>Rena is not yet connected to Tenpay Wealth accounts. The My Stocks section is only a watchlist. Combining advice with holding cost, position size and trading history still requires account permission and regulatory work.</p>
+        <p class="why"><b>Why it matters</b>General agents already handle public research well, so a financial agent that only adds a few databases will struggle to stand out. Rena is stable on basic A-share quotes and structured filings. Overseas sources and historical cross-market data are clear gaps. Account access is the real prize: holdings and trade history enable risk alerts and reviews. Today it is usable for public-information checks, not full cross-market reviews.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/24 22:34</span>
+          <a class="src" href="https://www.sfccn.com/2026/12-24/wNMDE0MDdfMjM1MDAwNw.html" target="_blank" rel="noopener noreferrer">TMTPost ↗</a>
+        </div>
+        <h3>Alibaba's HappyShrimp 2.0 adds multiple references, voice cloning and section editing</h3>
+        <p>TMTPost reported that Alibaba's music model HappyShrimp will launch version 2.0. The update focuses on multiple references, voice cloning, local editing and ten-minute sequence control. HappyShrimp 1.0 launched in August 2026 and generated a full song from one prompt.</p>
+        <p>Version 2.0 accepts up to three reference audio files and combines melody, timbre, style, motif and samples. Humming, beatboxing or a sung demo can become a full song. Voice cloning works across languages and styles and supports duets and choruses. Version 1.0 explicitly did not clone an original singer's voice.</p>
+        <p>Editing supports word-level lyric changes, local melody edits, and inserted sections or instruments while the rest stays intact. Output runs from 10 seconds to 10 minutes, with second-level section timing and multi-section style changes. HappyShrimp follows Alibaba's HappyHorse video model, HappyOyster 3D world model and HappyWan video platform.</p>
+        <p>TMTPost says 2.0 has not launched yet. Pricing, API access and a release date were not disclosed. Voice cloning also raises voice rights and training-data consent questions that have not been addressed.</p>
+        <p class="why"><b>Why it matters</b>Version 1.0 forced a full regeneration to change one lyric. Local editing makes 2.0 closer to a production tool. Multiple references and voice cloning fit short dramas and advertising, but rights, labelling and moderation will gate commercial use. The product is not available today. Watch the launch date, API price and whether local edits leave the rest of a track intact.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/24 17:44</span>
+          <a class="src" href="https://www.163.com/dy/article/LEUAV9PA0511DSSR.html" target="_blank" rel="noopener noreferrer">QbitAI ↗</a>
+        </div>
+        <h3>MoleculeMind's MMFold white paper reports 82.0% top-1 antibody-antigen prediction</h3>
+        <p>MoleculeMind published a <a href="https://moleculemind.com/about-us/news/MoleculeMind-Technical-White-Paper.pdf" target="_blank" rel="noopener noreferrer">technical white paper</a> on MMFold, its antibody-antigen structure prediction model. On all 172 interfaces in FoldBench, MMFold reached 82.0% top-1 success and 43.6% high-quality predictions. Top-5 success was 87.2% with 52.3% high quality.</p>
+        <p>On 160 shared interfaces, top-1 success was 83.8% and high quality 43.8%. The company says this is 8.8 points above Mol-1 and 13.8 points above OpenDDE. MMFold feeds MMDesign for protein design and QuantaMind for dynamics simulation, all under the MoleculeOS platform.</p>
+        <p>The white paper describes two decisions. A CLDN18.2 antibody prediction covered 9 of 11 epitope residues seen in cryo-EM. The system flagged a substitution that scored well but risked breaking a hydrogen bond. For PETase, three of four candidates were modelled; one risked blocking substrate access to the active site.</p>
+        <p>The figures come from MoleculeMind's white paper and its own models, not an independent blind test or peer review. The wet-lab project results were also company-reported.</p>
+        <p class="why"><b>Why it matters</b>The 82.0% figure is top-1 antibody-antigen prediction on 172 FoldBench interfaces, not all structure prediction. The 160-interface comparison is more useful, but baselines and preprocessing still need review. Today, users can access MoleculeOS and its Mocha assistant; MMFold weight availability is not stated. Next, watch independent FoldBench runs and whether candidates enter real pipelines.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/24 14:59</span>
+          <a class="src" href="https://www.qbitai.com/2026/12/519232.html" target="_blank" rel="noopener noreferrer">QbitAI ↗</a>
+        </div>
+        <h3>Light Origins releases LightManip-0 with 43.8% zero-shot success across three dual-arm robots</h3>
+        <p>Light Origins released LightManip-0, a general robot manipulation model, and opened an early API to developers and researchers. Founder Jiang Xu is a former OpenAI algorithm expert who worked on ChatGPT and RLHF. The team says the model took just over two months from pretraining to release.</p>
+        <p>The model places high-level planning and low-level actions in one autoregressive sequence. A language model writes a plan from the scene and task, while an action tokenizer compresses continuous trajectories into discrete tokens. A decoder turns predicted tokens back into control commands. Plans update slowly and action chunks run at high frequency with visual feedback.</p>
+        <p>Training data includes teleoperation from single-arm, dual-arm and humanoid robots, handheld UMI demonstrations and LightSim simulation. Across three dual-arm robots and six tasks, zero-shot average success was 43.8% against 19.9% for the strongest baseline. The three bodies scored 54.0%, 44.8% and 32.6%.</p>
+        <p>On RoboDojo Open-8, zero-shot overall success was 28.5% against 10.5% for the best baseline. After Real2Sim2Real reinforcement learning, success on an internal simulation benchmark rose from 50.9% to 67.1%. Median task time fell from 15.0 to 9.5 seconds, and success after a missed grasp rose from 35% to 70%.</p>
+        <p class="why"><b>Why it matters</b>Today the API is in early testing and the weights are closed. The 43.8% zero-shot average spans three dual-arm robots; stable work still needs more. The company chose the baselines and test environments. Planning plus action tokens reuses language-model training methods, and offline action loss predicts closed-loop success. Next, watch production-line success, on-device latency and recovery on long tasks. The data mix shifts toward simulation when the budget switches from tokens to money.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/24 17:39</span>
+          <a class="src" href="https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkffsmy7385820.shtml" target="_blank" rel="noopener noreferrer">Sina Tech ↗</a>
+        </div>
+        <h3>X Square Robot open-sources XR-Harness with a RAP protocol for robots and models</h3>
+        <p>X Square Robot open-sourced XR-Harness, an agent framework for embodied robots, and released WALL-API-1.0 on December 24. Its base layer is RAP, the Robot Agent Protocol. RAP reduces sensor reads and motor commands to three primitives: Describe, Read and Write. The robot reports its structure, coordinate frames and units.</p>
+        <p>The system uses four roles. A brain running at 0.1–1Hz decomposes tasks and revises plans. A cerebellum at 10–50Hz calls WALL-OSS-1.0 or other VLA models to generate actions. A Watcher judges each subtask, and a Monitor compresses multi-view video into about 125 tokens every 15 seconds. ECP coordinates messages between roles.</p>
+        <p>The company says RAP raises first valid action speed by 3.3x and cuts token use by 63.5%. Some 109,391 lines of core code run unchanged across a simulator, a Franka arm, a dual-arm workstation and Quanta X1. On a real robot, first-action response fell from 37.51 to 3.44 seconds, and brain token use fell from 23,138 to 1,080 per minute.</p>
+        <p>On 42 dual-arm RoboDojo tasks, GPT-6 Astra with the official agent averaged 27.6 on four dimensions; with XR-Harness it scored 75.5. Precision task success rose from 4.0% to 64.6%, and long-horizon success from 8.3% to 58.3%. X Square Robot ran these tests.</p>
+        <p class="why"><b>Why it matters</b>Teams can clone the repo and run simulation today. RAP hides hardware differences behind a protocol, avoiding a new adapter for each body. The 95.3% vision-token cut and 10.9x first-action gain are vendor measurements on a limited real-robot set. The four-dimension gap is worth rechecking: the same model rose from 27.6 to 75.5 when the harness changed. Next, watch code completeness, integration cost for third-party robots and control handoff on long tasks.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/24 13:05</span>
+          <a class="src" href="https://www.163.com/dy/article/LETRCRJI053469RG.html" target="_blank" rel="noopener noreferrer">Securities Times ↗</a>
+        </div>
+        <h3>Sudo Tech raises a new round at a valuation above $3.5 billion as CATL's Puquan adds capital</h3>
+        <p>Renmin Caixun reported on December 24 that Sudo Tech is raising a new round at a valuation above $3.5 billion. CATL's Puquan Capital is increasing its investment, with other institutions joining. The round size was not disclosed.</p>
+        <p>The report says CATL will deepen industrial cooperation with Sudo, citing progress in embodied foundation skill models and earlier industrial validation. The funds will go to model R&amp;D and an embodied training pipeline built on domestic compute.</p>
+        <p>The money will also support scale deployment in high-end equipment, compute infrastructure and other priority industries in the 15th Five-Year Plan. Sudo did not publish the investor list, customer orders or a mass-production schedule.</p>
+        <p class="why"><b>Why it matters</b>A $3.5 billion valuation shows investors will pay a premium for embodied foundation models. With no round size and an ongoing process, treat it as a report in progress. CATL is both shareholder and potential customer, able to provide factory lines and validation data. The domestic-compute training pipeline is the key cost lever: lower data and training costs speed up model iteration. Next, watch the close, customer orders and real robot deployments.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/24 21:59</span>
+          <a class="src" href="https://www.chinastarmarket.cn/detail/2572195" target="_blank" rel="noopener noreferrer">STAR Market Daily ↗</a>
+        </div>
+        <h3>Silicon Prospect raises a near-RMB-100-million angel round to read risk signals inside models</h3>
+        <p>Beijing Silicon Prospect Technology closed a near-RMB-100-million angel round led by Shunxi Fund and Daochen Caizhi. Xinao Capital, Shuimu Venture Capital and Shenghui Fund joined. The company was founded in June 2026 in Beijing's Haidian district and works on AI safety infrastructure and interpretability.</p>
+        <p>The team comes from Tsinghua University's Qiu Han group and Nanyang Technological University. According to An Yong Waves, Silicon Prospect uses probes to read hidden-layer neuron states during inference. It warns and blocks an agent before it leaks secrets or performs abnormal operations. The company claims detection rises from below 80% with conventional guardrails to above 99%; false positives still need many samples.</p>
+        <p>The product covers pre-launch evaluation, runtime monitoring and post-event audit. A trial has shipped as an appliance and an API. The team is discussing SDK pre-installation with hardware makers including UGREEN for phones and NAS devices.</p>
+        <p>IDC expects China's AI safety market to reach RMB 34 billion by 2030, with a five-year compound growth rate above 50%.</p>
+        <p class="why"><b>Why it matters</b>Guardrails that only inspect inputs and filter outputs are easy to bypass with minority languages or encrypted text. Reading internal states is another route. The 99% detection figure is company-reported; false-positive rates and inference latency are not public. Today teams can try an appliance or API. Next, watch third-party benchmarks, false-positive data and the permissions and compute cost of an on-device SDK. For agent builders, runtime blocking and audits may reach procurement before pre-launch red-team reports.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between December 24, 08:00 and December 25, 08:02 (Beijing time): 9 stories. Compiled at 12/25 08:02.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 060 · 24h window · Generated 2026-12-25 08:02</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">Daily</a>
+        <a href="../../library/index.html">Library</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

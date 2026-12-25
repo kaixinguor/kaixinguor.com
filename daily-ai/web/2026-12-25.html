@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026 年 12 月 25 日</title>
+<meta name="description" content="2026-12-25 AI 日报第 060 期：腾讯开源 Hy4.1 flash，220B 总参数、12B 激活；上海 AI Lab 开源 Sage-NCP-Preview-9B；腾讯金融 Personal Agent 览财公测；阿里 HappyShrimp 2.0 即将上线；分子之心 MMFold 白皮书抗体抗原首选成功率 82.0%；亮源新创发布 LightManip-0；自变量开源 XR-Harness；苏度科技估值超 35 亿美元；硅基守望获近亿元天使轮。">
+<meta property="og:title" content="AI 日报 · 2026 年 12 月 25 日">
+<meta property="og:description" content="2026-12-25 AI 日报第 060 期：腾讯开源 Hy4.1 flash，220B 总参数、12B 激活；上海 AI Lab 开源 Sage-NCP-Preview-9B；腾讯金融 Personal Agent 览财公测；阿里 HappyShrimp 2.0 即将上线；分子之心 MMFold 白皮书抗体抗原首选成功率 82.0%；亮源新创发布 LightManip-0；自变量开源 XR-Harness；苏度科技估值超 35 亿美元；硅基守望获近亿元天使轮。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-25.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-24T08:00:00+08:00/2026-12-25T08:02:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-25.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-25.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-25-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "zh"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">跳到正文</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">日报</a>
+      <a href="../../library/index.html">书屋</a>
+      <a href="../../tools.html">工具</a>
+      <a href="../../wish.html">许愿</a>
+      <a class="lang-btn" href="2026-12-25-en.html" hreflang="en">EN</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI 日报</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">第 060 期</span>
+    </div>
+    <h1 class="date">2026 年 12 月 25 日<span class="weekday">FRI</span></h1>
+    <p class="deck">腾讯把 Hy4.1 flash 权重放到 GitHub、ModelScope 和 Hugging Face，220B 总参数、每 token 激活 12B，API 价格不变。上海人工智能实验室开源 Sage-NCP-Preview-9B，用约 5B 模型的计算开销对标 9B 模型。产品侧，腾讯金融 Personal Agent 览财网页端公测，阿里 HappyShrimp 2.0 即将上线。研究侧，分子之心发布 MMFold 白皮书。具身侧，亮源新创发布 LightManip-0，自变量开源 XR-Harness。资本侧，苏度科技估值超 35 亿美元，硅基守望获近亿元天使轮。</p>
+    <div class="metabar"><span class="pill">第 060 期</span>
+      <span class="dot"></span>
+      <span>窗口 12/24 08:00 – 12/25 08:02</span>
+      <span class="dot"></span>
+      <span>9 条</span>
+      <span class="dot"></span>
+      <span>阅读约 12 分钟</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="栏目">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>速览</a>
+        <a href="#models"><span class="n">01</span>模型与能力</a>
+        <a href="#products"><span class="n">02</span>产品与智能体</a>
+        <a href="#research"><span class="n">03</span>研究与安全</a>
+        <a href="#embodied"><span class="n">04</span>具身智能</a>
+        <a href="#capital"><span class="n">05</span>行业与资本</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>腾讯开源 Hy4.1 flash，220B 总参数、12B 激活，API 价格不变。</b>模型含 64B Engram 参数，支持 1M token 上下文；输入每百万 token 0.5 元，输出 2 元，缓存命中 0.02 元。官方称 OSWorld 2.1 成功率 74.9%，公测速度提升 25%，总 token 消耗减少 30% 以上。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>苏度科技新一轮融资估值超 35 亿美元，宁德时代溥泉资本继续加码。</b>报道称资金将用于具身智能基础模型迭代，并建设基于国产算力的具身训练管线。具体融资金额和投资方名单没有披露。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>分子之心 MMFold 白皮书称，抗体-抗原首选预测成功率 82.0%。</b>FoldBench 全部 172 个界面上，高质量预测率为 43.6%；160 个共享界面上首选成功率为 83.8%。数据来自公司白皮书，未经第三方盲测。</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>模型与能力</h2>
+      <span class="cen">Models &amp; Capability</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/24 12:31</span>
+          <a class="src" href="https://modelscope.cn/models/Tencent-Hunyuan/Hy4.1-flash" target="_blank" rel="noopener noreferrer">腾讯混元 ↗</a>
+        </div>
+        <h3>腾讯混元开源 Hy4.1 flash，220B 总参数、12B 激活，API 价格不变</h3>
+        <p>腾讯混元把 Hy4.1 flash 和 INT4 版本的权重放到 GitHub、ModelScope 与 Hugging Face。模型总参数 220B，其中 Engram 参数 64B，每个 token 激活 12B。上下文窗口 1M token，原生接受文本和图像输入。</p>
+        <p>语言主干 42 层，含 1 层稠密和 41 层 MoE。注意力把稀疏 IndexPool 与滑动窗口按 1:3 交错。路由专家在低维隐空间计算，每 token 激活 512 个专家中的 16 个。模型还带一个 0.85B 的 DFly2.1 草稿模型，用共享 KV 缓存做推测解码。</p>
+        <p>腾讯混元<a href="https://news.qq.com/rain/a/20261224A09H9500" target="_blank" rel="noopener noreferrer">官方账号发文称</a>，API 价格和 Hy4 flash 相同：输入每百万 token 0.5 元，输出 2 元，缓存命中 0.02 元。官方称 OSWorld 2.1 任务成功率 74.9%，比 Hy4 flash 高 6.8 个百分点。公测显示速度提升 25%，总 token 消耗减少 30% 以上。</p>
+        <p>官方还给出 WorkBuddy 接入、PPT、文档、表格编辑和前端口生成的改进。模型卡写明，基座在中期训练见过大量合成指令数据，少样本评测偶尔不按格式回答。许可证是 Tencent Hy License。</p>
+        <p class="why"><b>看点</b>今天可以下载权重自托管，INT4 版本和 vLLM、SGLang 配方都已给出。220B 里只有 12B 激活，但 64B Engram 参数仍要占显存，多卡部署前要算清总量。OSWorld 和速度数据来自腾讯自测，复测要用自己的网页和表格任务。标价不变、token 消耗降三成，API 客户单任务成本会下降。<br><b>另一个视角</b>腾讯维持标价，节省下来的部分先留在平台账上；WorkBuddy 限免到 2027 年 1 月 31 日，等于用价格换办公入口。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/24 18:57</span>
+          <a class="src" href="https://jnzstatic.cs.com.cn/zzb/htmlInfo/141636.html" target="_blank" rel="noopener noreferrer">中国证券报 ↗</a>
+        </div>
+        <h3>上海 AI Lab 开源 Sage-NCP-Preview-9B，用约 5B 算力对标 9B 模型</h3>
+        <p>上海人工智能实验室 12 月 24 日推出隐空间语言模型 Sage-NCP-Preview-9B，权重、微调代码和推理适配代码已开源。模型基于 NCP（下一个概念预测）架构。它不再按单个 token 逐词预测，而是把连续文本聚成更高层级的概念单元，在隐空间里预测语义方向，再输出词句。</p>
+        <p>实验室称，Sage-NCP-Preview-9B 用接近 5B 模型的计算开销，取得与 9B 主流模型相当的综合能力，在代码生成和智能体任务上有差异化优势。同步放出通用编程、智能体、三维建模三个微调版本。</p>
+        <p>这属于实验室在架构层的探索之一，同期还有知识与推理解耦的 Memory Decoder。官方称训练和推理代码已适配昇腾生态。权重与模型卡放在 <a href="https://modelscope.cn/models/InternLM/Sage-NCP-Preview-9B-Instruct" target="_blank" rel="noopener noreferrer">ModelScope</a> 和 AtomGit。</p>
+        <p class="why"><b>看点</b>今天可以拉权重验证，NCP 想解决的是逐 token 预测的算力浪费。官方给的是“接近 5B 计算开销、9B 能力”的对比，计算量、显存和吞吐是三种口径，还要看报告。代码和智能体两个微调版比基座更值得测，三维建模版可以看它能否直接生成可编辑场景。昇腾适配意味着国产卡多一个可跑模型。接下来看独立复现、长上下文表现，以及 NCP 与标准 Transformer 在训练稳定性上的差异。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>产品与智能体</h2>
+      <span class="cen">Products &amp; Agents</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/24 22:37</span>
+          <a class="src" href="https://www.163.com/dy/article/LEUS4FAC05198NMR.html" target="_blank" rel="noopener noreferrer">华尔街见闻 ↗</a>
+        </div>
+        <h3>腾讯金融 Personal Agent“览财”公测，海外信源与历史行情仍是短板</h3>
+        <p>腾讯金融科技 Agent 策略产品负责人杨春雪称，腾讯首个金融 Personal Agent“Rena 览财”将在 12 月底推出，网页端已开放免费公测。产品瞄准个人投资者的投研需求，目前通过 MCP 接入腾讯通用办公 Agent WorkBuddy。</p>
+        <p>全天候科技 12 月 23 日以紫金矿业做对照测试。查海外合作方经营风险时，WorkBuddy 找到艾芬豪矿业 11 月 3 日三季报，里面把 2027 年铜产量指引下调。览财首答只到 7 月 30 日，追问后也只到 10 月 8 日，关键指引留空，直到被投喂链接才更正。</p>
+        <p>查 A 股收盘价、成交额和换手率，两款产品都能准确调取。研究国际金价、原油、美元指数和美债收益率时，览财的后台行情工具只能返回最新报价，拿不到 3 月 2 日的历史数据。WorkBuddy 靠公开网页补出了跨市场行情。</p>
+        <p>览财尚未打通理财通账户，界面里的“我的个股”只是自选股观察池。投资者若要它结合持仓成本、仓位和交易习惯给建议，还要等账户授权和合规安排。</p>
+        <p class="why"><b>看点</b>通用 Agent 已经能把公开资料查得不错，金融 Agent 只多接几个数据库很难拉开差距。览财当前能稳定做 A 股基础行情和结构化资料，海外信源、跨市场历史数据是明显缺口。更关键的是账户体系：拿到持仓和交易流水后，才能做风险提示和复盘。今天用它查公开信息可以，做跨市场复盘还不完整。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/24 22:34</span>
+          <a class="src" href="https://www.sfccn.com/2026/12-24/wNMDE0MDdfMjM1MDAwNw.html" target="_blank" rel="noopener noreferrer">钛媒体 ↗</a>
+        </div>
+        <h3>阿里 HappyShrimp 2.0 即将上线，支持多参考音频、音色克隆和段落编辑</h3>
+        <p>钛媒体独家获悉，阿里旗下音乐模型 HappyShrimp 将上线 2.0 版本。新版本重点是多参考组合、音色克隆、局部编辑和 10 分钟长时序控制。1.0 在 2026 年 8 月上线，当时支持一句话生成整首歌。</p>
+        <p>2.0 最多同时上传 3 条参考音频，旋律、音色、风格、动机和采样可以组合。哼唱、口技、弹唱小样可以扩成完整歌曲。音色克隆支持跨语种、跨曲风，也支持男女对唱和多人合唱；1.0 曾明确不复刻原歌手音色。</p>
+        <p>编辑能力支持字级歌词修改、旋律局部调整、段落和乐器插入，其余部分保持不变。时长从 10 秒到 10 分钟，可以按秒指定段落时长，并做多段曲风切换。阿里“Happy 系列”此前已有视频模型 HappyHorse、三维世界模型 HappyOyster 和视频平台 HappyWan。</p>
+        <p>钛媒体称 2.0 尚未上线，价格、API 和具体发布日期没有披露。音色克隆涉及声音权和训练数据授权，目前也没有公开说明。</p>
+        <p class="why"><b>看点</b>1.0 的问题是改一句歌词也要整首重生成，2.0 把流程改成局部编辑，才算制作工具。多参考音频和音色克隆能覆盖短剧、广告配乐，但声音克隆的授权、标识和审核会先卡住商用。今天还拿不到 2.0，能观察的是上线时间、API 价格，以及局部编辑会不会破坏其余段落。接下来看是否有公开演示和版权保障。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>研究与安全</h2>
+      <span class="cen">Research &amp; Safety</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/24 17:44</span>
+          <a class="src" href="https://www.163.com/dy/article/LEUAV9PA0511DSSR.html" target="_blank" rel="noopener noreferrer">量子位 ↗</a>
+        </div>
+        <h3>分子之心 MMFold 白皮书：抗体-抗原首选预测成功率 82.0%</h3>
+        <p>分子之心发布<a href="https://moleculemind.com/about-us/news/MoleculeMind-Technical-White-Paper.pdf" target="_blank" rel="noopener noreferrer">技术白皮书</a>，披露结构预测模型 MMFold 在 FoldBench 全部 172 个抗体-抗原界面上的首选预测成功率为 82.0%，高质量预测率 43.6%。放宽到前五个候选，两项分别为 87.2% 和 52.3%。</p>
+        <p>在 160 个共享界面上，MMFold 的首选成功率为 83.8%，高质量率 43.8%。公司称，这比 Mol-1 高 8.8 个百分点，比 OpenDDE 高 13.8 个百分点。MMFold 的输出会交给蛋白质设计平台 MMDesign 和动态模拟引擎 QuantaMind，再进入 MoleculeOS。</p>
+        <p>白皮书还展示了两个决策案例。靶向 CLDN18.2 的抗体预测覆盖了冷冻电镜识别的 11 个表位残基中的 9 个。一个结合评分不错的替换方案被检查出可能打断氢键。塑料降解酶 PETase 的 4 条候选里，有 3 条做了建模，其中一条可能挤占底物进入反应位点的空间。</p>
+        <p>这些数据来自公司白皮书和自有模型，没有经过第三方盲测，也未见同行评审。白皮书里的湿实验项目数字同样由公司披露。</p>
+        <p class="why"><b>看点</b>82.0% 是抗体-抗原界面首选预测率，分母是 FoldBench 的 172 个界面，并非所有结构预测任务。160 个共享界面上的对比更有用，但基线和数据处理是否一致仍要看报告。今天能用到的是 MoleculeOS 和 Mocha 助手，MMFold 权重是否开放没有说明。接下来看独立团队在 FoldBench 上复测，以及这些候选有没有进入真实研发管线。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>具身智能</h2>
+      <span class="cen">Embodied AI</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/24 14:59</span>
+          <a class="src" href="https://www.qbitai.com/2026/12/519232.html" target="_blank" rel="noopener noreferrer">量子位 ↗</a>
+        </div>
+        <h3>亮源新创新模型 LightManip-0，三款双臂机器人零样本平均成功率 43.8%</h3>
+        <p>亮源新创发布通用机器人操作模型 LightManip-0，API 已向开发者和研究人员开放早期测试。创始人姜旭曾是 OpenAI 算法专家，参与过 ChatGPT 和 RLHF。团队称模型从预训练到发布用了两个多月。</p>
+        <p>模型把高层规划和底层动作放进同一条自回归序列。规划由语言模型按任务场景生成，动作通过分词器压成离散 token。执行时再把 token 解码成连续控制指令。规划低频更新，动作块高频生成，中间由视觉反馈调整。</p>
+        <p>训练数据包括单臂、双臂和人形机器人的遥操作数据、手持 UMI 示范，以及 LightSim 仿真轨迹。公司在三款双臂机器人、6 项任务上做零样本测试，平均成功率 43.8%，最强基线为 19.9%。三款本体的成功率分别为 54.0%、44.8% 和 32.6%。</p>
+        <p>在公开基准 RoboDojo Open-8 上，零样本总体成功率 28.5%，最强基线 10.5%。经过 Real2Sim2Real 强化学习后，内部仿真基准成功率从 50.9% 升到 67.1%，任务中位用时从 15.0 秒降到 9.5 秒。抓空后恢复成功的比例从 35% 升到 70%。</p>
+        <p class="why"><b>看点</b>今天能用的是早期测试 API，权重没有开放。43.8% 是三款双臂机器人上的零样本平均，距离稳定干活还有差距；比较对象和测试环境由公司选定。规划加动作 token 的思路复用了语言模型训练方法，离线动作损失还能预测执行成功率。接下来看真实产线的成功率、端侧延迟和长程任务的失败恢复。数据配比从 token 预算切到资金预算后更依赖仿真，这一点值得重算。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/24 17:39</span>
+          <a class="src" href="https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkffsmy7385820.shtml" target="_blank" rel="noopener noreferrer">新浪科技 ↗</a>
+        </div>
+        <h3>自变量开源 XR-Harness，给机器人和大模型加一层 RAP 协议</h3>
+        <p>自变量机器人 12 月 24 日开源具身智能体框架 XR-Harness，同时开放 WALL-API-1.0。框架底层是 RAP（机器人智能体协议），把传感器读取和电机控制统一成 Describe、Read、Write 三个原语。机器人自己报告结构、坐标系和量纲。</p>
+        <p>系统分四个角色。0.1 到 1Hz 的大脑负责任务拆解和改计划，10 到 50Hz 的小脑调用 WALL-OSS-1.0 等 VLA 生成动作。Watcher 判断子任务成败，Monitor 每 15 秒把多视角画面压成约 125 个 token 的文字纪要。模块之间用 ECP 协议协调。</p>
+        <p>公司称，接入 RAP 后模型发出首个有效动作的速度提升 3.3 倍，token 开销降低 63.5%。上层 109,391 行核心代码可在仿真器、单臂 Franka、双臂工作站和 Quanta X1 之间复用。真机首动作响应时间从 37.51 秒缩短到 3.44 秒，大脑每分钟 token 消耗从 23,138 降到 1,080。</p>
+        <p>RoboDojo 的 42 项双臂仿真任务中，GPT-6 Astra 用官方 Agent 的四维平均分是 27.6，换成 XR-Harness 后为 75.5。精度任务成功率从 4.0% 升到 64.6%，长程任务从 8.3% 升到 58.3%。这些数字由自变量团队测试。</p>
+        <p class="why"><b>看点</b>今天可以克隆仓库跑仿真，RAP 把硬件差异挡在协议层，省掉每个本体写一次适配。95.3% 的视觉 token 下降和 10.9 倍首动作提速是厂商自测，真机任务范围仍有限。值得复算的是四维分数差距：同一模型换 Harness 从 27.6 到 75.5，说明编排和反馈比单模型分数更影响结果。接下来看开源代码是否完整、第三方机器人接入成本，以及长程任务中的控制权切换。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>行业与资本</h2>
+      <span class="cen">Industry &amp; Capital</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/24 13:05</span>
+          <a class="src" href="https://www.163.com/dy/article/LETRCRJI053469RG.html" target="_blank" rel="noopener noreferrer">证券时报 ↗</a>
+        </div>
+        <h3>苏度科技新一轮融资估值超 35 亿美元，宁德时代溥泉资本继续加码</h3>
+        <p>人民财讯 12 月 24 日报道，苏度科技正在推进新一轮融资，估值超过 35 亿美元。宁德时代旗下溥泉资本持续加码，多家机构跟进。具体融资金额没有披露。</p>
+        <p>报道称，宁德时代将进一步深化与苏度的产业合作，依据是苏度在具身智能基础技能模型上的进展和前期产业验证结果。本轮资金将用于基础模型研发迭代，建设基于国产算力的具身训练管线。</p>
+        <p>资金还会投向高端装备、算力基础设施等“十五五”重点产业的规模化落地。苏度没有公布本轮投资方名单、订单或量产时间表。</p>
+        <p class="why"><b>看点</b>35 亿美元估值说明资本愿意给具身基础模型付溢价，但金额不披露、轮次未关闭，目前只能当融资进行中的报道看。宁德时代既是股东又是潜在客户，能提供产线和数据验证场景。国产算力训练管线是这笔钱的看点：如果能把数据采集和训练成本压下来，模型迭代速度会变快。接下来看融资是否交割、客户订单和真机部署规模。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/24 21:59</span>
+          <a class="src" href="https://www.chinastarmarket.cn/detail/2572195" target="_blank" rel="noopener noreferrer">科创板日报 ↗</a>
+        </div>
+        <h3>硅基守望获近亿元天使轮融资，从模型隐层读风险信号</h3>
+        <p>北京硅基守望科技有限公司完成近亿元天使轮融资，顺禧基金、达晨财智领投，新奥资本、水木创投、生辉基金跟投。公司 2026 年 6 月成立，总部在北京海淀，做 AI 安全基础设施和可解释性应用。</p>
+        <p>团队来自清华大学网络空间研究院邱寒课题组和南洋理工大学。据暗涌 Waves 报道，硅基守望用探针读取大模型推理时的隐层神经元状态。它能在 Agent 泄露密钥或执行异常操作前预警和拦截。公司称综合检出率从常规护栏的 80% 以下提升到 99% 以上，误报率还需要大量样本训练。</p>
+        <p>产品覆盖上线前风险评估、运行时监测和事后审计溯源。试用版已交付，支持一体机和 API 接入。团队也在和绿联科技等厂商谈 SDK 预装，计划进入手机、NAS 等端侧设备。</p>
+        <p>赛道方面，IDC 预测 2030 年中国 AI 安全市场规模达到 340 亿元，未来五年复合增长率超过 50%。</p>
+        <p class="why"><b>看点</b>只查输入、过滤输出的护栏容易被小语种和加密文本绕过，读模型内部状态是另一条路。99% 检出率是公司自测，误报率和推理延迟没有公开，真实生产环境还要验证。今天能试的是一体机或 API。接下来看第三方基准、误报数据，以及端侧 SDK 的权限和算力开销。对做 Agent 的团队，运行时拦截和事后审计会比上线前红队报告更早成为采购项。</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>本期收录 2026 年 12 月 24 日 08:00 至 12 月 25 日 08:02（北京时间）之间发布的报道，共 9 条。检索时间 12/25 08:02。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">AI Daily · Issue 060 · 24h window · Generated 2026-12-25 08:02</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>源泉混混，不舍昼夜，盈科而后进，放乎四海。<span class="foot-src">——《孟子·离娄下》</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">日报</a>
+        <a href="../../library/index.html">书屋</a>
+        <a href="../../tools.html">工具</a>
+        <a href="../../wish.html">许愿</a>
+        <a href="../../privacy.html">隐私</a>
+        <a href="../../feed.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI 日报 · 每天更新<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

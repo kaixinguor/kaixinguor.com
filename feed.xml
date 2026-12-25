@@ -6,7 +6,14 @@
     <description>严格 24 小时窗口的 AI 日报，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 日报 · 2026 年 12 月 25 日</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-25.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-25.html</guid>
+      <pubDate>Fri, 25 Dec 2026 01:00:00 GMT</pubDate>
+      <description>腾讯把 Hy4.1 flash 权重放到 GitHub、ModelScope 和 Hugging Face，220B 总参数、每 token 激活 12B，API 价格不变。上海人工智能实验室开源 Sage-NCP-Preview-9B，用约 5B 模型的计算开销对标 9B 模型。产品侧，腾讯金融 Personal Agent 览财网页端公测，阿里 HappyShrimp 2.0 即将上线。研究侧，分子之心发布 MMFold 白皮书。具身侧，亮源新创发布 LightManip-0，自变量开源 XR-Harness。资本侧，苏度科技估值超 35 亿美元，硅基守望获近亿元天使轮。 腾讯混元开源 Hy4.1 flash，220B 总参数、12B 激活，API 价格不变</description>
+    </item>
     <item>
       <title>AI 日报 · 2026 年 12 月 24 日</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-24.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-06.html</guid>
       <pubDate>Sun, 06 Dec 2026 01:00:00 GMT</pubDate>
       <description>今天最该看的是一个日期，不是一次发布。OpenAI 和 Anthropic 把自家系统的后量子迁移从“数年后”提前到 2027 年上半年，起因是未发布模型在测试中找到了互联网加密的数学弱点。两家没有公布算法，也没有公布方法。同一天，OpenAI 的数学仓库一次挂出 6 篇手稿，声称推翻光滑四维庞加莱猜想。 OpenAI 与 Anthropic 称未发布模型找到互联网加密的数学弱点</description>
-    </item>
-    <item>
-      <title>AI 日报 · 2026 年 12 月 5 日</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-12-05.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-05.html</guid>
-      <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
-      <description>今天最能用的是权重。Qwen4-35B-A3B 把 35B 总参数、3B 激活和 100 万 token 上下文放到 Apache 2.0 下。3-bit 量化后 18GB 显存加内存就能跑。另一边是算力账本：英伟达在 SEC 文件里承认内控重大缺陷，10-Q 延期，还要重查台湾受控产品出货。 Qwen4 放出 35B 权重，3B 激活、100 万上下文</description>
     </item>
   </channel>
 </rss>

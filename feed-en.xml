@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 25, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-25-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-25-en.html</guid>
+      <pubDate>Fri, 25 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Tencent released Hy4.1 flash weights on GitHub, ModelScope and Hugging Face, with 220B total parameters, 12B active and unchanged API prices. Shanghai AI Laboratory open-sourced Sage-NCP-Preview-9B, a latent-space model that claims 9B-class ability at near-5B compute. In products, Tencent&#39;s financial agent Rena is in web beta and Alibaba&#39;s HappyShrimp 2.0 is coming. MoleculeMind published the MMFold white paper. Light Origins released LightManip-0, and X Square Robot open-sourced XR-Harness. Sudo Tech is raising at a valuation above $3.5 billion, and Silicon Prospect raised a near-RMB-100-million angel round. Tencent opens Hy4.1 flash weights with 220B parameters and 12B active, API prices unchanged</description>
+    </item>
     <item>
       <title>AI Daily · December 24, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-24-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-06-en.html</guid>
       <pubDate>Sun, 06 Dec 2026 01:00:00 GMT</pubDate>
       <description>The most important thing today is a date, not a launch. OpenAI and Anthropic moved their own post-quantum migration from “several years out” to the first half of 2027, after unreleased models found mathematical weaknesses in some internet cryptography. Neither company named the algorithms or published its methods. On the same day, OpenAI’s public math repository posted six manuscripts claiming to disprove the smooth four-dimensional Poincaré conjecture. OpenAI and Anthropic say unreleased models found mathematical weaknesses in internet cryptography</description>
-    </item>
-    <item>
-      <title>AI Daily · December 5, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-12-05-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-05-en.html</guid>
-      <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
-      <description>The most usable release today is a set of weights. Qwen4-35B-A3B puts 35B total parameters, 3B active and a 1M-token context under Apache 2.0; a 3-bit quant runs in 18GB of combined VRAM and RAM. The other story is the compute ledger. Nvidia told the SEC it has material weaknesses in internal control, will delay its 10-Q, and is re-checking controlled shipments to Taiwan. Qwen4 opens 35B weights: 3B active, 1M context</description>
     </item>
   </channel>
 </rss>
