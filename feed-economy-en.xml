@@ -6,7 +6,14 @@
     <description>An economy daily: central banks, growth and the companies that book the profit.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-economy-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Economic Daily · December 25, 2026</title>
+      <link>https://kaixinguor.com/daily-economy/web/2026-12-25-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-25-en.html</guid>
+      <pubDate>Fri, 25 Dec 2026 01:00:00 GMT</pubDate>
+      <description>The finance ministry will subscribe to RMB 200 billion of placements by ICBC and Agricultural Bank, which together raised RMB 260 billion, both above market. The PBOC drained RMB 58.5 billion on Dec 24 and will roll over only RMB 200 billion of RMB 400 billion MLF maturing in December, yet the overnight rate fell to 1.2277%. China and the US extended the Kuala Lumpur arrangement by six months to July 10, 2027. Domestic fuel prices fell RMB 275 and 270 a tonne; the housing ministry set 2027 as the year to stabilise the property market; power capacity reached 4.2 billion kW. Crude futures dropped over 5%; Huayou Cobalt made a $322 million offer for Andrada; Fudan Zhangjiang licensed a DLL3 ADC with a RMB 120 million upfront. Finance ministry buys RMB 200 billion of ICBC and Agricultural Bank placements</description>
+    </item>
     <item>
       <title>Economic Daily · December 24, 2026</title>
       <link>https://kaixinguor.com/daily-economy/web/2026-12-24-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-06-en.html</guid>
       <pubDate>Sun, 06 Dec 2026 01:00:00 GMT</pubDate>
       <description>Nvidia pushed back its 10-Q and Wall Street marked down the AI hardware trade. The stock fell 7.81% on December 4, wiping more than $280 billion off its market value; the Philadelphia semiconductor index lost 6.4% and Oracle fell 9.42%. Spot gold rose 1.65% to $3,795 an ounce as traders cut 2027 hike bets from three to two. China’s warehousing index returned to 51.4, CR450 completed its design freeze, and Lilly began supplying an oral weight-loss drug at RMB 666 for the starting dose. Gold retakes $3,800 as 2027 rate-hike bets shrink to two</description>
-    </item>
-    <item>
-      <title>Economic Daily · December 5, 2026</title>
-      <link>https://kaixinguor.com/daily-economy/web/2026-12-05-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-05-en.html</guid>
-      <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
-      <description>U.S. payrolls fell by 6,000 in November, defying forecasts for a gain of about 90,000, while the unemployment rate dropped to 4.0%. Markets still fully price a quarter-point Fed hike next week. TSMC added $100 billion in Arizona, with President Trump citing a $365 billion total and the company insisting it is $265 billion. Bitcoin fell below $43,000, down more than 16% on the day. Xiamen will require completed-home sales on newly released land, with full escrow of presale proceeds; the logistics index held at 50.9 even as couriers’ profit index sat at 40.4. Payrolls fall by 6,000, but the Fed is still priced to hike</description>
     </item>
   </channel>
 </rss>
