@@ -6,7 +6,14 @@
     <description>A psychology daily: social and behavioural science, clinical care and the technology of the mind.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-psychology-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Psychology Daily · December 26, 2026</title>
+      <link>https://kaixinguor.com/daily-psychology/web/2026-12-26-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-12-26-en.html</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 GMT</pubDate>
+      <description>A one-year study of 2,192 Chinese adolescents links childhood emotional abuse to later insomnia, with physical activity weakening the association. China&#39;s new occupational health plan puts job strain and psychological stress on its watch list. Only three youth-helpline studies meet the review&#39;s long-term outcome standard, with two- to four-week follow-up and up to 75% attrition. Also: 160 psychiatric beds open in Zigui county, Shanghai Jiao Tong University leads a national sleep-and-mood project, and a survey of 116 Malaysian health students examines screen exposure and sleep. In 2,192 Chinese adolescents, childhood emotional abuse was linked to later insomnia</description>
+    </item>
     <item>
       <title>Psychology Daily · December 25, 2026</title>
       <link>https://kaixinguor.com/daily-psychology/web/2026-12-25-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-12-07-en.html</guid>
       <pubDate>Mon, 07 Dec 2026 01:00:00 GMT</pubDate>
       <description>Across 12 psychological autopsy studies and 1,144 suicide deaths under 35, a prior attempt carried a pooled odds ratio of 17.44, while the 2.93 for social isolation did not survive sensitivity checks. In the UK, 8.6% of 12,431 psychiatric-patient suicides fell on or near a personally significant date. Shanghai screened 1,410 postpartum mothers inside child health visits and flagged 303. And fewer than 7% of 98 AI-generated eating-disorder references checked out. Behind 1,144 youth suicides, the strongest signal was an earlier attempt</description>
-    </item>
-    <item>
-      <title>Psychology Daily · December 6, 2026</title>
-      <link>https://kaixinguor.com/daily-psychology/web/2026-12-06-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-12-06-en.html</guid>
-      <pubDate>Sun, 06 Dec 2026 01:00:00 GMT</pubDate>
-      <description>In six preregistered experiments, people gave up money to retake a test that rated them badly, including when the rating came from an algorithm. A national survey of 2,174 Senegalese found that only 11.2% of those reporting a mental disorder used modern care alone. Hunan counted 185 psychiatric hospitals and 6.4 psychiatrists per 100,000. And a 20-person trial traced the EEG effects of five days of tACS to day four. In six preregistered studies, people gave up money to retake a test that rated them badly</description>
     </item>
   </channel>
 </rss>
