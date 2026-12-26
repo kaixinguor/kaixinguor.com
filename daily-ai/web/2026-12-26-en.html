@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · December 26, 2026</title>
+<meta name="description" content="AI Daily Issue 061, December 26, 2026: Ant inclusionAI posts Ling-3.3-flash weights with 560B total parameters and 25B active; Musk switches Grok 4.8 to a 1.8T looped model; NVIDIA open-sources nano-code2video; Doubao Work upgrades its finance research workbench; BAAI open-sources BrainToken; an Amsterdam court halts Meta smart glasses sales in the Netherlands; Daxiao Robot unveils three service robots; LatentVerse open-sources Versal; Yinshi Technology closes a C3 round in the hundreds of millions of RMB.">
+<meta property="og:title" content="AI Daily · December 26, 2026">
+<meta property="og:description" content="AI Daily Issue 061, December 26, 2026: Ant inclusionAI posts Ling-3.3-flash weights with 560B total parameters and 25B active; Musk switches Grok 4.8 to a 1.8T looped model; NVIDIA open-sources nano-code2video; Doubao Work upgrades its finance research workbench; BAAI open-sources BrainToken; an Amsterdam court halts Meta smart glasses sales in the Netherlands; Daxiao Robot unveils three service robots; LatentVerse open-sources Versal; Yinshi Technology closes a C3 round in the hundreds of millions of RMB.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-26-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-25T08:02:00+08:00/2026-12-26T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-26-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-26.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-26-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">Daily</a>
+      <a href="../../library/index.html">Library</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2026-12-26.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 061</span>
+    </div>
+    <h1 class="date">December 26, 2026<span class="weekday">SAT</span></h1>
+    <p class="deck">Ant inclusionAI posted Ling-3.3-flash weights on ModelScope with 560B total parameters, 25B active and an MIT license. Musk switched Grok 4.8 to a 1.8T-parameter looped model, and a 3.6T version has started training. NVIDIA open-sourced nano-code2video, a 40-second 3D short with a $4,518.60 paper cost; Doubao Work added Wind quotes to its finance research workbench. BAAI open-sourced the neural encoder BrainToken. An Amsterdam court halted Meta smart glasses sales in the Netherlands and restricted training use of captured data. Daxiao Robot unveiled three service robots, LatentVerse open-sourced the Versal robot model, and Yinshi Technology closed a C3 round in the hundreds of millions of RMB.</p>
+    <div class="metabar"><span class="pill">Issue 061</span>
+      <span class="dot"></span>
+      <span>Window Dec 25, 08:02 – Dec 26, 08:00</span>
+      <span class="dot"></span>
+      <span>9 stories</span>
+      <span class="dot"></span>
+      <span>12 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#models"><span class="n">01</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">02</span>Products &amp; Agents</a>
+        <a href="#research"><span class="n">03</span>Research &amp; Safety</a>
+        <a href="#embodied"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>Ant inclusionAI posted Ling-3.3-flash weights on the evening of December 25, with 560B total parameters, 25B active, an MIT license and a 1M-token context.</b>The model card cites an Artificial Analysis Intelligence Index score of 41, up 11 points from Ling-3.2-flash. SGLang recipes cover 4×GB300 and 8×B200/H200 configurations.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>Yinshi Technology closed a C3 round in the hundreds of millions of RMB, co-led by China Internet Investment Fund and a CICC Capital fund.</b>Shenzhen Capital Group and Shanghai Qiming Venture Partners increased their stakes, with Changjiang Capital and others joining. The money goes to a new dexterous hand series and a manipulation algorithm team.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>An Amsterdam court halted Meta smart glasses sales in the Netherlands and barred processing Dutch residents&#39; data captured by the glasses without a legal basis.</b>It also banned using that data to train AI models. Meta must report compliance by January 17, 2027, with daily fines for missing the deadline; Meta says it will appeal.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/25 22:45</span>
+          <a class="src" href="https://www.modelscope.cn/models/inclusionAI/Ling-3.3-flash" target="_blank" rel="noopener noreferrer">ModelScope ↗</a>
+        </div>
+        <h3>Ant inclusionAI posts Ling-3.3-flash weights with 564B total parameters, 25B active and an MIT license</h3>
+        <p>Ling-3.3-flash files finished uploading to ModelScope on the evening of December 25. The model card lists 560B total parameters and 25B active per token. The metadata records 564.5B parameters and an MIT license, with text, image and video input and a 1M-token context window.</p>
+        <p>The model uses a hybrid linear MoE with 72 layers. Attention combines 63 KDA layers and 9 CSA layers at a 7:1 ratio. It has 512 routed experts and activates 8 per token, plus one shared expert. The vocabulary has 157,184 entries. The page includes SGLang launch recipes for 4×GB300 and 8×B200 or H200.</p>
+        <p>The model card cites an Artificial Analysis Intelligence Index v5.1.1 score of 41, up 11 points from 30 for Ling-3.2-flash at the same parameter scale. Terminal-Bench-Science 0.1 rises from 19.1% to 39.0%, HLE Diamond from 18.5 to 37.1, and AutomationBench-AA from 64.4 to 78.7.</p>
+        <p>Factuality numbers also move. GDP.pdf full-requirement task success rises from 24.8% to 38.0%. The AA-Omniscience hallucination rate falls from 34.7% to 20.8% while accuracy rises from 31.8% to 34.0%. As of the morning of December 26, there is no separate launch post, and the model card is the main description.</p>
+        <p class="why"><b>Why it matters</b>Engineers can download the weights today; the MIT license and SGLang recipes lower the barrier to testing. With 564B total and 25B active parameters, memory still scales with the full model and the KV cache, and a 1M context makes that worse. The benchmark numbers come from the model card with some AA-protocol runs, so test long documents and tool calls on your own tasks before deployment.<br><b>Another angle</b>Open weights put a 1M-token window and self-hosting on the same side, squeezing cloud pricing for comparable APIs first on high-frequency long-document and coding-agent workloads.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/26 07:09</span>
+          <a class="src" href="https://www.163.com/dy/article/LF2BQUEM0511B8LM.html" target="_blank" rel="noopener noreferrer">ITHome ↗</a>
+        </div>
+        <h3>Musk switches Grok 4.8 to a 1.8T-parameter looped model as a 3.6T model starts training</h3>
+        <p>ITHome reported on December 26 that Elon Musk said on X that SpaceX can train a 3.6T-parameter looped model on 220,000 GB300 chips in about 20 days. He gave a loop count of k=2 and a target of about 130T iterations.</p>
+        <p>ITHome also noted that Musk changed the Grok 4.8 plan a day earlier. The planned 1.7T unlooped model was replaced by a 1.8T looped model. The new model is in reinforcement learning, with at least a beta planned shortly after Christmas.</p>
+        <p>Musk credits a C/C++ stack for the efficiency. He said the old JAX stack could not scale beyond about 45,000 GPUs, and that the same training would take more than six months on the old setup. A looped model runs the same Transformer layers multiple times per forward pass. It adds effective depth without adding parameters.</p>
+        <p class="why"><b>Why it matters</b>Looped models turn inference compute into a dial: one checkpoint can trade accuracy for cost by loop count. The 1.8T model is in RL, with a beta and pricing still ahead. Watch the beta&#39;s access, latency and price, and whether users can choose loop counts. For agent builders, a bigger model does not automatically mean faster output; tool use and long-task stability still need testing.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/25 23:07</span>
+          <a class="src" href="https://awtmt.com/articles/3788957" target="_blank" rel="noopener noreferrer">Wallstreetcn ↗</a>
+        </div>
+        <h3>NVIDIA open-sources nano-code2video, a 40-second 3D short with a $4,518.60 paper cost</h3>
+        <p>NVIDIA Research&#39;s Singapore team announced on December 25 that it open-sourced nano-code2video, a code-to-video agent framework, with code in the NVlabs/nanolize repository. Using the public GPT-6.3 Astra with the framework, the team generated a 40-second rain rally scene in 3D at 3840×2160.</p>
+        <p>The team describes the scene as having 480Hz tire physics and an editable Blender 3D setup. The paper cost was $4,518.60, with 515 agents, 6.28 billion tokens and 33 hours.</p>
+        <p>The attached Results document gives a more detailed account. The Rally pipeline ran 1,917 minutes, of which 1,080 minutes were effective stages and 837 minutes went to manual pauses, rework and waiting. The scheduler executed 614 tasks: 306 Claude sessions, 247 Codex sessions and 61 code tasks, with 375 tasks in retained versions. Retained Claude input tokens reached 1.171 billion, or $974.98, with another $318.81 spent on discarded rework. About 772 million Codex input tokens came from external supervision sessions.</p>
+        <p>Rendering used 91.33 GPU hours, while cluster allocation was about 360 GPU hours and pool lifetime allocation about 464 GPU hours, both excluding roughly 111 GPU hours to re-render a second master. The document also lists 12 unresolved issues and two master versions. The team ran 17 controlled tests on December 23–24. When the same configuration ran twice, blind vote shares swung to 85–15, 5–95 and 78–22.</p>
+        <p class="why"><b>Why it matters</b>The pitch is less code and fewer tokens, and the demo does produce an editable 3D scene. The ledger shows automation is not unattended: human intervention, external assets and discarded tokens all happen. What ships today is the repo and skill, not a turnkey commercial video tool. When reproducing it, count out-of-scheduler sessions, re-render GPU hours and rework; the $4,518.60 headline understates the real cost.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/25 18:42</span>
+          <a class="src" href="https://jnzstatic.cs.com.cn/zzb/htmlInfo/141709.html" target="_blank" rel="noopener noreferrer">China Securities Journal ↗</a>
+        </div>
+        <h3>Doubao Work upgrades its finance research workbench with free Wind quotes on desktop</h3>
+        <p>China Securities Journal reported on December 25 that Doubao Work upgraded its finance research workbench with a visual control panel that combines financial data, market news and AI research tools. Users who log in with a Wind account on desktop can view market quotes and individual stock details for free.</p>
+        <p>Free quotes cover A-shares, Hong Kong and US markets, including fund flows, sector valuations, company filings, financial analysis and analyst views. Logged-in users also get daily free credits to query Wind data for market and company research. Extended data and third-party plugins still follow their own account permissions.</p>
+        <p>The workbench also combines analyst disagreement, market hot events and unusual moves, with built-in vertical finance search, 21 preset research tasks and tracking for key tickers. The upgraded workbench is live on the Doubao Work desktop client.</p>
+        <p class="why"><b>Why it matters</b>Finance agents are gated by data rights and verifiability. Connecting Wind quotes puts the data pipe and permissions in one place. The free tier covers quotes and stock details, while deeper data still needs a user&#39;s own Wind license. The 21 preset tasks cut prompt engineering; the real test is filing search, accounting definitions and source attribution. For individual investors it saves tab switching today. For institutions, account isolation and audit trails still need checks.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/25 12:04</span>
+          <a class="src" href="https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfikuw0910928.shtml" target="_blank" rel="noopener noreferrer">Securities Times ↗</a>
+        </div>
+        <h3>BAAI open-sources BrainToken, putting eight neural signal types from three species into one vocabulary</h3>
+        <p>Beijing Academy of Artificial Intelligence released and open-sourced BrainToken on December 25. It is a core component of the Wujie Brainμ brain-science foundation model and maps eight types of neural activity and behavioral recordings from humans, macaques and mice into one discrete vocabulary.</p>
+        <p>The project page describes four models of one design, one each for humans, monkeys, mice and behavior. Together they cover eight recording modalities, from scalp EEG to single neurons. The page claims BrainToken beats specialist models on most human, monkey and mouse benchmarks.</p>
+        <p>Each recording is cut into patches. A per-modality CNN stem feeds one shared Transformer encoder. Each vector is split into eight parts, and each part maps to the nearest of 4,096 codes in its codebook. A shared decoder rebuilds the recording from those codes alone. Modalities share codebooks, and most codes are used by more than one modality.</p>
+        <p>The project also offers Brainμ-MCP, which serves BrainToken as an MCP tool so agents can read neural recordings and run analyses. Code and weights are on GitHub and Hugging Face, and full evaluation results will come with the Brainμ 1.0 technical report.</p>
+        <p class="why"><b>Why it matters</b>Brain signals come from different devices and species, so models often need a new front end for each recording type. A shared vocabulary turns EEG, iEEG, fMRI, calcium imaging and spikes into one token stream that foundation models can train across. Code, weights and an MCP bridge are available today. The claim of beating specialist models still awaits the full report; replication should watch preprocessing, windowing and leakage controls rather than a single decoding score.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/25 09:55</span>
+          <a class="src" href="https://gigazine.net/news/20261225-meta-smart-glasses-sales-ban-netherlands/" target="_blank" rel="noopener noreferrer">GIGAZINE ↗</a>
+        </div>
+        <h3>Amsterdam court halts Meta smart glasses sales in the Netherlands and bars training use of captured data</h3>
+        <p>GIGAZINE reported on December 25 that the Amsterdam District Court in the Netherlands ordered Meta on December 24 to immediately stop selling its smart glasses there. The court found a risk of large-scale and persistent privacy violations from camera-equipped glasses with an AI assistant. The case number is ECLI:NL:RBAMS:2026:12602.</p>
+        <p>The court also barred Meta from processing personal data of Dutch residents captured or recorded through the glasses without a legal basis, and from using that data to train AI models. Meta can appeal, but must comply while the order stands. The Dutch Data Protection Authority had advised consumers against buying AI camera glasses.</p>
+        <p>Consumer group Consumentenbond and privacy groups Offlimits and The Firewall sought the injunction; the hearing was held on November 26. The court found the LED indicator insufficiently visible or effective. Meta said images taken for its assistant are blurred on-device before upload, but an independent technical investigation by Consumentenbond found images with clearly visible faces were sent to Meta servers.</p>
+        <p>Meta must report compliance and technical documentation to Consumentenbond by January 17, 2027. If it misses the deadline, a fine of €100,000 per day starts on January 18, capped at €10 million. Meta told Reuters the ruling misreads its product and privacy features and said it will appeal.</p>
+        <p class="why"><b>Why it matters</b>The injunction ties sales to data use. Whether the glasses sell is one layer; whether captured images can enter a training pipeline is another. If the order stands on appeal, Dutch glasses data cannot feed Meta&#39;s training pipeline, adding another regional isolation layer to multimodal hardware compliance. Teams building camera hardware should recheck capture indicators, on-device processing and consent flows. An LED light and on-device blur are no longer a defense.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/25 21:41</span>
+          <a class="src" href="https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfkfyz6428276.shtml" target="_blank" rel="noopener noreferrer">China Youth Daily ↗</a>
+        </div>
+        <h3>Shanghai Daxiao Robot unveils Xiaoman, Xiaoxin and Xiaotu for retail, hotel laundry and open sites</h3>
+        <p>China Youth Daily reported on December 25 that Shanghai Daxiao Infinite Robot held a launch that day for three robots: Xiaoman, Xiaoxin and Xiaotu. They target instant retail, hotel laundry services and autonomous work in open scenes.</p>
+        <p>The three robots were trained with a dual-brain architecture combining a general model and the Kairos 3.2 world model. The general model handles task understanding, planning and tool orchestration; Kairos 3.2 handles physical scene understanding, prediction, on-device execution and experience feedback. The two sides calibrate through real work experience.</p>
+        <p>Daxiao says data and site feedback from stores, hotels and public spaces flow back into model iteration, which then supports more roles and deployments. The company says the full process is domestic and that it has completed adaptation with Huawei Cloud.</p>
+        <p class="why"><b>Why it matters</b>A dual-brain split puts slow planning in the cloud and fast closed-loop execution on-device, a layering pattern also used by larger agent teams. Today&#39;s news shows three robots aimed at specific jobs; success rates, unit cost and continuous runtime were not disclosed. Hotel laundry and instant retail have standardized stations, which suits early data flywheel work. Next, watch customer acceptance and real cycle times per machine, not only launch demos.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/25 14:34</span>
+          <a class="src" href="https://www.163.com/dy/article/LF0IIAMV0511AQHO.html" target="_blank" rel="noopener noreferrer">Synced ↗</a>
+        </div>
+        <h3>LatentVerse open-sources Versal robot model trained only on public data with 52.5% zero-shot success on unseen bodies</h3>
+        <p>LatentVerse released Versal, a robot foundation model, on December 25 and open-sourced 4B, 9B and 16A7B weights along with an API. The company positions Versal as a universal action interface to the physical world that can run on-device or serve as a downstream control tool for large models.</p>
+        <p>Pretraining used only public datasets, with 21,446 hours of demonstrations retained after cleaning. The team aligned control signals across robots as rigid-body trajectories, defined a unified gripper tool center point, and fed camera intrinsics plus wrist-camera-to-TCP poses into the model to reduce distribution shift across bodies.</p>
+        <p>On YAM, which the pretraining data covers, average success across 22 real-robot tasks was 92.7% without task fine-tuning. On the unseen Tianji and LimX robots, the same weights averaged 50.9% and 54.1%, a 52.5% mean, 19.1 points above second-place Poke Aurora at 33.4%. Each model ran 10 trials per task on each robot, 2,640 trials total.</p>
+        <p>The team also tested language steerability, contrasting “grab the handle” with “grip the cup body”; it succeeded in 28 of 30 trials. In few-shot post-training, 10 demos plus 40 human corrections per task raised four precision tasks from 0% zero-shot to 91.3% average success. In an asynchronous setup with an upper agent, an office-desk cleanup took 131 seconds versus 205 seconds for GPT-6.3 Astra alone. On a consumer GPU, optimized Versal-9B generates 50 actions at once, with 68.9 ms median latency per inference without CFG.</p>
+        <p class="why"><b>Why it matters</b>Training on public data alone lowers the cost of entry for robot pretraining. The 92.7% figure is on a body seen in pretraining; unseen bodies drop to 52.5%, and that gap is the real cost of cross-body generalization. Weights, an API and a GitHub repo are available today. Replication should check camera calibration, gripper TCP definition and control frequency, since different interfaces change success rates sharply.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/25 21:33</span>
+          <a class="src" href="https://stcn.com/article/detail/4396829.html" target="_blank" rel="noopener noreferrer">Securities Times ↗</a>
+        </div>
+        <h3>Yinshi Technology closes a C3 round in the hundreds of millions of RMB for new dexterous hands</h3>
+        <p>Renmin Caixun reported on December 25 that Yinshi Technology recently closed a C3 round totaling several hundred million RMB. China Internet Investment Fund and a CICC Capital fund co-led the round.</p>
+        <p>Changjiang Capital, Zhonghu Embodied Intelligence (Tianjin) Intelligent Technology, Taiping Sci-Tech (Shanghai) Private Investment Fund, Suzhou Suchuang New Energy Investment and Shanghai Linke Smart Venture Investment followed. Shenzhen Capital Group and Shanghai Qiming Venture Partners increased their existing stakes.</p>
+        <p>The funds will mainly expand R&amp;D, with priority on a new dexterous hand series and a dexterous manipulation algorithm team. The company says the money will strengthen innovation and industrialization in robot core components. The report did not disclose valuation, orders or a mass-production schedule.</p>
+        <p class="why"><b>Why it matters</b>Dexterous hands remain an unsettled humanoid component, with touch sensing, degrees of freedom, durability and cost still in flux. Yinshi putting this round into hands and algorithms shows capital favoring execution hardware rather than complete robots alone. State-backed funds and industrial investors in the same round may bring validation sites and supply-chain access. Valuation and production data are still missing; next, watch customer sampling, unit cost and lifetime tests.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between December 25, 08:02 and December 26, 08:00 (Beijing time): 9 stories. Compiled at 12/26 08:00.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 061 · 24h window · Generated 2026-12-26 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">Daily</a>
+        <a href="../../library/index.html">Library</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

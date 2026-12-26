@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026 年 12 月 26 日</title>
+<meta name="description" content="2026-12-26 AI 日报第 061 期：蚂蚁 inclusionAI 挂出 Ling-3.3-flash 权重，560B 总参数、25B 激活；马斯克把 Grok 4.8 改成 1.8 万亿参数循环模型；英伟达开源 nano-code2video；豆包工作升级金融投研工作台；智源开源 BrainToken；阿姆斯特丹法院叫停 Meta 智能眼镜在荷兰销售；大晓机器人发布三款场景机器人；潜界开源 Versal；因时科技完成数亿元 C3 轮融资。">
+<meta property="og:title" content="AI 日报 · 2026 年 12 月 26 日">
+<meta property="og:description" content="2026-12-26 AI 日报第 061 期：蚂蚁 inclusionAI 挂出 Ling-3.3-flash 权重，560B 总参数、25B 激活；马斯克把 Grok 4.8 改成 1.8 万亿参数循环模型；英伟达开源 nano-code2video；豆包工作升级金融投研工作台；智源开源 BrainToken；阿姆斯特丹法院叫停 Meta 智能眼镜在荷兰销售；大晓机器人发布三款场景机器人；潜界开源 Versal；因时科技完成数亿元 C3 轮融资。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-26.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-25T08:02:00+08:00/2026-12-26T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-26.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-26.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-26-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "zh"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">跳到正文</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">日报</a>
+      <a href="../../library/index.html">书屋</a>
+      <a href="../../tools.html">工具</a>
+      <a href="../../wish.html">许愿</a>
+      <a class="lang-btn" href="2026-12-26-en.html" hreflang="en">EN</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI 日报</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">第 061 期</span>
+    </div>
+    <h1 class="date">2026 年 12 月 26 日<span class="weekday">SAT</span></h1>
+    <p class="deck">蚂蚁 inclusionAI 在 ModelScope 挂出 Ling-3.3-flash 权重，560B 总参数、25B 激活，MIT 许可。马斯克把 Grok 4.8 改成 1.8 万亿参数循环模型，3.6 万亿参数版本已开训。英伟达开源 nano-code2video，40 秒 3D 短片账面成本 4,518.60 美元；豆包工作接入 Wind 行情，升级金融投研工作台。智源开源脑信号编码器 BrainToken。阿姆斯特丹法院叫停 Meta 智能眼镜在荷兰销售，并限制训练数据使用。大晓机器人发布三款场景机器人，潜界开源具身基座模型 Versal，因时科技完成数亿元 C3 轮融资。</p>
+    <div class="metabar"><span class="pill">第 061 期</span>
+      <span class="dot"></span>
+      <span>窗口 12/25 08:02 – 12/26 08:00</span>
+      <span class="dot"></span>
+      <span>9 条</span>
+      <span class="dot"></span>
+      <span>阅读约 12 分钟</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="栏目">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>速览</a>
+        <a href="#models"><span class="n">01</span>模型与能力</a>
+        <a href="#products"><span class="n">02</span>产品与智能体</a>
+        <a href="#research"><span class="n">03</span>研究与安全</a>
+        <a href="#embodied"><span class="n">04</span>具身智能</a>
+        <a href="#capital"><span class="n">05</span>行业与资本</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>蚂蚁 inclusionAI 在 12 月 25 日晚间挂出 Ling-3.3-flash 权重，560B 总参数、25B 激活，MIT 许可和 1M 上下文。</b>模型卡引用 Artificial Analysis 智能指数 41，比 Ling-3.2-flash 高 11 分；SGLang 配方和 4×GB300、8×B200/H200 等配置已给出。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>因时科技完成数亿元 C3 轮融资，中国互联网投资基金和中金资本旗下基金联合领投。</b>深创投、上海启明创投继续加注，长江资本等机构跟投。资金重点投向新系列灵巧手和灵巧操作算法团队。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>阿姆斯特丹法院叫停 Meta 智能眼镜在荷兰销售，并禁止在缺乏合法依据时处理荷兰居民通过眼镜采集的数据。</b>法院同时禁止将这些数据用于训练 AI 模型。Meta 须在 2027 年 1 月 17 日前报告合规情况，逾期按日罚款，Meta 表示将上诉。</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>模型与能力</h2>
+      <span class="cen">Models &amp; Capability</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/25 22:45</span>
+          <a class="src" href="https://www.modelscope.cn/models/inclusionAI/Ling-3.3-flash" target="_blank" rel="noopener noreferrer">ModelScope ↗</a>
+        </div>
+        <h3>蚂蚁 inclusionAI 挂出 Ling-3.3-flash 权重，564B 总参数、25B 激活，MIT 许可</h3>
+        <p>ModelScope 上的 Ling-3.3-flash 文件在 12 月 25 日晚间完成上传。模型卡给出 560B 总参数、每 token 激活 25B，元数据记为 564.5B 参数。许可为 MIT，支持文本、图像和视频输入，上下文 1M token。</p>
+        <p>模型采用混合线性 MoE，共 72 层，注意力由 63 层 KDA 和 9 层 CSA 按 7:1 组成。路由专家 512 个，每 token 激活 8 个，另加 1 个共享专家。词表大小 157,184，页面给出 SGLang 启动配方和 4×GB300、8×B200/H200 等配置。</p>
+        <p>模型卡引用 Artificial Analysis Intelligence Index v5.1.1 得分 41。同参数规模的 Ling-3.2-flash 是 30 分，Ling-3.3-flash 高 11 分。Terminal-Bench-Science 0.1 从 19.1% 升到 39.0%，HLE Diamond 从 18.5 升到 37.1。AutomationBench-AA 从 64.4 升到 78.7。</p>
+        <p>事实性指标也有更新。GDP.pdf 全满足任务的占比从 24.8% 升到 38.0%。AA-Omniscience 幻觉率从 34.7% 降到 20.8%，准确率从 31.8% 升到 34.0%。截至 12 月 26 日早间，页面没有单独的发布稿，模型卡是主要说明。</p>
+        <p class="why"><b>看点</b>今天可以下载权重自托管，MIT 许可和 SGLang 配方降低了试用门槛。564B 总量、25B 激活，显存仍要按总量和 KV Cache 算，1M 上下文更吃内存。榜单数字由模型卡给出，部分按 AA 口径复测，部署前要用自己的长文档和工具调用任务验证。<br><b>另一个视角</b>开放权重把 1M 上下文和自托管放到同一侧，云厂商同档 API 的定价空间会被压缩，先受影响的是高频长文档和代码 Agent 的边际成本。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/26 07:09</span>
+          <a class="src" href="https://www.163.com/dy/article/LF2BQUEM0511B8LM.html" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>马斯克改用 1.8 万亿参数循环模型做 Grok 4.8，3.6 万亿参数模型已开训</h3>
+        <p>IT之家 12 月 26 日报道，马斯克在 X 上称 SpaceX 只需约 20 天，就能在 22 万块 GB300 上训练出 3.6T 参数的循环模型。他给出的细节是循环次数 k=2，目标迭代次数约 130T。</p>
+        <p>IT之家还称，马斯克在前一天调整了 Grok 4.8 的发布计划。原定 1.7 万亿参数的非循环版本被取代，改用 1.8 万亿参数的循环模型。新模型已进入强化学习阶段，计划在圣诞节后不久至少推出一个测试版。</p>
+        <p>马斯克把训练效率归功于 C/C++ 技术栈。他称旧的 JAX 技术栈无法扩展到约 4.5 万块 GPU 以上，若沿用旧方案，同样训练将耗时超过 6 个月。循环模型指 Loop Transformer，同一组 Transformer 层在一次前向计算中重复执行多遍。它不增加参数量，却增加有效计算深度。</p>
+        <p class="why"><b>看点</b>循环模型把推理算力变成可调参数，同一个 checkpoint 可以按 loop 数换成本和准确率。1.8 万亿参数已进 RL，离可用还有测试版和定价两道关。今天能观察的是 beta 开放范围、延迟和单价，以及循环次数是否对用户开放。对做 Agent 的团队，模型变大不一定直接变快，工具调用和长任务的稳定性要等实测。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>产品与智能体</h2>
+      <span class="cen">Products &amp; Agents</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/25 23:07</span>
+          <a class="src" href="https://awtmt.com/articles/3788957" target="_blank" rel="noopener noreferrer">华尔街见闻 ↗</a>
+        </div>
+        <h3>英伟达开源 nano-code2video，40 秒 3D 短片账面成本 4,518.60 美元</h3>
+        <p>英伟达研究院新加坡团队在 12 月 25 日宣布开源代码生成视频智能体框架 nano-code2video。代码放在 NVlabs/nanolize 仓库。团队用公开的 GPT-6.3 Astra 配合该框架，生成了 40 秒的雨中拉力赛 3D 场景，分辨率 3840×2160。</p>
+        <p>团队称场景带 480Hz 轮胎物理模拟，是可编辑的 Blender 3D 场景。账面成本 4,518.60 美元，调用 515 个智能体，消耗 62.8 亿 token，耗时 33 小时。</p>
+        <p>随附的 Results 文档给出更细的账。Rally 全流程耗时 1,917 分钟，其中有效阶段 1,080 分钟。其余 837 分钟用于人工暂停、返工和等待。调度器执行 614 个任务，包含 306 次 Claude 会话、247 次 Codex 会话和 61 个代码任务。保留版本计入 375 个任务。保留版本的 Claude 输入 token 为 11.71 亿，折合 974.98 美元。废弃重做另花 318.81 美元。还有约 7.72 亿 Codex 输入 token 来自外部监督会话。</p>
+        <p>渲染记录 91.33 个 GPU 小时。集群分配算力约 360 个 GPU 小时，算力池生命周期约 464 个 GPU 小时。两项均不含第二版母带重渲的约 111 个 GPU 小时。文档还列出 12 个未解决问题和两个母带版本。团队在 12 月 23 日至 24 日做了 17 次受控测试。相同配置重复运行时，盲投得票率出现 85 比 15、5 比 95 和 78 比 22 的差异。</p>
+        <p class="why"><b>看点</b>这套框架卖点是少写代码、多省 token，演示片确实能生成可编辑 3D 场景。账本说明自动化并不等于无人值守，人工介入、外部资产和废弃 token 都真实发生。今天能下载的是仓库和技能，不是可直接商用的成片工具。复测时要把调度器外的会话、重渲 GPU 小时和返工算进去，否则单看 4,518.60 美元会低估成本。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/25 18:42</span>
+          <a class="src" href="https://jnzstatic.cs.com.cn/zzb/htmlInfo/141709.html" target="_blank" rel="noopener noreferrer">中国证券报 ↗</a>
+        </div>
+        <h3>豆包工作升级金融投研工作台，电脑端可免费查看 Wind 行情和个股详情</h3>
+        <p>中国证券报 12 月 25 日报道，豆包工作升级金融投研工作台。新版本新增可视化操作面板，整合金融数据、市场资讯和 AI 投研工具。用户在电脑端登录万得 Wind 账号后，可以免费查看市场行情和个股详情。</p>
+        <p>免费行情覆盖 A 股、港股和美股，内容包括资金流向、板块估值、公司公告、财务分析和机构观点。登录用户每天还能获得免费积分，用来调用 Wind 数据做市场和公司研究。扩展数据和第三方插件仍按各自账号授权调用。</p>
+        <p>工作台还整合机构研究分歧、市场热点事件和市场异动等资讯。它内置金融垂直搜索，预设 21 个常见投研任务，并支持持续跟踪重点标的。升级后的工作台已经在豆包工作电脑端上线。</p>
+        <p class="why"><b>看点</b>金融 Agent 的难点在数据授权和可核验，豆包工作这次把 Wind 行情接到工作台，等于把数据入口和权限问题先摆上台面。免费部分只覆盖行情和个股详情，深度数据仍要自己的 Wind 授权。21 个预设任务减少提示词成本，真正要测的是公告检索、财务口径和引用溯源。对个人投研者，今天能用它省掉切换页面；对机构，账号隔离和合规留痕还要再确认。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>研究与安全</h2>
+      <span class="cen">Research &amp; Safety</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/25 12:04</span>
+          <a class="src" href="https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfikuw0910928.shtml" target="_blank" rel="noopener noreferrer">证券时报 ↗</a>
+        </div>
+        <h3>智源开源 BrainToken，把 3 个物种的 8 类神经信号压进同一套词表</h3>
+        <p>北京智源人工智能研究院 12 月 25 日发布并全面开源 BrainToken。它是“悟界·Brainμ”脑科学基础模型的核心组件。BrainToken 首次把人类、猕猴和小鼠三大模式生物的 8 类神经活动与行为生理记录映射到同一套离散词表。</p>
+        <p>据项目页，BrainToken 由 4 个同构模型组成，分别对应人、猴、鼠和行为。覆盖范围从头皮脑电到单个神经元，共 8 种记录模态。项目页称，这套编码器在多数人、猴、鼠基准上超过专用模型。</p>
+        <p>编码流程把每段记录切成 patch，由各模态的 CNN 前端送进共享 Transformer 编码器。每个向量再拆成 8 段，分别量化到 4,096 个码字中的一个。解码器只靠这些码字重建原始信号。各模态共用码本，多数码字被不止一种模态使用。</p>
+        <p>项目页还给出 Brainμ-MCP，把 BrainToken 以 MCP 工具形式提供给模型。智能体可以借此直接读取神经记录并做分析。代码与权重已放在 GitHub 和 Hugging Face 合集，完整评测结果将随 Brainμ 1.0 技术报告发布。</p>
+        <p class="why"><b>看点</b>脑信号长期的问题是设备和物种各不相同，模型每换一种记录就要重做前端。统一词表把 EEG、iEEG、fMRI、钙成像和脉冲信号变成同一种 token，基础模型才有机会跨数据集训练。今天能拉代码和权重，也能通过 MCP 接自己的分析流程。项目页的“多数基准超过专用模型”还在补完整报告，复测要盯预处理、窗口切法和泄漏控制，不能只看单个解码分数。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/25 09:55</span>
+          <a class="src" href="https://gigazine.net/news/20261225-meta-smart-glasses-sales-ban-netherlands/" target="_blank" rel="noopener noreferrer">GIGAZINE ↗</a>
+        </div>
+        <h3>阿姆斯特丹法院叫停 Meta 智能眼镜在荷兰销售，禁止用采集数据训练模型</h3>
+        <p>据 GIGAZINE 12 月 25 日报道，荷兰阿姆斯特丹地区法院在 12 月 24 日裁定 Meta 须立即停止在荷兰销售智能眼镜。法院认为，这款带摄像头和 AI 助手的眼镜存在大规模、持续侵犯隐私的风险。案件编号为 ECLI:NL:RBAMS:2026:12602。</p>
+        <p>法院还禁止 Meta 在缺乏合法依据时处理荷兰居民通过眼镜采集或录制的个人数据。法院同时禁止把这些数据用于训练 AI 模型。Meta 可在两周后提出上诉，但在判决生效期间须遵守禁令。荷兰数据保护局此前建议消费者不要购买带 AI 摄像头的眼镜。</p>
+        <p>消费者组织 Consumentenbond 和隐私组织 Offlimits、The Firewall 提起禁令诉讼。听证会在 11 月 26 日举行。法院认为眼镜的 LED 指示灯不够醒目，也未能有效提醒旁人。Meta 称助手拍照时会在设备端模糊人脸。Consumentenbond 的独立技术调查发现，清晰人脸图像仍被发送到 Meta 服务器。</p>
+        <p>法院要求 Meta 在 2027 年 1 月 17 日前向 Consumentenbond 报告合规情况和技术文档。若逾期，从 1 月 18 日起每天罚款 10 万欧元，总额上限 1,000 万欧元。Meta 对路透表示判决误解了产品和隐私功能，将提起上诉。</p>
+        <p class="why"><b>看点</b>这次禁令把两件事绑在一起，销售和训练数据。硬件卖不卖得动是一层，采集到的图像能不能进模型是另一层。若判决在上诉期间维持，荷兰用户的眼镜数据就不能进入 Meta 的训练管线，跨地区数据合规又要多一道隔离。做多模态硬件的团队要重新算采集提示、端侧处理和授权链路，LED 指示灯和端侧模糊都不再是免责证明。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>具身智能</h2>
+      <span class="cen">Embodied AI</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/25 21:41</span>
+          <a class="src" href="https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfkfyz6428276.shtml" target="_blank" rel="noopener noreferrer">中国青年报 ↗</a>
+        </div>
+        <h3>上海大晓机器人发布晓满、晓新、晓途三款机器人，用双脑架构跑门店和酒店场景</h3>
+        <p>中国青年报 12 月 25 日报道，上海大晓无限机器人有限公司当天发布三款机器人。三款分别命名为晓满、晓新和晓途。它们面向即时零售、酒店洗衣服务和开放场景自主作业。</p>
+        <p>三款机器人由通用模型和开悟世界模型 3.2（Kairos 3.2）组成的双脑架构训练。通用模型负责任务理解、规划和工具编排。Kairos 3.2 负责物理环境理解、预测、端侧执行和经验反馈。两边通过真实作业经验持续校准。</p>
+        <p>大晓称，机器人进入门店、酒店和公共空间承担实际任务后，作业数据和现场反馈会自动回流到模型迭代。这些反馈再支撑更多岗位和部署。公司称全流程国产，并已与华为云完成适配。</p>
+        <p class="why"><b>看点</b>双脑架构把慢思考和快执行分开，云端负责规划，端侧世界模型负责实时执行，方向与大厂的分层 Agent 一致。今天能看到的是三款面向具体岗位的机器人和部署场景，成功率、单机成本、连续作业时长都没有披露。酒店洗衣和即时零售的工位标准化程度高，适合先把数据回流跑通。接下来要看客户验收和每台机器的实际节拍，而不是发布会上的演示。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/25 14:34</span>
+          <a class="src" href="https://www.163.com/dy/article/LF0IIAMV0511AQHO.html" target="_blank" rel="noopener noreferrer">机器之心 ↗</a>
+        </div>
+        <h3>潜界开源具身基座模型 Versal，仅用公开数据预训练，未见本体零样本成功率 52.5%</h3>
+        <p>潜界科技 12 月 25 日发布具身基座模型 Versal。公司开源 4B、9B 和 16A7B 三个版本的权重，同时开放 API。Versal 被定位为连接物理世界的通用动作接口，既能端侧部署，也能作为大模型的下游控制工具。</p>
+        <p>预训练数据全部来自公开数据集，清洗过滤后保留 21,446 小时示范。团队把不同机器人的控制信号对齐为纯刚性。团队又统一定义夹爪工具中心点，并把相机内参、腕部相机与 TCP 的相对位姿输入模型。这些处理用来减少换本体后的分布差异。</p>
+        <p>在预训练覆盖的 YAM 上，22 项真机任务的平均成功率为 92.7%，未做任务微调。换到训练中未见的天机和逐际动力 LimX 上，同一份权重平均成功率为 50.9% 和 54.1%。两款平均 52.5%，比第二名 Poke Aurora 的 33.4% 高 19.1 个百分点。每款机器人每项任务测试 10 次，合计 2,640 次。</p>
+        <p>团队还测了语言可控性，把“抓住杯柄”和“握住杯身”做成对照。30 次测试成功 28 次。少样本后训练中，每项任务用 10 条示范加 40 次人工纠正。四项精细操作平均成功率从零样本的 0% 升到 91.3%。在消费级显卡上，优化后的 Versal-9B 一次可生成 50 步动作。关闭 CFG 时单次推理中位耗时 68.9 毫秒。</p>
+        <p class="why"><b>看点</b>只用公开数据把预训练做到可用，降低了自采真机数据的门槛。YAM 上 92.7% 是预训练覆盖过的本体，换到未见本体降到 52.5%，差的那一截才是跨本体泛化的真实成本。今天能下权重和 API，GitHub 与 Hugging Face 都有入口。复测要盯相机标定、夹爪 TCP 定义和控制频率，这三个接口不同，成功率会差很多。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>行业与资本</h2>
+      <span class="cen">Industry &amp; Capital</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/25 21:33</span>
+          <a class="src" href="https://stcn.com/article/detail/4396829.html" target="_blank" rel="noopener noreferrer">证券时报 ↗</a>
+        </div>
+        <h3>因时科技完成数亿元 C3 轮融资，资金投向新系列灵巧手和灵巧操作算法</h3>
+        <p>人民财讯 12 月 25 日报道，因时科技近日完成 C3 轮融资，合计金额数亿元人民币。本轮由中国互联网投资基金、中金资本旗下基金联合领投。</p>
+        <p>跟投方包括长江资本、中互具身灵智（天津）智能科技、太平科创（上海）私募投资基金等机构。苏州苏创新能源投资和上海临科智慧创业投资也在名单中。深创投和上海启明创投继续加注追投。</p>
+        <p>本轮资金主要用于加大研发投入，重点推进新系列灵巧手研发和灵巧操作算法团队建设。公司称，资金将用于增强机器人在核心零部件领域的技术创新和产业化能力。报道没有披露公司估值、订单和量产时间表。</p>
+        <p class="why"><b>看点</b>灵巧手是人形机器人尚未收敛的部件，触觉、自由度、耐用性和成本都还在换方案。因时科技把钱投向灵巧手和算法团队，说明资本更愿意押注执行端，而不是只做整机。国家队基金和产业资本同轮进入，后续可能带来验证场景和供应链资源。今天拿不到新一轮估值和量产数据，接下来要看灵巧手的客户送样、单只成本和寿命测试。</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>本期收录 2026 年 12 月 25 日 08:02 至 12 月 26 日 08:00（北京时间）之间发布的报道，共 9 条。检索时间 12/26 08:00。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">AI Daily · Issue 061 · 24h window · Generated 2026-12-26 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>源泉混混，不舍昼夜，盈科而后进，放乎四海。<span class="foot-src">——《孟子·离娄下》</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">日报</a>
+        <a href="../../library/index.html">书屋</a>
+        <a href="../../tools.html">工具</a>
+        <a href="../../wish.html">许愿</a>
+        <a href="../../privacy.html">隐私</a>
+        <a href="../../feed.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI 日报 · 每天更新<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

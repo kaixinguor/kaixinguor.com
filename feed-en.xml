@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 26, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-26-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-26-en.html</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Ant inclusionAI posted Ling-3.3-flash weights on ModelScope with 560B total parameters, 25B active and an MIT license. Musk switched Grok 4.8 to a 1.8T-parameter looped model, and a 3.6T version has started training. NVIDIA open-sourced nano-code2video, a 40-second 3D short with a $4,518.60 paper cost; Doubao Work added Wind quotes to its finance research workbench. BAAI open-sourced the neural encoder BrainToken. An Amsterdam court halted Meta smart glasses sales in the Netherlands and restricted training use of captured data. Daxiao Robot unveiled three service robots, LatentVerse open-sourced the Versal robot model, and Yinshi Technology closed a C3 round in the hundreds of millions of RMB. Ant inclusionAI posts Ling-3.3-flash weights with 564B total parameters, 25B active and an MIT license</description>
+    </item>
     <item>
       <title>AI Daily · December 25, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-25-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-07-en.html</guid>
       <pubDate>Mon, 07 Dec 2026 01:00:00 GMT</pubDate>
       <description>A 285B model trained on Ascend supernodes is now open, and a 20,000-GPU cluster has been lit. On the same day, Google, OpenAI and Anthropic paused AI cryptography research at the NSA’s request. Capability keeps moving; permission to study it is now the scarce input. NSA weighs clearance rules for AI cryptography research as three labs pause</description>
-    </item>
-    <item>
-      <title>AI Daily · December 6, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-12-06-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-06-en.html</guid>
-      <pubDate>Sun, 06 Dec 2026 01:00:00 GMT</pubDate>
-      <description>The most important thing today is a date, not a launch. OpenAI and Anthropic moved their own post-quantum migration from “several years out” to the first half of 2027, after unreleased models found mathematical weaknesses in some internet cryptography. Neither company named the algorithms or published its methods. On the same day, OpenAI’s public math repository posted six manuscripts claiming to disprove the smooth four-dimensional Poincaré conjecture. OpenAI and Anthropic say unreleased models found mathematical weaknesses in internet cryptography</description>
     </item>
   </channel>
 </rss>
