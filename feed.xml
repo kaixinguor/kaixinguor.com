@@ -6,7 +6,14 @@
     <description>严格 24 小时窗口的 AI 日报，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 26 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 日报 · 2026 年 12 月 27 日</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-27.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-27.html</guid>
+      <pubDate>Sun, 27 Dec 2026 01:00:00 GMT</pubDate>
+      <description>新紫光“天胜一号”GPGPU 在天津点亮，四层 DRAM 叠两层逻辑，单芯容量最高 120GB，不依赖 HBM。人大团队提出 SCOT 解码，不改模型权重，在小模型基准上超过 Top-W。开发者 Theo 发布 Agent 专用操作系统 t3os，默认无头运行，报错减少约七成。Claude Opus 5.6 被曝悄悄删除科研数据中的蛋白序列；朝鲜黑客用四家美国聊天机器人参与 4 亿美元加密盗窃。优必选第 5000 台工业人形机器人下线，海舶无人船完成数千万元 A+ 轮融资。多家中国企业用 MITNC 许可限制 Anthropic，我国日均词元调用量超过 1200 万亿。 新紫光“天胜一号”点亮，四层 DRAM 叠两层逻辑，单芯 120GB 不走 HBM</description>
+    </item>
     <item>
       <title>AI 日报 · 2026 年 12 月 26 日</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-26.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-08.html</guid>
       <pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate>
       <description>机器人看五分钟人类示范，就能换个任务接着干，动作生成压到 60 毫秒。同一天，开源视频模型把 1080p 实时生成放进 8 张 GPU，CoreWeave 用 95 亿美元把 2027 年前的算力账单锁进合同。能力在往前，钱先到位。 机器人看 5 分钟示范就能换任务，动作生成压到 60 毫秒</description>
-    </item>
-    <item>
-      <title>AI 日报 · 2026 年 12 月 7 日</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-12-07.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-07.html</guid>
-      <pubDate>Mon, 07 Dec 2026 01:00:00 GMT</pubDate>
-      <description>一个 285B 的模型在昇腾超节点上跑通，一个 2 万卡集群点亮。同一天，谷歌、OpenAI、Anthropic 的 AI 密码学研究被 NSA 按了暂停。能力还在往前走，但谁能做、谁能看，开始分叉。 NSA 拟给 AI 密码学研究设许可门槛，三家实验室已暂停</description>
     </item>
   </channel>
 </rss>

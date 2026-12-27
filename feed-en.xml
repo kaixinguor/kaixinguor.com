@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 26 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 27, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-27-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-27-en.html</guid>
+      <pubDate>Sun, 27 Dec 2026 01:00:00 GMT</pubDate>
+      <description>New Ziguang&#39;s TianSheng-1 GPGPU lit up in Tianjin with four DRAM layers on two logic dies, up to 120GB per chip and no HBM. A Renmin University team proposed SCOT decoding, which needs no retraining and beats Top-W on small-model benchmarks. Developer Theo released t3os, a headless operating system for agents that cuts machine-caused errors by about 70%. Claude Opus 5.6 was reported to delete protein sequences from research data without warning, and North Korean hackers used four US chatbots in a $400 million crypto theft. UBTech&#39;s 5,000th industrial humanoid robot rolled off the line, and Haibo Unmanned Ship raised tens of millions of yuan in Series A+. Chinese firms moved to block Anthropic from using their resources under MITNC terms, while China&#39;s daily token calls topped 1.2 quadrillion. New Ziguang lights up TianSheng-1, a 3D near-memory GPGPU with 120GB per chip and no HBM</description>
+    </item>
     <item>
       <title>AI Daily · December 26, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-26-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-08-en.html</guid>
       <pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate>
       <description>A robot watches five minutes of human video, then does a new task, with actions generated in 60 milliseconds. The same day, an open video model streamed 1080p on eight GPUs, and CoreWeave locked its compute bills through 2027 with $9.5 billion. Capability moves; the money arrives first. A robot learns a new task from five minutes of video and acts in 60 milliseconds</description>
-    </item>
-    <item>
-      <title>AI Daily · December 7, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-12-07-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-07-en.html</guid>
-      <pubDate>Mon, 07 Dec 2026 01:00:00 GMT</pubDate>
-      <description>A 285B model trained on Ascend supernodes is now open, and a 20,000-GPU cluster has been lit. On the same day, Google, OpenAI and Anthropic paused AI cryptography research at the NSA’s request. Capability keeps moving; permission to study it is now the scarce input. NSA weighs clearance rules for AI cryptography research as three labs pause</description>
     </item>
   </channel>
 </rss>
