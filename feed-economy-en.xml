@@ -6,7 +6,14 @@
     <description>An economy daily: central banks, growth and the companies that book the profit.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-economy-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 26 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Economic Daily · December 27, 2026</title>
+      <link>https://kaixinguor.com/daily-economy/web/2026-12-27-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-27-en.html</guid>
+      <pubDate>Sun, 27 Dec 2026 01:00:00 GMT</pubDate>
+      <description>China&#39;s industry ministry set ten tasks for 2027, calling for capacity controls in solar and lithium batteries and for zero-carbon factories and computing facilities. The National Data Administration pushed a unified national data market. Jiangxi&#39;s power spot market began formal operation as the country&#39;s 14th; the first cross-province metro line opened between Beijing and Hebei, putting Yanjiao about 37 minutes from the CBD. Shenzhen port topped 37 million TEU. CPCA data showed auto exports of 10.92 million vehicles in January-November, with the full-year pace above 12 million. Xingyao Photonics opened an 8-inch silicon photonics line in Suzhou, and China&#39;s humanoid robot output is set to top 100,000 units in 2026. China&#39;s industry ministry sets ten tasks for 2027 and targets solar, battery overcapacity</description>
+    </item>
     <item>
       <title>Economic Daily · December 26, 2026</title>
       <link>https://kaixinguor.com/daily-economy/web/2026-12-26-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-08-en.html</guid>
       <pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate>
       <description>On December 7, the Politburo put investment stabilisation into its 2027 economic plan. Fixed-asset investment fell 8.1% in January-October and private investment fell 11.4%. The same day, new rules lowered the social security fund’s safe-asset floor to 40% and opened a 30% direct-equity bucket; foreign reserves ended November at $3.3841 trillion, down $21 billion. Excavator exports reached 11,207 units, 1,814 more than domestic sales, while the Daqin coal line shipped 11.93% less than a year earlier. Politburo puts investment stabilisation into 2027 plan as capex falls 8.1%</description>
-    </item>
-    <item>
-      <title>Economic Daily · December 7, 2026</title>
-      <link>https://kaixinguor.com/daily-economy/web/2026-12-07-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-07-en.html</guid>
-      <pubDate>Mon, 07 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Fund diversion from listed companies is down 98% from its peak, and Beijing is widening its governance campaign to dividends, takeovers, auditor rotation and sloppy disclosure. State capital managers disclosed RMB 40 billion of relending and a RMB 150 billion fund plan. Molybdenum concentrate is up 47.74% this year, with new supply not due until 2028; second-hand home prices are still down 6.39%. China cuts fund diversion 98% and widens governance drive to dividends, M&amp;A</description>
     </item>
   </channel>
 </rss>
