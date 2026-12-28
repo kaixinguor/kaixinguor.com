@@ -6,7 +6,14 @@
     <description>An economy daily: central banks, growth and the companies that book the profit.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-economy-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 27 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Economic Daily · December 28, 2026</title>
+      <link>https://kaixinguor.com/daily-economy/web/2026-12-28-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-28-en.html</guid>
+      <pubDate>Mon, 28 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Profits at China&#39;s large industrial firms reached RMB 7.45 trillion in January-November, up 14.8%, but auto manufacturing fell 28.5% and power generation dropped 17.6%, leaving electronics, metals and coal to carry the gain. The Commerce Ministry said its two trade-barrier investigations into the United States are complete and conclusions will be released in due course. BYD will buy HKD 390 million of Horizon Robotics shares, with warrants lifting the potential total to about HKD 780 million. The Beijing-Shanghai high-speed rail added four nonstop trains, and daily token calls in China topped 1.2 quadrillion. China&#39;s industrial profits rise 14.8% in Jan-Nov as autos fall 28.5%</description>
+    </item>
     <item>
       <title>Economic Daily · December 27, 2026</title>
       <link>https://kaixinguor.com/daily-economy/web/2026-12-27-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-09-en.html</guid>
       <pubDate>Wed, 09 Dec 2026 01:00:00 GMT</pubDate>
       <description>The Reserve Bank of Australia held its cash rate at 4.85% on December 8, pausing after five hikes this year. It said the Middle East conflict is pushing fuel costs into domestic prices and AI-related demand is lifting some technology-goods prices; October CPI was 4.9% and the trimmed mean 3.8%. The same day, China reported goods trade of RMB 49.8 trillion for January-November, up 20.8%, with high-tech exports up more than 40%, while the U.S. trade deficit widened to $120.3 billion. Domestic demand stayed weak: passenger-car retail fell 22.9% in November. RBA holds at 4.85%, pausing after five hikes in 2026</description>
-    </item>
-    <item>
-      <title>Economic Daily · December 8, 2026</title>
-      <link>https://kaixinguor.com/daily-economy/web/2026-12-08-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-08-en.html</guid>
-      <pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate>
-      <description>On December 7, the Politburo put investment stabilisation into its 2027 economic plan. Fixed-asset investment fell 8.1% in January-October and private investment fell 11.4%. The same day, new rules lowered the social security fund’s safe-asset floor to 40% and opened a 30% direct-equity bucket; foreign reserves ended November at $3.3841 trillion, down $21 billion. Excavator exports reached 11,207 units, 1,814 more than domestic sales, while the Daqin coal line shipped 11.93% less than a year earlier. Politburo puts investment stabilisation into 2027 plan as capex falls 8.1%</description>
     </item>
   </channel>
 </rss>
