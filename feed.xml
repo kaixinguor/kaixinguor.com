@@ -6,7 +6,14 @@
     <description>严格 24 小时窗口的 AI 日报，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 27 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 日报 · 2026 年 12 月 28 日</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-28.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-28.html</guid>
+      <pubDate>Mon, 28 Dec 2026 01:00:00 GMT</pubDate>
+      <description>谷歌给 Gemini 加密码分析护栏，划出三条限制，并承认会误拒。OpenAI 把强 BSD 手稿扩到数域阿贝尔簇，补上首项系数公式；特朗普不签芯片管制法案，让它在 1 月 1 日生效。SK 海力士提前量产 8 层 HBM4E；Gartner 预计明年 AI 安全支出 860 亿美元。年内具身智能融资 648 起、1237 亿元，宇树称去年量产 5500 多台。比亚迪纯视觉城市领航 OTA 覆盖超 300 万用户；Antigravity 免费开放 10 个应用；Grok 4.8 AA 指数 56.8。已披露 970 起 AI 网络攻击，为去年 15.7 倍。 谷歌给 Gemini 加密码分析护栏，连复杂性理论也列入限制</description>
+    </item>
     <item>
       <title>AI 日报 · 2026 年 12 月 27 日</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-27.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-09.html</guid>
       <pubDate>Wed, 09 Dec 2026 01:00:00 GMT</pubDate>
       <description>五百小时的预训练数据，动作误差已经低于上一代五千小时。千寻把 Spirit v1.8 的权重开了，零样本成功率 40.4%。同一天，极佳视界把世界动作模型压到 100 亿参数以下，微软则要求国会在 2027 年上半年通过 AI 安全法。 Spirit v1.8 开源，500 小时预训练的动作误差低于上一代 5,000 小时</description>
-    </item>
-    <item>
-      <title>AI 日报 · 2026 年 12 月 8 日</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-12-08.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-08.html</guid>
-      <pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate>
-      <description>机器人看五分钟人类示范，就能换个任务接着干，动作生成压到 60 毫秒。同一天，开源视频模型把 1080p 实时生成放进 8 张 GPU，CoreWeave 用 95 亿美元把 2027 年前的算力账单锁进合同。能力在往前，钱先到位。 机器人看 5 分钟示范就能换任务，动作生成压到 60 毫秒</description>
     </item>
   </channel>
 </rss>

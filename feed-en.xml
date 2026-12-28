@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 27 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 28, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-28-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-28-en.html</guid>
+      <pubDate>Mon, 28 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Google added cryptanalysis guardrails to Gemini Carbon and Neon, setting three limits and admitting false refusals can happen. OpenAI extended its strong BSD manuscripts to abelian varieties over number fields with a leading-coefficient formula; Trump declined to sign the chip export control bill, letting it take effect on January 1. SK hynix started early 8-high HBM4E production; Gartner expects AI security spending to reach $86 billion next year. Embodied AI drew 648 deals and RMB 123.7 billion this year, and Unitree says it made more than 5,500 humanoid robots last year. BYD rolled vision-only city navigation out to over 3 million users; Antigravity offers up to 10 free apps; Grok 4.8 posts 56.8 on the AA index. The world has logged 970 publicly disclosed AI-related cyberattacks this year, 15.7 times the 2025 total. Google adds cryptanalysis guardrails to Gemini Carbon and Neon, extending limits to complexity theory</description>
+    </item>
     <item>
       <title>AI Daily · December 27, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-27-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-09-en.html</guid>
       <pubDate>Wed, 09 Dec 2026 01:00:00 GMT</pubDate>
       <description>Five hundred hours of pretraining now beat the previous model’s five thousand. Qianxun open-sourced Spirit v1.8, with a 40.4% zero-shot success rate. The same day, GigaAI pushed a world action model under 10 billion parameters, and Microsoft asked Congress to pass AI safety law in the first half of 2027. Spirit v1.8 matches its predecessor’s 5,000-hour error with 500 hours</description>
-    </item>
-    <item>
-      <title>AI Daily · December 8, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-12-08-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-08-en.html</guid>
-      <pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate>
-      <description>A robot watches five minutes of human video, then does a new task, with actions generated in 60 milliseconds. The same day, an open video model streamed 1080p on eight GPUs, and CoreWeave locked its compute bills through 2027 with $9.5 billion. Capability moves; the money arrives first. A robot learns a new task from five minutes of video and acts in 60 milliseconds</description>
     </item>
   </channel>
 </rss>

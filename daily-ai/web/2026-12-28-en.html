@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · December 28, 2026</title>
+<meta name="description" content="AI Daily Issue 063, December 28, 2026: Google adds cryptanalysis guardrails to Gemini; OpenAI posts strong BSD manuscripts; Trump lets the chip export control bill take effect on January 1; SK hynix starts early 8-high HBM4E production; 648 embodied AI deals worth RMB 123.7 billion this year; BYD rolls vision-only city navigation out to over 3 million users; Grok 4.8 posts 56.8 on the AA index; 970 AI-related cyberattacks disclosed this year; Antigravity opens cloud deployment.">
+<meta property="og:title" content="AI Daily · December 28, 2026">
+<meta property="og:description" content="AI Daily Issue 063, December 28, 2026: Google adds cryptanalysis guardrails to Gemini; OpenAI posts strong BSD manuscripts; Trump lets the chip export control bill take effect on January 1; SK hynix starts early 8-high HBM4E production; 648 embodied AI deals worth RMB 123.7 billion this year; BYD rolls vision-only city navigation out to over 3 million users; Grok 4.8 posts 56.8 on the AA index; 970 AI-related cyberattacks disclosed this year; Antigravity opens cloud deployment.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-28-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-27T08:00:00+08:00/2026-12-28T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-28-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-28.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-28-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">Daily</a>
+      <a href="../../library/index.html">Library</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2026-12-28.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 063</span>
+    </div>
+    <h1 class="date">December 28, 2026<span class="weekday">MON</span></h1>
+    <p class="deck">Google added cryptanalysis guardrails to Gemini Carbon and Neon, setting three limits and admitting false refusals can happen. OpenAI extended its strong BSD manuscripts to abelian varieties over number fields with a leading-coefficient formula; Trump declined to sign the chip export control bill, letting it take effect on January 1. SK hynix started early 8-high HBM4E production; Gartner expects AI security spending to reach $86 billion next year. Embodied AI drew 648 deals and RMB 123.7 billion this year, and Unitree says it made more than 5,500 humanoid robots last year. BYD rolled vision-only city navigation out to over 3 million users; Antigravity offers up to 10 free apps; Grok 4.8 posts 56.8 on the AA index. The world has logged 970 publicly disclosed AI-related cyberattacks this year, 15.7 times the 2025 total.</p>
+    <div class="metabar"><span class="pill">Issue 063</span>
+      <span class="dot"></span>
+      <span>Window Dec 27, 08:00 – Dec 28, 08:00</span>
+      <span class="dot"></span>
+      <span>9 stories</span>
+      <span class="dot"></span>
+      <span>13 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#models"><span class="n">01</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">02</span>Products &amp; Agents</a>
+        <a href="#research"><span class="n">03</span>Research &amp; Safety</a>
+        <a href="#embodied"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>Google added cryptanalysis guardrails to Gemini Carbon and Neon, restricting work that breaks encryption, weakens hardness assumptions or narrows complexity classes.</b>The rules keep post-quantum migration, code review and mathematical proofs open. DeepMind admits false refusals can happen but has not published a refusal rate.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>Trump said he will not sign the Export Controls Modernization Act of 2026, letting it take effect on January 1.</b>The package covers chip security, AI export controls, allied equipment limits and remote cloud access. Commerce must issue remote-access rules within 60 days.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>OpenAI extended its strong BSD manuscripts to abelian varieties over number fields, including a formula for the leading Taylor coefficient.</b>PR #11 adds eight papers and Lean material, taking the repository from 756 to 764 manuscripts. Peer review is still pending; the 48 checks on the weak form do not cover the new papers.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/27 22:50</span>
+          <a class="src" href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" target="_blank" rel="noopener noreferrer">Google DeepMind ↗</a>
+        </div>
+        <h3>Google adds cryptanalysis guardrails to Gemini Carbon and Neon, extending limits to complexity theory</h3>
+        <p>Google DeepMind said on December 27 that it had added dedicated cryptanalysis guardrails to Gemini Carbon and Neon. It also plans to revise its generative AI prohibited-use policy to state the restrictions more clearly.</p>
+        <p>The guardrails set three limits. Gemini may not help break widely used encryption schemes. It may not assist research that weakens the mathematical hardness assumptions behind them. It also may not help narrow gaps between computational complexity classes in ways that affect cryptography.</p>
+        <p>DeepMind kept several uses open. Developers can still work on post-quantum migration, integrate established cryptographic libraries, review code and teach cryptography. The company also allows mathematical proof generation and verification. It cited Gemini Carbon agents that generated more than six million lines of Lean code to verify the Signal protocol reference implementation.</p>
+        <p>DeepMind said it expects the rules to affect a limited number of very specific requests. It also acknowledged that safeguards can refuse legitimate work. The company has not published a refusal rate or an independent evaluation.</p>
+        <p class="why"><b>Why it matters</b>Researchers in cryptography, number theory and complexity theory can still use Gemini for proofs, code review and post-quantum migration. The line depends on whether a request could weaken deployed encryption, and the model must judge that from text. Some legitimate requests will be refused. DeepMind gives no refusal rate, so teams should test real projects before relying on it and keep sensitive derivations in local models or reproducible scripts.<br><b>Another angle</b>Google has moved its own post-quantum migration target to 2029. On December 3, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the federal migration guidance. Security teams now face a multi-year budget and replacement schedule.</p>
+      </article>
+
+      <article class="card" data-followup="2026-12-26">
+        <div class="cmeta">
+          <span class="d">12/27 14:47</span>
+          <a class="src" href="https://www.ithome.com/1/048/139.htm" target="_blank" rel="noopener noreferrer">ITHome ↗</a>
+        </div>
+        <h3>Musk posts Grok 4.8 at 56.8 on the AA index, sixth among 47 models</h3>
+        <p>Musk kept posting about Grok 4.8 on X late on December 26 US time. ITHome reported on December 27 that Musk said Grok 4.8 already beats Gemini Neon on several benchmarks. If leaked Neon 2 scores are real, he said Grok may need a 3.6T model to match it.</p>
+        <p>He posted a bar chart from the Artificial Analysis Intelligence Index v5.1.1. The 1.8T frontrunner scored 56.8 and ranked sixth among 47 released models. Grok 4.7 scored 34.4 and ranked 26th, a gain of 22.4 points.</p>
+        <p>The chart puts Grok 4.8 above Gemini 4 Carbon at 55.3, Gemini Helium at 55.3 and Claude Opus 5.5 at 55.1. It trails Gemini 4 Neon at 59.4 by 2.6 points.</p>
+        <p>Musk said the 1.8T looped model is in reinforcement learning and that at least one beta should come shortly after Christmas. Training of the 3.6T model began only days ago. SpaceXSI has not published a full benchmark report, API model ID, price or launch date. Developer docs still list Grok 4.7 from September.</p>
+        <p class="why"><b>Why it matters</b>The 56.8 score comes from a chart Musk posted. It is a vendor claim, and the model is not open for independent testing. A looped model runs the same layers several times, trading inference compute for effective depth. Costs for both 1.8T and 3.6T will depend on loop count. Developers cannot use Grok 4.8 today. Once a beta opens, test latency, price and long-task stability before trusting the ranking.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/27 11:32</span>
+          <a class="src" href="https://www.ithome.com/1/048/042.htm" target="_blank" rel="noopener noreferrer">ITHome ↗</a>
+        </div>
+        <h3>Google Antigravity opens cloud deployment with up to 10 free live apps for eligible accounts</h3>
+        <p>Varun Mohan, who leads Google Antigravity, said on X on December 27 that all Antigravity users can now deploy apps from Google Cloud remote agents. Users no longer need to configure cloud tools locally.</p>
+        <p>Official docs say eligible personal accounts on Google AI Pro or Google AI Ultra get up to 10 no-cost live apps without a credit card. Free, AI Plus, work and school accounts are excluded.</p>
+        <p>Users describe an app in chat. The system sets up Cloud Run hosting, a Firestore database and Google Sign-In, then returns a shareable HTTPS URL. Apps that outgrow the Google Cloud Starter Tier can upgrade in place without redeploying.</p>
+        <p>Starter Tier limits are explicit. It runs in one region, scales to zero and allows one instance per service. Direct uploads of prebuilt files use --no-build. Supported runtimes include Node.js 24 and 22, Python 3.14 and 3.13, and Go 1.26. Remote agents work in the app, web, mobile and CLI.</p>
+        <p class="why"><b>Why it matters</b>Hosting, database and sign-in arrive in one chat step, so a solo developer can put a weekend project on the public web. The free tier has one region and one instance, with no custom domain or autoscaling. That fits demos, internal tools and small sites. Check Firestore daily quotas and cold starts before running production traffic, and link billing early. Work and school accounts cannot use it today; team projects need a standard cloud project.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card" data-followup="2026-12-21">
+        <div class="cmeta">
+          <span class="d">12/27 15:10</span>
+          <a class="src" href="https://github.com/openai/math/pull/11" target="_blank" rel="noopener noreferrer">OpenAI math ↗</a>
+        </div>
+        <h3>OpenAI posts strong BSD manuscripts, extending the leading-coefficient formula to abelian varieties over number fields</h3>
+        <p>OpenAI's math repository merged PR #11 on December 27. It adds eight manuscripts dated December 25 and their Lean formalizations. The repository grows from 756 manuscripts in 381 result families to 764 manuscripts in 382 families.</p>
+        <p>The main theorem claims the full Birch and Swinnerton-Dyer formula for abelian varieties over number fields. At s=1, the order of vanishing of the Hasse-Weil L-function equals the Mordell-Weil rank. Its leading Taylor coefficient equals the arithmetic value predicted by BSD. The earlier weak result covered only elliptic curves over the rationals and gave no leading-coefficient formula.</p>
+        <p>The main paper is part of a series on synthetic arithmetic cohomology. It defines a volume from periods, heights and an integral Selmer complex, then compares it with the Euler product for the coefficient's absolute value. The notes also state a limit. Global meromorphic continuation and the functional equation remain open in general.</p>
+        <p>OpenAI calls the material raw research output, not polished papers. The Clay Mathematics Institute still lists BSD as unsolved. The 48 independent checks on the weak form from December 20 do not validate the new manuscripts.</p>
+        <p class="why"><b>Why it matters</b>PR #11 gives developers eight papers, Lean statements and a commit hash to inspect. The claim now covers abelian varieties over number fields and adds the leading coefficient, so the review surface is much larger than the weak form. Lean can check the proof if the statement matches the intended theorem and its axioms hold. Next steps are independent reruns at that commit and expert reading of synthetic arithmetic cohomology.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/27 22:15</span>
+          <a class="src" href="https://www.163.com/dy/article/LF6I2BK30512B07B.html" target="_blank" rel="noopener noreferrer">National Business Daily ↗</a>
+        </div>
+        <h3>970 publicly disclosed AI-related cyberattacks this year, Gartner sees $86 billion security spend in 2027</h3>
+        <p>National Business Daily reported on December 27 that 970 publicly disclosed cyberattacks involving AI had been recorded worldwide this year as of December 16. That is 15.7 times the full-year total for 2025. There were 11 in January and 281 in November.</p>
+        <p>Gartner expects global AI cybersecurity spending to rise from about $51 billion this year to $86 billion in 2027. The market for protecting AI systems themselves should reach $4.783 billion next year, up 68.7%. Growth in AI usage controls and AI gateways is expected to exceed 70%.</p>
+        <p>IBM's 2026 Cost of a Data Breach report says about one in four malicious breaches involved AI, up 56% from a year earlier. Those incidents cost $6 million on average, about 20% above the global average. In one survey, 85% of companies said they planned to spend more on security after learning about frontier-model attack capabilities.</p>
+        <p>Demand is already hitting providers. Wiz saw requests for suspected-intrusion investigations triple. Sygnia is turning away some clients because of the surge. The founder of ioSENTRIX said AI app security assessments, continuous red teaming and protection for non-human identities are its three fastest-growing lines.</p>
+        <p class="why"><b>Why it matters</b>The count covers disclosed incidents only, so 970 is a floor. For engineers, the faster change is in procurement. Annual penetration tests are giving way to continuous testing. AI agents and service accounts need their own identities, permissions and audit logs. A practical first step is to inventory agents that can read internal data or run code, then give them least privilege and logged actions. New budgets will flow first to gateways, guardrails and identity audits; model-level safety evaluation remains weak.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/27 22:36</span>
+          <a class="src" href="http://t.cj.sina.com.cn/articles/view/2258727970/m86a1742203302m9v8" target="_blank" rel="noopener noreferrer">CCTV Finance ↗</a>
+        </div>
+        <h3>648 embodied AI deals and RMB 123.7 billion this year, Wang Xingxing says Unitree output is accelerating</h3>
+        <p>CCTV Finance reported on December 27 that Unitree chairman Wang Xingxing said his company mass-produced more than 5,500 humanoid robots last year and that shipments are growing fast this year. The report showed workers in a Hangzhou workshop assembling frames, tightening screws, fitting joints and testing finished units.</p>
+        <p>The report cited data showing 648 primary-market financing deals in embodied AI this year through November. They totaled RMB 123.711 billion, far above all of 2025. Money went mainly to humanoid bodies, motion joints, dexterous hands and embodied foundation models.</p>
+        <p>Unitree's output pace is the company's own account. National Bureau of Statistics data show China produced 967,700 industrial robots in January-November, up 30.1% year on year. The China Center for Information Industry Development expects China to make more than 100,000 humanoid robots in 2026 and account for 90% of global shipments.</p>
+        <p class="why"><b>Why it matters</b>RMB 123.7 billion shows capital now covers bodies, joints, hands and models. The next test is shipments and revenue, not funding announcements. Unitree's 5,500-plus units are last year's base; this year's growth rate came without an absolute number. The 100,000-unit figure is a production forecast, and the model mix and inventory are unclear. Supply-chain and algorithm teams should watch two numbers: bill of materials per unit and repeat orders.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/27 22:35</span>
+          <a class="src" href="https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqynv4991605.shtml" target="_blank" rel="noopener noreferrer">Shanghai Securities News ↗</a>
+        </div>
+        <h3>BYD makes its vision-only city navigation free, rolling it out to more than 3 million users in one OTA</h3>
+        <p>BYD held an intelligent driving launch event on the evening of December 27 and introduced the vision-only version of its God's Eye C city navigation. The company says it uses cameras only, works on any city road and can start from Park gear.</p>
+        <p>The feature handles intersections, roundabouts, lane changes, pedestrian yielding and multi-lane U-turns. It also targets narrow-road meetings, urban villages and construction zones. BYD said the rollout began in batches that day and covers more than 3 million God’s Eye C users. Software and features are free for life.</p>
+        <p>BYD also released the MoE-B6 foundation model. The mixture-of-experts design routes each task to a few experts and cuts simultaneous compute demand. It is already in production on God's Eye C models. An upgraded version will reach God's Eye A and B from the second quarter of 2027, adding door-to-door parking and roaming modes.</p>
+        <p>Yang Dongsheng, a BYD senior vice president, said the full L3 regulatory framework is expected to be ready in 2028. Cars now on sale cannot gain L3 through OTA. Only new models launched after the rules are complete can apply. BYD holds China’s first L3 test license and is running 120 km/h batch road tests.</p>
+        <p class="why"><b>Why it matters</b>Free city navigation on more than 3 million cars is a large deployment with low software cost. MoE-B6 moves expert routing into driving decisions and saves onboard compute; its stability at edge cases is still unknown. Drivers get L2 assistance today, not L3, and remain responsible. Watch takeover rates, false braking, night and rain performance, and the rollout to A and B models in the second quarter of 2027.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card" data-followup="2026-12-23">
+        <div class="cmeta">
+          <span class="d">12/28 07:39</span>
+          <a class="src" href="https://www.163.com/dy/article/LF7IAU46051481US.html" target="_blank" rel="noopener noreferrer">Observer ↗</a>
+        </div>
+        <h3>Trump declines to sign chip export control bill, letting it take effect on January 1</h3>
+        <p>US President Donald Trump said on social media on December 27 local time that he would not sign the Export Controls Modernization Act of 2026 passed by Congress. He called the bill unnecessary and said it would seriously harm US-China relations. He also said it would hurt farmers, drugmakers and taxpayers.</p>
+        <p>Trump repeated that almost all chips are made in Taiwan and said existing laws give him enough authority. He accused some lawmakers of posturing and warned that export limits would push China to build its own chips faster. On December 24 he had said he would sign the bill and not veto it.</p>
+        <p>Under the US Constitution, a bill becomes law if the president neither signs nor vetoes it within 10 days while Congress is in session. Observer said the law is expected to take effect on January 1, 2027. The package combines the Chip Security Act and other bills and expands congressional oversight of export licenses.</p>
+        <p>The bill also covers remote access through cloud services. <a href="https://insight.tmcnet.com/insight/trump-warns-chip-export-bill-makes-taiwan-attack-inevitable-b80e1a" target="_blank" rel="noopener noreferrer">TMC Insight</a> reports that Commerce must issue remote-access licensing rules within 60 days of enactment. Some licenses would need 15 days’ notice to Congress. The text calls for chip tracking but does not require remote shutdowns.</p>
+        <p class="why"><b>Why it matters</b>By neither signing nor vetoing, Trump lets the bill become law and leaves firms less than a week to adjust China shipments and cloud terms. The remote-access clause brings offshore compute rental into licensing, with the threshold left to Commerce rules due in 60 days. Teams buying training clusters must check customer ownership, compute scale and location, not just where chips sit. Watch the January 1 text, Commerce licensing rules and conditions for H200-class sales.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/27 10:25</span>
+          <a class="src" href="https://news.skhynix.com/en/mass-production-hbm4e/" target="_blank" rel="noopener noreferrer">SK hynix ↗</a>
+        </div>
+        <h3>SK hynix starts early mass production of 8-high HBM4E with 32GB per stack and over 16Gbps per pin</h3>
+        <p>SK hynix said on December 27 that it had completed HBM4E development and started mass production of the 8-high 32GB version ahead of schedule. It had planned around customer roadmaps and sampled a 12-high 48GB part in June. The company said it led with the 8-high version because demand shifted.</p>
+        <p>The 8-high HBM4E stacks eight 32Gb DRAM dies. It uses sixth-generation 10nm-class 1c DRAM, a 12nm base die and Advanced MR-MUF packaging. SK hynix says per-pin speed exceeds 16Gbps and power efficiency is more than 20% better than HBM4.</p>
+        <p>The first units are production-grade parts for qualification at multiple global customers. SK hynix did not disclose volumes, customer names or delivery timing. It plans to supply both 8-high and 12-high standard HBM4E and to develop custom HBM.</p>
+        <p>An 8-high stack uses four fewer DRAM dies than a 12-high stack. <a href="https://insight.tmcnet.com/insight/32gb-hbm4e-ai-memory-enters-mass-production-at-sk-hynix-5c2209" target="_blank" rel="noopener noreferrer">TMC Insight</a> calculates that from the same 96 usable dies, an 8-high line makes 12 stacks against 8 for 12-high, 50% more stacks at the same total capacity. But eight stacks give an accelerator 256GB instead of 384GB with 48GB stacks. TrendForce expects 8-high parts to cost 10% to 20% more per gigabit than 12-high in 2027.</p>
+        <p class="why"><b>Why it matters</b>HBM4E lifts per-pin bandwidth above 16Gbps while cutting capacity per stack from 48GB to 32GB. Workloads short on bandwidth will benefit first; services tight on memory for long context and KV cache must compare 256GB with 384GB. The 8-high part also yields more stacks from the same DRAM capacity, easing supply. SK hynix has published no system-level efficiency test, so customer qualification and price per gigabit are next.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between December 27, 08:00 and December 28, 08:00 (Beijing time): 9 stories. Compiled at 12/28 08:00.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 063 · 24h window · Generated 2026-12-28 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">Daily</a>
+        <a href="../../library/index.html">Library</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

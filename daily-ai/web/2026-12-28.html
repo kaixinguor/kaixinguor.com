@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026 年 12 月 28 日</title>
+<meta name="description" content="2026-12-28 AI 日报第 063 期：谷歌给 Gemini 加密码分析护栏；OpenAI 放出强 BSD 手稿；特朗普让芯片出口管制法案 1 月 1 日自动生效；SK 海力士提前量产 8 层 HBM4E；年内具身智能融资 648 起、1237 亿元；比亚迪纯视觉城市领航 OTA 覆盖超 300 万用户；Grok 4.8 AA 指数 56.8；今年已披露 970 起 AI 网络攻击；Antigravity 开放云端部署。">
+<meta property="og:title" content="AI 日报 · 2026 年 12 月 28 日">
+<meta property="og:description" content="2026-12-28 AI 日报第 063 期：谷歌给 Gemini 加密码分析护栏；OpenAI 放出强 BSD 手稿；特朗普让芯片出口管制法案 1 月 1 日自动生效；SK 海力士提前量产 8 层 HBM4E；年内具身智能融资 648 起、1237 亿元；比亚迪纯视觉城市领航 OTA 覆盖超 300 万用户；Grok 4.8 AA 指数 56.8；今年已披露 970 起 AI 网络攻击；Antigravity 开放云端部署。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-28.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-27T08:00:00+08:00/2026-12-28T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-28.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-28.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-28-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "zh"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">跳到正文</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">日报</a>
+      <a href="../../library/index.html">书屋</a>
+      <a href="../../tools.html">工具</a>
+      <a href="../../wish.html">许愿</a>
+      <a class="lang-btn" href="2026-12-28-en.html" hreflang="en">EN</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI 日报</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">第 063 期</span>
+    </div>
+    <h1 class="date">2026 年 12 月 28 日<span class="weekday">MON</span></h1>
+    <p class="deck">谷歌给 Gemini 加密码分析护栏，划出三条限制，并承认会误拒。OpenAI 把强 BSD 手稿扩到数域阿贝尔簇，补上首项系数公式；特朗普不签芯片管制法案，让它在 1 月 1 日生效。SK 海力士提前量产 8 层 HBM4E；Gartner 预计明年 AI 安全支出 860 亿美元。年内具身智能融资 648 起、1237 亿元，宇树称去年量产 5500 多台。比亚迪纯视觉城市领航 OTA 覆盖超 300 万用户；Antigravity 免费开放 10 个应用；Grok 4.8 AA 指数 56.8。已披露 970 起 AI 网络攻击，为去年 15.7 倍。</p>
+    <div class="metabar"><span class="pill">第 063 期</span>
+      <span class="dot"></span>
+      <span>窗口 12/27 08:00 – 12/28 08:00</span>
+      <span class="dot"></span>
+      <span>9 条</span>
+      <span class="dot"></span>
+      <span>阅读约 13 分钟</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="栏目">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>速览</a>
+        <a href="#models"><span class="n">01</span>模型与能力</a>
+        <a href="#products"><span class="n">02</span>产品与智能体</a>
+        <a href="#research"><span class="n">03</span>研究与安全</a>
+        <a href="#embodied"><span class="n">04</span>具身智能</a>
+        <a href="#capital"><span class="n">05</span>行业与资本</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>谷歌给 Gemini Carbon 和 Neon 加上密码分析护栏，限制破解加密、削弱数学困难性假设和缩小复杂性类差距的研究。</b>破解、研究、教学和防御性审计被分线处理；后量子迁移、代码安全审查和数学证明仍被允许。DeepMind 承认会出现误拒，但没有公布拒绝率。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>特朗普宣布不签《2026 年出口管制现代化法案》，让它在 1 月 1 日自动生效。</b>法案整合芯片安全、AI 出口管制和多边设备限制等条款，还把云上远程访问纳入许可；商务部须在 60 天内出台远程访问规则。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>OpenAI 把强 BSD 手稿扩到数域上的阿贝尔簇，并给出首个非零泰勒系数的预测公式。</b>PR #11 新增 8 篇手稿和 Lean 材料，仓库从 756 篇增至 764 篇。手稿仍待同行审查，弱形式的 48 项检查不覆盖新稿。</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>模型与能力</h2>
+      <span class="cen">Models &amp; Capability</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/27 22:50</span>
+          <a class="src" href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" target="_blank" rel="noopener noreferrer">Google DeepMind ↗</a>
+        </div>
+        <h3>谷歌给 Gemini 加密码分析护栏，连复杂性理论也列入限制</h3>
+        <p>Google DeepMind 12 月 27 日宣布，给 Gemini Carbon 和 Neon 加上专门的密码分析护栏。它同时计划修改生成式 AI 禁止使用政策，把限制写得更明确。</p>
+        <p>护栏划出三条线。不能帮人攻破广泛使用的加密方案。不能做削弱加密数学困难性假设的研究。还不能以影响密码学安全的方式，缩小计算复杂性类之间的差距。第三条把限制从网络安全延伸到复杂性理论。</p>
+        <p>被保留的用途也很具体。迁移到后量子密码、接入成熟密码库、做代码安全审查、讲密码学课程、生成和检查数学证明，都不在禁止范围内。DeepMind 举例说，Gemini Carbon 驱动的智能体曾生成超过 600 万行 Lean 代码，验证 Signal 协议参考实现。</p>
+        <p>DeepMind 称护栏只会影响少量非常具体的请求，也承认可能误伤正常研究。公司没有公布拒绝率，也没有独立评测。</p>
+        <p class="why"><b>看点</b>做密码学、数论和复杂性理论的研究者，今天还能用 Gemini 写证明、审代码和做后量子迁移。边界卡在“会不会削弱现有加密”上，模型要靠请求文本判断，误拒难免。DeepMind 没给拒绝率；团队上线前要用真实课题测一遍，重要推导留本地模型或可复现脚本。<br><b>另一个视角</b>Google 把自身后量子迁移目标提前到 2029 年。12 月 3 日，亚马逊、Anthropic、苹果、Cloudflare、Google、微软、OpenAI 和 Oracle 联署支持联邦迁移指南；安全团队要排的是多年的预算和替换计划。</p>
+      </article>
+
+      <article class="card" data-followup="2026-12-26">
+        <div class="cmeta">
+          <span class="d">12/27 14:47</span>
+          <a class="src" href="https://www.ithome.com/1/048/139.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>马斯克再晒 Grok 4.8 跑分，AA 指数 56.8 排第 6</h3>
+        <p>马斯克在当地时间 12 月 26 日晚继续在 X 上披露 Grok 4.8 的进展。IT之家 12 月 27 日报道，他称 Grok 4.8 在多项基准上已经超过 Gemini Neon。如果 Neon 2 的泄露数据属实，Grok 可能要 3.6T 模型才能追上。</p>
+        <p>他贴出 Artificial Analysis 智能指数 v5.1.1 的柱状图。1.8T frontrunner 综合得分 56.8，在 47 款已发布模型里排第 6。上一代 Grok 4.7 是 34.4 分、第 26 名，一次涨了 22.4 分。</p>
+        <p>这张图里，Grok 4.8 高过 Gemini 4 Carbon 的 55.3 分、Gemini Helium 的 55.3 分和 Claude Opus 5.5 的 55.1 分。它离第 4 名 Gemini 4 Neon 的 59.4 分还差 2.6 分。</p>
+        <p>马斯克称 1.8T 循环模型已进入强化学习，计划圣诞节后推出至少一个测试版。3.6T 模型训练才开始几天。SpaceXSI 尚未公布完整基准报告、API 型号、价格或上线日期，开发者文档仍停在 9 月的 Grok 4.7。</p>
+        <p class="why"><b>看点</b>56.8 来自马斯克贴出的 AA 图表，属于厂商自报，模型也没开放给独立评测。循环模型把同一组层反复执行，用推理算力换有效深度；1.8T 和 3.6T 的账单都要按循环次数算。今天开发者还用不到 Grok 4.8。等测试版开放后，先测延迟、单价和长任务稳定性，再看这张分榜能不能复现。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>产品与智能体</h2>
+      <span class="cen">Products &amp; Agents</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/27 11:32</span>
+          <a class="src" href="https://www.ithome.com/1/048/042.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>谷歌 Antigravity 开放云端部署，符合条件账号可免费上架 10 个应用</h3>
+        <p>谷歌 Antigravity 负责人瓦伦·莫汉 12 月 27 日在 X 上称，所有 Antigravity 用户现在都能从 Google Cloud 远程代理直接部署应用。用户不必在本地配置云工具。</p>
+        <p>官方文档写明，符合条件的 Google AI Pro 或 Ultra 个人账号可免绑信用卡，最多免费部署 10 个线上应用。免费版、AI Plus、工作或学校账号不在范围内。</p>
+        <p>用户在对话里描述应用，系统会配置 Cloud Run 托管、Firestore 数据库和 Google 登录，再返回可分享的 HTTPS 链接。应用超出 Google Cloud Starter Tier 额度时，可以原地升级，不用重新部署。</p>
+        <p>Starter Tier 的边界也写得很清楚。它只支持一个区域、实例缩到零、每个服务最多 1 个实例，上传预构建文件时用 --no-build。可用运行时包括 Node.js 24/22、Python 3.14/3.13 和 Go 1.26。远程代理在 App、网页、移动端和 CLI 都能用。</p>
+        <p class="why"><b>看点</b>原型、数据库和登录一次配齐，个人开发者能把周末项目直接放到公网。免费层只有单区域和单实例，没有自定义域名和自动扩容，适合演示、内部工具和小流量站点。做生产服务前要看 Firestore 日配额和冷启动，提前接上计费账号。工作或学校账号今天还用不了，团队项目要走标准云项目。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>研究与安全</h2>
+      <span class="cen">Research &amp; Safety</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card" data-followup="2026-12-21">
+        <div class="cmeta">
+          <span class="d">12/27 15:10</span>
+          <a class="src" href="https://github.com/openai/math/pull/11" target="_blank" rel="noopener noreferrer">OpenAI math ↗</a>
+        </div>
+        <h3>OpenAI 放出强 BSD 手稿，把首项系数公式推广到数域阿贝尔簇</h3>
+        <p>OpenAI 数学仓库 12 月 27 日合并了 PR #11。它新增 8 篇标注为 12 月 25 日版本的手稿和对应 Lean 形式化材料，仓库从 756 篇手稿、381 个结果族扩到 764 篇、382 族。</p>
+        <p>主定理声称给出数域上阿贝尔簇的完整 BSD 公式。在 s=1 处，Hasse-Weil L 函数的零点阶数等于 Mordell-Weil 秩，首个非零泰勒系数等于 BSD 预测的算术值。上一批弱 BSD 结果只覆盖有理数域上的椭圆曲线，也没有给出首项系数。</p>
+        <p>这次主稿属于“综合算术上同调”系列。手稿用周期、高度和积分 Selmer 复形定义体积，再与欧拉积比较得到系数绝对值。相关说明同时列出边界：一般情形的全局亚纯延拓和函数方程仍未解决。</p>
+        <p>OpenAI 把这些材料称为原始研究资料，不算打磨好的论文。克雷数学研究所仍将 BSD 列为未解难题。12 月 20 日针对弱形式的 48 项独立检查，也不能直接当作新稿的验证。</p>
+        <p class="why"><b>看点</b>今天能复用的是 PR #11 里的 8 篇手稿、Lean 题面和提交哈希。新结果把对象从椭圆曲线扩到数域阿贝尔簇，还补上首项系数，审查面比上一版大得多。Lean 文件能检查推导，前提是题面定义准确，且公理和依赖经得起复核。下一步要看独立团队能否按这个提交重跑，以及数学家如何解释综合算术上同调这套新语言。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/27 22:15</span>
+          <a class="src" href="https://www.163.com/dy/article/LF6I2BK30512B07B.html" target="_blank" rel="noopener noreferrer">每日经济新闻 ↗</a>
+        </div>
+        <h3>今年已披露 970 起 AI 参与网络攻击，Gartner 预计明年安全支出 860 亿美元</h3>
+        <p>《每日经济新闻》12 月 27 日报道，截至 12 月 16 日，今年全球公开披露的 AI 参与网络攻击事件有 970 起。这个数字是去年全年的 15.7 倍。1 月只有 11 起，11 月增到 281 起。</p>
+        <p>Gartner 预计，全球 AI 网络安全支出将从今年的约 510 亿美元升到 2027 年的 860 亿美元。其中，保护 AI 系统自身的市场明年达到 47.83 亿美元，同比增长 68.7%。AI 使用管控和 AI 网关的增速预计都超过 70%。</p>
+        <p>IBM 的《2026 年数据泄露成本报告》称，约四分之一的恶意数据泄露涉及 AI，比去年多 56%。这类事件平均损失 600 万美元，比全球平均水平高约 20%。一项调查显示，85% 的受访企业在了解前沿模型攻击能力后计划增加安全支出。</p>
+        <p>需求已经压到服务商。Wiz 收到的疑似入侵调查请求增到 3 倍。Sygnia 因业务激增拒绝部分客户。ioSENTRIX 创始人说，AI 应用安全评估、持续攻防测试和非人类身份防护是增长最快的三类订单。</p>
+        <p class="why"><b>看点</b>统计口径是“公开披露”，970 起只是下限，不能当成全部事件。对工程师更直接的变化在企业采购：年度渗透测试变成持续测试，AI 智能体和服务账号要单独记身份、权限和审计证据。今天能做的是盘点能读内部数据、执行代码的智能体，给它们最小权限和操作日志。预算增长会先落到网关、护栏和身份审计，模型本身的安全评测仍是短板。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>具身智能</h2>
+      <span class="cen">Embodied AI</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/27 22:36</span>
+          <a class="src" href="http://t.cj.sina.com.cn/articles/view/2258727970/m86a1742203302m9v8" target="_blank" rel="noopener noreferrer">央视财经 ↗</a>
+        </div>
+        <h3>年内 648 起具身智能融资、1237 亿元，王兴兴称宇树人形机器人量产提速</h3>
+        <p>央视财经 12 月 27 日报道，宇树科技董事长王兴兴称，公司人形机器人去年实现 5500 多台量产，今年出货量增长速度很快。报道拍摄了杭州车间里的装配、拧螺丝、装关节和整机检测。</p>
+        <p>同一篇报道援引数据：截至 11 月，今年国内具身智能一级市场发生 648 起投融资事件，金额合计 1237.11 亿元。这个数字远超 2025 年全年。资金主要投向人形机器人本体、运动关节、灵巧手和具身大模型。</p>
+        <p>王兴兴提到的量产节奏是宇树的官方口径。国家统计局数据显示，1 至 11 月全国工业机器人产量 96.77 万套，同比增长 30.1%。中国电子信息产业发展研究院预计，2026 年我国人形机器人产量将突破 10 万台，出货量占全球九成。</p>
+        <p class="why"><b>看点</b>1237 亿元说明资本已经覆盖本体、关节、灵巧手和大脑四层，接下来要核对的是出货和收入，不是融资公告。宇树的 5500 多台是去年基数，今年的增速没有给绝对数。10 万台是产量预测，口径包含哪些机型、有没有库存，都需要后续数据。做供应链和算法的团队可以盯两个指标：单台物料成本和真实复购。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/27 22:35</span>
+          <a class="src" href="https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqynv4991605.shtml" target="_blank" rel="noopener noreferrer">上海证券报 ↗</a>
+        </div>
+        <h3>比亚迪把城市领航做成纯视觉免费功能，一次 OTA 覆盖超 300 万用户</h3>
+        <p>比亚迪 12 月 27 日晚举行智能化发布会，推出天神之眼 C 城市领航（视觉版）。这套方案只用视觉传感器，公司称可在任意城市道路使用，支持 P 档启动。</p>
+        <p>功能覆盖路口和环岛通行、变道避障、礼让行人、多车道掉头，也能处理窄路会车、城中村和施工路段。公司称推送当天开始分批进行，覆盖超过 300 万天神之眼 C 用户。软件和功能终身免费。</p>
+        <p>比亚迪同时发布 MoE-B6 基座模型。它用混合专家结构，按当前任务只选部分专家计算，降低同一时刻的算力需求。该模型已在天神之眼 C 车型量产，升级版计划从 2027 年二季度起推给天神之眼 A/B，还会带来车位到车位和漫游模式。</p>
+        <p>比亚迪集团高级副总裁杨冬生说，L3 的整套制度体系预计到 2028 年才准备完毕。目前在售的相关架构车型不能通过 OTA 获得 L3，只有 2028 年制度完善后推出的新车才有望申报。公司已拿到全国首张 L3 测试牌照，并在做 120km/h 批量路测。</p>
+        <p class="why"><b>看点</b>纯视觉城市领航免费推给 300 多万用户，量产规模和 OTA 成本都很低。MoE-B6 把专家路由放进驾驶决策，省的是车载算力，代价要看边界场景的稳定性。今天用户拿到的是 L2 级辅助驾驶，不是 L3；责任还在驾驶员。接下来盯接管率、误刹、夜间和雨天表现，以及 2027 年二季度 A/B 车型的推送节奏。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>行业与资本</h2>
+      <span class="cen">Industry &amp; Capital</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card" data-followup="2026-12-23">
+        <div class="cmeta">
+          <span class="d">12/28 07:39</span>
+          <a class="src" href="https://www.163.com/dy/article/LF7IAU46051481US.html" target="_blank" rel="noopener noreferrer">观察者网 ↗</a>
+        </div>
+        <h3>特朗普不签芯片出口管制法案，让它在 1 月 1 日自动生效</h3>
+        <p>当地时间 12 月 27 日，美国总统特朗普在社交媒体发文，称不会签署国会日前通过的《2026 年出口管制现代化法案》。他说法案没有必要，会严重损害美中关系，还会让农民、制药企业和纳税人受损。</p>
+        <p>他重申“几乎所有芯片都是在中国台湾制造的”，认为现有法律已够用。他指责部分议员借法案展示对华强硬，并警告限制对华出口会逼中国加快自研。12 月 24 日他曾表示会签署、不会否决。</p>
+        <p>按美国宪法，总统收到法案后 10 天内既不签署也不否决，法案自动成为法律。观察者网称，该法案预计 2027 年 1 月 1 日正式生效。法案整合了芯片安全、硬件技术多边协同等多项立法，扩大国会对出口许可的监督。</p>
+        <p>法案还把云上远程访问纳入管制。据 <a href="https://insight.tmcnet.com/insight/trump-warns-chip-export-bill-makes-taiwan-attack-inevitable-b80e1a" target="_blank" rel="noopener noreferrer">TMC Insight</a> 梳理，商务部须在生效 60 天内出台远程访问许可规则，部分许可要提前 15 天通知国会相关委员会。芯片位置验证也在其中，但法案没有要求远程关停芯片。</p>
+        <p class="why"><b>看点</b>总统不签字也不否决，法案会按宪法自动生效，企业只剩不到一周调整对华出货和云服务口径。新增的远程访问条款把境外算力租赁也拉进许可范围，门槛要等商务部 60 天内的规则。做训练集群采购的团队要核对客户所有权、算力规模和部署地，不能只看芯片物理位置。接下来盯 1 月 1 日生效文本、商务部许可细则，以及英伟达 H200 类产品的审批条件。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/27 10:25</span>
+          <a class="src" href="https://news.skhynix.com/en/mass-production-hbm4e/" target="_blank" rel="noopener noreferrer">SK hynix ↗</a>
+        </div>
+        <h3>SK 海力士提前量产 8 层 HBM4E，单栈 32GB、引脚速率超 16Gbps</h3>
+        <p>SK 海力士 12 月 27 日宣布，已完成 HBM4E 开发，并提前开始量产 8 层 32GB 版本。公司原计划按客户路线图推 12 层 48GB，6 月已送样；这次先量产 8 层，是为了应对客户需求转向。</p>
+        <p>8 层 HBM4E 堆叠 8 颗 32Gb DRAM 裸片。它采用第六代 10nm 级 1c DRAM、12nm 基础裸片和 Advanced MR-MUF 封装。公司称每引脚速率超过 16Gbps，能效比 HBM4 提升 20% 以上。</p>
+        <p>首批产品是量产级单元，将交给多家全球客户做认证。SK 海力士没有披露产量、客户名单和交付时间。公司称后续会同时供应 8 层和 12 层标准 HBM4E，也为客户开发定制 HBM。</p>
+        <p>8 层单栈比 12 层少 4 颗 DRAM。按 <a href="https://insight.tmcnet.com/insight/32gb-hbm4e-ai-memory-enters-mass-production-at-sk-hynix-5c2209" target="_blank" rel="noopener noreferrer">TMC Insight</a> 的测算，同样 96 颗可用裸片，8 层可做出 12 个栈，12 层只能做 8 个，栈数多 50%，总容量不变。代价是单颗加速器装 8 个栈时只有 256GB，而 48GB 版本可到 384GB。TrendForce 预计 2027 年 8 层产品每 Gb 价格比 12 层高 10% 到 20%。</p>
+        <p class="why"><b>看点</b>HBM4E 先把带宽拉到每引脚 16Gbps 以上，单栈容量却从 48GB 退到 32GB。带宽紧、容量松的训练和推理任务会先受益；长上下文和 KV 缓存吃紧的服务要算清 256GB 与 384GB 的差别。8 层还能用同样 DRAM 产能做出更多栈，缓解供应。SK 海力士没给系统级能效实测，客户认证和每 Gb 价格才是下一关。</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>本期收录 2026 年 12 月 27 日 08:00 至 12 月 28 日 08:00（北京时间）之间发布的报道，共 9 条。检索时间 12/28 08:00。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">AI Daily · Issue 063 · 24h window · Generated 2026-12-28 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>源泉混混，不舍昼夜，盈科而后进，放乎四海。<span class="foot-src">——《孟子·离娄下》</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">日报</a>
+        <a href="../../library/index.html">书屋</a>
+        <a href="../../tools.html">工具</a>
+        <a href="../../wish.html">许愿</a>
+        <a href="../../privacy.html">隐私</a>
+        <a href="../../feed.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI 日报 · 每天更新<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>
