@@ -6,7 +6,14 @@
     <description>严格 24 小时窗口的 AI 日报，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 28 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 日报 · 2026 年 12 月 29 日</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-29.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-29.html</guid>
+      <pubDate>Tue, 29 Dec 2026 01:00:00 GMT</pubDate>
+      <description>原力灵机开源 5B 具身模型 DM1-Flash，零样本真机成功率 62.92%，单次成功任务平均 64.25 秒；摩尔线程公告拟发布 MTT S6000 等多款 AI 产品。MiniMax 公开 AI 管家 Bunny 架构，一条主对话可同时推进 20 项任务；蔚来 NWM 3.0 全量推送，覆盖超 80 万用户，整车控制时延降低 54%。超 50 家支付机构的相关银企直连账户疑遭 AI 攻击，个别企业损失数百万元；前 OpenAI 和 Anthropic 研究员在诉讼中指控压缩安全测试，两家公司否认。优必选和茉莉奶白开出机器人茶饮旗舰店；人工智能法草案提请初次审议，共 6 章 81 条。通用物理基础模型公司无限镜元完成天使+轮融资，成立半年三轮累计融资超亿美元。 原力灵机开源 5B 具身模型 DM1-Flash，零样本真机成功率 62.92%</description>
+    </item>
     <item>
       <title>AI 日报 · 2026 年 12 月 28 日</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-28.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-10.html</guid>
       <pubDate>Thu, 10 Dec 2026 01:00:00 GMT</pubDate>
       <description>Google 把企业版 Gemini agent 推到全球：它进 Gmail、Jira 和 Salesforce，团队 mini 有了自己的邮箱和账号，模型可以在 Gemini 4、Claude 和下周接入的 OpenAI 之间切换。同一天，三星用 145 亿美元买下数据中心冷却公司 Modexus，昆仑万维把全场景音频模型做成了托管 API。 Google 把企业 agent 铺到全球，团队 mini 有自己的邮箱和席位</description>
-    </item>
-    <item>
-      <title>AI 日报 · 2026 年 12 月 9 日</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-12-09.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-09.html</guid>
-      <pubDate>Wed, 09 Dec 2026 01:00:00 GMT</pubDate>
-      <description>五百小时的预训练数据，动作误差已经低于上一代五千小时。千寻把 Spirit v1.8 的权重开了，零样本成功率 40.4%。同一天，极佳视界把世界动作模型压到 100 亿参数以下，微软则要求国会在 2027 年上半年通过 AI 安全法。 Spirit v1.8 开源，500 小时预训练的动作误差低于上一代 5,000 小时</description>
     </item>
   </channel>
 </rss>

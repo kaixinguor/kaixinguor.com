@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 28 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 29, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-29-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-29-en.html</guid>
+      <pubDate>Tue, 29 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Yuanli Lingji open-sourced DM1-Flash, a 5B robot model with 62.92% zero-shot real-robot success and 64.25 seconds per successful task; Moore Threads said it plans to launch MTT S6000 and other AI products. MiniMax detailed Bunny, an AI butler that runs 20 tasks from one main chat; NIO rolled NWM 3.0 out to more than 800,000 cars with 54% lower vehicle control latency. Bank-enterprise direct accounts tied to more than 50 payment firms were suspected hit by AI-assisted attacks, with some losing millions of yuan; former OpenAI and Anthropic researchers alleged cut safety tests in a lawsuit, which both firms deny. UBTECH and Molly Tea opened a robot-run tea flagship store; China’s draft AI law got its first reading with six chapters and 81 articles. MirroS, a physical foundation model company, closed an angel+ round and has raised over $100 million in three rounds since May. Yuanli Lingji open-sources DM1-Flash, a 5B robot model with 62.92% zero-shot success</description>
+    </item>
     <item>
       <title>AI Daily · December 28, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-28-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-10-en.html</guid>
       <pubDate>Thu, 10 Dec 2026 01:00:00 GMT</pubDate>
       <description>Google is taking its enterprise Gemini agent global. It works inside Gmail, Jira and Salesforce, team minis get their own inboxes and accounts, and admins can mix Gemini 4 with Claude and, next week, OpenAI models. The same day, Samsung paid $14.5 billion for a data-centre cooling company, and Skywork put a full-scene audio model behind an API. Google opens its enterprise agent worldwide, and team minis get their own inboxes</description>
-    </item>
-    <item>
-      <title>AI Daily · December 9, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-12-09-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-09-en.html</guid>
-      <pubDate>Wed, 09 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Five hundred hours of pretraining now beat the previous model’s five thousand. Qianxun open-sourced Spirit v1.8, with a 40.4% zero-shot success rate. The same day, GigaAI pushed a world action model under 10 billion parameters, and Microsoft asked Congress to pass AI safety law in the first half of 2027. Spirit v1.8 matches its predecessor’s 5,000-hour error with 500 hours</description>
     </item>
   </channel>
 </rss>

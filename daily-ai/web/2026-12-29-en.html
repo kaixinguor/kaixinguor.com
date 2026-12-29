@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · December 29, 2026</title>
+<meta name="description" content="AI Daily Issue 064, December 29, 2026: Yuanli Lingji open-sources the 5B DM1-Flash robot model; Moore Threads plans MTT S6000 and other AI products; MiniMax details its Bunny AI butler; NIO rolls NWM 3.0 out to over 800,000 cars; more than 50 payment firms are suspected hit by AI-assisted attacks; ex-OpenAI and Anthropic researchers allege cut safety tests in a lawsuit; UBTECH and Molly Tea open a robot-run tea store; China’s draft AI law gets a first reading; MirroS closes an angel+ round.">
+<meta property="og:title" content="AI Daily · December 29, 2026">
+<meta property="og:description" content="AI Daily Issue 064, December 29, 2026: Yuanli Lingji open-sources the 5B DM1-Flash robot model; Moore Threads plans MTT S6000 and other AI products; MiniMax details its Bunny AI butler; NIO rolls NWM 3.0 out to over 800,000 cars; more than 50 payment firms are suspected hit by AI-assisted attacks; ex-OpenAI and Anthropic researchers allege cut safety tests in a lawsuit; UBTECH and Molly Tea open a robot-run tea store; China’s draft AI law gets a first reading; MirroS closes an angel+ round.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-29-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-28T08:00:00+08:00/2026-12-29T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-29-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-29.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-29-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">Daily</a>
+      <a href="../../library/index.html">Library</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2026-12-29.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 064</span>
+    </div>
+    <h1 class="date">December 29, 2026<span class="weekday">TUE</span></h1>
+    <p class="deck">Yuanli Lingji open-sourced DM1-Flash, a 5B robot model with 62.92% zero-shot real-robot success and 64.25 seconds per successful task; Moore Threads said it plans to launch MTT S6000 and other AI products. MiniMax detailed Bunny, an AI butler that runs 20 tasks from one main chat; NIO rolled NWM 3.0 out to more than 800,000 cars with 54% lower vehicle control latency. Bank-enterprise direct accounts tied to more than 50 payment firms were suspected hit by AI-assisted attacks, with some losing millions of yuan; former OpenAI and Anthropic researchers alleged cut safety tests in a lawsuit, which both firms deny. UBTECH and Molly Tea opened a robot-run tea flagship store; China’s draft AI law got its first reading with six chapters and 81 articles. MirroS, a physical foundation model company, closed an angel+ round and has raised over $100 million in three rounds since May.</p>
+    <div class="metabar"><span class="pill">Issue 064</span>
+      <span class="dot"></span>
+      <span>Window Dec 28, 08:00 – Dec 29, 08:00</span>
+      <span class="dot"></span>
+      <span>9 stories</span>
+      <span class="dot"></span>
+      <span>13 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#models"><span class="n">01</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">02</span>Products &amp; Agents</a>
+        <a href="#research"><span class="n">03</span>Research &amp; Safety</a>
+        <a href="#embodied"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>Yuanli Lingji open-sourced DM1-Flash, a 5B robot model with 62.92% zero-shot success and 64.25 seconds per successful task.</b>The company reports 336 successes in 534 trials across 178 tasks; weights and inference code are open. On the public RoboChallenge Zero real-robot benchmark it scored 35.00%, below GPT-6.3 Astra at 70.00%.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>China’s draft AI law got its first reading with six chapters and 81 articles, proposing tiered governance and special rules for key AI systems.</b>It calls for a national coordination mechanism, full-lifecycle risk prevention and legal liability for failing safety duties.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>Bank-enterprise direct settlement accounts tied to more than 50 third-party payment institutions were suspected hit by AI-assisted attacks, with some firms losing millions of yuan.</b>Attackers entered ERP and OA systems first, then used the direct links to transfer funds, according to the report.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/28 17:35</span>
+          <a class="src" href="https://www.163.com/dy/article/LF8ITMTF0511AQHO.html" target="_blank" rel="noopener noreferrer">Jiqizhixin ↗</a>
+        </div>
+        <h3>Yuanli Lingji open-sources DM1-Flash, a 5B robot model with 62.92% zero-shot success</h3>
+        <p>Yuanli Lingji released and open-sourced DM1-Flash on December 28, a general robot foundation model with about 5 billion parameters. It pairs a vision-language backbone with an action expert; weights and inference code are on Hugging Face and GitHub.</p>
+        <p>In the company’s 178-task zero-shot real-robot test, 336 of 534 trials succeeded, for 62.92%. The previous DM0.5 scored 24.16%, a gain of 38.76 percentage points. A successful task took 64.25 seconds on average, against 264.71 seconds for Skydive and 1,028.37 seconds for GPT-6.3 Astra.</p>
+        <p>The model puts an embodied chain of thought inside action generation. At each step it checks progress, reads the scene and writes a short plan before the action expert predicts 50 steps of motion. Yuanli Lingji pretrained on more than 1 million hours of robot-related data and unified the end-effector frame across robot types so one action expert can serve different arms.</p>
+        <p>Speed comes with a trade-off. On the public RoboChallenge Zero real-robot benchmark, DM1-Flash scored 35.00% against 70.00% for GPT-6.3 Astra, but averaged 166.13 seconds per task, the shortest among compared models. Its DexLoop online post-training system cut data collection and training from 15.5–33 hours to 4 hours, up to 8.3 times faster.</p>
+        <p class="why"><b>Why it matters</b>The weights and inference code are open, so integration teams can test the 5B policy on their own arms without pretraining from scratch. The hard part is data. All 178 tasks and 534 trials come from the company’s own real-robot test, and the public benchmark score is 35%. Before deployment, rerun the tasks on your own gripper, objects and cycle time, and watch recovery after failed grasps. DexLoop also matters: it turns operator corrections into training data, so the field team needs a capture and takeover process as much as a larger model.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/28 13:52</span>
+          <a class="src" href="https://www.163.com/dy/article/LF863EMP0511DSSR.html" target="_blank" rel="noopener noreferrer">QbitAI ↗</a>
+        </div>
+        <h3>MiniMax details Bunny, an AI butler that runs 20 tasks from one main chat</h3>
+        <p>MiniMax Code engineer Xie ShiJie detailed the design of Bunny in a technical post. The AI work butler launched at MiniMax’s December 6 OpenDay and ships inside MiniMax Code. The product removes the new-chat button, letting one main conversation run for months and carry up to 20 independent tasks.</p>
+        <p>The system is event-driven. User messages, scheduled jobs and external notices land in an Inbox; the system sorts and merges them, then wakes the right session. Work inside one session runs serially while separate sessions run in parallel. The main chat handles requirements, dispatch, acceptance and bookkeeping; background sessions read repositories, edit files, run commands and drive browsers. MiniMax puts their token use at about 1 to 9.</p>
+        <p>Acceptance has two steps. Local code first checks whether target files exist, are complete and contain no placeholders, at no token cost. A coordinator model then checks the result against the original request; complex jobs can go to a read-only reviewer. Failures go back silently for another pass. When the main context reaches 60%, Bunny compresses it asynchronously and keeps briefs, state ledgers and full transcripts outside the window.</p>
+        <p>The gains come from MiniMax’s own simulation. With three to five tasks in parallel, the design cut human attention overhead by about 20% to 68%. The team also hit limits. A review prompt that demanded finding an error broke 7 of 8 correct answers in one batch. Giving every task its own heavy asynchronous reviewer consumed 41% of system compute.</p>
+        <p class="why"><b>Why it matters</b>Bunny turns “how many agents can a person watch” into a queue and state-ledger problem, which is useful for teams building multi-agent products. Three constraints are easy to copy today: allow one level of dispatch, inject the user’s exact words and constraints into the first task message in code, and run cheap local checks before calling a model. The 20% to 68% figure is a company simulation, not an independent test. Before shipping, measure how long a stalled task goes unnoticed and whether strict review rejects correct work.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/28 15:57</span>
+          <a class="src" href="https://www.163.com/dy/article/LF8EQON20512B07B.html" target="_blank" rel="noopener noreferrer">NBD ↗</a>
+        </div>
+        <h3>NIO rolls NWM 3.0 out to over 800,000 cars and cuts vehicle control latency by 54%</h3>
+        <p>NIO said on December 28 that its NIO World Model 3.0 is rolling out to more than 800,000 vehicles on the Banyan, Cedar and Cedar S systems. NWM first launched in July 2024; this is its third major version.</p>
+        <p>On the perception side, NWM 3.0 adds 4D spatiotemporal compression. Tubelet joint encoding stacks the same location across the last six frames, which NIO says lets one pass read motion over those frames and catch subtle changes such as slow lane merges earlier.</p>
+        <p>On the inference side, NIO tuned the model with its Shenji NX9031 chip for attention acceleration, operator fusion and compiler scheduling, and linked it to its own chassis controls. Against NWM 2.5, NIO claims 54% lower vehicle control latency, 7 times more training data and 5 times better training efficiency.</p>
+        <p>Training changed as well. NWM 3.0 adds an implicit world model that extends reinforcement learning from explicit video generation into neural feature space, creating explicit and implicit loops. NIO says data mining is automated and now finds useful training samples around model weaknesses.</p>
+        <p class="why"><b>Why it matters</b>Once a world model ships to cars, latency and fleet coverage matter more than demo videos. The 54% latency cut comes from joint chip, operator and chassis tuning, so swapping the model alone will not reproduce it. More than 800,000 vehicles make a large test fleet, but the figures are NIO’s own, with no outside takeover or incident data. Watch daily urban navigation mileage, takeover counts and false braking after the update to see whether 7 times more data and 5 times faster training reach drivers.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/28 08:34</span>
+          <a class="src" href="https://m.gmw.cn/2026-12/28/content_1304598963.htm" target="_blank" rel="noopener noreferrer">CNR ↗</a>
+        </div>
+        <h3>More than 50 payment firms suspected hit by AI-assisted attacks through ERP and OA links</h3>
+        <p>CNR reported on December 28 that bank-enterprise direct settlement accounts tied to more than 50 third-party payment institutions were suspected of being attacked with AI tools, with some companies losing millions of yuan. The latest wave struck on the night of December 24.</p>
+        <p>People cited by the report said the entry point was on the corporate side. Attackers broke into core systems such as ERP and OA, then used the bank-enterprise direct connection already open to the company to send transfers.</p>
+        <p>Those interviewed said AI makes attacks easier, faster and cheaper than conventional methods. The report did not name the institutions, give a total loss figure or identify the models or tools used.</p>
+        <p class="why"><b>Why it matters</b>The lesson is less about model capability than about linked enterprise systems. Bank-enterprise direct links exist for automated settlement and carry broad authority over a short path. If ERP or OA falls, an attacker can move money without breaking into the bank. Security and finance teams can check three things today: whether direct-link accounts share identities with office systems, whether large transfers need separate approval and caps, and whether anomalous ERP and OA logins trigger real-time alerts. The report uses “suspected” and unnamed sources, so the full attack chain and losses still need official confirmation.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/29 04:53</span>
+          <a class="src" href="https://www.163.com/dy/article/LF9R7RTD05198CJN.html" target="_blank" rel="noopener noreferrer">Cailian Press ↗</a>
+        </div>
+        <h3>Ex-OpenAI and Anthropic researchers allege cut safety tests in lawsuit; both firms deny it</h3>
+        <p>Caixin reported on December 29 that several former OpenAI and Anthropic researchers recently filed sworn declarations in a lawsuit, alleging the companies compressed safety testing and relaxed internal standards to ship products faster.</p>
+        <p>The report notes that the allegations are statements in litigation materials, not findings by a court. OpenAI denied the former employees’ description of its safety management, and Anthropic said it disagreed with the claims.</p>
+        <p>The report did not name the case, say how many declarations were filed or list the tests that were allegedly cut or the timeline.</p>
+        <p class="why"><b>Why it matters</b>Treat this as a legal claim, not a proven safety failure. The question it raises is practical for release teams: who signs off on pre-launch safety tests, which checks can be waived, and who may change a conclusion when a deadline slips. Buyers can ask vendors for the test list, pass criteria and retest records instead of a summary. Watch whether a court accepts the declarations, whether the companies publish internal test procedures, and whether regulators make pre-release testing mandatory.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/28 12:12</span>
+          <a class="src" href="https://www.163.com/dy/article/LF81UQ2T05118DFD.html" target="_blank" rel="noopener noreferrer">36Kr ↗</a>
+        </div>
+        <h3>UBTECH and Molly Tea open a robot-run tea flagship store with greeters, order takers and arms</h3>
+        <p>Molly Tea and UBTECH opened an embodied-AI robot tea flagship store on December 28. Customers can see robots greet, take orders, perform, interact and make drinks.</p>
+        <p>The store divides work by role. The commercial humanoid Walker C1 uses VLN and VLA vision-language models for greeting, indoor guidance and hosting. The android U1 Pro runs the Resonance-LM emotional model for waiting, drink introductions and pickup. The service robot Cruzr 1S uses U-SLAM for navigation and queue guidance, while the desktop humanoid Wukong handles questions and performances.</p>
+        <p>Three robotic arms from UHai Innovation make drinks to a standard recipe, with a digital management platform keeping production records traceable. UBTECH CFO Zhang Ju said the package aims to give tea chains a replicable path to smarter stores.</p>
+        <p class="why"><b>Why it matters</b>The point is putting several robots into a live store that serves customers daily and collects operating data, not another stage demo. Tea shops have repetitive tasks, fairly fixed layouts and frequent human interaction, which makes them easier to test than factory lines. The metrics to watch are simple: daily customers per store, manual takeovers after failures, drink cycle time and consistency. The package needs little store remodeling, but copying it across brands depends on maintenance cost and peak-hour stability. No store count or per-store spending was disclosed, so one flagship store is not yet scale.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/28 10:09</span>
+          <a class="src" href="https://www.news.cn/20261228/f895464153e04f6c82c9b9446caace8a/c.html" target="_blank" rel="noopener noreferrer">Xinhua ↗</a>
+        </div>
+        <h3>China’s draft AI law gets first reading with six chapters, 81 articles and tiered rules</h3>
+        <p>China’s draft Artificial Intelligence Law was submitted for a first reading at the 26th session of the 14th National People’s Congress Standing Committee on December 28. Xinhua called it a foundational and comprehensive law for the field.</p>
+        <p>The draft has six chapters and 81 articles covering development, governance and international cooperation, while leaving room for applications across industries. It sets out a path built on independent innovation, application-driven growth, ecosystem collaboration, openness and safety.</p>
+        <p>For governance, the draft calls for tiered and category-based rules and a dynamic regulatory system. It sets general principles for AI ethics and safety, with special provisions for key AI systems. At the national level it proposes a coordination mechanism and a risk-prevention system covering the full lifecycle.</p>
+        <p>Legal liability covers failures to meet safety duties, conduct that creates safety risk or serious consequences, and actions that threaten the security of AI systems. The draft also calls for a fair global rule system with broad participation.</p>
+        <p class="why"><b>Why it matters</b>The draft puts tiered rules and special treatment for key AI systems into a basic law. What will affect developers most is the follow-on catalogues and rules: which models count as key, what must be reported about training data and use, and how open weights are handled. Today only the direction is clear. Product and compliance teams can start documenting model use, data sources, safety test records and incident response for full-lifecycle files. The bill still faces more readings, with no final timetable or text, so do not rewrite launch plans around the draft alone.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/28 17:06</span>
+          <a class="src" href="https://www.163.com/dy/article/LF8IPCLR0519DFFO.html" target="_blank" rel="noopener noreferrer">Beijing Business Today ↗</a>
+        </div>
+        <h3>MirroS raises angel+ round, three rounds and over $100 million in six months</h3>
+        <p>Beijing Business Today reported on December 28 that MirroS, a general physical foundation model company, recently closed an angel+ round. New shareholders include Hesai Technology, Dachen Caizhi, CDB Capital, Li Auto and the Zhongguancun Science City fund.</p>
+        <p>Founded in May 2026, the company has closed three rounds and raised more than $100 million in total. Earlier investors include Sequoia China, BlueRun Ventures, Xinglian Capital and SEE Fund.</p>
+        <p>DeepTech reported the same day that MirroS takes a multimodal coding approach to physical AI. The team tries to have models write code that builds executable, interactive physics simulations, then move capabilities validated in simulation to real machines. It has published benchmarks such as HarnessEval-W and EmbodiVerse and several studies on spatial representations and simulation iteration.</p>
+        <p class="why"><b>Why it matters</b>There are two ways into world models: start from video generation or start from code and simulation. MirroS picked the second. Backers such as Hesai and Li Auto show industrial investors are betting on teams that can link simulation to real hardware. The route is still at the research and early validation stage. Public benchmarks and papers show direction, not stability in industrial settings. Watch three things: paying customers in hardware partnerships, whether one model transfers across robot bodies, and whether simulation data costs come down.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/28 22:35</span>
+          <a class="src" href="https://www.163.com/dy/article/LF95JHCR053469RG.html" target="_blank" rel="noopener noreferrer">Securities Times ↗</a>
+        </div>
+        <h3>Moore Threads plans MTT S6000 and other AI products, with a 100,000-card cluster still unproven</h3>
+        <p>Moore Threads said in a December 28 filing that it plans to launch MTT S6000, MTT T1000 and related AI infrastructure products, plus MTT S180 and MTT X500, at its 2026 MUSA developer conference. As of the filing, the products were in technical discussions and order talks with some key customers and had no revenue.</p>
+        <p>The products share the MUSA architecture, which handles AI compute, graphics, physical simulation, scientific computing and video codecs on one chip. The cloud-training MTT S6000 is the flagship GPU, positioned as the next core compute product after MTT S5000.</p>
+        <p>Based on S6000, Moore Threads outlines cards, servers, supernodes and clusters. Its 100,000-card cluster design uses supernodes as scaling units over a high-speed network and says it can technically support models with tens of trillions of parameters. MTT T1000 targets inference for LLMs, CV models and video generation; S180 targets personal compute; X500 targets CAD, CAE, BIM and edge inference.</p>
+        <p>The filing warns that the products are still in market introduction, the 100,000-card design has yet to be commercially validated, and customer purchases may fall short of expectations.</p>
+        <p class="why"><b>Why it matters</b>Moore Threads puts training, inference and professional graphics cards on one MUSA stack, which widens the porting target for developers. But the filing says “plans to launch”; there is no pricing or shipping, and the 100,000-card cluster is only a design. Watch three things: S6000 memory, bandwidth and interconnect specs, how well the software stack supports mainstream training frameworks and operator libraries, and whether key-customer talks turn into orders. Domestic GPU gaps lie in long stable training and cluster utilization as much as peak compute. Wait for measured data before judging substitution progress.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between December 28, 08:00 and December 29, 08:00 (Beijing time): 9 stories. Compiled at 12/29 08:00.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 064 · 24h window · Generated 2026-12-29 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">Daily</a>
+        <a href="../../library/index.html">Library</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

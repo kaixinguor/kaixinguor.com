@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026 年 12 月 29 日</title>
+<meta name="description" content="2026-12-29 AI 日报第 064 期：原力灵机开源 5B 具身模型 DM1-Flash；摩尔线程拟发布 MTT S6000 等多款 AI 产品；MiniMax 公开 AI 管家 Bunny 架构；蔚来 NWM 3.0 全量推送覆盖超 80 万用户；超 50 家支付机构疑遭 AI 攻击；前 OpenAI 和 Anthropic 研究员在诉讼中指控压缩安全测试；优必选和茉莉奶白开出机器人茶饮旗舰店；人工智能法草案提请初次审议；无限镜元完成天使+轮融资。">
+<meta property="og:title" content="AI 日报 · 2026 年 12 月 29 日">
+<meta property="og:description" content="2026-12-29 AI 日报第 064 期：原力灵机开源 5B 具身模型 DM1-Flash；摩尔线程拟发布 MTT S6000 等多款 AI 产品；MiniMax 公开 AI 管家 Bunny 架构；蔚来 NWM 3.0 全量推送覆盖超 80 万用户；超 50 家支付机构疑遭 AI 攻击；前 OpenAI 和 Anthropic 研究员在诉讼中指控压缩安全测试；优必选和茉莉奶白开出机器人茶饮旗舰店；人工智能法草案提请初次审议；无限镜元完成天使+轮融资。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-29.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-28T08:00:00+08:00/2026-12-29T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-29.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-29.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-29-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "zh"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">跳到正文</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">日报</a>
+      <a href="../../library/index.html">书屋</a>
+      <a href="../../tools.html">工具</a>
+      <a href="../../wish.html">许愿</a>
+      <a class="lang-btn" href="2026-12-29-en.html" hreflang="en">EN</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI 日报</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">第 064 期</span>
+    </div>
+    <h1 class="date">2026 年 12 月 29 日<span class="weekday">TUE</span></h1>
+    <p class="deck">原力灵机开源 5B 具身模型 DM1-Flash，零样本真机成功率 62.92%，单次成功任务平均 64.25 秒；摩尔线程公告拟发布 MTT S6000 等多款 AI 产品。MiniMax 公开 AI 管家 Bunny 架构，一条主对话可同时推进 20 项任务；蔚来 NWM 3.0 全量推送，覆盖超 80 万用户，整车控制时延降低 54%。超 50 家支付机构的相关银企直连账户疑遭 AI 攻击，个别企业损失数百万元；前 OpenAI 和 Anthropic 研究员在诉讼中指控压缩安全测试，两家公司否认。优必选和茉莉奶白开出机器人茶饮旗舰店；人工智能法草案提请初次审议，共 6 章 81 条。通用物理基础模型公司无限镜元完成天使+轮融资，成立半年三轮累计融资超亿美元。</p>
+    <div class="metabar"><span class="pill">第 064 期</span>
+      <span class="dot"></span>
+      <span>窗口 12/28 08:00 – 12/29 08:00</span>
+      <span class="dot"></span>
+      <span>9 条</span>
+      <span class="dot"></span>
+      <span>阅读约 13 分钟</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="栏目">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>速览</a>
+        <a href="#models"><span class="n">01</span>模型与能力</a>
+        <a href="#products"><span class="n">02</span>产品与智能体</a>
+        <a href="#research"><span class="n">03</span>研究与安全</a>
+        <a href="#embodied"><span class="n">04</span>具身智能</a>
+        <a href="#capital"><span class="n">05</span>行业与资本</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>原力灵机开源 5B 具身模型 DM1-Flash，零样本真机成功率 62.92%，单次成功任务平均 64.25 秒。</b>官方在 178 项任务、534 次试验中成功 336 次，权重和推理代码已开放；公开真机榜 RoboChallenge Zero 成功率为 35.00%，低于 GPT-6.3 Astra 的 70.00%。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>人工智能法草案提请初次审议，共 6 章 81 条，提出分级分类治理和关键人工智能特别规定。</b>草案要求建立国家人工智能协调机制和覆盖全生命周期的安全风险防治体系，并明确不履行安全义务等行为的法律责任。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>超过 50 家第三方支付机构的相关银企直连结算账户疑遭 AI 工具攻击，个别企业损失数百万元。</b>报道称黑客先侵入 ERP、OA 等企业系统，再利用银企直连接口转账；最近一波攻击发生在 12 月 24 日夜间。</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>模型与能力</h2>
+      <span class="cen">Models &amp; Capability</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/28 17:35</span>
+          <a class="src" href="https://www.163.com/dy/article/LF8ITMTF0511AQHO.html" target="_blank" rel="noopener noreferrer">机器之心 ↗</a>
+        </div>
+        <h3>原力灵机开源 5B 具身模型 DM1-Flash，零样本真机成功率 62.92%</h3>
+        <p>原力灵机 12 月 28 日发布并开源通用机器人基础模型 DM1-Flash。模型总参数约 50 亿，由视觉语言主干和动作专家组成，权重和推理代码已放到 Hugging Face 与 GitHub。</p>
+        <p>官方在 178 项零样本真机任务上做了 534 次试验，成功 336 次，整体成功率 62.92%。上一代 DM0.5 是 24.16%，这次提高 38.76 个百分点。单次成功任务平均耗时 64.25 秒，Skydive 和 GPT-6.3 Astra 分别是 264.71 秒和 1,028.37 秒。</p>
+        <p>模型把具身思维链放进动作生成。每轮先判断任务进度、分析状态、写出下一步计划，再由动作专家预测未来 50 步连续动作。原力灵机用超过 100 万小时机器人相关数据做预训练，并统一不同机型的末端坐标系，让不同机器人共享动作专家。</p>
+        <p>效率也有代价。DM1-Flash 在公开真机评测 RoboChallenge Zero 上成功率 35.00%，低于 GPT-6.3 Astra 的 70.00%。它每轮平均用时 166.13 秒，是对比模型里最短。配套的 DexLoop 真机后训练系统把数据采集和训练总耗时从 15.5 到 33 小时压到 4 小时，最多提速 8.3 倍。</p>
+        <p class="why"><b>看点</b>权重和推理代码已经开放，做机器人集成的团队今天就能在自有机械臂上复现这套 5B 模型，不用从零预训练。真正的门槛在数据。178 项任务、534 次试验都是厂商自建真机评测，公开榜单成功率只有 35%。上线前要按自己的机型、物体和节拍重跑，重点看抓取失败后的重规划，以及 64 秒单任务耗时能不能压到产线要求。DexLoop 把人工纠错直接接进后训练，现场团队要准备的是采集流程和接管策略，不是更大的模型。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>产品与智能体</h2>
+      <span class="cen">Products &amp; Agents</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/28 13:52</span>
+          <a class="src" href="https://www.163.com/dy/article/LF863EMP0511DSSR.html" target="_blank" rel="noopener noreferrer">量子位 ↗</a>
+        </div>
+        <h3>MiniMax 公开 AI 管家 Bunny 架构，一个主对话同时推进 20 项任务</h3>
+        <p>MiniMax Code 工程师 Xie ShiJie 在一篇技术长文中公开了 AI 工作管家 Bunny 的底层设计。Bunny 在 12 月 6 日 OpenDay 发布，内置在 MiniMax Code 里。产品拿掉“新建对话”按钮，让一条主对话可以持续数月并同时推进最多 20 项独立任务。</p>
+        <p>架构是事件驱动。用户消息、定时任务和外部通知先写入 Inbox，系统排序合并后再唤醒会话。同一会话串行，不同会话并行。主对话只负责理解需求、派单、验收和记账，后台任务会话负责读代码、改文件、跑命令和操作浏览器。MiniMax 统计两者的 Token 消耗约为 1 比 9。</p>
+        <p>验收分两步。本地代码先检查目标文件是否存在、结构是否完整、有没有占位符，这一步不耗 Token。协调模型再对照原始需求检查交付物，复杂任务可交给只读 Agent 复核。没通过就静默打回返工。主对话上下文用到 60% 时开始异步压缩，简报、状态账本和完整原文留在窗口外。</p>
+        <p>MiniMax 给出的收益来自模拟评测。3 到 5 项任务并行时，这套机制把人的注意力开销降低约 20% 到 68%。团队也踩过坑。复核提示词写死“必须挑出一处错误”后，8 道原本做对的题有 7 道被改坏。给每项任务单独配重型异步复核会话，会吃掉全系统 41% 的算力。</p>
+        <p class="why"><b>看点</b>Bunny 把“同时盯几个 Agent”从人的注意力问题改成事件队列和状态账本问题，这对做多智能体产品的团队最直接。今天能借鉴的是三条约束：派单只允许一层，用户原话和约束由代码拼进首条消息，复核先用本地检查再叫模型。MiniMax 的 20% 到 68% 是自建模拟评测，不是第三方数据。上线前要测长任务卡住多久才被发现，以及验收太严会不会把正确结果打回。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/28 15:57</span>
+          <a class="src" href="https://www.163.com/dy/article/LF8EQON20512B07B.html" target="_blank" rel="noopener noreferrer">每日经济新闻 ↗</a>
+        </div>
+        <h3>蔚来 NWM 3.0 全量推送，整车控制时延降 54%，覆盖超 80 万用户</h3>
+        <p>蔚来 12 月 28 日宣布，世界模型 NWM 3.0 开启全量推送。它覆盖 Banyan 榕、Cedar 雪松和 Cedar S 雪松三个系统车型的超 80 万用户。NWM 在 2024 年 7 月首次发布，这是第三次大版本迭代。</p>
+        <p>感知端引入时间维度的 4D 时空压缩，用 Tubelet 时空联合编码把最近 6 帧中同一位置的信息叠在一起。蔚来称，这样一次编码就能读出这块画面在 6 帧里的运动趋势，对缓慢并线等细微变化判断更早。</p>
+        <p>推理端与自研芯片神玑 NX9031 联合调优。团队在 Attention 定向加速、算子融合和编译调度上做优化，并与自研智能底盘联动。相比 NWM 2.5，NWM 3.0 整车控制时延降低 54%，综合数据量提升 7 倍，综合训练效率提升 5 倍。</p>
+        <p>训练方法也有变化。NWM 3.0 引入隐式世界模型，把强化学习从显式视频生成空间延伸到神经网络特征空间，形成显式加隐式两套循环。蔚来称数据挖掘已自动化，会围绕模型能力短板主动找有效训练数据。</p>
+        <p class="why"><b>看点</b>世界模型上车后，最该看的是时延和覆盖规模，不是演示视频。54% 的时延降幅来自芯片、算子和底盘联合调优，属于端到端系统指标，单独换模型复现不了。80 万用户是最直接的验证样本，但这次只给了官方数据，没有第三方接管率或事故率。接下来盯升级后的城区领航日均使用里程、接管次数和边界场景误刹，才能判断 7 倍数据量和 5 倍训练效率有没有转成可用体验。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>研究与安全</h2>
+      <span class="cen">Research &amp; Safety</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/28 08:34</span>
+          <a class="src" href="https://m.gmw.cn/2026-12/28/content_1304598963.htm" target="_blank" rel="noopener noreferrer">央广网 ↗</a>
+        </div>
+        <h3>超 50 家支付机构疑遭 AI 攻击，黑客从 ERP 和 OA 打到银企直连接口</h3>
+        <p>央广网 12 月 28 日报道，近期有超过 50 家第三方支付机构的相关银企直连结算账户疑似遭黑客借助 AI 工具攻击。个别企业被盗划资金数百万元。最近一波攻击发生在 12 月 24 日夜间。</p>
+        <p>报道引述受访人士称，这次攻击的突破口在企业侧。黑客先侵入 ERP、OA 等企业核心系统，再利用企业已开通的银企直连接口发起转账，最终造成资金损失。</p>
+        <p>多位受访人士认为，与传统攻击相比，AI 让黑客攻击变得更容易、更快，成本也更低。报道没有披露机构名单、具体损失总额，也没有说明攻击使用了哪些模型或工具。</p>
+        <p class="why"><b>看点</b>这条线索的重点不是模型多强，而是企业原有接口被串起来。银企直连本来用于自动结算，权限大、链路短。ERP 或 OA 一旦失守，攻击者不用攻破银行系统就能发起转账。安全和财务团队今天可以查三件事：银企直连账户的发起权限是否和办公系统共用身份，大额转账有没有独立复核和额度上限，ERP 和 OA 的异常登录有没有实时告警。报道用了“疑遭”和“受访人士”，具体损失与攻击链仍待官方确认。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/29 04:53</span>
+          <a class="src" href="https://www.163.com/dy/article/LF9R7RTD05198CJN.html" target="_blank" rel="noopener noreferrer">财联社 ↗</a>
+        </div>
+        <h3>前 OpenAI 和 Anthropic 研究员在诉讼中指控压缩安全测试，两公司否认</h3>
+        <p>财联社 12 月 29 日报道，多名前 OpenAI 和 Anthropic 研究人员近日在一宗诉讼中提交宣誓声明。他们指称两家公司曾为加快产品发布而压缩安全测试、放宽内部标准。</p>
+        <p>报道写明，这些指控目前仍属于诉讼材料中的陈述，并非法院认定的事实。OpenAI 否认相关员工对公司安全管理的描述，Anthropic 也表示不同意诉讼中的指控。</p>
+        <p>报道没有披露案件名称、提交声明的具体人数，也没有给出被压缩的测试项目或时间表。</p>
+        <p class="why"><b>看点</b>这条消息目前只能当诉讼主张看，不能当成已证实的安全事故。它提出的问题对做模型发布的团队很实际：上线前的安全测试由谁签字、哪些项目可以豁免、赶进度时谁有权改结论。采购方今天能做的，是要求供应商给出评测项目清单、通过标准和复测记录，而不是只看一份总结。后续要看法院是否受理这些声明、公司是否公开内部测试流程，以及监管会不会把发布前测试写进强制要求。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>具身智能</h2>
+      <span class="cen">Embodied AI</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/28 12:12</span>
+          <a class="src" href="https://www.163.com/dy/article/LF81UQ2T05118DFD.html" target="_blank" rel="noopener noreferrer">36氪 ↗</a>
+        </div>
+        <h3>优必选和茉莉奶白开出机器人茶饮旗舰店，迎宾点单制茶都上岗</h3>
+        <p>12 月 28 日，茉莉奶白与优必选合作的具身智能机器人茶饮旗舰店正式开业。顾客可在现场体验机器人迎宾、点单、表演、互动和制茶服务。</p>
+        <p>门店按任务分工。商用人形机器人 Walker C1 基于 VLN 和 VLA 视觉语言大模型，负责迎宾、空间导览和活动主持。超仿生人形机器人 U1 Pro 搭载 Resonance-LM 情感大模型，在等候、饮品介绍和取餐环节交互。商用服务机器人 Cruzr 1S 用 U-SLAM 做导航和客流引导，桌面人形机器人悟空负责问答和表演。</p>
+        <p>饮品生产由优海创新的三台机械臂完成标准化制作，配套数字化管理平台留存作业记录，生产全流程数据可追溯。优必选 CFO 张钜称，这套方案希望提供可复制的门店智能化路径。</p>
+        <p class="why"><b>看点</b>这次落地的价值在于把多台机器人放进真实门店，持续接待顾客并留下运营数据，而不只是展台演示。茶饮门店任务重复、动线相对固定、人机交互频繁，比工业产线更容易先试。今天能验证的指标很具体：单店日均接待量、机器人故障后人工接管比例、制茶节拍和出品一致性。方案对门店改造要求低，但跨品牌复制要看维护成本和高峰时段稳定性。官方没有公布门店数量和单店投入，先别把一家旗舰店当成规模化。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>行业与资本</h2>
+      <span class="cen">Industry &amp; Capital</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/28 10:09</span>
+          <a class="src" href="https://www.news.cn/20261228/f895464153e04f6c82c9b9446caace8a/c.html" target="_blank" rel="noopener noreferrer">新华社 ↗</a>
+        </div>
+        <h3>人工智能法草案提请初次审议，共 6 章 81 条，建立分级分类治理</h3>
+        <p>《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议。新华社称，这是我国人工智能领域的基础性、综合性立法。</p>
+        <p>草案共 6 章 81 条，从人工智能发展、治理和国际合作等方面作出规定，同时为各行业应用发展预留制度空间。草案提出自主创新、应用牵引、生态协同、开放共赢、安全可控的发展路径。</p>
+        <p>治理部分要建立分级分类治理机制，以及科学有效、动态适应的监管体系。草案提出人工智能伦理准则和安全治理的一般规定，并对关键人工智能的治理作出特别规定。国家层面还要求建立人工智能协调机制，构建覆盖全生命周期的安全风险防治体系。</p>
+        <p>法律责任覆盖不履行安全义务、导致安全风险或者严重后果，以及从事危害人工智能自身安全等行为。草案还提出构建各国广泛参与、公正合理的全球规则体系。</p>
+        <p class="why"><b>看点</b>草案把“分级分类”和“关键人工智能特别规定”写进基础法律，接下来真正影响开发者的会是配套目录和监管细则：哪些模型算关键、训练数据和使用场景要报什么、开源权重怎么管。今天能确定的是方向，具体义务还要等细则。做产品和合规的团队可以先整理模型用途、训练数据来源、安全评测记录和事故处置流程，按全生命周期留档。立法还要经过后续审议，时间表和最终条文都没定，先别按草案条文直接改上线计划。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/28 17:06</span>
+          <a class="src" href="https://www.163.com/dy/article/LF8IPCLR0519DFFO.html" target="_blank" rel="noopener noreferrer">北京商报 ↗</a>
+        </div>
+        <h3>无限镜元完成天使+轮融资，成立半年三轮累计超亿美元</h3>
+        <p>北京商报 12 月 28 日报道，通用物理基础模型公司 MirroS（北京无限镜元科技有限公司）近日完成天使+轮融资。新增股东包括禾赛科技、达晨财智、国开金融、理想汽车和中关村科学城基金。</p>
+        <p>公司 2026 年 5 月成立，至今已连续完成三轮融资，累计融资超亿美元。历史投资方还包括红杉中国、蓝驰创投、星连资本和 SEE Fund 无限基金。</p>
+        <p>据 DeepTech 同日报道，MirroS 走的是以多模态 Coding 为核心的物理 AI 路线。团队试图让模型通过写代码构建可执行、可交互的物理仿真环境，再把仿真中验证的能力迁到真实设备。公司公布了 HarnessEval-W、EmbodiVerse 等评测，以及空间表征和仿真迭代方向的多项研究。</p>
+        <p class="why"><b>看点</b>世界模型赛道有两种做法，一种从视频生成切入，一种从代码和仿真切入。MirroS 选的是后者。融资方里有禾赛和理想，说明产业方在押注能把仿真和真实设备接起来的团队。今天这条路线还处在研究和早期验证阶段，公开评测和论文能说明方向，不能证明工业场景的稳定性。接下来看三件事：真实设备合作有没有付费客户、模型能不能跨本体复用、仿真环境的数据成本能不能降下来。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/28 22:35</span>
+          <a class="src" href="https://www.163.com/dy/article/LF95JHCR053469RG.html" target="_blank" rel="noopener noreferrer">证券时报 ↗</a>
+        </div>
+        <h3>摩尔线程公告拟发布 MTT S6000 等多款 AI 产品，十万卡集群方案待验证</h3>
+        <p>摩尔线程 12 月 28 日发布公告称，公司拟在 2026 摩尔线程 MUSA 开发者大会发布多款自研产品。名单包括 MTT S6000、MTT T1000 及相关 AI 基础设施产品，以及 MTT S180、MTT X500。公告披露日，这些产品正与部分重点客户做技术对接和订单需求沟通，尚未形成销售收入。</p>
+        <p>这组产品的共同底座是 MUSA 统一系统架构。单芯片同时支持 AI 计算加速、图形渲染、物理仿真和科学计算、超高清视频编解码。面向云端训练的 MTT S6000 是旗舰级 GPU，定位为继 MTT S5000 之后的新一代核心算力。</p>
+        <p>基于 MTT S6000，公司给出从智算卡、智算服务器、超节点到智算集群的多层次方案。十万卡级集群技术方案以超节点为基本扩展单元，通过高速集群网络做规模化扩展，技术层面可支撑十万亿级参数模型训练。MTT T1000 面向大语言模型、CV 模型和视频生成等推理场景。S180 面向个人智算，X500 面向 CAD、CAE、BIM 和端侧推理。</p>
+        <p>公告同时提示，新产品尚处市场导入期。十万卡级智算集群技术方案还待商业化验证落地，存在市场推广和客户采购不及预期的风险。</p>
+        <p class="why"><b>看点</b>摩尔线程把训练、推理和专业显卡放进同一套 MUSA 架构，对开发者的意义是迁移面更宽。但公告写的是“拟发布”，产品还没定价、没交付，十万卡集群也只是技术方案。今天能做的是盯三件事：S6000 的单卡显存、带宽和互联规格，软件栈对主流训练框架和算子库的兼容程度，以及重点客户有没有转成订单。国产 GPU 的差距不只在峰值算力，还在长稳训练和集群利用率，等实测数据出来再判断替代进度。</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>本期收录 2026 年 12 月 28 日 08:00 至 12 月 29 日 08:00（北京时间）之间发布的报道，共 9 条。检索时间 12/29 08:00。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">AI Daily · Issue 064 · 24h window · Generated 2026-12-29 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>源泉混混，不舍昼夜，盈科而后进，放乎四海。<span class="foot-src">——《孟子·离娄下》</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">日报</a>
+        <a href="../../library/index.html">书屋</a>
+        <a href="../../tools.html">工具</a>
+        <a href="../../wish.html">许愿</a>
+        <a href="../../privacy.html">隐私</a>
+        <a href="../../feed.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI 日报 · 每天更新<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>
