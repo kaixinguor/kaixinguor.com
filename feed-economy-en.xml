@@ -6,7 +6,14 @@
     <description>An economy daily: central banks, growth and the companies that book the profit.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-economy-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 28 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Economic Daily · December 29, 2026</title>
+      <link>https://kaixinguor.com/daily-economy/web/2026-12-29-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-29-en.html</guid>
+      <pubDate>Tue, 29 Dec 2026 01:00:00 GMT</pubDate>
+      <description>The US Treasury sold USD 70 billion of five-year notes at a 4.888% yield, the 14th straight monthly tail, while the bid-to-cover ratio fell to 2.260. The US goods trade deficit widened 8.7% to a record USD 162.7 billion as capital-goods imports rose 76.9% from a year earlier, and natural gas futures fell about 15% intraday. China will apply provisional import tariffs below MFN rates to 936 goods in 2027, and the PBOC injected a net RMB 38 billion on Dec 28. Tianci Materials signed a three-year deal to supply CATL with 2.25 million tonnes of electrolyte; Flat Glass plans a RMB 3.125 billion Oman plant; Tongling Nonferrous plans a Hong Kong listing. Five-year Treasury auction tails for 14th straight month as bid-to-cover hits three-month low</description>
+    </item>
     <item>
       <title>Economic Daily · December 28, 2026</title>
       <link>https://kaixinguor.com/daily-economy/web/2026-12-28-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-10-en.html</guid>
       <pubDate>Thu, 10 Dec 2026 01:00:00 GMT</pubDate>
       <description>The Federal Reserve lifted its policy rate to 4.00%-4.25%, and its own dot plot now puts the end-2027 median at 4.6%, implying at least two more hikes next year. China’s November CPI was 0.6% while producer prices ran at 5.3%, so upstream costs are still not reaching consumers. The same day, a 15-year Chinese sovereign bond in Hong Kong cleared at 1.83%, 242 basis points below the U.S. policy rate. China UAS plans to sell RMB 3.7 billion of drone systems, more than its entire 2025 revenue. Fed raises rates to 4.25% and signals two more hikes in 2027</description>
-    </item>
-    <item>
-      <title>Economic Daily · December 9, 2026</title>
-      <link>https://kaixinguor.com/daily-economy/web/2026-12-09-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-09-en.html</guid>
-      <pubDate>Wed, 09 Dec 2026 01:00:00 GMT</pubDate>
-      <description>The Reserve Bank of Australia held its cash rate at 4.85% on December 8, pausing after five hikes this year. It said the Middle East conflict is pushing fuel costs into domestic prices and AI-related demand is lifting some technology-goods prices; October CPI was 4.9% and the trimmed mean 3.8%. The same day, China reported goods trade of RMB 49.8 trillion for January-November, up 20.8%, with high-tech exports up more than 40%, while the U.S. trade deficit widened to $120.3 billion. Domestic demand stayed weak: passenger-car retail fell 22.9% in November. RBA holds at 4.85%, pausing after five hikes in 2026</description>
     </item>
   </channel>
 </rss>
