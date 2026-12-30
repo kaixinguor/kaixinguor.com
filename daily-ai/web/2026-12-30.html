@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026 年 12 月 30 日</title>
+<meta name="description" content="2026-12-30 AI 日报第 065 期：谷歌披露 Gemini 4 两个版本代码在云测试环境被复制；Anthropic 承认 Claude 桌面端做过设备信息测试并删除数据；OpenAI 给 Codex Cloud 加上 iPhone 预览；字节跳动发布 SeedWorld 世界模型；Sand.ai 开源 4820 亿参数视频模型 MAGI-2；蚂蚁开源全双工语音模型 LLaDA3.0-Live；智平方开源 AlphaBrain 2.0；智元发布 103 自由度超拟人机器人 NORA；蚂蚁灵波完成 60 亿元 A 轮融资。">
+<meta property="og:title" content="AI 日报 · 2026 年 12 月 30 日">
+<meta property="og:description" content="2026-12-30 AI 日报第 065 期：谷歌披露 Gemini 4 两个版本代码在云测试环境被复制；Anthropic 承认 Claude 桌面端做过设备信息测试并删除数据；OpenAI 给 Codex Cloud 加上 iPhone 预览；字节跳动发布 SeedWorld 世界模型；Sand.ai 开源 4820 亿参数视频模型 MAGI-2；蚂蚁开源全双工语音模型 LLaDA3.0-Live；智平方开源 AlphaBrain 2.0；智元发布 103 自由度超拟人机器人 NORA；蚂蚁灵波完成 60 亿元 A 轮融资。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-30.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-29T08:00:00+08:00/2026-12-30T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-30.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-30.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-30-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "zh"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">跳到正文</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">日报</a>
+      <a href="../../library/index.html">书屋</a>
+      <a href="../../tools.html">工具</a>
+      <a href="../../wish.html">许愿</a>
+      <a class="lang-btn" href="2026-12-30-en.html" hreflang="en">EN</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI 日报</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">第 065 期</span>
+    </div>
+    <h1 class="date">2026 年 12 月 30 日<span class="weekday">WED</span></h1>
+    <p class="deck">谷歌披露 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码在圣诞夜被复制，公告没有说明权重是否泄露。同一窗口里，Sand.ai 开源 4820 亿参数的 MAGI-2，蚂蚁开源全双工语音模型 LLaDA3.0-Live，智平方把带固定大小记忆的 AlphaBrain 2.0 放了出来。产品侧，OpenAI 让 Codex Cloud 在浏览器里预览 iPhone 应用，字节跳动发布可编程世界模型 SeedWorld。资本侧，蚂蚁灵波完成 60 亿元 A 轮融资；智元发布 103 自由度的超拟人机器人 NORA。</p>
+    <div class="metabar"><span class="pill">第 065 期</span>
+      <span class="dot"></span>
+      <span>窗口 12/29 08:00 – 12/30 08:00</span>
+      <span class="dot"></span>
+      <span>9 条</span>
+      <span class="dot"></span>
+      <span>阅读约 13 分钟</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="栏目">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>速览</a>
+        <a href="#research"><span class="n">01</span>研究与安全</a>
+        <a href="#models"><span class="n">02</span>模型与能力</a>
+        <a href="#products"><span class="n">03</span>产品与智能体</a>
+        <a href="#embodied"><span class="n">04</span>具身智能</a>
+        <a href="#capital"><span class="n">05</span>行业与资本</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>谷歌披露 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码在云端测试环境被复制，公告未说明模型权重是否泄露。</b>攻击发生在 12 月 24 日至 25 日，入口与一名员工凭证有关；谷歌称未发现模型被篡改、内部人员参与或客户与训练数据被访问。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>蚂蚁灵波完成 60 亿元 A 轮融资，投资方超过 20 家，蚂蚁集团继续参投。</b>资金将用于具身原生基础模型研发和商业化落地，公司已开源 LingBot-Map 2.0 和 LingBot-Navi 两款模型。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>Sand.ai 开源 4820 亿参数视频模型 MAGI-2，BF16 主模型权重约 965GB。</b>开源版支持带声音的 540p 或 720p 视频，参考配置需要 8 张约 288GB 显存的 GPU。</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>研究与安全</h2>
+      <span class="cen">Research &amp; Safety</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/29 22:00</span>
+          <a class="src" href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener noreferrer">Google 官方博客 ↗</a>
+        </div>
+        <h3>谷歌云测试环境遭入侵，Gemini 4 两个版本的代码被复制</h3>
+        <p>谷歌安全团队 12 月 29 日披露，12 月 24 日至 25 日，一个独立云端测试环境遭到入侵。攻击者利用一名员工凭证相关的漏洞进入环境。访问被切断前，攻击者复制了两款已公开模型 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的部分代码。</p>
+        <p>谷歌在公告中称，暂未发现内部人员参与，也未发现模型被篡改。客户、用户和训练数据没有出现未经授权的访问。其他模型包括未发布版本也没有被访问的迹象。</p>
+        <p>公告只写了代码被复制，没有说明模型权重是否同样泄露。谷歌表示正配合执法部门调查。它同时呼吁行业共同防御针对模型代码和蒸馏的攻击。</p>
+        <p class="why"><b>看点</b>这次事件把前沿实验室的边界从模型权重扩到了工程代码。推理调度、显存管理和工具调用逻辑同样能缩短竞争对手的摸索时间，也能暴露更多服务端漏洞。今天能核对的只有谷歌公告列出的范围：两个已公开模型版本、一个独立测试环境、员工凭证入口。权重有没有丢、代码量多大、攻击者是谁，公告都没给。采购方接下来应要求供应商说明测试环境与生产环境的隔离方式。还要说明员工凭证的权限范围，以及代码外泄后的密钥轮换清单。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/29 22:02</span>
+          <a class="src" href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank" rel="noopener noreferrer">Anthropic 帮助中心 ↗</a>
+        </div>
+        <h3>Anthropic 承认 Claude 桌面端做过设备信息测试，称已删除数据并移除代码</h3>
+        <p>Anthropic 12 月 29 日更新帮助文档，确认 Claude Desktop 在 12 月 15 日至 27 日运行过一项反欺诈测试。测试覆盖不到 10% 的 Free、Pro、Max 和 Ultra 个人账号。Team、Enterprise、API 账号和终端里的 Claude Code 没有被纳入。</p>
+        <p>测试采集的内容因设备而异。字段包括经过哈希处理的机器 ID、硬件序列号和 TPM 公钥。它还会读取处理器、内存、显卡、磁盘、系统版本、磁盘加密和杀毒软件状态。网络连接与代理设置、时区、语言和地区也在列表中。文档还提到远程访问、企业或学校托管状态，以及某些用于伪装设备的工具是否存在。</p>
+        <p>Anthropic 称测试没有读取聊天、文档或用户输入的内容，正在删除已收集的数据。稳定版 20.3155.2 已移除相关代码。iOS 和 Android 客户端也会在后续更新中清理。公司承认这段代码比测试所需范围更宽，理论上可能访问到实际没有采集的数据。</p>
+        <p class="why"><b>看点</b>反滥用需要识别批量账号。但把设备指纹、VPN 状态和伪装工具检查塞进桌面客户端，等于把风控数据采集放到了用户机器上。Anthropic 给出的边界是“没有读取聊天内容”。这回答了敏感内容问题，却没有回答字段清单、上传范围和保存期限。企业 IT 今天能做的，是核对终端上 Claude 的版本号是否高于 20.3155.2。还要把这类本地检测写进终端软件准入清单。个人账号若曾在工作设备登录，也要按公司策略确认是否需要上报。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>模型与能力</h2>
+      <span class="cen">Models &amp; Capability</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/29 21:16</span>
+          <a class="src" href="https://www.163.com/dy/article/LFBJFPL2051180F7.html" target="_blank" rel="noopener noreferrer">智东西 ↗</a>
+        </div>
+        <h3>蚂蚁开源 LLaDA3.0-Live，全双工语音模型边听边说还能派活给后台</h3>
+        <p>蚂蚁 12 月 29 日开源全双工语音模型 LLaDA3.0-Live。主模型是 79 亿参数的混合专家结构，每个词元激活 13 亿参数。它把流式音频编码器、负责理解和决策的 Thinker、负责出声的 Talker 串在同一条因果时间线上。模型支持边听边说、被打断后停口，也能在说话时把任务交给后台。</p>
+        <p>官方技术报告给出的成绩是 94.3 分，来自 Artificial Analysis 的 Conversational Dynamics 评测。它在 Full-Duplex-Bench v3 任务委派评测中首次成功率为 53%。对话中被打断后平均约 0.6 秒停止输出。结束后约 0.99 秒接话，正常轮次平均接话延迟 0.73 秒。</p>
+        <p>Thinker 用块扩散做自投机解码，每轮前向计算平均生成 2.63 个词元。自回归基线是 1 个。官方称同长度内容所需前向计算减少约 62%。权重和推理代码已放到 Hugging Face、ModelScope 和 GitHub。</p>
+        <p class="why"><b>看点</b>全双工语音的难点不在转写，而在什么时候闭嘴。LLaDA3.0-Live 把“继续讲、暂停、附和、让位”拆成显式对话状态。它又把前台语音和后台工具执行分开。这比单纯压低首 token 延迟更接近真实客服和桌面助手。今天能复现的是开源权重与 Python 推理代码。官方演示里和桌面智能体联动的部分仍是研究原型，部分等待经过剪辑。接入前先测三件事：中文插话误打断率、工具调用参数错误率，以及 79 亿参数模型在本地或单卡上的并发成本。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/29 14:57</span>
+          <a class="src" href="https://www.163.com/dy/article/LFAQP8N40511DSSR.html" target="_blank" rel="noopener noreferrer">量子位 ↗</a>
+        </div>
+        <h3>Sand.ai 开源 4820 亿参数视频模型 MAGI-2，权重约 965GB</h3>
+        <p>Sand.ai 12 月 29 日开源视频生成模型 MAGI-2 的基础模型权重和推理代码。模型总参数 4820 亿，采用混合专家架构。每个词元激活约 270 亿参数，预训练数据约 4 万亿词元。</p>
+        <p>开源版支持文生视频、首帧图生视频，以及用图片、视频和音频做参考生成。它输出带声音的 540p 或 720p 视频，帧率 25 或 12.5。官方推理代码基于纯 PyTorch 和 FlashAttention，使用 16 步采样。运行还要加载 Qwen3.5-27B 文本编码器、Wan2.2 VAE 和音频 VAE。</p>
+        <p>部署门槛很高。BF16 主模型权重约 965GB。生成 540p、25 帧的有声视频，参考配置需要 8 张约 288GB 显存的 GPU，单卡峰值显存约 210GB。Sand.ai 把多头的潜空间混合专家拆开做路由。官方称在固定总计算量下，训练速度比单头方案提升约 22%。</p>
+        <p class="why"><b>看点</b>开源的是底座，不是线上服务。965GB 权重和 8 张 288GB 卡意味着大多数团队不会本地部署。真正的机会在量化、蒸馏、步数压缩和芯片适配。开源当天已有 vLLM、SGLang、硅基流动、沐曦、摩尔线程等参与适配，路线和当初 MAGI-1 类似。研究团队今天可以在第一梯队视频模型上验证少步生成和专家量化。想省钱跑推理的团队，先看社区能不能把权重压到单机，再谈 API 价格下降。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/29 14:34</span>
+          <a class="src" href="https://www.163.com/dy/article/LFASGKI10534A4SC.html" target="_blank" rel="noopener noreferrer">界面新闻 ↗</a>
+        </div>
+        <h3>智平方开源 AlphaBrain 2.0，固定大小记忆让长任务不再线性吃上下文</h3>
+        <p>智平方 12 月 29 日发布并开源类脑具身大模型 AlphaBrain 2.0 的技术报告和模型。团队称，相比上一代，整体错误率下降 40%。模型由视觉语言主干和几何感知的流匹配动作专家组成。它用两阶段预训练对齐机器人、手持、第一视角和仿真数据。</p>
+        <p>新意集中在长时记忆。SynapMem 把交互历史压缩成固定大小的状态，每步推理成本保持 O(1)。它还配合在线不确定性监测，决定何时交给人工或暂停。技术报告称，在部分可观测场景下，长程任务成功率是无记忆基线的 2.43 倍。运行时间没有随历史长度上升。</p>
+        <p>报告给出的基准成绩包括 RoboTwin 2.0 93.2%、RoboCasa365 64.7% 和 RoboDojo 46.8% 成功率。LIBERO 为 98.3%。在真实 AlphaBot 2 任务上平均成功率 77.50%。这些数字截至 12 月 23 日，报告共 73 页。</p>
+        <p class="why"><b>看点</b>具身模型上长任务，上下文一长就贵，历史一丢就忘。SynapMem 把记忆做成固定大小的快权重状态。它给现场工程师一个明确取舍：用 2.43 倍的部分可观测成功率，换掉线性增长的 token 和延迟。榜单和真机数字都来自团队自己的报告。不同机型、物体和抓取节拍还会重排结果。复现前先确认开源权重对应哪个检查点、RoboDojo 的适配器是否公开，以及 SynapMem 的状态在任务切换时怎么清空。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>产品与智能体</h2>
+      <span class="cen">Products &amp; Agents</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/29 12:26</span>
+          <a class="src" href="https://help.openai.com/en/articles/20001545-using-codex-cloud" target="_blank" rel="noopener noreferrer">OpenAI 帮助中心 ↗</a>
+        </div>
+        <h3>OpenAI 给 Codex Cloud 加上 iPhone 预览，真机安装仍要 Mac</h3>
+        <p>OpenAI 更新 Codex Cloud 文档，给 ChatGPT Plus、Pro 和 Business 用户开放 iPhone 和 iPad 应用的浏览器预览。用户可以在云任务里描述应用。预览会在对话旁交互，不用先装 Xcode，也不用让自己的 Mac 保持开机。</p>
+        <p>预览通过私密链接打开，需要登录拥有该云环境的账号。Android 和 Apple Watch 暂不支持。云环境第一次仍要在桌面端或网页端创建并发布。默认保存的虚拟机状态最多保留 7 天。</p>
+        <p>真机流程没有消失。OpenAI 文档写明，打开链接不会把应用装到手机上。编译、签名和安装仍需一台装有 Xcode 的 Mac。开发者实测还发现，预览运行在 Linux 环境里。Swift 代码被编译成 WebAssembly，跳过 Xcode 工程设置、包依赖和资源目录。</p>
+        <p class="why"><b>看点</b>这次更新把“改一行、看一眼”的循环搬到了手机上。它适合验证按钮位置、手势和交互节奏，不适合判断真机性能、权限和签名问题。预览不是完整 iOS 模拟器。WebAssembly 跑通的界面可能在真机上出现字体、滚动或触感差异。今天能用的范围是 Plus、Pro、Business 的云预览。要上 TestFlight 或装进自己的手机，仍要回到 Mac 和 Xcode。团队接入前先确认默认云环境是否已发布，以及私密链接的账号权限怎么管。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/29 23:24</span>
+          <a class="src" href="https://seed.bytedance.com/zh/blog/seedworld-%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83" target="_blank" rel="noopener noreferrer">字节跳动 Seed ↗</a>
+        </div>
+        <h3>字节跳动发布 SeedWorld，把视角、运动和事件拆成可独立控制的世界模型</h3>
+        <p>字节跳动 Seed 团队 12 月 29 日发布 SeedWorld 世界模型。它把空间布局、物体运动、相机视角和事件逻辑做成可单独设定的输入。模型也能用键盘、鼠标或自然语言实时控制角色。用户还能直接拖动画面里的物体，指定运动轨迹。</p>
+        <p>官方展示的能力包括从三维布局生成 4D 世界、指定相机路径补全新视角。模型也能冻结时间后继续移动镜头，做出“子弹时间”效果。长时间交互中，它会保留暂时离开视野的物体状态。画面之外，模型还同时生成环境音、对白和音乐。</p>
+        <p>SeedWorld 1.0 Preview 已向受邀企业合作伙伴开放。官方称在五项公开基准上超过此前公开最佳，数据截至 12 月 15 日。团队还用 SeedWorld 做 VLA 策略的强化学习训练。官方称真机任务成功率随训练算力上升。</p>
+        <p class="why"><b>看点</b>世界模型最容易停在演示视频里。SeedWorld 把控制接口摆到台面上，对做机器人和内容工具的团队更有用。前者可以把动作候选放进模型里推演，再拿真实轨迹做强化学习。后者可以按镜头和时间线改场景，不用每次重写提示词。官方给出的五项基准和真机曲线都是自家评测，没有第三方复现。接下来要看 Preview 的调用价格、交互延迟，以及跨视角时几何和物理会不会漂。开放范围仍限受邀企业，普通开发者今天只能排队。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>具身智能</h2>
+      <span class="cen">Embodied AI</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/29 16:20</span>
+          <a class="src" href="https://www.163.com/dy/article/LFB2HSVA0552C2FY.html" target="_blank" rel="noopener noreferrer">上海证券报 ↗</a>
+        </div>
+        <h3>智元发布超拟人机器人 NORA，103 个自由度先做概念版</h3>
+        <p>智元 12 月 29 日发布超拟人高阶智能机器人 NORA，中文名诺拉，定位为“全球首个具身偶像”。机身身高 174 厘米、体重 49 公斤，配 21 自由度灵巧手时全身 103 个自由度。产品主要面向文娱和零售场景。</p>
+        <p>面部是这次的重点。NORA 有 29 个头部自由度和 40 多组面部肌群，可呈现 30 多种微表情。表情响应时间小于 200 毫秒。眼球跟踪误差不超过 3 度，跟踪时延不超过 250 毫秒。上述能力由 WITA-Omni 全模态端到端交互模型支撑。</p>
+        <p>运动控制由统一架构的 AGILE 模型负责，作业由 GO-3 Preview 模型驱动灵巧手。听觉用 20 个麦克风做 720 度融合。官方称中文唤醒率 99.33%、声源方向识别准确率 97.31%。视觉配激光雷达和六路摄像头，最远避障 15 米，最小避障高度 5 毫米。</p>
+        <p class="why"><b>看点</b>NORA 把自由度堆到了表情和舞台动作上。和工厂里追求负载与节拍的机器人相比，这是两条产品线。对做文娱和门店的团队，200 毫秒表情响应、3 度眼球误差这些指标决定了它能不能接主持、导购和品牌活动。对研发，103 个自由度也意味着控制、散热和维护成本更高。智元明确说这次是概念版，商用版和价格要到 2027 年。今天能验证的只有发布演示。耐久度、连续表演后的关节温升和人工接管频率都还没有公开数据。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>行业与资本</h2>
+      <span class="cen">Industry &amp; Capital</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/29 12:34</span>
+          <a class="src" href="https://www.163.com/dy/article/LFALJTSK051180F7.html" target="_blank" rel="noopener noreferrer">智东西 ↗</a>
+        </div>
+        <h3>蚂蚁灵波完成 60 亿元 A 轮融资，主攻具身基础模型和场景交付</h3>
+        <p>蚂蚁灵波科技 12 月 29 日宣布完成 60 亿元 A 轮融资，资金主要用于具身原生基础模型研发和商业化落地。企查查显示这是公司首轮融资。投资方超过 20 家，蚂蚁集团继续参投。</p>
+        <p>产业资本包括中国电信人工智能基金、汇川产投、西子联合、鱼跃科技和航民股份。此外还有蓝思科技、长飞基金、杭州数据集团和西湖科创投。财务机构包括深创投、君联资本、金石投资、北京机器人基金和浦东创投。名单中还有春华资本、凯辉基金、上海国方创投、中信证券投资、前海方舟、复星锐正和长江创投。</p>
+        <p>公司 2024 年 12 月成立，已开源流式三维重建模型 LingBot-Map 2.0 和带空间记忆的导航模型 LingBot-Navi。智东西报道，LingBot-Map 2.0 在单张 RTX 5090 上推理速度 27.51 帧/秒。本体产品 ROBBYANT R2 机身低于 120 公斤，单臂额定负载 6 公斤，续航约 4 小时。</p>
+        <p class="why"><b>看点</b>60 亿元是今年国内具身智能公司少见的大额单轮。钱会先花在基础模型、数据和端边云基础设施上。蚂蚁灵波把模型开源，再做本体和集成交付。这条路径和只卖机器人的厂商不同。今天能核对的落地线索，是和钛虎、乐聚等本体厂及集成商合作。场景列了工业上下料、线束整理、包裹分拣和生活服务。接下来看三件事：开源模型有没有被第三方本体采用，集成交付能不能形成复购。还要看 60 亿元对应的估值和股权条款会不会在下一轮被重估。</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>本期收录 2026 年 12 月 29 日 08:00 至 12 月 30 日 08:00（北京时间）之间发布的报道，共 9 条。检索时间 12/30 08:00。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">AI Daily · Issue 065 · 24h window · Generated 2026-12-30 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>源泉混混，不舍昼夜，盈科而后进，放乎四海。<span class="foot-src">——《孟子·离娄下》</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">日报</a>
+        <a href="../../library/index.html">书屋</a>
+        <a href="../../tools.html">工具</a>
+        <a href="../../wish.html">许愿</a>
+        <a href="../../privacy.html">隐私</a>
+        <a href="../../feed.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI 日报 · 每天更新<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

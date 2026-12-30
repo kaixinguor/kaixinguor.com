@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 30, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-30-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-30-en.html</guid>
+      <pubDate>Wed, 30 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Google disclosed that code for Gemini 4 Hydrogen and Gemini 4 Carbon was copied from a cloud testing environment on Christmas Eve; it did not say whether model weights were taken. Sand.ai open-sourced MAGI-2, a 482-billion-parameter video model, and Ant open-sourced the full-duplex speech model LLaDA3.0-Live. OpenAI added browser previews for iPhone and iPad apps to Codex Cloud, while ByteDance released the programmable world model SeedWorld. Ant Lingbo closed a 6 billion yuan Series A, and Agibot showed NORA, a 103-DoF humanoid concept. Google says Gemini 4 code was copied from a cloud testing environment</description>
+    </item>
     <item>
       <title>AI Daily · December 29, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-29-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-11-en.html</guid>
       <pubDate>Fri, 11 Dec 2026 01:00:00 GMT</pubDate>
       <description>Google pushes streaming speech-to-text to a 2.6% word error rate, with 88 languages and eight-hour audio, and puts it in the Gemini API and YouTube captions today. Midjourney V9 turns prompting into live preview, and Anthropic&#39;s Claude Duet leaves preview in more than 150 countries with no waitlist. Google pushes streaming transcription to 2.6% WER, with eight-hour batches</description>
-    </item>
-    <item>
-      <title>AI Daily · December 10, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-12-10-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-10-en.html</guid>
-      <pubDate>Thu, 10 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Google is taking its enterprise Gemini agent global. It works inside Gmail, Jira and Salesforce, team minis get their own inboxes and accounts, and admins can mix Gemini 4 with Claude and, next week, OpenAI models. The same day, Samsung paid $14.5 billion for a data-centre cooling company, and Skywork put a full-scene audio model behind an API. Google opens its enterprise agent worldwide, and team minis get their own inboxes</description>
     </item>
   </channel>
 </rss>

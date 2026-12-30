@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · December 30, 2026</title>
+<meta name="description" content="AI Daily Issue 065, December 30, 2026: Google says Gemini 4 code was copied from a cloud testing environment; Anthropic confirms a Claude Desktop device-data test and deletes the data; OpenAI adds iPhone previews to Codex Cloud; ByteDance launches SeedWorld; Sand.ai open-sources the 482B MAGI-2 video model; Ant open-sources LLaDA3.0-Live; AI2 Robotics open-sources AlphaBrain 2.0; Agibot unveils the 103-DoF NORA concept; Ant Lingbo raises a 6 billion yuan Series A.">
+<meta property="og:title" content="AI Daily · December 30, 2026">
+<meta property="og:description" content="AI Daily Issue 065, December 30, 2026: Google says Gemini 4 code was copied from a cloud testing environment; Anthropic confirms a Claude Desktop device-data test and deletes the data; OpenAI adds iPhone previews to Codex Cloud; ByteDance launches SeedWorld; Sand.ai open-sources the 482B MAGI-2 video model; Ant open-sources LLaDA3.0-Live; AI2 Robotics open-sources AlphaBrain 2.0; Agibot unveils the 103-DoF NORA concept; Ant Lingbo raises a 6 billion yuan Series A.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-30-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-29T08:00:00+08:00/2026-12-30T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-30-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-30.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-30-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">Daily</a>
+      <a href="../../library/index.html">Library</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2026-12-30.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 065</span>
+    </div>
+    <h1 class="date">December 30, 2026<span class="weekday">WED</span></h1>
+    <p class="deck">Google disclosed that code for Gemini 4 Hydrogen and Gemini 4 Carbon was copied from a cloud testing environment on Christmas Eve; it did not say whether model weights were taken. Sand.ai open-sourced MAGI-2, a 482-billion-parameter video model, and Ant open-sourced the full-duplex speech model LLaDA3.0-Live. OpenAI added browser previews for iPhone and iPad apps to Codex Cloud, while ByteDance released the programmable world model SeedWorld. Ant Lingbo closed a 6 billion yuan Series A, and Agibot showed NORA, a 103-DoF humanoid concept.</p>
+    <div class="metabar"><span class="pill">Issue 065</span>
+      <span class="dot"></span>
+      <span>Window Dec 29, 08:00 – Dec 30, 08:00</span>
+      <span class="dot"></span>
+      <span>9 stories</span>
+      <span class="dot"></span>
+      <span>13 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#research"><span class="n">01</span>Research &amp; Safety</a>
+        <a href="#models"><span class="n">02</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">03</span>Products &amp; Agents</a>
+        <a href="#embodied"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>Google says code for Gemini 4 Hydrogen and Gemini 4 Carbon was copied from a cloud testing environment, and its notice does not say whether model weights were taken.</b>The intrusion happened on December 24 and 25 through an employee-credential path; Google found no model tampering, insider involvement or unauthorized access to customer and training data.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>Ant Lingbo closed a 6 billion yuan Series A from more than 20 investors, with Ant Group participating again.</b>The money goes to embodied foundation models and commercialization; the company has open-sourced LingBot-Map 2.0 and LingBot-Navi.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>Sand.ai open-sourced MAGI-2, a 482-billion-parameter video model with about 965GB of BF16 weights.</b>The open base outputs 540p or 720p video with sound; a reference run uses eight GPUs with about 288GB of memory each.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/29 22:00</span>
+          <a class="src" href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener noreferrer">Google Blog ↗</a>
+        </div>
+        <h3>Google says Gemini 4 code was copied from a cloud testing environment</h3>
+        <p>Google disclosed on December 29 that an attacker entered a standalone cloud testing environment on December 24 and 25. The attacker exploited a vulnerability involving an employee credential and copied code from versions of two publicly available models, Gemini 4 Hydrogen and Gemini 4 Carbon, before access was cut off.</p>
+        <p>Google said it found no sign of insider involvement and no evidence that the models were tampered with. It also said customer, user and training data were not accessed without authorization, and that other models, including unreleased ones, showed no sign of access.</p>
+        <p>The notice says code was copied but does not say whether model weights were taken. Google said it is working with law enforcement and called for collective industry defenses against attacks on model code and distillation.</p>
+        <p class="why"><b>Why it matters</b>The incident widens the security perimeter from model weights to engineering code. Inference scheduling, memory management and tool-calling logic can save a rival months of work and expose more server-side bugs. The confirmed scope is narrow: two released model versions, one standalone test environment and an employee-credential path. Google did not disclose the volume of code, the attacker’s identity or whether weights were taken. Buyers should ask vendors how test and production environments are separated, how employee credentials are scoped, and which keys would be rotated after a code leak.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/29 22:02</span>
+          <a class="src" href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank" rel="noopener noreferrer">Anthropic Help Center ↗</a>
+        </div>
+        <h3>Anthropic says Claude Desktop ran a device-data test, then deleted the data and code</h3>
+        <p>Anthropic updated its help center on December 29 to confirm that Claude Desktop ran a fraud-prevention test from December 15 to 27. The test reached fewer than 10% of Free, Pro, Max and Ultra accounts and did not run on Team, Enterprise, API accounts or Claude Code in the terminal.</p>
+        <p>Depending on the device, the test collected hashed machine IDs, hardware serial numbers and TPM public keys, plus processor, memory, GPU and disk models. It also gathered OS version, disk encryption and antivirus status, connection and proxy settings, time zone, language and country, remote-management status, and whether certain device-disguising tools were present.</p>
+        <p>Anthropic said the test did not read chats, documents or anything typed, and that it is deleting the data. Stable version 20.3155.2 removes the code, and mobile apps will remove it in upcoming updates. The company acknowledged that the code was broader than the test required and could have allowed access to data it says it did not collect.</p>
+        <p class="why"><b>Why it matters</b>Anti-abuse teams need to spot bulk accounts, but shipping device fingerprinting, VPN checks and tool detection inside a desktop client moves risk data onto the user’s machine. Anthropic answered the sensitive-content question by saying it did not read chats; it did not publish the field list, upload path or retention period. IT teams can check whether Claude Desktop is on 20.3155.2 or newer and add local telemetry checks to their software intake rules. Personal accounts used on work laptops should also be reviewed under company policy.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/29 21:16</span>
+          <a class="src" href="https://www.163.com/dy/article/LFBJFPL2051180F7.html" target="_blank" rel="noopener noreferrer">Zhidx ↗</a>
+        </div>
+        <h3>Ant open-sources LLaDA3.0-Live, a full-duplex speech model that can listen, talk and delegate</h3>
+        <p>Ant open-sourced LLaDA3.0-Live on December 29. The speech-to-speech model pairs a streaming audio encoder with a 7.9-billion-parameter mixture-of-experts Thinker that activates 1.3 billion parameters per token, and a streaming Talker that generates audio. It handles pauses, backchannels and interruptions while delegating tasks such as search or computer use to background systems.</p>
+        <p>Ant’s technical report reports 94.3 on the Artificial Analysis Conversational Dynamics benchmark and 53 first-attempt success on Full-Duplex-Bench v3. The paper cites 600 ms interruption and 990 ms resumption latencies; Zhidx adds a 0.73-second average turn-taking delay and 0.99 seconds to start a reply after the user stops speaking.</p>
+        <p>The Thinker combines autoregressive and block-diffusion objectives for self-speculative decoding. Ant says each forward pass generates 2.63 tokens on average versus 1.0 for the autoregressive baseline, cutting forward passes by about 62% for the same output length. Weights and inference code are on Hugging Face, ModelScope and GitHub.</p>
+        <p class="why"><b>Why it matters</b>The hard part of full-duplex speech is knowing when to stop talking. LLaDA3.0-Live makes continue, pause, backchannel and yield explicit dialogue states, and separates foreground speech from background tool execution. That is closer to real call-center and desktop work than shaving a few milliseconds off first-token latency. The open release is weights and Python inference; the desktop-agent demo is still a research prototype with simulated documents and edited waits. Test Chinese interruption false-stop rates, tool-argument error rates and concurrency cost before deploying.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/29 14:57</span>
+          <a class="src" href="https://www.163.com/dy/article/LFAQP8N40511DSSR.html" target="_blank" rel="noopener noreferrer">QbitAI ↗</a>
+        </div>
+        <h3>Sand.ai open-sources MAGI-2, a 482-billion-parameter video model with 965GB of weights</h3>
+        <p>Sand.ai released the base weights and inference code for MAGI-2 on December 29. The video generation model has 482 billion parameters in a mixture-of-experts design, activates about 27 billion parameters per token, and was pretrained on roughly 4 trillion tokens.</p>
+        <p>The open base supports text-to-video, first-frame image-to-video, and reference generation from images, video and audio. It outputs 540p or 720p video with sound at 25 or 12.5 frames per second, using 16 sampling steps. Inference runs in pure PyTorch and FlashAttention with a Qwen3.5-27B text encoder, Wan2.2 VAE and an audio VAE.</p>
+        <p>Deployment is heavy. The BF16 weights are about 965GB, and a 540p, 25-fps reference run uses eight GPUs with about 288GB of memory each, peaking near 210GB per card. Sand.ai’s multi-head latent MoE routes token representations through separate expert heads; the company reports about 22% faster training than a single-head design at fixed total compute.</p>
+        <p class="why"><b>Why it matters</b>The open release is a base model, not the hosted service. With 965GB of weights and eight 288GB GPUs, most teams will not run this locally; the immediate work is quantization, distillation, step reduction and chip adaptation. vLLM, SGLang, SiliconFlow, MetaX and Moore Threads were among the day-zero partners. Research groups can now test few-step sampling and expert quantization on a frontier video model. Teams that care about serving cost should watch whether the community fits it onto fewer machines before expecting cheaper APIs.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/29 14:34</span>
+          <a class="src" href="https://www.163.com/dy/article/LFASGKI10534A4SC.html" target="_blank" rel="noopener noreferrer">Jiemian News ↗</a>
+        </div>
+        <h3>AI2 Robotics open-sources AlphaBrain 2.0 with a fixed-size memory for long tasks</h3>
+        <p>AI2 Robotics (智平方) released the technical report and open weights for AlphaBrain 2.0 on December 29. The company says overall error rates fell 40% from the previous generation. The model pairs a vision-language backbone with a geometry-aware flow-matching action expert and uses two-stage pretraining to align robot, handheld, egocentric and simulation data.</p>
+        <p>The main addition is memory. SynapMem compresses interaction history into a fixed-size fast-weight state so each step stays O(1), paired with online uncertainty monitoring to decide when to pause or hand off. The report says it lifts closed-loop success under partial observability to 2.43 times a memoryless baseline without a runtime increase as history grows.</p>
+        <p>Reported scores include 93.2% on RoboTwin 2.0, 64.7% on RoboCasa365, 46.8% success on RoboDojo and 98.3% on LIBERO. Mean success on real AlphaBot 2 tasks is 77.50%. The numbers are dated December 23; the report runs 73 pages.</p>
+        <p class="why"><b>Why it matters</b>Long-horizon robot tasks get expensive when history grows and brittle when history is dropped. SynapMem turns memory into a fixed-size state, giving field teams a concrete trade: 2.43 times closed-loop success under partial observability without linear token or latency growth. The benchmark and real-robot numbers are self-reported, and different robots, objects and cycle times will reorder them. Before reproducing, confirm which checkpoint matches the open weights, whether the RoboDojo adapter is public, and how SynapMem clears state between tasks.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/29 12:26</span>
+          <a class="src" href="https://help.openai.com/en/articles/20001545-using-codex-cloud" target="_blank" rel="noopener noreferrer">OpenAI Help Center ↗</a>
+        </div>
+        <h3>OpenAI adds iPhone previews to Codex Cloud, but native installs still need a Mac</h3>
+        <p>OpenAI updated its Codex Cloud documentation to give ChatGPT Plus, Pro and Business users browser previews of iPhone and iPad apps. A user describes an app in a cloud task and can interact with the preview beside the chat without installing Xcode or keeping a Mac awake.</p>
+        <p>The preview opens through a private link tied to the account that owns the cloud environment. Android and Apple Watch are not supported, and a new environment still has to be created and published on desktop or web first. Saved VM state is recoverable for up to seven days by default.</p>
+        <p>The native step remains. OpenAI’s documentation says opening the link does not install the app, and building, signing and installing it still require a Mac with Xcode. Developers who inspected the preview say it runs in a Linux environment that compiles Swift to WebAssembly and skips Xcode project settings, package dependencies and asset catalogs.</p>
+        <p class="why"><b>Why it matters</b>The update moves the edit-preview loop onto the phone, which is useful for checking button placement, gestures and interaction timing. It is not a full iOS simulator: a WebAssembly build can behave differently from a signed app on real hardware, permissions and haptics. Today the preview is limited to Plus, Pro and Business accounts; TestFlight and device installs still go through a Mac and Xcode. Teams should confirm that a default cloud environment is published and decide who can open the private preview link before rolling it out.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/29 23:24</span>
+          <a class="src" href="https://seed.bytedance.com/zh/blog/seedworld-%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83" target="_blank" rel="noopener noreferrer">ByteDance Seed ↗</a>
+        </div>
+        <h3>ByteDance launches SeedWorld, a world model with separate controls for camera, motion and events</h3>
+        <p>ByteDance Seed released SeedWorld on December 29, a world model that lets users set spatial layout, object motion, camera paths and event logic as separate inputs. The model also accepts real-time keyboard, mouse and natural-language control, and lets users drag objects on screen to define a trajectory.</p>
+        <p>The demos include building a 4D world from a 3D layout, generating unseen camera angles along a chosen path, and freezing time while the camera keeps moving for a bullet-time effect. Over long interactions, SeedWorld keeps track of objects that leave the frame and generates ambient sound, dialogue and music alongside video.</p>
+        <p>SeedWorld 1.0 Preview is open to invited enterprise partners. ByteDance says it beats prior public best results on five public benchmarks as of December 15, and that training VLA policies with SeedWorld improved real-robot task success as RL compute scaled.</p>
+        <p class="why"><b>Why it matters</b>World models often stop at demo videos. SeedWorld exposes controls that robotics and content teams can actually use: policy candidates can be rolled out inside the model before RL on real trajectories, and creators can edit shots on a timeline instead of rewriting prompts. The five benchmarks and robot curve are the team’s own results and have not been independently reproduced. The next checks are API pricing, interaction latency, and whether geometry and physics drift across new camera angles. Access is still limited to invited partners.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/29 16:20</span>
+          <a class="src" href="https://www.163.com/dy/article/LFB2HSVA0552C2FY.html" target="_blank" rel="noopener noreferrer">Shanghai Securities News ↗</a>
+        </div>
+        <h3>Agibot unveils NORA, a 103-DoF humanoid concept aimed at stages and stores</h3>
+        <p>Agibot (智元) introduced NORA on December 29, calling it the world’s first embodied idol. The robot is 174 cm tall and weighs 49 kg, with 103 degrees of freedom when fitted with 21-DoF dexterous hands. It is aimed at entertainment and retail.</p>
+        <p>The face is the focus. NORA has 29 head degrees of freedom and more than 40 facial muscle groups, with 30-plus micro-expressions and a response time under 200 ms. Eye tracking error is within 3 degrees and latency within 250 ms, driven by the WITA-Omni end-to-end interaction model.</p>
+        <p>An AGILE whole-body model controls motion, while GO-3 Preview drives the hands. A 20-microphone, 720-degree audio array is rated at 99.33% Chinese wake-word accuracy and 97.31% sound-source accuracy. Lidar and six cameras support obstacle avoidance up to 15 meters with a 5 mm minimum height.</p>
+        <p class="why"><b>Why it matters</b>NORA puts degrees of freedom into facial expression and stage motion, a different product line from factory robots judged on payload and cycle time. For entertainment and store operators, 200 ms expression response and 3-degree eye tracking decide whether it can host, guide or represent a brand. For engineers, 103 DoF raises control, cooling and maintenance costs. Agibot says this is a concept version, with a commercial model and pricing expected in 2027. Today only the launch demo is public; uptime, joint heating over long shows and human takeover rates are not.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/29 12:34</span>
+          <a class="src" href="https://www.163.com/dy/article/LFALJTSK051180F7.html" target="_blank" rel="noopener noreferrer">Zhidx ↗</a>
+        </div>
+        <h3>Ant Lingbo raises a 6 billion yuan Series A for embodied models and deployment</h3>
+        <p>Ant Lingbo Technology said on December 29 that it closed a 6 billion yuan Series A, with proceeds mainly for embodied foundation models and commercialization. Qichacha lists it as the company’s first funding round, with more than 20 investors and Ant Group participating again.</p>
+        <p>Industrial backers include China Telecom’s AI fund, Inovance, Xizi United, Yuyue Technology, Hangmin, Lens Technology, Changfei Fund, Hangzhou Data Group and West Lake Venture. Financial investors include Shenzhen Capital Group, Legend Capital, Jinshi Investment, Beijing Robot Fund, Pudong Venture Capital, Primavera Capital, Carlyle, Shanghai Guofang, CITIC Securities Investment, Qianhai Ark, Fosun Ruizheng and Changjiang Venture Capital.</p>
+        <p>The company was founded in December 2024 and has open-sourced LingBot-Map 2.0, a streaming 3D reconstruction model, and LingBot-Navi, a navigation model with spatial memory. Zhidx reports that LingBot-Map 2.0 runs at 27.51 fps on a single RTX 5090. Its ROBBYANT R2 robot weighs under 120 kg, carries 6 kg per arm and runs for about four hours.</p>
+        <p class="why"><b>Why it matters</b>This is one of the largest single rounds for a Chinese embodied-AI company this year, and the money is earmarked for foundation models, data and edge-to-cloud infrastructure. Ant Lingbo is open-sourcing models while also building hardware and integration, a different path from robot vendors that only sell bodies. The disclosed deployment route runs through body makers such as Ti5 and Leju plus integrators, with use cases in machine loading, cable sorting, parcel sorting and services. Watch whether third-party robots adopt its open models, whether integration deals repeat, and how its valuation is reset in the next round.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between December 29, 08:00 and December 30, 08:00 (Beijing time): 9 stories. Compiled at 12/30 08:00.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 065 · 24h window · Generated 2026-12-30 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">Daily</a>
+        <a href="../../library/index.html">Library</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

@@ -6,7 +6,14 @@
     <description>严格 24 小时窗口的 AI 日报，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 日报 · 2026 年 12 月 30 日</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-30.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-30.html</guid>
+      <pubDate>Wed, 30 Dec 2026 01:00:00 GMT</pubDate>
+      <description>谷歌披露 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码在圣诞夜被复制，公告没有说明权重是否泄露。同一窗口里，Sand.ai 开源 4820 亿参数的 MAGI-2，蚂蚁开源全双工语音模型 LLaDA3.0-Live，智平方把带固定大小记忆的 AlphaBrain 2.0 放了出来。产品侧，OpenAI 让 Codex Cloud 在浏览器里预览 iPhone 应用，字节跳动发布可编程世界模型 SeedWorld。资本侧，蚂蚁灵波完成 60 亿元 A 轮融资；智元发布 103 自由度的超拟人机器人 NORA。 谷歌云测试环境遭入侵，Gemini 4 两个版本的代码被复制</description>
+    </item>
     <item>
       <title>AI 日报 · 2026 年 12 月 29 日</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-29.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-11.html</guid>
       <pubDate>Fri, 11 Dec 2026 01:00:00 GMT</pubDate>
       <description>Google 把语音转写的流式错误率压到 2.6%，88 种语言、8 小时长音频，今天进 Gemini API 和 YouTube 字幕。同一天，Midjourney V9 把出图变成边打字边预览，Anthropic 的 Claude Duet 走出预览，150 多个国家免排队。 Google 把流式转写的 WER 压到 2.6%，8 小时音频一次转完</description>
-    </item>
-    <item>
-      <title>AI 日报 · 2026 年 12 月 10 日</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-12-10.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-10.html</guid>
-      <pubDate>Thu, 10 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Google 把企业版 Gemini agent 推到全球：它进 Gmail、Jira 和 Salesforce，团队 mini 有了自己的邮箱和账号，模型可以在 Gemini 4、Claude 和下周接入的 OpenAI 之间切换。同一天，三星用 145 亿美元买下数据中心冷却公司 Modexus，昆仑万维把全场景音频模型做成了托管 API。 Google 把企业 agent 铺到全球，团队 mini 有自己的邮箱和席位</description>
     </item>
   </channel>
 </rss>
