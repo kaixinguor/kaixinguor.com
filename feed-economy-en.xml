@@ -6,7 +6,14 @@
     <description>An economy daily: central banks, growth and the companies that book the profit.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-economy-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Economic Daily · December 30, 2026</title>
+      <link>https://kaixinguor.com/daily-economy/web/2026-12-30-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-30-en.html</guid>
+      <pubDate>Wed, 30 Dec 2026 01:00:00 GMT</pubDate>
+      <description>China&#39;s 2027 trade-in program no longer spreads subsidies across appliances and phones. It now covers only new-energy vehicles, home safety and aging upgrades including cleaning robots, and gas-boiler replacement in the north. The scheme drove about RMB 6.1 trillion of related sales and reached about 780 million person-times through November 2026, with central and local governments splitting the bill 9:1 and the centre covering 85% to 95% by region. Unused central funds return at year-end. Separate rules extend four loan-subsidy programs through 2027 and add RMB 10 billion to the national financing guarantee fund. China narrows 2027 trade-in subsidies to three categories, dropping appliances and phones</description>
+    </item>
     <item>
       <title>Economic Daily · December 29, 2026</title>
       <link>https://kaixinguor.com/daily-economy/web/2026-12-29-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-11-en.html</guid>
       <pubDate>Fri, 11 Dec 2026 01:00:00 GMT</pubDate>
       <description>China’s Central Economic Work Conference set the 2027 agenda on December 9-10, naming reserve-requirement and rate cuts as tools and promising ample liquidity. U.S. November CPI held at 3.7% year on year while core inflation rose to 2.9%, a day after the Fed lifted rates to 4.00%-4.25%. The PBOC injected a net RMB 2 billion. Broadcom’s AI chip revenue jumped 245%, and COSCO ordered 12 container ships for RMB 11.3 billion. China’s 2027 agenda names rate cuts and keeps fiscal spending strong</description>
-    </item>
-    <item>
-      <title>Economic Daily · December 10, 2026</title>
-      <link>https://kaixinguor.com/daily-economy/web/2026-12-10-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-10-en.html</guid>
-      <pubDate>Thu, 10 Dec 2026 01:00:00 GMT</pubDate>
-      <description>The Federal Reserve lifted its policy rate to 4.00%-4.25%, and its own dot plot now puts the end-2027 median at 4.6%, implying at least two more hikes next year. China’s November CPI was 0.6% while producer prices ran at 5.3%, so upstream costs are still not reaching consumers. The same day, a 15-year Chinese sovereign bond in Hong Kong cleared at 1.83%, 242 basis points below the U.S. policy rate. China UAS plans to sell RMB 3.7 billion of drone systems, more than its entire 2025 revenue. Fed raises rates to 4.25% and signals two more hikes in 2027</description>
     </item>
   </channel>
 </rss>
