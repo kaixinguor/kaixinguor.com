@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 30 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · December 31, 2026</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-31-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-31-en.html</guid>
+      <pubDate>Thu, 31 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Alibaba released three Qwen-Audio-4 speech models on December 30, with live API pricing starting at 0.18 yuan a minute. Xiaomi introduced Xiaomi-Robotics-2, which completed more than 200 open tasks with one set of weights and is slated for open-source release. Moonshot launched a Kimi life-sciences suite, ModelBest open-sourced MiniCPM-o 5.5, and Doubao Work added a creation tab. Weitai showed a 2.8 mm visuotactile data glove; Hengyi Jiyuan raised an angel++ round. On the security side, Reuters reported that Anthropic thwarted intrusion attempts around the same time as the Google breach. Alibaba releases three speech models, with live API from 0.18 yuan a minute</description>
+    </item>
     <item>
       <title>AI Daily · December 30, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-30-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-12-en.html</guid>
       <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
       <description>OpenAI&#39;s GPT-6.3 Astra cuts coding cost per task to $4.40 and adds native audio and video, making long-video analysis 95% cheaper. Anthropic moves automated R&amp;D risk to &quot;uncertain&quot; and delays its next pretraining run to January; Reuters reports DeepSeek is aiming at a $250 billion valuation and a February filing. GPT-6.3 Astra cuts coding cost per task to a tenth, with native audio and video</description>
-    </item>
-    <item>
-      <title>AI Daily · December 11, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-12-11-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-11-en.html</guid>
-      <pubDate>Fri, 11 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Google pushes streaming speech-to-text to a 2.6% word error rate, with 88 languages and eight-hour audio, and puts it in the Gemini API and YouTube captions today. Midjourney V9 turns prompting into live preview, and Anthropic&#39;s Claude Duet leaves preview in more than 150 countries with no waitlist. Google pushes streaming transcription to 2.6% WER, with eight-hour batches</description>
     </item>
   </channel>
 </rss>

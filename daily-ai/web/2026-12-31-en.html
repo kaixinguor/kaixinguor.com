@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · December 31, 2026</title>
+<meta name="description" content="AI Daily Issue 066, December 31, 2026: Alibaba releases three Qwen-Audio-4 speech models with live API pricing from 0.18 yuan a minute; Xiaomi releases Xiaomi-Robotics-2, completing 200+ open tasks with one set of weights; Moonshot launches a Kimi life-sciences suite; ModelBest open-sources MiniCPM-o 5.5; Doubao Work adds a creation tab; Weitai shows a 2.8 mm visuotactile data glove; Hengyi Jiyuan raises an angel++ round; Reuters reports Anthropic thwarted intrusion attempts.">
+<meta property="og:title" content="AI Daily · December 31, 2026">
+<meta property="og:description" content="AI Daily Issue 066, December 31, 2026: Alibaba releases three Qwen-Audio-4 speech models with live API pricing from 0.18 yuan a minute; Xiaomi releases Xiaomi-Robotics-2, completing 200+ open tasks with one set of weights; Moonshot launches a Kimi life-sciences suite; ModelBest open-sources MiniCPM-o 5.5; Doubao Work adds a creation tab; Weitai shows a 2.8 mm visuotactile data glove; Hengyi Jiyuan raises an angel++ round; Reuters reports Anthropic thwarted intrusion attempts.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2026-12-31-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-30T08:00:00+08:00/2026-12-31T08:07:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2026-12-31-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2026-12-31.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2026-12-31-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">Daily</a>
+      <a href="../../library/index.html">Library</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2026-12-31.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 066</span>
+    </div>
+    <h1 class="date">December 31, 2026<span class="weekday">THU</span></h1>
+    <p class="deck">Alibaba released three Qwen-Audio-4 speech models on December 30, with live API pricing starting at 0.18 yuan a minute. Xiaomi introduced Xiaomi-Robotics-2, which completed more than 200 open tasks with one set of weights and is slated for open-source release. Moonshot launched a Kimi life-sciences suite, ModelBest open-sourced MiniCPM-o 5.5, and Doubao Work added a creation tab. Weitai showed a 2.8 mm visuotactile data glove; Hengyi Jiyuan raised an angel++ round. On the security side, Reuters reported that Anthropic thwarted intrusion attempts around the same time as the Google breach.</p>
+    <div class="metabar"><span class="pill">Issue 066</span>
+      <span class="dot"></span>
+      <span>Window Dec 30, 08:00 – Dec 31, 08:07</span>
+      <span class="dot"></span>
+      <span>9 stories</span>
+      <span class="dot"></span>
+      <span>13 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#models"><span class="n">01</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">02</span>Products &amp; Agents</a>
+        <a href="#research"><span class="n">03</span>Research &amp; Safety</a>
+        <a href="#embodied"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>Alibaba released Qwen-Audio-4, a three-model speech family covering live interaction, text-to-speech and speech recognition, with the Live API starting at 0.18 yuan a minute.</b>Alibaba says the TTS model tops Artificial Analysis on both speech synthesis and voice cloning, the ASR model covers 153 languages, and part of post-training ran on its T-Head Zhenwu 810 chip.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>Hengyi Jiyuan raised an angel++ round worth several hundred million yuan, its third round in six months, with Qiyuan Capital, Zhaoxi Capital and Guozhong Capital among investors.</b>The company was founded by Gao Jianlin, former head of Tencent's chip R&amp;D, and develops homegrown CPUs for data centers, AI computing and cloud.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>Reuters reported, citing a source, that Anthropic detected and stopped multiple intrusion attempts around the time Google disclosed its Gemini code theft, and found no sign of data theft.</b>Anthropic has not confirmed the account publicly; Google says it is cooperating with law enforcement and had warned that other AI companies were also targeted.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/30 13:39</span>
+          <a class="src" href="https://www.ithome.com/1/049/674.htm" target="_blank" rel="noopener noreferrer">ITHome ↗</a>
+        </div>
+        <h3>Alibaba releases three speech models, with live API from 0.18 yuan a minute</h3>
+        <p>Alibaba released the Qwen-Audio-4 family on December 30, with three separate models for live interaction, text-to-speech and speech recognition. All three are available through the Qianwen AI platform; Alibaba lists the Live model at 0.18 yuan per minute and up.</p>
+        <p>The Live model is natively full-duplex: it listens and speaks at the same time, and decides when to take a turn or step in based on context, tone and pauses. Alibaba says it won five of six metrics in the FDB full-duplex benchmark, ahead of GPT-Live-1.2 and SeedDuplex. It can also carry out tasks during a conversation, and users can add, change or cancel instructions by voice.</p>
+        <p>The TTS model covers 138 languages and 24 dialects and adds seven Chinese and English accents. Alibaba says it ranks first on Artificial Analysis for both speech synthesis and voice cloning, with a 2.16% character error rate in Chinese and a 3.69% word error rate in English on DRAMA-Eval. The ASR model handles 153 languages and cut the average error rate by 42.2% across 16 key languages, and it uses visual context to identify technical terms. Part of post-training ran on T-Head's Zhenwu 810 chip, at 4.65 million tokens and 60 hours of audio per card per hour.</p>
+        <p class="why"><b>Why it matters</b>All three models are callable through APIs today, and the Live model starts at 0.18 yuan a minute. The things to test are latency, dialect and language coverage, and whether it can finish tasks in long conversations. Alibaba published no local deployment requirements, and the Zhenwu 810 run covered only part of post-training. Before integrating, benchmark Chinese interruption handling, speaker separation in multi-party meetings and tool-call success in voice coding.</p>
+      </article>
+
+      <article class="card" data-followup="2026-12-24">
+        <div class="cmeta">
+          <span class="d">12/30 16:19</span>
+          <a class="src" href="https://www.ithome.com/1/049/823.htm" target="_blank" rel="noopener noreferrer">ITHome ↗</a>
+        </div>
+        <h3>ModelBest open-sources MiniCPM-o 5.5, a 35B-A3B full-duplex omni agent</h3>
+        <p>ModelBest said on December 30 that MiniCPM-o 5.5 is now open source. The model has 35 billion total parameters in a mixture-of-experts design and activates about 3 billion per token. It puts real-time speech, vision, tool calls and UI output on one full-duplex path, so it can watch, listen and speak at once while working on tasks in the background.</p>
+        <p>In the company's published results, Omni-StreamingEval scores 75.1, versus 61.5 for ByteDance's Seed-Realtime-1.0 and 48.5 for Gemini 4 Live. FDB v1.5 scores 88.3 and the τ-Voice speech-agent benchmark scores 87.7, compared with 81.7 for GPT-Live-1. The tool-use benchmark OmniLiveAct scores 37, against 6.3 for Gemini 4 Live; ModelBest built that benchmark itself.</p>
+        <p>The model was announced at TechDay on December 23 with a promise to open-source it later, and the weights were released on December 30. It can trigger IoT devices or robots from live camera input and revise a task after being interrupted.</p>
+        <p class="why"><b>Why it matters</b>Open weights lower the entry barrier for on-device omni-modal agents, and a 35B-A3B model is easier to run locally or on a single GPU. What you can get today is the weights and inference code; live camera and robot control still depend on device latency and tool interfaces. OmniLiveAct was built by ModelBest, so cross-model comparisons need a discount. Test two things first: false wake-ups and interruptions in Chinese, and tool-call success during long stretches of silent operation.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/30 11:28</span>
+          <a class="src" href="https://www.ithome.com/1/049/575.htm" target="_blank" rel="noopener noreferrer">ITHome ↗</a>
+        </div>
+        <h3>Moonshot launches Kimi Life Sciences suite with 20 research skills</h3>
+        <p>Moonshot launched its Kimi Life Sciences suite on December 30 in Kimi Work and on Kimi.com. The suite bundles about 20 research skills and connects to more than 10 biomedical databases, including PubMed, Open Targets, ChEMBL and UniProt. It covers target evaluation, omics analysis, protein design, scientific figures and paper writing.</p>
+        <p>The company's published cases come from Benchling, Applied Compute and NVIDIA. The three teams post-trained Kimi K3 for two weeks on 2,000 real wet-lab tasks, raising its score on BenchBench-Protocol from 46.9% to 71.8%; its troubleshooting score was 11.3 percentage points above Claude Opus 5.5 over the same period. Materials-science group Periodic Labs trained Neon on Kimi K2.6, lifting success on the 134-sample FrontierXRD X-ray diffraction benchmark from 2.7% to 55.3%.</p>
+        <p>Moonshot also stressed that it will keep releasing Kimi weights so research teams can post-train on their own clusters and keep unpublished lab records in-house. It has open-sourced post-training infrastructure including MoonEP, Checkpoint Engine, AgentENV and Mooncake; Mooncake handles more than 100 billion tokens a day in production.</p>
+        <p class="why"><b>Why it matters</b>The suite packages literature search, database lookups and analysis into skills that Kimi can call per task, saving the time spent writing scripts and switching between tools. It is available in Kimi Work and on the web today, but paper-grade conclusions still need raw data and experimental checks. Three things decide its value: whether skills reproduce reliably, whether tool calls can be audited, and whether private data stays on site. The post-training cases come from partners; before an independent replication, check whether the BenchBench-Protocol task list and scoring scripts are public.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/30 12:14</span>
+          <a class="src" href="https://www.stdaily.com/web/gdxw/2026-12/30/content_638414.html" target="_blank" rel="noopener noreferrer">Science and Technology Daily ↗</a>
+        </div>
+        <h3>Doubao Work adds a creation tab for batch product visuals</h3>
+        <p>Doubao Work launched a “Creation” tab on December 30 for e-commerce, social marketing and brand visuals. The tab collects templates, tools and sample outputs for different scenarios, so users can generate images in batches by clicking through options instead of writing complex prompts. They can also set the model, image aspect ratio, image count and video length.</p>
+        <p>For cross-border product sets, a seller can pick image types by product, choose the target platform and text language, and generate several images at once for different channels. The page also offers creation modes and model choices. Generated work and design assets go into a personal library for later edits or reuse.</p>
+        <p>The company said many users know what they want but struggle to describe it in prompts. The new tab puts examples first, so users see an output and then adjust parameters. A free-form mode remains for professional users who want to set details themselves.</p>
+        <p class="why"><b>Why it matters</b>This is an entry-point change, not a new model. For teams producing assets for several platforms every day, the gain is replacing prompt writing and repeated retries with template selection, ratio settings and batch output. The e-commerce sets, model shots and short sales videos are usable today; complex brand work still needs manual retouching and copy checks. Teams should check image rights, platform specs and text rendering accuracy, especially spelling and dimensions in multilingual product images.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/30 19:06</span>
+          <a class="src" href="https://awtmt.com/articles/3789259" target="_blank" rel="noopener noreferrer">Wallstreetcn ↗</a>
+        </div>
+        <h3>Report says Anthropic thwarted intrusion attempts and found no data theft</h3>
+        <p>Reuters reported on December 30, citing a source, that Anthropic detected and stopped multiple intrusion attempts against its systems around the same time that Google disclosed the theft of Gemini model code. The source said there was no sign of data theft: source code, customer and employee data, models and model weights were all unaffected. Anthropic has not publicly confirmed the account.</p>
+        <p>Google said earlier that attackers stole software code for Gemini 4 Hydrogen and Gemini 4 Carbon on December 24 and 25. Google said at the time that it knew of attempts to steal model code from “other AI companies” but did not name them. It is not yet clear whether the two incidents involved the same actor. Google says it is cooperating with law enforcement.</p>
+        <p>The report also said Mistral disclosed a “security incident” affecting its test environment two days before Google's disclosure, without giving a date or scope. Several experts told Reuters that a leak or intrusion attempt at another AI company was only a matter of time.</p>
+        <p class="why"><b>Why it matters</b>The headline claim is that nothing was taken, and it comes from an anonymous source with no public notice from Anthropic. The concrete work for engineering teams is to check their own boundaries: test and production isolation, whether employee credentials can reach model code repositories, and whether weight downloads and copies are logged. Google's incident involved code copies; Anthropic's account adds model weights to the checklist. Watch for formal disclosures from both companies and for records of weight and key rotation.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/30 20:28</span>
+          <a class="src" href="https://robotics.xiaomi.com/xiaomi-robotics-2.html" target="_blank" rel="noopener noreferrer">Xiaomi Robotics ↗</a>
+        </div>
+        <h3>Xiaomi releases Xiaomi-Robotics-2, one set of weights for 200+ open tasks</h3>
+        <p>Xiaomi released its generalist robot foundation model Xiaomi-Robotics-2 on December 30. The company says one set of weights, with no extra fine-tuning, completed more than 200 open tasks from natural-language instructions in environments it had never seen in training, including handling deformable objects, operating articulated mechanisms and using tools.</p>
+        <p>On 48 open tasks, Xiaomi measured an average task progress of 78.1% and a success rate of 54.2%. On six complex manipulation tasks, it used under two hours of fine-tuning data per task and more than doubled the average success rate of the best baseline trained on the same amount of data, matching Xiaomi-Robotics-1 and π0.5 trained on five times as much data. In Xiaomi's car factory, two robots ran continuously for 20 hours and folded 3,294 boxes.</p>
+        <p>The model uses a vision-language backbone with a Diffusion Transformer action head and flow matching to generate continuous action chunks. Training data came from more than 20 robot hardware configurations plus human egocentric and UMI data. Inference uses asynchronous prefill to encode history for the next decision while the current action is running. Xiaomi says it plans to open-source the model and offer an API.</p>
+        <p class="why"><b>Why it matters</b>The interesting parts are few-shot adaptation and long continuous runs, because they set how much data collection a line needs after a task or object change. A 54.2% success rate on 48 tasks means out-of-the-box operation still covers about half the tasks; the rest need fine-tuning. The 69.2% on RoboCasa365 is a public leaderboard result, and HumanoidDojo and Loco-Mani Arena are labeled as third-party evaluations, but cycle time, recovery after failed grasps and maintenance over 20-hour runs are not public. The weights are not downloadable yet; watch when checkpoints appear on GitHub and Hugging Face.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/30 14:28</span>
+          <a class="src" href="https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwyuh5143607.shtml" target="_blank" rel="noopener noreferrer">Sina Tech ↗</a>
+        </div>
+        <h3>Weitai launches a visuotactile data glove with a 2.8 mm fingertip sensor</h3>
+        <p>Weitai Robotics launched its VT-TacGlove visuotactile data-collection glove on December 30. Its ultrathin fingertip sensor averages 2.8 mm thick. The glove records three streams at once: fingertip visuotactile images, full-palm pressure distribution and hand pose.</p>
+        <p>Tactile point density is above 10,000 per square centimetre, and the company says the sensor can resolve adjacent Braille dots and thread detail. Aside from normal pressure, it records tangential force, torque during twisting and slip. Minimum detectable force and force resolution are both 0.01 N. Fingertip localization accuracy is 1 mm and the sampling rate is 120 Hz.</p>
+        <p>The glove pairs with Weitai's VT-Ego head-mounted first-person video device for industrial assembly and warehouse work. Existing video stations can add gloves so several operators collect data in parallel, syncing touch, first-person video and hand trajectories. Weitai says it is working with several major customers and can deliver in volume.</p>
+        <p class="why"><b>Why it matters</b>Embodied AI lacks contact data that scales, and the glove moves collection from robot trial and error to human hands. The 2.8 mm thickness and 120 Hz sampling decide whether workers can keep doing their jobs while wearing it; 1 mm localization and 0.01 N resolution decide whether the data can train force control. The next test is labeling and transfer: different robot hands have different tactile layouts, so it is unclear whether glove data maps directly to grippers or dexterous hands, and how much the sensors drift over long sessions.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/30 20:28</span>
+          <a class="src" href="https://www.bbtnews.com.cn/2026/1230/615831.shtml" target="_blank" rel="noopener noreferrer">Beijing Business Today ↗</a>
+        </div>
+        <h3>Hengyi Jiyuan raises an angel++ round for AI data-center CPUs</h3>
+        <p>Hengyi Jiyuan announced on December 30 that it closed an angel++ round worth several hundred million yuan, its third round in six months. Investors include Qiyuan Capital, Zhaoxi Capital, Guozhong Capital and Suikai Fund, plus a fund with an AI industry backer; existing shareholders Lili Fund, Hesong Capital and Zhuoyuan Asia also added money.</p>
+        <p>The company was founded by Gao Jianlin, formerly Tencent's head of chip R&amp;D. It develops high-performance homegrown CPU compute chips and provides chips and full solutions for data centers, AI computing and cloud computing.</p>
+        <p class="why"><b>Why it matters</b>CPUs are not AI accelerators, but they set the scheduling, memory and I/O ceiling of a data center; in large model clusters, a CPU-side shortfall slows the whole rack. Hengyi Jiyuan's approach is a data-center CPU plus system solutions. For now, only the round size, investors and founder background can be checked; chip models, process node, performance figures and customers have not been disclosed. Three rounds in six months means valuation and terms are moving fast. The next round should show a tape-out or production schedule.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/30 22:46</span>
+          <a class="src" href="https://awtmt.com/articles/3789265" target="_blank" rel="noopener noreferrer">Wallstreetcn ↗</a>
+        </div>
+        <h3>OpenAI hardware VP does not rule out building its own fab</h3>
+        <p>On December 30 US time, OpenAI hardware vice president Richard Ho told Semafor in an interview that the company does not rule out building its own wafer fab, with the goal of full vertical integration from models to chip manufacturing. He gave no fab plan, investment figure or timeline.</p>
+        <p>Wallstreetcn reported that OpenAI and Broadcom launched their first custom AI inference chip, Jalapeño, in June 2026. OpenAI designed it, Broadcom handled engineering and networking, and Celestica built boards, racks and systems. Jalapeño went from initial design to tape-out in nine months. On December 29, The Information reported, citing a source, that Oracle arranged to borrow up to $15.7 billion from Broadcom to buy Jalapeño chips and lease them to OpenAI; the report said regulatory filings corroborated the arrangement.</p>
+        <p>The same report said OpenAI uses its own models in chip design, cutting standard-cell area by about 13% in vector units and 10% in matrix units; work with AMD produced up to 14% better PPA. Ho said OpenAI's compute demand exceeds what any single supplier can provide, so even with custom chips it may keep working with Nvidia or even Google.</p>
+        <p class="why"><b>Why it matters</b>The fab comment is only a non-exclusion, with no capex, capacity or timeline, so actual construction is far off. The more useful detail for engineers is the division of labor: OpenAI designs, Broadcom engineers and manufactures, and Oracle holds the chips through a loan and leases them back, spreading the capital load across the supply chain. Investment scale, yield ramp and process know-how at an advanced fab cannot be closed by AI-designed optimizations alone. Watch two things: whether OpenAI's IPO filing discloses long-term capex for wafer manufacturing, and actual Jalapeño shipments and yields in 2028.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between December 30, 08:00 and December 31, 08:07 (Beijing time): 9 stories. Compiled at 12/31 08:07.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 066 · 24h window · Generated 2026-12-31 08:07</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">Daily</a>
+        <a href="../../library/index.html">Library</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

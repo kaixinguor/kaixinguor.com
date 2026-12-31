@@ -6,7 +6,14 @@
     <description>严格 24 小时窗口的 AI 日报，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 30 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 日报 · 2026 年 12 月 31 日</title>
+      <link>https://kaixinguor.com/daily-ai/web/2026-12-31.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-31.html</guid>
+      <pubDate>Thu, 31 Dec 2026 01:00:00 GMT</pubDate>
+      <description>阿里 12 月 30 日一次放出 Qwen-Audio-4 三款语音模型，实时交互 API 每分钟 0.18 元起。小米发布 Xiaomi-Robotics-2，同一套权重在陌生环境完成 200 多个任务，并计划开源。月之暗面上线 Kimi 生命科学套件，面壁智能开源 MiniCPM-o 5.5，豆包工作加上创作入口。具身侧，纬钛发布 2.8 毫米视触觉数采手套；资本侧，恒一纪元完成数亿元天使++轮融资。安全侧，路透社报道 Anthropic 同期挫败多起入侵企图。 阿里一次放出三款语音模型，实时交互 API 每分钟 0.18 元起</description>
+    </item>
     <item>
       <title>AI 日报 · 2026 年 12 月 30 日</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-30.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-12.html</guid>
       <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
       <description>OpenAI 用 GPT-6.3 Astra 把编程单任务成本压到 4.40 美元，原生音视频让长视频分析便宜 95%。同一天，Anthropic 把自动 AI 研发风险改成「不确定」，下一代预训练推到 1 月；路透社称 DeepSeek 目标 2500 亿美元估值，2 月初递表。 GPT-6.3 Astra 把编程成本压到十分之一，原生音视频一次读完</description>
-    </item>
-    <item>
-      <title>AI 日报 · 2026 年 12 月 11 日</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-12-11.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-11.html</guid>
-      <pubDate>Fri, 11 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Google 把语音转写的流式错误率压到 2.6%，88 种语言、8 小时长音频，今天进 Gemini API 和 YouTube 字幕。同一天，Midjourney V9 把出图变成边打字边预览，Anthropic 的 Claude Duet 走出预览，150 多个国家免排队。 Google 把流式转写的 WER 压到 2.6%，8 小时音频一次转完</description>
     </item>
   </channel>
 </rss>
