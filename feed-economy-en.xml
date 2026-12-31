@@ -6,7 +6,14 @@
     <description>An economy daily: central banks, growth and the companies that book the profit.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-economy-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 30 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Economic Daily · December 31, 2026</title>
+      <link>https://kaixinguor.com/daily-economy/web/2026-12-31-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-31-en.html</guid>
+      <pubDate>Thu, 31 Dec 2026 01:00:00 GMT</pubDate>
+      <description>The Fed&#39;s December minutes point to more rate hikes in 2027, with almost every official on board. On Dec 30, China Chengtong and China Guoxin disclosed about RMB 130 billion of cumulative share purchases; the NDRC released the first RMB 89 billion of 2027 trade-in and equipment funds; and the market regulator set ten rules for delivery-platform subsidies. The last policy and funding decisions of the year landed before the holiday. Fed minutes show almost all officials expect more hikes in 2027</description>
+    </item>
     <item>
       <title>Economic Daily · December 30, 2026</title>
       <link>https://kaixinguor.com/daily-economy/web/2026-12-30-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-12-en.html</guid>
       <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
       <description>China’s three stock exchanges reopened corporate bonds to residential developers on December 11, allowing refinancing of existing debt and project loans with a 20% cap on working capital. The IEA cut its 2027 oil-supply forecast by 1.3 million barrels a day, yet crude fell 6%. Kweichow Moutai declared a RMB 32 billion interim dividend, Midea cancelled RMB 12.1 billion of buyback shares, and Great Wall Motor received RMB 4.17 billion of overseas tax subsidies. China’s exchanges reopen the corporate bond market to housing developers, with a 20% cap on working capital</description>
-    </item>
-    <item>
-      <title>Economic Daily · December 11, 2026</title>
-      <link>https://kaixinguor.com/daily-economy/web/2026-12-11-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-11-en.html</guid>
-      <pubDate>Fri, 11 Dec 2026 01:00:00 GMT</pubDate>
-      <description>China’s Central Economic Work Conference set the 2027 agenda on December 9-10, naming reserve-requirement and rate cuts as tools and promising ample liquidity. U.S. November CPI held at 3.7% year on year while core inflation rose to 2.9%, a day after the Fed lifted rates to 4.00%-4.25%. The PBOC injected a net RMB 2 billion. Broadcom’s AI chip revenue jumped 245%, and COSCO ordered 12 container ships for RMB 11.3 billion. China’s 2027 agenda names rate cuts and keeps fiscal spending strong</description>
     </item>
   </channel>
 </rss>
