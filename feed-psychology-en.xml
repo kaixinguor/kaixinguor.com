@@ -6,7 +6,14 @@
     <description>A psychology daily: social and behavioural science, clinical care and the technology of the mind.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-psychology-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 30 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Psychology Daily · December 31, 2026</title>
+      <link>https://kaixinguor.com/daily-psychology/web/2026-12-31-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-12-31-en.html</guid>
+      <pubDate>Thu, 31 Dec 2026 01:00:00 GMT</pubDate>
+      <description>In 438,571 U.S. suicide deaths, only 21% had a documented disclosure of intent in the prior month, and the share fell to 18% by 2023. China&#39;s health ministry said county-level psychological clinics now cover more than 90% of counties, with 194 added this year and more than 200,000 visits. Among 63 UK paramedics, 70% screened positive for probable PTSD; among 114 adolescents with HIV in rural Kenya, half had moderate-to-severe depressive symptoms. A 194-patient trial in Wenzhou linked VR preoperative visits plus self-disclosure to better sleep and anxiety scores, while AI session summaries matched audio fidelity review 87.9% of the time. In 438,571 suicide deaths, 21% had a documented disclosure of intent</description>
+    </item>
     <item>
       <title>Psychology Daily · December 30, 2026</title>
       <link>https://kaixinguor.com/daily-psychology/web/2026-12-30-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-12-12-en.html</guid>
       <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
       <description>In 3,592 Irish 20-year-olds, 30% of women and 22% of men met the threshold for clinically meaningful depressive symptoms. Where a mother reported depressive symptoms, the rate was 11 points higher in sons and 24 points higher in daughters. Also in this issue: 70.3% of MBCT participants in a 234-person difficult-to-treat depression trial reported unwanted effects, although clinically significant worsening stayed under 2%; machine learning reached AUCs of 0.665 to 0.784 across 9,885 digital therapy episodes; symptoms in 847 adolescent psychiatric admissions improved fastest in the first weeks; and 87.7% of parents recognised a child&#39;s mental-health problem, but only 74.4% saw a need for help. Maternal depressive symptoms linked to a 24-point higher depression rate in 20-year-old daughters</description>
-    </item>
-    <item>
-      <title>Psychology Daily · December 11, 2026</title>
-      <link>https://kaixinguor.com/daily-psychology/web/2026-12-11-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-12-11-en.html</guid>
-      <pubDate>Fri, 11 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Among 8,979 British women followed from age 12 to 26, 84.9% had used hormonal contraception by 26. Those who started before 16 showed a steeper rise in depressive symptoms; the identical twin who had used it longer showed a gentler rise with age. A comparison of 1,794 identical-twin pairs did not hand the association to shared genes. Also in this issue: nearly half of 2,773 young Australians met at least one circadian-disturbance phenotype; high-scoring girls in a Norwegian cohort of 54,889 children were less likely to have a recorded autism diagnosis than boys; Heilongjiang filled its last five county-level hospital psychology clinics; and 90 adults wore glucose monitors while rating daily stress. Among 8,979 British women, hormonal contraception tracked a steeper then gentler rise in depression</description>
     </item>
   </channel>
 </rss>
