@@ -6,7 +6,14 @@
     <description>A psychology daily: social and behavioural science, clinical care and the technology of the mind.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-psychology-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Psychology Daily · January 1, 2027</title>
+      <link>https://kaixinguor.com/daily-psychology/web/2027-01-01-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2027-01-01-en.html</guid>
+      <pubDate>Fri, 01 Jan 2027 01:00:00 GMT</pubDate>
+      <description>In about 460 million U.S. emergency department visits from 2022 through 2025, anxiety was involved 11.7 million times and depression 7.5 million times. Among adults 75 and older, the proportions of both visit types rose. A meta-analysis of 93 randomized trials and 6,558 adults linked exercise to lower anxiety scores, but its prediction interval for a new study crossed zero. In 355 Korean American adults, adverse childhood experiences were associated with more depressive and anxiety symptoms and worse sleep. Zhejiang is setting up an industry body to bring social counsellors into hospital quality oversight, and a Beijing hospital leads a 26-unit pilot for traditional Chinese medicine mental health services. In 460 million U.S. ED visits, anxiety and depression shares rose among adults 75 and older</description>
+    </item>
     <item>
       <title>Psychology Daily · December 31, 2026</title>
       <link>https://kaixinguor.com/daily-psychology/web/2026-12-31-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-12-13-en.html</guid>
       <pubDate>Sun, 13 Dec 2026 01:00:00 GMT</pubDate>
       <description>In 173 anxiety-related videos, TikTok earned a median quality score of 3 out of 5 and Bilibili 2; 78% of the videos never explained what causes anxiety. In the same window, CCTV reported on a 202-person trial from the Chinese Academy of Sciences: self-help AI counselling eased depression, anxiety and loneliness after a one-week intervention, but only the anxiety gain survived a one-week follow-up. A hospital in Qingpu, Shanghai, has opened a free half-day clinic for older adults, and eight RCTs with 891 participants put the pooled effect of augmented reality on anxiety at 0.37 standard deviations. In 173 anxiety videos, TikTok scored a median 3 on quality; Bilibili scored 2</description>
-    </item>
-    <item>
-      <title>Psychology Daily · December 12, 2026</title>
-      <link>https://kaixinguor.com/daily-psychology/web/2026-12-12-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-12-12-en.html</guid>
-      <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
-      <description>In 3,592 Irish 20-year-olds, 30% of women and 22% of men met the threshold for clinically meaningful depressive symptoms. Where a mother reported depressive symptoms, the rate was 11 points higher in sons and 24 points higher in daughters. Also in this issue: 70.3% of MBCT participants in a 234-person difficult-to-treat depression trial reported unwanted effects, although clinically significant worsening stayed under 2%; machine learning reached AUCs of 0.665 to 0.784 across 9,885 digital therapy episodes; symptoms in 847 adolescent psychiatric admissions improved fastest in the first weeks; and 87.7% of parents recognised a child&#39;s mental-health problem, but only 74.4% saw a need for help. Maternal depressive symptoms linked to a 24-point higher depression rate in 20-year-old daughters</description>
     </item>
   </channel>
 </rss>
