@@ -6,7 +6,14 @@
     <description>经济日报：央行与利率、增长与结构、产业与公司，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed-economy.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>经济日报 · 2027 年 1 月 1 日</title>
+      <link>https://kaixinguor.com/daily-economy/web/2027-01-01.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2027-01-01.html</guid>
+      <pubDate>Fri, 01 Jan 2027 01:00:00 GMT</pubDate>
+      <description>跨年资金面先紧后松，央行净投放7820亿元，非银隔夜利率仍跳升26个基点。12月制造业PMI回到49.5%，大型企业与中小企业继续分化。国常会部署“两重”建设，A股全年成交创下558万亿元新高。产业端，美国对精炼铜加征15%关税，光智科技签下6.01亿美元磷化铟衬底订单。 央行净投放7820亿元，隔夜回购R001跳升至1.5684%</description>
+    </item>
     <item>
       <title>经济日报 · 2026 年 12 月 31 日</title>
       <link>https://kaixinguor.com/daily-economy/web/2026-12-31.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-13.html</guid>
       <pubDate>Sun, 13 Dec 2026 01:00:00 GMT</pubDate>
       <description>2027 年居民医保个人缴费维持 400 元，2026 年财政补助达到 724 元；1—11 月统筹基金当期结存 6656.18 亿元，累计结存 4.96 万亿元。华为今年营收有望超过 1 万亿元，昇腾发货量突破 100 万；沪东中华手持订单近 2000 亿元，排产到 2030 年。美国参议院以 82 比 14 通过短期拨款法案，联邦政府避开停摆；铁路疆煤外运首次突破 1 亿吨。 2027 年居民医保个人缴费仍是 400 元，2026 年财政补助 724 元</description>
-    </item>
-    <item>
-      <title>经济日报 · 2026 年 12 月 12 日</title>
-      <link>https://kaixinguor.com/daily-economy/web/2026-12-12.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-12.html</guid>
-      <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
-      <description>沪深北交易所12月11日重开住宅房企公司债，借新还旧与项目融资并行，补充流动资金上限20%。IEA把2027年全球石油供应预测下调130万桶/日，油价仍跌6%。贵州茅台中期分红320亿元；美的121亿元回购注销落地；长城汽车收到41.74亿元海外税收补贴。 沪深北交易所重开住宅房企公司债，项目融资补流上限20%</description>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,14 @@
     <description>An economy daily: central banks, growth and the companies that book the profit.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-economy-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Economic Daily · January 1, 2027</title>
+      <link>https://kaixinguor.com/daily-economy/web/2027-01-01-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2027-01-01-en.html</guid>
+      <pubDate>Fri, 01 Jan 2027 01:00:00 GMT</pubDate>
+      <description>Year-end funding tightened before it eased: the PBOC injected RMB 782 billion, yet the non-bank overnight repo rate still rose 26 basis points. China&#39;s December manufacturing PMI returned to 49.5, with large firms expanding and small firms contracting. The State Council deployed &#39;two-major&#39; projects, and A-shares ended 2026 with record turnover of RMB 558 trillion. In industry, the US imposed a 15% tariff on refined copper and Guangzhi Technology signed a USD 601 million indium phosphide supply deal. PBOC injects RMB 782 billion as overnight repo rate jumps to 1.5684%</description>
+    </item>
     <item>
       <title>Economic Daily · December 31, 2026</title>
       <link>https://kaixinguor.com/daily-economy/web/2026-12-31-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-13-en.html</guid>
       <pubDate>Sun, 13 Dec 2026 01:00:00 GMT</pubDate>
       <description>China keeps the 2027 resident medical-insurance premium at RMB 400; the 2026 fiscal subsidy reached RMB 724; the pooled fund ran a RMB 665.6 billion current surplus in January-November and holds RMB 4.96 trillion in reserves. Huawei’s revenue is expected to top RMB 1 trillion as Ascend shipments pass 1 million, and Hudong-Zhonghua’s order book approaches RMB 200 billion with work booked to 2030. The U.S. Senate passed a stopgap funding bill 82-14, and rail shipments of Xinjiang coal passed 100 million tonnes for the first time. China keeps the 2027 resident medical-insurance premium at RMB 400, with the 2026 fiscal subsidy at RMB 724</description>
-    </item>
-    <item>
-      <title>Economic Daily · December 12, 2026</title>
-      <link>https://kaixinguor.com/daily-economy/web/2026-12-12-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-12-en.html</guid>
-      <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
-      <description>China’s three stock exchanges reopened corporate bonds to residential developers on December 11, allowing refinancing of existing debt and project loans with a 20% cap on working capital. The IEA cut its 2027 oil-supply forecast by 1.3 million barrels a day, yet crude fell 6%. Kweichow Moutai declared a RMB 32 billion interim dividend, Midea cancelled RMB 12.1 billion of buyback shares, and Great Wall Motor received RMB 4.17 billion of overseas tax subsidies. China’s exchanges reopen the corporate bond market to housing developers, with a 20% cap on working capital</description>
     </item>
   </channel>
 </rss>
