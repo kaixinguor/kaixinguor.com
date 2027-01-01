@@ -6,7 +6,14 @@
     <description>严格 24 小时窗口的 AI 日报，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 日报 · 2027 年 1 月 1 日</title>
+      <link>https://kaixinguor.com/daily-ai/web/2027-01-01.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2027-01-01.html</guid>
+      <pubDate>Fri, 01 Jan 2027 01:00:00 GMT</pubDate>
+      <description>Grok 5 测试版把 1.8T 循环 Transformer 的训练规模摆上台面：22 万块 GPU、11 天、智能指数 60 分，仍落后 Claude Opus 5.6 五分。同一天，River-1-Base 开放 2.66 万亿参数权重，中国电信开源 285B 的 Xing4.1-Flash。模思智能的 Mossdive 开始直接操作 macOS 桌面；流形空间与钛虎机器人披露融资。安全侧，阿莫迪把 2027 年首要任务定为安全，美五部门点名 P-256 等高危算法。 Grok 5 开放测试版，1.8T 循环 Transformer 用 22 万块 GPU 训了 11 天</description>
+    </item>
     <item>
       <title>AI 日报 · 2026 年 12 月 31 日</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-31.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-13.html</guid>
       <pubDate>Sun, 13 Dec 2026 01:00:00 GMT</pubDate>
       <description>OpenAI 的数学仓库一次增加 12 篇手稿，谢努瓦猜想、abc 猜想和 Dedekind zeta 的广义黎曼猜想都在列。Kimi 把 2.8 万亿参数的 K3.1 Pro 搬上 128 卡昇腾超节点，ACE Music 让 8GB 显卡在本机生成整首歌。资本端，OpenAI 企业产品收入比目标低 42%，得州三分之二的并网申请还没有客户。 OpenAI 数学仓库再挂 12 篇手稿，谢努瓦猜想和 abc 猜想都在列</description>
-    </item>
-    <item>
-      <title>AI 日报 · 2026 年 12 月 12 日</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-12-12.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-12.html</guid>
-      <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
-      <description>OpenAI 用 GPT-6.3 Astra 把编程单任务成本压到 4.40 美元，原生音视频让长视频分析便宜 95%。同一天，Anthropic 把自动 AI 研发风险改成「不确定」，下一代预训练推到 1 月；路透社称 DeepSeek 目标 2500 亿美元估值，2 月初递表。 GPT-6.3 Astra 把编程成本压到十分之一，原生音视频一次读完</description>
     </item>
   </channel>
 </rss>

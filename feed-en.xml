@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · January 1, 2027</title>
+      <link>https://kaixinguor.com/daily-ai/web/2027-01-01-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2027-01-01-en.html</guid>
+      <pubDate>Fri, 01 Jan 2027 01:00:00 GMT</pubDate>
+      <description>Grok 5&#39;s beta puts a 1.8T looped transformer on 220,000 GPUs for 11 days and scores 60 on Artificial Analysis, five points behind Claude Opus 5.6. River-1-Base also opened 2.66T parameters of weights, and China Telecom released the 285B Xing4.1-Flash. Mossdive started operating macOS desktops; Manifold AI and Tuihu disclosed funding. On safety, Dario Amodei made security Anthropic&#39;s 2027 priority, and five U.S. agencies named P-256 and other at-risk algorithms. Grok 5 opens in beta with a 1.8T looped transformer trained on 220,000 GPUs</description>
+    </item>
     <item>
       <title>AI Daily · December 31, 2026</title>
       <link>https://kaixinguor.com/daily-ai/web/2026-12-31-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-13-en.html</guid>
       <pubDate>Sun, 13 Dec 2026 01:00:00 GMT</pubDate>
       <description>OpenAI&#39;s math repository added 12 manuscripts in one batch, covering Schanuel&#39;s conjecture, the abc conjecture and the extended Riemann hypothesis for Dedekind zeta functions. Kimi put its 2.8-trillion-parameter K3.1 Pro through training and inference on a 128-GPU Ascend supernode, and ACE Music showed a whole song generated on an 8GB laptop GPU. On the business side, OpenAI&#39;s enterprise product revenue came in 42% below target, and two-thirds of Texas data-center grid requests still have no customer. OpenAI adds 12 math manuscripts, including Schanuel&#39;s conjecture and abc</description>
-    </item>
-    <item>
-      <title>AI Daily · December 12, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-12-12-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-12-en.html</guid>
-      <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
-      <description>OpenAI&#39;s GPT-6.3 Astra cuts coding cost per task to $4.40 and adds native audio and video, making long-video analysis 95% cheaper. Anthropic moves automated R&amp;D risk to &quot;uncertain&quot; and delays its next pretraining run to January; Reuters reports DeepSeek is aiming at a $250 billion valuation and a February filing. GPT-6.3 Astra cuts coding cost per task to a tenth, with native audio and video</description>
     </item>
   </channel>
 </rss>

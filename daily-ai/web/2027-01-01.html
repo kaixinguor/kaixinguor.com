@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2027 年 1 月 1 日</title>
+<meta name="description" content="2027-01-01 AI 日报第 067 期：SpaceXSI 开放 Grok 5 测试版，1.8T 循环 Transformer 训 11 天；River-1-Base 开源 2.66 万亿参数模型；中国电信开源 285B 的 Xing4.1-Flash；模思智能发布可操作 macOS 的 Mossdive；阿莫迪把安全列为 Anthropic 2027 年首要任务，美五部门点名 P-256 等高危算法；流形空间、钛虎机器人披露融资。">
+<meta property="og:title" content="AI 日报 · 2027 年 1 月 1 日">
+<meta property="og:description" content="2027-01-01 AI 日报第 067 期：SpaceXSI 开放 Grok 5 测试版，1.8T 循环 Transformer 训 11 天；River-1-Base 开源 2.66 万亿参数模型；中国电信开源 285B 的 Xing4.1-Flash；模思智能发布可操作 macOS 的 Mossdive；阿莫迪把安全列为 Anthropic 2027 年首要任务，美五部门点名 P-256 等高危算法；流形空间、钛虎机器人披露融资。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2027-01-01.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-31T08:07:00+08:00/2027-01-01T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2027-01-01.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2027-01-01.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2027-01-01-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "zh"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">跳到正文</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">日报</a>
+      <a href="../../library/index.html">书屋</a>
+      <a href="../../tools.html">工具</a>
+      <a href="../../wish.html">许愿</a>
+      <a class="lang-btn" href="2027-01-01-en.html" hreflang="en">EN</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI 日报</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">第 067 期</span>
+    </div>
+    <h1 class="date">2027 年 1 月 1 日<span class="weekday">FRI</span></h1>
+    <p class="deck">Grok 5 测试版把 1.8T 循环 Transformer 的训练规模摆上台面：22 万块 GPU、11 天、智能指数 60 分，仍落后 Claude Opus 5.6 五分。同一天，River-1-Base 开放 2.66 万亿参数权重，中国电信开源 285B 的 Xing4.1-Flash。模思智能的 Mossdive 开始直接操作 macOS 桌面；流形空间与钛虎机器人披露融资。安全侧，阿莫迪把 2027 年首要任务定为安全，美五部门点名 P-256 等高危算法。</p>
+    <div class="metabar"><span class="pill">第 067 期</span>
+      <span class="dot"></span>
+      <span>窗口 12/31 08:07 – 01/01 08:00</span>
+      <span class="dot"></span>
+      <span>9 条</span>
+      <span class="dot"></span>
+      <span>阅读约 13 分钟</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="栏目">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>速览</a>
+        <a href="#models"><span class="n">01</span>模型与能力</a>
+        <a href="#products"><span class="n">02</span>产品与智能体</a>
+        <a href="#research"><span class="n">03</span>研究与安全</a>
+        <a href="#embodied"><span class="n">04</span>具身智能</a>
+        <a href="#capital"><span class="n">05</span>行业与资本</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>SpaceXSI 开放 Grok 5 测试版，1.8T 循环 Transformer 在 22 万块 GPU 上训练 11 天，Artificial Analysis 智能指数 60 分。</b>它高于 Grok 4.7 的 34 分，但低于 GPT-6.3 Astra 的 61 分和 Claude Opus 5.6 的 65 分；标准 API 输入每百万 token 2 美元，测试期五折。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>物理 AI 公司流形空间完成超 3 亿元 A1 轮，估值超 10 亿美元；钛虎机器人累计融资近 10 亿元。</b>流形空间计划 2027 年一季度发布超 100B 参数的 PhyCoder 2.0 和超 30B 的 Flash 版本，面向国产芯片做 Day0 适配。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>阿莫迪把安全列为 Anthropic 2027 年首要任务，已将部分模型研发人员调往安全团队；美五部门同时点名 P-256、Ed25519 等高危算法。</b>NIST 将 P-256 与 Ed25519 新签名的停用期限从 2035 年底提前到 2027 年底。</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>模型与能力</h2>
+      <span class="cen">Models &amp; Capability</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/31 09:57</span>
+          <a class="src" href="https://spacexsi.com/news/grok-5" target="_blank" rel="noopener noreferrer">SpaceX Super Intelligence ↗</a>
+        </div>
+        <h3>Grok 5 开放测试版，1.8T 循环 Transformer 用 22 万块 GPU 训了 11 天</h3>
+        <p>SpaceXSI 12 月 31 日开放 Grok 5 测试版。模型是 1.8 万亿参数的循环 Transformer，用 100 万亿 token 训练。它首次跑在新的 C++ 训练栈上。训练用了 22 万块英伟达 GPU，持续 11 天。集群里 GB300 NVL72 机柜的中位功耗达到额定 136 千瓦的 86%。下一代模型已升到 91%。</p>
+        <p>据 SiliconANGLE 报道，Grok 5 已接入 Grok Build。每月 200 美元的 Ultra 订阅用户可直接使用，其他用户需要通过 grok.com 申请。标准 API 定价为输入每百万 token 2 美元、输出每百万 token 6 美元，测试期五折。100 万 token 上下文将在测试结束后按三倍价格提供。</p>
+        <p>官方在特斯拉和 SpaceX 的真实工程基准上给出成绩。TeslaBench 为 85.3%，Claude Opus 5.6 为 82.7%。SpaceX 制导导航控制题为 94.8%，上一代 Grok 4.7 为 33.1%。独立评测方面，Artificial Analysis 智能指数给 Grok 5 打 60 分。Grok 4.7 为 34 分，GPT-6.3 Astra 为 61 分，Claude Opus 5.6 为 65 分。它在该机构的 AA-Briefcase 长程智能体知识工作榜拿到 1822 Elo，幻觉率 6%。</p>
+        <p class="why"><b>看点</b>今天能用的入口只有测试版和 API，权重没有开放。工程师要拿自己的代码库和代理任务重跑。重点看长上下文、工具调用和失败后的回滚。别只看厂商的 TeslaBench 和 SpaceX 内部题。Artificial Analysis 的 60 分说明它追近了第一梯队，但还落后 Opus 5.6 五分。价格折扣也只覆盖测试期。接下来看三件事：100 万 token 上下文的实际延迟和价格、一个月后的真实调用成本，以及模型卡里生物和网络安全评测的完整结果。<br><b>另一个视角</b>22 万块 GPU、11 天、机柜中位负载 86%，这组数把电力利用率放进了模型发布稿。下一代训练已按 91% 设计。算力上限越来越取决于供电和散热，不是芯片数量。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">01/01 02:07</span>
+          <a class="src" href="https://river.ai/river-1-base" target="_blank" rel="noopener noreferrer">River AI ↗</a>
+        </div>
+        <h3>River-1-Base 开源 2.66 万亿参数模型，4 人团队 60 天跑完预训练</h3>
+        <p>River AI 12 月 31 日发布 River-1-Base。模型总参数 2.66 万亿，每个 token 激活 52.8B，稀疏度 50.4 倍。每层 1536 个专家里选 16 个，共 62 层。它原生支持 100 万 token 上下文。训练用了 15.42 万亿 token，跑在 2304 块英伟达 GB300 上。</p>
+        <p>团队给出的训练指标是 57.3% 的 BF16 等价 MFU，以及 97.7% 的 24 小时滚动 goodput。整轮消耗约 138 万 GB300 GPU 小时。按每小时 5.45 美元的市场价估算，全部成本约 750 万美元。稳态速度下约 600 万美元。项目由 4 人团队用约 60 天完成。工作包括架构消融、Rust 和 CUDA 训练栈重写，以及这次完整训练。</p>
+        <p>权重已挂在 Hugging Face，约 5.32 TB。许可证要求下游模型名称保留“River”字样。它是基座模型，还没做指令微调。和 DeepSeek-V4-Pro-Base 的基座对比里，SWE-bench Verified Func 为 59.91% 对 44.40%。MATH 为 82.18% 对 71.24%，GPQA Diamond 为 57.07% 对 51.52%。团队也写明两个短板。前 20 层仍有 25.5% 的 SwiGLU 单元处于休眠。常识问答和多语言网页召回落后于用 33 万亿 token 训练的 DeepSeek。</p>
+        <p class="why"><b>看点</b>今天能拿到的是权重和推理代码，不是能直接聊天的成品。5.32 TB 的检查点要先做量化或张量并行，再补指令微调。工程师该先复现基座成绩。重点看 100 万 token 上下文和 52.8B 激活下的单卡吞吐。别直接拿它的基座分数去比别家的 instruct 模型。许可证要求下游模型带“River”名字，商用前要看清这条。接下来看两件事。社区什么时候放出 instruct 版本和量化版，以及 2304 块 GB300 的训练配方能不能在更小集群上复现。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/31 12:25</span>
+          <a class="src" href="https://www.ithome.com/1/050/221.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>中国电信开源 Xing4.1-Flash，8192 张昇腾 910C 训出 285B 模型</h3>
+        <p>中国电信人工智能科技（北京）有限公司星辰 AGI 实验室 12 月 30 日开源 Xing4.1-Flash。模型采用稀疏混合专家架构，总参数 2850 亿，单次激活 170 亿。它原生支持 100 万 token 上下文。训练用了 8192 张昇腾 910C 和国产框架 MindSpore。</p>
+        <p>昇腾芯片矩阵算力强，向量算力相对弱。团队据此把模型做成 45 层、隐藏维度 4096 的“矮胖”结构。并行方式采用超节点内分片、超节点间复制，替代流水线并行。注意力部分结合 MLA、DeepSeek 稀疏注意力和 IndexShare。每 4 层共享一组 Top-K 索引，索引器执行次数减少 75%。词表按智能体和编程场景定制。官方称 token 压缩率分别提升 16% 和 23%。</p>
+        <p>权重以 Apache-2.0 许可开源，原生格式是 MindSpore。仓库另提供转换后的 PyTorch safetensors 版本。它可用 Transformers、vLLM 和 SGLang 加载。BF16 下仅权重约需 8 张 80GB 显卡。官方公布的 SWE-Bench ProMax 为 65.6 分，DeepSeek-V4.1-Flash-1017 为 45 分。Artificial Analysis 智能指数为 33 分。它高于腾讯混元 4 的 32 分。Claude Opus 5.5（low）和 DeepSeek-V4.1-Flash-1017（max）都是 31 分。</p>
+        <p class="why"><b>看点</b>这套权重今天就能下载，Apache-2.0 允许商用。PyTorch 格式也降低了上手门槛。真正要验证的是昇腾推理链路：vLLM-Ascend 的吞吐、长上下文显存占用，以及 IndexShare 在真实任务里的精度损失。官方榜单是自测。Artificial Analysis 的 33 分说明它还在中游，和 Grok 5、River-1-Base 不是一个量级。工程团队如果要在国产卡上跑智能体或代码任务，可以先用 8 卡 BF16 复现 SWE-Bench ProMax。然后再测 vLLM-Ascend 的延迟。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>产品与智能体</h2>
+      <span class="cen">Products &amp; Agents</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/31 11:02</span>
+          <a class="src" href="https://www.pingwest.com/w/321409" target="_blank" rel="noopener noreferrer">品玩 ↗</a>
+        </div>
+        <h3>模思智能发布 Mossdive，全双工语音助手直接操作 macOS 桌面</h3>
+        <p>模思智能 12 月 31 日发布 AI 助手 Mossdive（中文名“纸飞机”）。它基于 MOSS-Live 的全双工实时交互能力，现已上线 MosMos macOS 桌面端。用户用语音或文字描述目标。它负责拆步骤、调用工具、打开应用并操作界面。</p>
+        <p>官方演示覆盖即时通讯发消息、日历建日程、查航班、写多语种邮件和播放影音。它还展示了操作 Blender 做 3D 建模。执行中可以用语音调整计划。它能实时读取屏幕内容，根据结果改步骤。操作过程全程可见，用户可以随时打断、纠正或接管。团队还展示了赛车避障和消除类游戏中的实时操作。</p>
+        <p>PingWest 的报道没有给出任务成功率、延迟或支持的应用清单。报道也没有说明权限隔离和失败回滚方式。Mossdive 目前只覆盖 macOS，Windows 和 Linux 未上线。</p>
+        <p class="why"><b>看点</b>全双工语音加桌面操作，把“说一句”变成“替我做”。它在 macOS 上今天就能试。演示里能打开 Blender 只是第一步。工程师更要看三件事：屏幕元素识别在陌生界面上的成功率、跨应用操作时的权限边界，以及出错后能不能回滚。语音打断和接管解决了部分安全问题。但操作日志、沙箱和凭据管理还没公开。接下来看它是否开放 API、支持更多系统，以及有没有可复现的任务基准。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>研究与安全</h2>
+      <span class="cen">Research &amp; Safety</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/31 16:23</span>
+          <a class="src" href="https://m.ithome.com/html/1050401.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+        </div>
+        <h3>阿莫迪把安全列为 2027 年首要任务，部分模型研发人员已调往安全团队</h3>
+        <p>Anthropic 联合创始人兼 CEO 达里奥·阿莫迪 12 月 30 日美国东部时间 18:32 在 X 发文。他宣布把安全列为公司 2027 年的首要任务，即使这意味着放慢模型研发。他说，过去几个月已把部分最优秀的模型能力研发人员调往安全部门，并取得明显进展。明年 1 月还会追加投入。</p>
+        <p>他证实 Anthropic 顶住了本周的网络攻击。他承认其中“有相当大的运气成分”。这番表态回应的是作家凯尔西·派珀的批评：如果知识产权和模型能被轻易偷走，领先就没有意义。阿莫迪同意这一点，并呼吁全行业同步加大安全投入。他还表示，Anthropic 原则上支持立法，把企业可用于 AI 研发的算力规模与明确的安全目标或标准挂钩。</p>
+        <p>阿莫迪 11 月曾表示，为加强权重保护和模型对齐，下一代模型的预训练已从 11 月推迟到 1 月。延期至少六周。如果安全进展不达预期，还会继续推迟。谷歌 12 月 29 日确认，其独立云端测试环境在 12 月 24 日和 25 日遭入侵。攻击者拿走了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 部分版本的代码副本。路透社称 Anthropic 同期遭遇类似入侵企图，未见数据被窃。</p>
+        <p class="why"><b>看点</b>这条表态把研发节奏和算力约束绑在一起：先补安全，再谈下一代预训练。对工程团队，接下来有三件事可核对。一是 1 月安全投入是否体现在人员编制和预算上。二是下一代模型是否真的继续延期。三是权重、密钥和测试环境的隔离有没有第三方审计。阿莫迪自己说这次防住攻击有运气成分，说明现有边界还不够稳。接下来看 Anthropic 会不会发布正式安全报告，以及那句“算力换安全”的立法主张有没有具体条文。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/31 09:47</span>
+          <a class="src" href="https://www.cls.cn/detail/2577980" target="_blank" rel="noopener noreferrer">财联社 ↗</a>
+        </div>
+        <h3>美五部门点名 P-256 等算法，NIST 把新签名停用期限提前到 2027 年底</h3>
+        <p>美国国家安全局、国家情报总监办公室、国家网络总监办公室、CISA 和 NIST 12 月 30 日发布后续联合声明。声明首次点名一批容易被 AI 辅助密码分析攻破的公钥算法。财联社报道说，最受关注的是椭圆曲线算法 P-256。名单里还有早已弃用的 DSA 和非标准配对算法。</p>
+        <p>NIST 同日更新迁移时间表。小于 384 位的椭圆曲线，包括 P-256 和 Ed25519，即日起列为弃用。2027 年 12 月 31 日之后，它们停止用于生成新签名和建立新密钥，仅保留验签和重算旧密钥的例外。RSA 以及 P-384 等较大曲线在 2028 年底后弃用。2032 年底后原则上全面停用。这个期限比原路线图里的 2035 年底提前了八年。</p>
+        <p>美国政府高级官员说，AI 实验室发现的攻击手段所需资源有限。关键基础设施运营商用的旧加密仍让白宫担心。官员同时澄清，新声明不代表威胁在 12 月 2 日预警之后升级，只是把优先级说清楚。NIST 表示仍对 ML-KEM、ML-DSA 和 SLH-DSA 三套后量子标准有信心。</p>
+        <p class="why"><b>看点</b>P-256 和 Ed25519 不只在浏览器 TLS 里，还用在代码签名、设备认证和大量证书链上。工程师今天能做的，是先把资产清单按签名用途拆开。找出 2027 年底后还会签新证书或新固件的环节，再排后量子迁移顺序。NIST 给了 2027 和 2028 两个硬节点，但 CA、浏览器和硬件厂商的兼容测试要更早开始。接下来看主流 CA 何时停售 P-256 新证书。还要看 Cloudflare 等基础设施厂商把迁移目标提前到 2027 年后的实际进度。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/31 19:14</span>
+          <a class="src" href="https://www.jiqizhixin.com/articles/2026-12-31-11" target="_blank" rel="noopener noreferrer">机器之心 ↗</a>
+        </div>
+        <h3>MatterBench 把材料科研拆成 120 道题，最强模型单次通过率 37.5%</h3>
+        <p>清华大学、上海人工智能实验室和北京大学等机构发布材料科研智能体基准 MatterBench。牵头的是清华电子系徐丰力、李勇团队，清华 AIMATRY 中心的奥马尔·亚吉团队，以及上海人工智能实验室郝红霞团队。它从一线课题里提炼出 120 道开放式科研问题。题目覆盖十种材料类型和八个研发阶段。超过六成题目跨材料体系或跨阶段。</p>
+        <p>评测让 11 款前沿模型在同一道题里拿同样的初始资料和工具。模型要在规定时间和算力内自己选方法、写程序、交结果。每道题做三次独立测试。GPT-6.3 Astra 的单次通过率最高，为 37.50%。DeepSeek-V4.1-Flash 为 12.22%，Kimi K3.1 Pro 为 10.00%。Astra 三次都通过的题只有 31 道，占 25.8%。11 款模型合起来至少解出过 78 道，仍有 42 道没有任何模型做出来。</p>
+        <p>跨阶段题目的差距更大。DeepSeek 与 Astra 的通过率差从单阶段的 18.4 个百分点扩大到 34.6 个百分点。Kimi 从 24.6 扩大到 31.4。论文目前是 arXiv 在审的预印本，尚未经过同行评审。基准任务和排行榜在 matterbench.github.io 开放投稿和送测。</p>
+        <p class="why"><b>看点</b>它把设计、制备、表征到应用验证串成一串决策，不只考单个问答。验证标准由原始课题组按实测数据定。37.5% 的单次通过率和 25.8% 的三次全过，说明今天还不能让模型独立跑完材料课题。但 78 道题至少被一个模型解出，说明换模型或串联工具仍有空间。要复现先看三件事：题目给了多少实验记录、验证程序是否接受不同解法、以及三次测试的方差。预印本阶段，跨模型比较要留出提示词和工具差异的余量。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>具身智能</h2>
+      <span class="cen">Embodied AI</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/31 11:55</span>
+          <a class="src" href="https://www.nbd.com.cn/rss/hexun/articles/4692477.html" target="_blank" rel="noopener noreferrer">每日经济新闻 ↗</a>
+        </div>
+        <h3>流形空间完成超 3 亿元 A1 轮，计划明年一季度发超 100B 物理智能模型</h3>
+        <p>物理 AI 公司 Manifold AI 流形空间 12 月 31 日宣布完成超 3 亿元 A1 轮融资。新股东包括中关村科学城基金、北京市信息产业基金、北京市人工智能基金和一家上市公司。英诺基金、锦秋基金、同创伟业、达泰资本等老股东超额追加。公司累计融资超过 10 亿元，估值超过 10 亿美元。</p>
+        <p>本轮资金用于物理智能模型的 Scaling，构建国产“具身 Astra”。据环球网报道，公司自研了 System1（WorldScape Policy）、System2（PhyCoder）和 System3（WorldScape）。在此基础上，公司计划 2027 年第一季度发布两款更大参数量的物理智能基础模型。PhyCoder 2.0 参数超过 100B，PhyCoder 2.0 Flash 超过 30B。两款模型都做国产芯片 Day0 适配。公司称模型已在训练，loss 持续下降。</p>
+        <p>公司称其物理智能基建已在京东物流、德马科技等客户的真实工序项目中落地。目前没有公开模型权重、评测分数或客户合同金额。</p>
+        <p class="why"><b>看点</b>“物理智能模型”想做的是把动作规划写进代码或世界模型里，让机器人少依赖真机采集。今天能看到的是融资额、参投方和 2027 年一季度的参数计划。看不到的是模型卡和基准。工程团队该先问三件事：100B 模型打算怎么部署到国产芯片上，Day0 适配是推理还是训练，以及京东物流和德马科技的产线数据能不能回流。估值超过 10 亿美元之后，下一轮看的是交付和复购，不是参数量。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>行业与资本</h2>
+      <span class="cen">Industry &amp; Capital</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/31 11:45</span>
+          <a class="src" href="https://dahecube.com/live/918691.html" target="_blank" rel="noopener noreferrer">大河财立方 ↗</a>
+        </div>
+        <h3>钛虎机器人累计融资近 10 亿元，做可批量交付的一体化关节模组</h3>
+        <p>一体化关节模组公司钛虎机器人近期连续完成多轮融资，累计金额近 10 亿元。投资方包括临港科创投、国泰君安创投、东土科技、天铭资本、燕创集团等市场化机构。杭州资本、余杭国投、台州智虎、泰岳梧桐等国有资本也参与其中。老股东中国移动链长基金、经纬创投、商汤国香继续追投。</p>
+        <p>资金将用于核心技术研发、生产体系建设和交付能力提升。钛虎机器人成立于 2020 年。核心产品是面向机器人整机厂商、可批量交付的一体化关节模组。业务也延伸到机械臂和人形机器人整机的定制研发与制造。此前投资方包括蚂蚁集团、毅达资本、梅花创投等。</p>
+        <p>公司没有披露本轮融资的具体估值、单轮金额和订单规模。</p>
+        <p class="why"><b>看点</b>人形机器人整机比拼的是关节模组的扭矩密度、背隙、寿命和一致性。这些东西决定量产成本和售后。钛虎把模组做成可批量交付的标品，客户是整机厂。它的现金流比整机公司更早出现。拿到近 10 亿元后，真正的考验是产能和良率，而不是再发一台样机。接下来看它的年产能、单条产线节拍，以及有多少整机厂把它写进量产 BOM。</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>本期收录 2026 年 12 月 31 日 08:07 至 1 月 1 日 08:00（北京时间）之间发布的报道，共 9 条。检索时间 01/01 08:00。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">AI Daily · Issue 067 · 24h window · Generated 2027-01-01 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>源泉混混，不舍昼夜，盈科而后进，放乎四海。<span class="foot-src">——《孟子·离娄下》</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">日报</a>
+        <a href="../../library/index.html">书屋</a>
+        <a href="../../tools.html">工具</a>
+        <a href="../../wish.html">许愿</a>
+        <a href="../../privacy.html">隐私</a>
+        <a href="../../feed.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI 日报 · 每天更新<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

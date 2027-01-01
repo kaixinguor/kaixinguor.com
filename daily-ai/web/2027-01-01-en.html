@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · January 1, 2027</title>
+<meta name="description" content="AI Daily Issue 067, January 1, 2027: SpaceXSI opens the Grok 5 beta, a 1.8T looped transformer trained in 11 days; River-1-Base releases 2.66T open weights; China Telecom open-sources the 285B Xing4.1-Flash; MOSI Intelligence launches Mossdive for macOS; Dario Amodei makes security Anthropic&#39;s 2027 priority as five U.S. agencies name P-256 and other at-risk algorithms; Manifold AI and Tuihu Robotics disclose funding.">
+<meta property="og:title" content="AI Daily · January 1, 2027">
+<meta property="og:description" content="AI Daily Issue 067, January 1, 2027: SpaceXSI opens the Grok 5 beta, a 1.8T looped transformer trained in 11 days; River-1-Base releases 2.66T open weights; China Telecom open-sources the 285B Xing4.1-Flash; MOSI Intelligence launches Mossdive for macOS; Dario Amodei makes security Anthropic&#39;s 2027 priority as five U.S. agencies name P-256 and other at-risk algorithms; Manifold AI and Tuihu Robotics disclose funding.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2027-01-01-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2026-12-31T08:07:00+08:00/2027-01-01T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2027-01-01-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2027-01-01.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2027-01-01-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">Daily</a>
+      <a href="../../library/index.html">Library</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2027-01-01.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 067</span>
+    </div>
+    <h1 class="date">January 1, 2027<span class="weekday">FRI</span></h1>
+    <p class="deck">Grok 5's beta puts a 1.8T looped transformer on 220,000 GPUs for 11 days and scores 60 on Artificial Analysis, five points behind Claude Opus 5.6. River-1-Base also opened 2.66T parameters of weights, and China Telecom released the 285B Xing4.1-Flash. Mossdive started operating macOS desktops; Manifold AI and Tuihu disclosed funding. On safety, Dario Amodei made security Anthropic's 2027 priority, and five U.S. agencies named P-256 and other at-risk algorithms.</p>
+    <div class="metabar"><span class="pill">Issue 067</span>
+      <span class="dot"></span>
+      <span>Window Dec 31, 08:07 – Jan 1, 08:00</span>
+      <span class="dot"></span>
+      <span>9 stories</span>
+      <span class="dot"></span>
+      <span>13 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#models"><span class="n">01</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">02</span>Products &amp; Agents</a>
+        <a href="#research"><span class="n">03</span>Research &amp; Safety</a>
+        <a href="#embodied"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p><b>SpaceXSI opened the Grok 5 beta, a 1.8T-parameter looped transformer trained on 220,000 GPUs for 11 days; Artificial Analysis scores it 60.</b> That is above Grok 4.7 at 34 but below GPT-6.3 Astra at 61 and Claude Opus 5.6 at 65. Standard API pricing is $2 per million input tokens and $6 per million output tokens, halved during the beta.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p><b>Physical-AI company Manifold AI raised more than RMB 300 million in an A1 round at a valuation above $1 billion, while Tuihu Robotics has raised nearly RMB 1 billion in total.</b> Manifold plans to ship PhyCoder 2.0 above 100B parameters and a 30B-plus Flash version in Q1 2027, with day-one support for Chinese chips.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p><b>Dario Amodei made security Anthropic's top priority for 2027 and moved some model-capability researchers to the safety team; five U.S. agencies named P-256, Ed25519 and other at-risk algorithms.</b> NIST moved the deadline for new P-256 and Ed25519 signatures from the end of 2035 to the end of 2027.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/31 09:57</span>
+          <a class="src" href="https://spacexsi.com/news/grok-5" target="_blank" rel="noopener noreferrer">SpaceX Super Intelligence ↗</a>
+        </div>
+        <h3>Grok 5 opens in beta with a 1.8T looped transformer trained on 220,000 GPUs</h3>
+        <p>SpaceXSI opened the Grok 5 beta on December 31. The model is a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens, the first run on the company's new C++ training stack. Training took 11 days on 220,000 Nvidia GPUs. The median GB300 NVL72 rack ran at 86% of its rated 136 kilowatts, and the next model is already at 91%.</p>
+        <p>SiliconANGLE reported that Grok 5 is available in Grok Build, with $200-a-month Ultra subscribers already holding access while other users apply through grok.com. Standard API pricing is $2 per million input tokens and $6 per million output tokens, halved during the beta; 1M-token context will cost three times the standard rate after the beta.</p>
+        <p>On SpaceXSI's own tests drawn from Tesla and SpaceX engineering work, Grok 5 scores 85.3% on TeslaBench against 82.7% for Claude Opus 5.6, and 94.8% on guidance, navigation and control problems against 33.1% for Grok 4.7. On Artificial Analysis, the Intelligence Index gives Grok 5 a 60, versus 34 for Grok 4.7, 61 for GPT-6.3 Astra and 65 for Claude Opus 5.6. It tops AA-Briefcase at 1,822 Elo with a 6% hallucination rate.</p>
+        <p class="why"><b>Why it matters</b>Today the only access is a beta and an API; the weights are closed. Engineers should rerun their own coding and agent tasks, watching long context, tool calls and rollback after failure, not only the vendor's TeslaBench and SpaceX internal tests. A score of 60 closes the gap to the front but still trails Opus 5.6 by five points, and the 50% discount lasts only for the beta. Watch three things: latency and price at 1M tokens, real call costs after a month, and the full biological and cybersecurity results promised in the model card.<br><b>Another view</b> 220,000 GPUs, 11 days and 86% rack utilization put power efficiency into a model launch. The next run is designed for 91%, so the ceiling is increasingly set by power delivery and cooling, not chip count.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">01/01 02:07</span>
+          <a class="src" href="https://river.ai/river-1-base" target="_blank" rel="noopener noreferrer">River AI ↗</a>
+        </div>
+        <h3>River-1-Base opens 2.66T-parameter weights built by four people in 60 days</h3>
+        <p>River AI released River-1-Base on December 31. The model has 2.66 trillion total parameters and activates 52.8B per token, a 50.4x sparsity, with 16 of 1,536 experts active in each of 62 layers and a native 1M-token context. It was trained on 15.42 trillion tokens across 2,304 Nvidia GB300 GPUs.</p>
+        <p>River reports 57.3% BF16-equivalent MFU and 97.7% rolling 24-hour goodput, consuming about 1.38 million GB300 GPU hours. At an example market rate of $5.45 an hour, the full run cost about $7.5 million, or $6 million at steady-state speed. A four-person team built the project in roughly 60 days, including architecture ablations, a Rust and CUDA training stack written from scratch, and the full run.</p>
+        <p>The weights are on Hugging Face at about 5.32 TB under an open model license that requires downstream models to carry “River” in their names. This is a base model with no instruction tuning yet. Against DeepSeek-V4-Pro-Base, River reports 59.91% versus 44.40% on SWE-bench Verified Func, 82.18% versus 71.24% on MATH and 57.07% versus 51.52% on GPQA Diamond. River also lists two weaknesses: 25.5% of SwiGLU units in the first 20 layers remain dormant, and closed-book trivia and multilingual web recall trail the 33T-token DeepSeek model.</p>
+        <p class="why"><b>Why it matters</b>What you can download today is weights and inference code, not a finished chat model. A 5.32 TB checkpoint needs quantization or tensor parallelism before it runs, and it still needs instruction tuning. Reproduce the base scores first, with attention to throughput at 52.8B active parameters and the 1M-token context, instead of comparing a base model with someone else's instruct model. The license's naming requirement matters for commercial users. Next, watch for instruct and quantized variants and whether the 2,304-GPU recipe transfers to smaller clusters.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/31 12:25</span>
+          <a class="src" href="https://www.ithome.com/1/050/221.htm" target="_blank" rel="noopener noreferrer">ITHome ↗</a>
+        </div>
+        <h3>China Telecom open-sources Xing4.1-Flash, a 285B model trained on 8,192 Ascend chips</h3>
+        <p>The Xingchen AGI lab at China Telecom AI Technology (Beijing) open-sourced Xing4.1-Flash on December 30. The sparse mixture-of-experts model has 285 billion total parameters and activates 17 billion per token, with a native 1M-token context. It was trained on 8,192 Ascend 910C chips with the domestic MindSpore framework.</p>
+        <p>To fit Ascend's strong matrix throughput and weaker vector throughput, the team built a short, wide model with 45 layers and a hidden size of 4,096. It replaced pipeline parallelism with replication across supernodes and sharding inside each supernode. Attention combines MLA, DeepSeek sparse attention and IndexShare, which shares one set of top-K indices across every four layers and cuts indexer executions by 75%. A vocabulary tuned for agents and coding raises token compression by 16% and 23% respectively, according to the company.</p>
+        <p>The weights use Apache-2.0. The native format is MindSpore, and the repository also provides converted PyTorch safetensors that load in Transformers, vLLM and SGLang; BF16 weights need about eight 80GB GPUs. In company-reported results, SWE-Bench ProMax scores 65.6 against 45 for DeepSeek-V4.1-Flash-1017. Artificial Analysis gives Xing4.1-Flash a 33, above Tencent Hunyuan 4 at 32 and Claude Opus 5.5 (low) and DeepSeek-V4.1-Flash-1017 (max) at 31.</p>
+        <p class="why"><b>Why it matters</b>The weights are downloadable today under a permissive license, and PyTorch support lowers the entry barrier. What needs testing is the Ascend inference path: vLLM-Ascend throughput, memory use at long context, and whether IndexShare costs accuracy on real tasks. The vendor benchmarks are self-reported, and an Artificial Analysis score of 33 keeps it in the middle of the pack, not in Grok 5 or River-1-Base territory. Teams running agents or coding tasks on domestic chips can reproduce SWE-Bench ProMax on eight BF16 cards, then measure vLLM-Ascend latency.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/31 11:02</span>
+          <a class="src" href="https://www.pingwest.com/w/321409" target="_blank" rel="noopener noreferrer">PingWest ↗</a>
+        </div>
+        <h3>MOSI Intelligence launches Mossdive, a full-duplex voice agent that operates macOS</h3>
+        <p>MOSI Intelligence released Mossdive (Chinese name “Paper Plane”) on December 31. The assistant is built on MOSS-Live full-duplex real-time interaction and now runs as a macOS desktop app called MosMos. A user describes a goal by voice or text, and Mossdive plans the steps, calls tools, opens apps and operates the interface.</p>
+        <p>Company demos cover sending messages, creating calendar events, checking flights, writing multilingual email, playing media and modeling in Blender. The agent reads the screen in real time, revises its plan and keeps the process visible, so the user can interrupt, correct or take over. The team also showed it playing racing and match-3 games.</p>
+        <p>PingWest's report gives no task success rate, latency or list of supported apps, and does not describe permission isolation or rollback. Mossdive is macOS-only for now; Windows and Linux are not available.</p>
+        <p class="why"><b>Why it matters</b>Full-duplex voice plus desktop control turns “say it” into “do it,” and it is testable on macOS today. The question is not whether the demo can open Blender, but three things: how reliably screen grounding works on unfamiliar interfaces, where permissions end during cross-app work, and whether a failed step can be rolled back. Voice interruption and takeover address part of the safety problem, but operation logs, sandboxes and credential handling are not public. Next, watch for an API, more operating systems and a reproducible task benchmark.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/31 16:23</span>
+          <a class="src" href="https://m.ithome.com/html/1050401.htm" target="_blank" rel="noopener noreferrer">ITHome ↗</a>
+        </div>
+        <h3>Dario Amodei makes security Anthropic's top 2027 priority and moves researchers to safety</h3>
+        <p>Anthropic co-founder and CEO Dario Amodei said on X on December 30 at 18:32 Eastern time that security will be the company's top priority in 2027, even if that slows model development. He said Anthropic has moved some of its strongest model-capability researchers to the safety team over recent months and made clear progress, with more investment planned in January.</p>
+        <p>Amodei confirmed that Anthropic stopped a cyberattack this week, but said there was “considerable luck” involved. His post answered criticism from author Kelsey Piper that a lead means little if intellectual property and models can be stolen. Amodei agreed and called on the industry to raise security spending together. He also said Anthropic supports, in principle, legislation that would tie the amount of compute a company uses for AI research to clear safety targets or standards.</p>
+        <p>In November, Amodei said next-generation pretraining had been delayed from November to January, at least six weeks, to strengthen weight protection and alignment, and could slip further if safety work fell short. On December 29, Google confirmed that attackers entered an isolated cloud test environment on December 24 and 25 and took code copies of parts of Gemini 4 Hydrogen and Gemini 4 Carbon. Reuters reported similar intrusion attempts at Anthropic in the same period, with no sign of data theft.</p>
+        <p class="why"><b>Why it matters</b>The statement ties development pace to compute and security: fix safety first, then talk about the next pretraining run. For engineering teams, the checkable items are three: whether January spending shows up in headcount and budget, whether the next model actually slips, and whether an outside audit covers weights, keys and test-environment isolation. Amodei's own mention of luck suggests the current boundary is not yet reliable. Watch for a formal security report and for concrete text behind the idea of trading compute for safety.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/31 09:47</span>
+          <a class="src" href="https://www.cls.cn/detail/2577980" target="_blank" rel="noopener noreferrer">Cailianshe ↗</a>
+        </div>
+        <h3>Five U.S. agencies name P-256 and other at-risk algorithms as NIST pulls signature deadline to 2027</h3>
+        <p>Five U.S. agencies, including the National Security Agency, CISA and NIST, issued a follow-up joint statement on December 30 that for the first time named public-key algorithms exposed to AI-assisted cryptanalysis. Cailianshe reported that the most consequential is the elliptic-curve algorithm P-256, along with the long-deprecated DSA and some non-standard pairing-based schemes.</p>
+        <p>NIST updated its transition schedule the same day. Elliptic curves smaller than 384 bits, including P-256 and Ed25519, are deprecated now. After December 31, 2027, they are disallowed for generating new signatures and establishing new keys, with exceptions for signature verification and recomputing keys for data already protected. RSA and larger curves such as P-384 become deprecated after the end of 2028 and are generally disallowed after the end of 2032. That moves some signature deadlines from the end of 2035 to the end of 2027, eight years earlier.</p>
+        <p>A senior U.S. official said the attacks found by frontier AI labs require limited resources and that legacy encryption in critical infrastructure remains a concern. Officials also said the new statement did not mean the threat had escalated since a December 2 warning; it was meant to set priorities. NIST said it remains confident in the ML-KEM, ML-DSA and SLH-DSA post-quantum standards.</p>
+        <p class="why"><b>Why it matters</b>P-256 and Ed25519 are not only in browser TLS; they also sit in code signing, device authentication and many certificate chains. The practical work today is to split the asset inventory by signing use, find anything that will still issue new certificates or firmware signatures after 2027, and sequence the migration to post-quantum algorithms. NIST gives hard dates for 2027 and 2028, but compatibility testing by CAs, browsers and hardware vendors has to start earlier. Watch when major CAs stop issuing new P-256 certificates and whether infrastructure providers that moved their targets to 2027 publish real progress.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/31 19:14</span>
+          <a class="src" href="https://www.jiqizhixin.com/articles/2026-12-31-11" target="_blank" rel="noopener noreferrer">Jiqizhixin ↗</a>
+        </div>
+        <h3>MatterBench turns materials research into 120 open tasks; the best model passes 37.5%</h3>
+        <p>Teams from Tsinghua University's electronic engineering department, the Tsinghua AIMATRY center led by Omar Yaghi, Shanghai AI Laboratory and Peking University released MatterBench, a benchmark for AI agents in materials research. It draws 120 open-ended research questions from active labs, covering ten material types and eight research stages, with more than 60% of tasks spanning multiple materials or stages.</p>
+        <p>Eleven frontier models get the same starting data and tools for each question and must choose methods, write code and submit results within fixed time and compute limits. Each task runs three independent trials. GPT-6.3 Astra has the highest single-pass rate at 37.50%, followed by DeepSeek-V4.1-Flash at 12.22% and Kimi K3.1 Pro at 10.00%. Astra solves only 31 of the 120 tasks in all three runs, or 25.8%. Across all 11 models, 78 tasks are solved at least once and 42 are never solved.</p>
+        <p>The gap widens on multi-stage tasks: DeepSeek trails Astra by 18.4 percentage points on single-stage questions and 34.6 points on cross-stage questions, while Kimi goes from 24.6 to 31.4 points. The paper is an arXiv preprint still under review, and the benchmark at matterbench.github.io accepts new tasks and model submissions.</p>
+        <p class="why"><b>Why it matters</b>The benchmark tests a chain of decisions from design and synthesis to characterization and validation, with pass criteria set by the original lab against held-out measurements. A 37.5% single-pass rate and 25.8% three-for-three rate mean no model can run a materials project unattended today. Yet 78 of 120 tasks fall to at least one model, which leaves room for model switching or tool composition. Before comparing models, check how much lab data each task exposes, whether the verifier accepts alternative valid solutions, and how much scores vary across three runs.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/31 11:55</span>
+          <a class="src" href="https://www.nbd.com.cn/rss/hexun/articles/4692477.html" target="_blank" rel="noopener noreferrer">National Business Daily ↗</a>
+        </div>
+        <h3>Manifold AI raises over RMB 300 million for physical-intelligence models due in early 2027</h3>
+        <p>Physical-AI company Manifold AI said on December 31 that it closed an A1 round of more than RMB 300 million. New investors include the Zhongguancun Science City Fund, Beijing's information-industry fund, Beijing's AI fund and a listed company; existing investors Enno Capital, Jinqiu Capital, Tongchuang Weiye and Datai Capital increased their stakes. Total funding is above RMB 1 billion, and the company's valuation is above $1 billion.</p>
+        <p>The money will scale its physical-intelligence models and build a domestic “embodied Astra.” Huanqiu reported that on top of its System1 (WorldScape Policy), System2 (PhyCoder) and System3 (WorldScape) stack, the company plans two larger physical-intelligence models in Q1 2027: PhyCoder 2.0 above 100B parameters and PhyCoder 2.0 Flash above 30B, both with day-one support for Chinese chips. The models are in training with loss falling steadily, the company says.</p>
+        <p>Manifold says the infrastructure is already deployed in live industrial projects with JD Logistics and Dema Technology. No model weights, benchmark scores or contract values have been published.</p>
+        <p class="why"><b>Why it matters</b>Physical-intelligence models aim to put action planning into code or world models so robots need less real-world data collection. Today the public record has the round, the investors and a Q1 2027 parameter plan, but no model card or benchmark. Engineers should ask how a 100B model will run on Chinese chips, whether day-one support means inference or training, and whether data from JD Logistics and Dema lines can flow back. After a $1 billion valuation, the next test is delivery and repeat orders, not parameter count.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">12/31 11:45</span>
+          <a class="src" href="https://dahecube.com/live/918691.html" target="_blank" rel="noopener noreferrer">Dahe Cube ↗</a>
+        </div>
+        <h3>Tuihu Robotics raises nearly RMB 1 billion for modular robot joints</h3>
+        <p>Integrated-joint maker Tuihu Robotics has closed several rounds in recent months totaling nearly RMB 1 billion. Investors include market funds such as Lingang Venture Capital, Guotai Junan Capital, Dongtu Technology, Tianming Capital and Yanchuang Group, along with state-linked capital including Hangzhou Capital, Yuhang State Investment, Taizhou Zhihu and Taiyue Wutong. Existing shareholders China Mobile Industry Chain Fund, Matrix Partners China and SenseTime Guoxiang added money.</p>
+        <p>The funds will go to core technology, production systems and delivery capacity. Founded in 2020, Tuihu sells integrated joint modules in volume to robot OEMs and also does custom development and manufacturing of robot arms and humanoid robots. Earlier backers include Ant Group, Addor Capital and Plum Ventures.</p>
+        <p>The company did not disclose its valuation, individual round sizes or order book.</p>
+        <p class="why"><b>Why it matters</b>Humanoid robot makers compete on joint torque density, backlash, lifetime and consistency, which set unit cost and after-sales risk. Tuihu sells modules as a standardized product to OEMs, so cash can arrive earlier than for whole-robot companies. With nearly RMB 1 billion raised, the real test is capacity and yield rather than another prototype. Watch annual capacity, cycle time per line and how many robot makers put Tuihu joints into production bills of materials.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between December 31, 08:07 and January 1, 08:00 (Beijing time): 9 stories. Compiled at 01/01 08:00.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 067 · 24h window · Generated 2027-01-01 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">Daily</a>
+        <a href="../../library/index.html">Library</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>
