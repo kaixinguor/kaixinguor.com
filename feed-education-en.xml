@@ -6,7 +6,14 @@
     <description>An education daily: policy, vocational training, classroom technology and the business of learning.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-education-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Education Daily · January 1, 2027</title>
+      <link>https://kaixinguor.com/daily-education/web/2027-01-01-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-education/web/2027-01-01-en.html</guid>
+      <pubDate>Fri, 01 Jan 2027 01:00:00 GMT</pubDate>
+      <description>Guangdong added 53,100 county high school seats this year and has spent RMB 802 million. Fujian proposed degree-granting status for three institutions, including two vocational universities. Beijing issued its first one-year license for civil-service exam tutoring to Fenbi, and Huatu Technology plans a subsidiary for college planning and employment. Jishu AI bought Dongfang Zhongyuan to retrofit AI into existing classrooms; Xiao Dun launched a US$99 AI companion toy. In capital, Chenlin Education extended the exclusivity period on an acquisition framework. Guangdong adds 53,100 county-high-school seats as provincial spending reaches RMB 802 million</description>
+    </item>
     <item>
       <title>Education Daily · December 31, 2026</title>
       <link>https://kaixinguor.com/daily-education/web/2026-12-31-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-education/web/2026-12-13-en.html</guid>
       <pubDate>Sun, 13 Dec 2026 01:00:00 GMT</pubDate>
       <description>Eighteen Chinese departments have put family-education guidance on the public budget, giving parents more fixed places to turn to over the next five years. Yan&#39;an police detained seven students over a dormitory beating. Jingzhou told schools they can close as ice and snow arrive. More than 330 Tibetan vocational students competed at three sites. SUSTech opened a quantum college. A Yongjia education-toy fair drew more than 300 overseas buyers from 18 countries. China puts family-education guidance on the public budget</description>
-    </item>
-    <item>
-      <title>Education Daily · December 12, 2026</title>
-      <link>https://kaixinguor.com/daily-education/web/2026-12-12-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-education/web/2026-12-12-en.html</guid>
-      <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
-      <description>China&#39;s education ministry turned the 2027 agenda into five blocks on December 11, naming high-school places, graduate jobs and the “Study in China” brand. Yunnan published 30 vocational projects for a five-day comment period. Guangdong picked two champions from 1,333 vocational teachers. Heze Vocational College built a course around AI short dramas, with one student film at 281,000 views. Peking University High School put four teacher-built tools on stage. Gaotu disclosed a data breach. China&#39;s education ministry turns the 2027 agenda into five blocks</description>
     </item>
   </channel>
 </rss>
