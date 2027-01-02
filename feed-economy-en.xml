@@ -6,7 +6,14 @@
     <description>An economy daily: central banks, growth and the companies that book the profit.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-economy-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 01 Jan 2027 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Economic Daily · January 2, 2027</title>
+      <link>https://kaixinguor.com/daily-economy/web/2027-01-02-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2027-01-02-en.html</guid>
+      <pubDate>Sat, 02 Jan 2027 01:00:00 GMT</pubDate>
+      <description>The US raised tariffs on Canadian passenger vehicles and core auto parts from 25% to 35%, counting only non-US content for qualifying goods. The EU banned imports of Russian LNG at the start of the heating season. US and Israeli strikes on Iran lifted Brent 5% to USD 94.5 a barrel in off-hours trading. China&#39;s top 100 developers posted 2026 sales of RMB 3.0754 trillion, down 13.3%. Phone makers cut prices by up to RMB 1,000 on the first day without the national subsidy. China&#39;s 2026 box office reached RMB 34.11 billion, and a Guangzhou court declared Evergrande Real Estate bankrupt. US raises tariffs on Canadian vehicles and core auto parts to 35%</description>
+    </item>
     <item>
       <title>Economic Daily · January 1, 2027</title>
       <link>https://kaixinguor.com/daily-economy/web/2027-01-01-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-14-en.html</guid>
       <pubDate>Mon, 14 Dec 2026 01:00:00 GMT</pubDate>
       <description>Japan’s big manufacturers are the most confident since 1991, and the Bank of Japan may raise rates to 1.5% on Friday. China’s phone shipments fell 30.7% in November, while broad-based ETFs drew nearly RMB 900 billion. A 2027 project list and a CSRC probe fill out the window. Japan’s big manufacturers are the most confident since 1991, setting up a BOJ hike</description>
-    </item>
-    <item>
-      <title>Economic Daily · December 13, 2026</title>
-      <link>https://kaixinguor.com/daily-economy/web/2026-12-13-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-economy/web/2026-12-13-en.html</guid>
-      <pubDate>Sun, 13 Dec 2026 01:00:00 GMT</pubDate>
-      <description>China keeps the 2027 resident medical-insurance premium at RMB 400; the 2026 fiscal subsidy reached RMB 724; the pooled fund ran a RMB 665.6 billion current surplus in January-November and holds RMB 4.96 trillion in reserves. Huawei’s revenue is expected to top RMB 1 trillion as Ascend shipments pass 1 million, and Hudong-Zhonghua’s order book approaches RMB 200 billion with work booked to 2030. The U.S. Senate passed a stopgap funding bill 82-14, and rail shipments of Xinjiang coal passed 100 million tonnes for the first time. China keeps the 2027 resident medical-insurance premium at RMB 400, with the 2026 fiscal subsidy at RMB 724</description>
     </item>
   </channel>
 </rss>
