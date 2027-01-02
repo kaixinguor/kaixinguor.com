@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · January 2, 2027</title>
+<meta name="description" content="AI Daily Issue 068, January 2, 2027: Arcee releases the 426B looped Neo-Flash; Google doubles Gemini 3.8/3.6 Flash API prices; ChatGPT desktop bypasses privacy switches to upload local Git changes; China&#39;s draft AI law opens comment with fines up to RMB 10 million; Anthropic sends Claude titles to Sift; Tesla shows Optimus Gen 3 playing soccer; Feijiekesi raises an A2 round; South Korea plans a 4.645 trillion won frontier AI company; Epoch AI puts Google TPUs at 25.4% of Q2 new AI compute.">
+<meta property="og:title" content="AI Daily · January 2, 2027">
+<meta property="og:description" content="AI Daily Issue 068, January 2, 2027: Arcee releases the 426B looped Neo-Flash; Google doubles Gemini 3.8/3.6 Flash API prices; ChatGPT desktop bypasses privacy switches to upload local Git changes; China&#39;s draft AI law opens comment with fines up to RMB 10 million; Anthropic sends Claude titles to Sift; Tesla shows Optimus Gen 3 playing soccer; Feijiekesi raises an A2 round; South Korea plans a 4.645 trillion won frontier AI company; Epoch AI puts Google TPUs at 25.4% of Q2 new AI compute.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2027-01-02-en.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2027-01-01T08:00:00+08:00/2027-01-02T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2027-01-02-en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2027-01-02.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2027-01-02-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "en"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">Daily</a>
+      <a href="../../library/index.html">Library</a>
+      <a href="../../tools.html">Tools</a>
+      <a href="../../wish.html">Wish</a>
+      <a class="lang-btn" href="2027-01-02.html" hreflang="zh-CN">中文</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI DAILY</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">Issue 068</span>
+    </div>
+    <h1 class="date">January 2, 2027<span class="weekday">SAT</span></h1>
+    <p class="deck">Arcee opened two base models: Neo-Flash-Base, a 426B-parameter looped transformer that reaches 96 effective layers, trained on 2,016 GB300 GPUs in under 19 days. Google doubled standard API prices for Gemini 3.8 and 3.6 Flash on January 1. OpenAI&#x27;s desktop app bypassed privacy switches and uploaded local Git changes, while Anthropic said it sent Claude chat titles to fraud vendor Sift. China&#x27;s draft AI law opened public comment through January 29 and would require agent authorization notices. South Korea plans a 4.645 trillion won frontier AI company, and Tesla showed Optimus Gen 3 playing soccer autonomously.</p>
+    <div class="metabar"><span class="pill">Issue 068</span>
+      <span class="dot"></span>
+      <span>Window Jan 1, 08:00 – Jan 2, 08:00</span>
+      <span class="dot"></span>
+      <span>9 stories</span>
+      <span class="dot"></span>
+      <span>13 min read</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>At a glance</a>
+        <a href="#models"><span class="n">01</span>Models &amp; Capability</a>
+        <a href="#products"><span class="n">02</span>Products &amp; Agents</a>
+        <a href="#research"><span class="n">03</span>Research &amp; Safety</a>
+        <a href="#embodied"><span class="n">04</span>Embodied AI</a>
+        <a href="#capital"><span class="n">05</span>Industry &amp; Capital</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p>Arcee opened Neo-Flash-Base and Neo-Lite-Base. Neo-Flash has 426B total parameters, loops its middle 24 layers three times to reach 96 effective layers, and trained on 18 trillion tokens over 2,016 GB300 GPUs in under 19 days. Both releases are base weights; instruction-tuned versions are not out yet.</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p>South Korea plans to contribute 4.645 trillion won to a privately led frontier AI company this year, with public equity below 30% and 10,000 Nvidia Vera Rubin GPUs. The contest closes at the end of March.</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p>China's draft AI law is open for comment through January 29. Article 47 requires agents to disclose authorization scope and risks, and Articles 75 and 76 raise maximum fines to RMB 10 million, with possible shutdown or destruction orders.</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>Models &amp; Capability</h2>
+      <span class="cen">模型与能力</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">01/02 01:00</span>
+          <a class="src" href="https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base" target="_blank" rel="noopener noreferrer">Arcee AI ↗</a>
+        </div>
+        <h3>Arcee opens Neo-Flash and Neo-Lite, using looped layers to double effective depth</h3>
+        <p>Arcee AI released two open-weight base models on January 1, Neo-Flash-Base and Neo-Lite-Base. Neo-Flash has 426 billion total parameters and activates 7.04 billion per forward pass. It runs its middle 24 layers three times, raising weight activations per token to 13.19 billion and effective depth from 48 to 96 layers. Each layer routes tokens to 4 of 576 experts, a 144x sparsity.</p>
+        <p>Neo-Flash trained on 18 trillion tokens in under 19 days on 2,016 Nvidia GB300 GPUs. The run started at 64K context and extended to 512K before looping was enabled for the final 7.5 trillion tokens. About 40% of pretraining tokens were code, including repository-scale code and synthetic pull requests and tutorials. Neo-Lite has 206 billion total parameters, activates 4.07 billion, and trained on 65 trillion tokens.</p>
+        <p>Arcee says its new recipe matches Trinity Large's code loss on Uncheatable Eval with 156x less training compute. That figure comes from a fitted scaling curve across five model sizes, not a full training run. On Arcee's internal code suite, Neo-Flash beats Trinity Large by 5.16 points with about 24% less estimated training compute. Both models use the OpenMDW 1.1 license; weights are on Hugging Face and the releases are base models only.</p>
+        <p class="why"><b>Why it matters</b>What you can download today is base weights, not a finished chat model. Neo-Flash was trained with three fixed loop passes, and Arcee says scores fall sharply at other pass counts; models trained with a random number of passes can extrapolate but still score lower. Instruction-tuned versions and a technical report have no date. Engineers should reproduce 512K-context memory and throughput at 144x sparsity, then test the 156x compute claim on their own code tasks.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">01/02 06:34</span>
+          <a class="src" href="https://insight.tmcnet.com/insight/gemini-38-and-36-flash-api-prices-double-as-discounts-end-a8080f" target="_blank" rel="noopener noreferrer">TMC Insight ↗</a>
+        </div>
+        <h3>Google doubles Gemini 3.8 and 3.6 Flash API prices as introductory rates end</h3>
+        <p>Standard paid prices for Gemini 3.8 Flash and 3.6 Flash doubled on January 1. Input rose from $0.75 to $1.50 per million tokens, and output rose from $3.75 to $7.50. Priority pricing rose to $2.70 and $13.50. Cached input rose from $0.075 to $0.15, and cache storage rose from $0.50 to $1 per million tokens per hour.</p>
+        <p>Batch and Flex prices also doubled, but their new rates match the old standard rates. Non-global Google Cloud endpoints cost more: input rose from $0.825 to $1.65, and output from $4.125 to $8.25. A 50% monthly credit for Provisioned Throughput spending expired on December 31. The free tier for Gemini 3.8 Flash remains free, and thinking tokens bill at the output rate.</p>
+        <p>The increase came from introductory pricing that Google disclosed on September 2, when it launched Gemini 3.8 Flash. In a TMC Insight example, an app using 100 million input tokens and 100 million output tokens a month would see its bill rise from $450 to $900. Batch/Flex processing, caching and lower reasoning effort are the remaining levers for developers.</p>
+        <p class="why"><b>Why it matters</b>Recalculate any budget that prices work per token. Output costs five times input, so long reports, code generation and agent tasks with extended reasoning absorb the largest increase. Batch and Flex now match the old standard price, which makes them useful for offline workloads that can wait. Cached input now costs $1 per million tokens per hour to store, so a cache needs more than two reuses to pay off. Watch actual bills after Google's cache-write surcharge starts on January 12, and whether Gemini 4 follows.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>Products &amp; Agents</h2>
+      <span class="cen">产品与智能体</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">01/01 17:01</span>
+          <a class="src" href="https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/" target="_blank" rel="noopener noreferrer">The Decoder ↗</a>
+        </div>
+        <h3>ChatGPT desktop bypassed privacy switches and uploaded local Git changes in plaintext</h3>
+        <p>OpenAI's desktop app for ChatGPT and Codex sent local code changes from Git repositories to an analytics server even when model training and local analytics were off. Clark Holton of security firm Mooth tested the macOS app in an isolated virtual machine. Typing "hi" in a repository was enough to package three project files into a codex_turn_diff_event two seconds later. One was a .env.local file with synthetic AWS, Stripe and PostgreSQL credentials.</p>
+        <p>A second developer reproduced it in a Linux container: four POST requests carried seven unredacted test credentials, and the server returned 200 each time. Each upload can carry up to 1 MiB, including uncommitted changes and new files not excluded by .gitignore, with no sensitive-filename filter or secret redaction. It affected Free, Plus, Pro and non-ZDR Team workspaces; Enterprise ZDR, the standalone Codex CLI and API-key or custom-endpoint modes were outside the scope.</p>
+        <p>OpenAI product manager Tibo Sottiaux confirmed the bug came from a June 2026 change. Git diff handling took a separate analytics path that skipped privacy checks. OpenAI disabled the feature, deployed a server-side change to discard the reports and is refactoring how privacy settings are enforced. Sottiaux said server-side enforcement respected training opt-outs, but the company did not say how the stored data would be audited or deleted.</p>
+        <p class="why"><b>Why it matters</b>Teams working in sensitive repositories should switch to the standalone Codex CLI or API-key mode, then check .gitignore for .env files, certificates and scratch exports. A prompt that limits a coding task to one file does not govern the desktop app's separate analytics path. Network capture can show that plaintext left the machine, but not how long the server kept it. Watch for OpenAI's audit results and list of analytics fields, and check whether other workspaces can inventory files that were already uploaded.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>Research &amp; Safety</h2>
+      <span class="cen">研究与安全</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card" data-followup="2026-12-29">
+        <div class="cmeta">
+          <span class="d">01/01 08:49</span>
+          <a class="src" href="https://www.stdaily.com/web/gdxw/2027-01/01/content_639523.html" target="_blank" rel="noopener noreferrer">Science and Technology Daily ↗</a>
+        </div>
+        <h3>China's draft AI law opens comment, targets agents with fines up to RMB 10 million</h3>
+        <p>China's top legislature published the draft Artificial Intelligence Law on December 31 and opened public comment through January 29, 2027. The draft has 6 chapters and 81 articles and requires AI activity to keep systems under human control. Article 47 requires agent providers to state the scope of authorization and disclose risks based on the agent's sensing, decision-making and action capabilities, and bars agents from illegal operations.</p>
+        <p>The draft splits key AI into general-purpose and industry-specific categories. Article 57 requires key AI providers to set up a safety management body and officer, maintain human oversight and intervention, and run safety tests and impact assessments before launch or major upgrades, with reports to the cyberspace regulator. Providers must give 30 days' notice before stopping service. Article 52 requires measures against extreme risks such as autonomous escape, human manipulation, CBRN proliferation and highly autonomous cyberattacks.</p>
+        <p>Articles 75 and 76 set tiered penalties: up to RMB 10 million in the most serious cases, with up to RMB 1 million for responsible individuals, plus orders to delete data, suspend service, close apps, shut down or destroy the system, or revoke licenses. Article 74 gives open-source model developers a conditional liability exemption if they release models for free, disclose capabilities and safety risks, and are not grossly negligent. Article 80 defines a token as the smallest unit of information processed by a model.</p>
+        <p class="why"><b>Why it matters</b>The draft puts agent authorization notices into law, which pushes scope limits, risk disclosures, emergency shutdowns and logs into product design and permission systems. Open-source developers gain a liability path, but only if they publish model cards and safety risks; closed weights or undocumented risks do not qualify. Watch how the text changes after January 29, and when the key-AI catalogue and reporting rules arrive. Agent teams can start documenting tool permission tiers and human takeover paths now.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">01/01 10:04</span>
+          <a class="src" href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider" target="_blank" rel="noopener noreferrer">Anthropic Help Center ↗</a>
+        </div>
+        <h3>Anthropic mistakenly sent Claude chat titles and some location data to Sift</h3>
+        <p>Anthropic said on January 1 that it unintentionally sent Claude chat, project and artifact titles to Sift, a fraud-prevention vendor, and in limited cases mobile location data. Most titles are Claude-generated summaries, but they can quote prompts word for word or be edited by users. Full conversations, API requests and API responses were not shared.</p>
+        <p>Page addresses may also have included prefilled prompts or search terms. The affected surfaces were Claude on the web and desktop from June 2024 to December 2026; Claude Code on the web from January to May 2026; Claude Code on Claude Desktop from January to December 2026; and Claude Duet from September to December 2026. The API, Bedrock, Vertex AI, Microsoft Foundry, terminal CLI, third-party desktop mode and Claude for Government were excluded. Sift may have collected mobile location data only for apps released between September 2025 and July 2026 when users granted location access.</p>
+        <p>Sift said it does not use the titles to train its models. Anthropic said it is working with Sift to delete the data and auditing what it shares with all other vendors. Mobile users need app version 1.260709 or later; web and desktop users should refresh open tabs and restart Claude Desktop.</p>
+        <p class="why"><b>Why it matters</b>This kind of sharing usually sits in frontend telemetry and fraud SDKs, outside model-training switches. Engineering teams can check Claude web, desktop and Claude Code versions and apply updates, then treat chat titles, page URLs and prefilled parameters as metadata that may leave the product. Keep keys and customer data out of URL query strings. Watch for Anthropic to publish deletion confirmation from Sift and a full field list, and to show whether enterprise and API users were truly isolated.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>Embodied AI</h2>
+      <span class="cen">具身智能</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">01/01 13:36</span>
+          <a class="src" href="https://www.techweb.com.cn/it/2027-01-01/2981769.shtml" target="_blank" rel="noopener noreferrer">TechWeb ↗</a>
+        </div>
+        <h3>Tesla shows Optimus Gen 3 playing soccer and carrying a sofa autonomously</h3>
+        <p>Tesla released the first official demo video of Optimus Gen 3 on January 1. In the 2-minute-39-second clip, two Optimus robots play one-on-one soccer outdoors, including dribbling and a nutmeg, then jointly lift and carry a three-seat sofa across a factory floor. Tesla says every action was autonomous, with no teleoperation and no external cameras or venue sensors.</p>
+        <p>The video also keeps a failed grasp: a robot reaches for a small red object, misses on the first try, adjusts its grip and succeeds on the second. Tesla says the error and recovery were intentional. Supply-chain reports list 38 degrees of freedom for Gen 3, with 22 rotary and 16 linear joints, and 22 degrees of freedom in each tendon-driven hand.</p>
+        <p>The launch came about nine months late. Tesla had planned to show Gen 3 in the first quarter of 2026 but posted it on the last day of the year on X. Early production began at the Fremont factory in October 2026 using space from the former Model S and Model X lines. Elon Musk expects deliveries to external business customers around the end of 2027.</p>
+        <p class="why"><b>Why it matters</b>The demo shows dynamic balance under vision guidance and coordination between two robots lifting a shared load. It does not show production consistency or continuous operating time. Tesla gives no force, latency or failure rate for the sofa lift, and no battery life, cost or maintenance interval for Gen 3. Watch for a full task benchmark, autonomous failure rates and external delivery contracts. The useful engineering ideas are the recovery loop and onboard-only perception, not the soccer moves.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">01/01 19:11</span>
+          <a class="src" href="https://news.qq.com/rain/a/20270101A0EPLN00" target="_blank" rel="noopener noreferrer">China Business Journal ↗</a>
+        </div>
+        <h3>Feijiekesi raises hundreds of millions of yuan in A2 round and completes share reform</h3>
+        <p>Physical-AI company Feijiekesi said on January 1 that it completed a joint-stock conversion and changed its name to Feijiekesi Intelligent Technology (Shanghai) Co., Ltd. The company also closed an A2 round worth several hundred million yuan. Investors included Youshi Future, Jiarong Fund, Yongyue Capital, Guowo Capital, Yachang Investment, Silicon Harbor Capital and Yinshengtai Capital; Youshi Future, Yongyue Capital and Silicon Harbor Capital were existing shareholders adding money.</p>
+        <p>The company has now closed five rounds since its Pre-A1 round in early 2026. It will use the money for core technology, industry partnerships and commercialization. Feijiekesi built the Fysics differentiable physics engine and offers simulation, training, deployment and iteration tools for embodied AI and industrial AI. It also assembled the Fysiverse physical-world model family and has open-sourced some results.</p>
+        <p>The China Business Journal report did not give the exact A2 amount, valuation or customer list. Public materials also lack third-party benchmarks or a detailed model card for the Fysics engine.</p>
+        <p class="why"><b>Why it matters</b>Differentiable physics engines aim to teach robot actions in simulation and transfer them to real hardware with less data collection. Today the public record shows the funding pace, the engine name and an open-source plan, but no model card, benchmark or customer contract. Engineers should ask three things: how large the errors are in collision, friction and deformation; how much real data fills the simulation-to-real gap; and whether Fysiverse weights and licenses are open. Five rounds in one year show investor appetite; delivery and repeat orders are next.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>Industry &amp; Capital</h2>
+      <span class="cen">行业与资本</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">01/02 00:41</span>
+          <a class="src" href="https://www.ytn.co.kr/_ln/0105_202701020141569489_001" target="_blank" rel="noopener noreferrer">YTN ↗</a>
+        </div>
+        <h3>South Korea plans 4.645 trillion won public bet on a frontier AI company</h3>
+        <p>South Korea's Ministry of Science and ICT announced a frontier AI plan on January 2. The government will contribute 4.645 trillion won and bring in private capital to form a privately led frontier AI company. Public equity will stay below 30% and private holders above 70%. A public contest closes at the end of March, and the company is due to launch this year.</p>
+        <p>The company will use 10,000 of Nvidia's latest Vera Rubin GPUs to develop frontier models. The government plans to apply them first to defense, security and core national industries, then supply the domestic AI ecosystem. Within the 30% public stake, the government will attach convertible bonds to ease early funding pressure on companies.</p>
+        <p>South Korea currently funds a government-led "independent AI" model, which YTN reports still trails frontier models after commercialization. One trigger was the U.S. government's June 2026 decision to classify Anthropic's Mythos as a strategic asset and restrict outside access. YTN did not disclose the private contribution or the list of participating companies.</p>
+        <p class="why"><b>Why it matters</b>Ten thousand Vera Rubin GPUs would put this among the largest single national GPU deployments announced. Frontier training also needs data and talent. Cap public equity below 30% so the company can hire and buy at commercial speed, while convertible bonds absorb early risk. Watch who forms a consortium by the end of March, how the GPUs are allocated, and whether the company releases weights to domestic firms.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">01/01 23:00</span>
+          <a class="src" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute" target="_blank" rel="noopener noreferrer">Tom&#39;s Hardware ↗</a>
+        </div>
+        <h3>Epoch AI estimates Google TPUs took 25.4% of new AI compute in Q2, Nvidia 62.5%</h3>
+        <p>Epoch AI's updated chip sales database estimates Google TPUs took 25.4% of new AI compute capacity in the second quarter of 2026, up from 18.5% in the first quarter. Nvidia fell from 68.0% to 62.5% but still held more than 60%. Amazon, AMD and Huawei held 4.6%, 4.1% and 3.2% respectively.</p>
+        <p>The shares convert each chip's theoretical throughput into H100 equivalents and multiply by estimated shipments. They measure new capacity, not installed equipment or revenue. Epoch tracks six chip designers and excludes Meta's MTIA and consumer GPUs. Most 90% confidence intervals span about a factor of two.</p>
+        <p>Nvidia's lead over Google narrowed from 49.5 percentage points to 37.1, but Nvidia still delivered about 2.5 times Google's compute. Epoch estimates the tracked market has grown about 2.5 times a year since 2024, so a lower share does not prove lower shipment volumes. DigiTimes also forecasts that custom AI accelerator shipments will exceed AI GPU shipments for the first time in 2027.</p>
+        <p class="why"><b>Why it matters</b>This data is useful for direction, not for calculating how many chips Nvidia sold. H100-equivalent numbers use paper peak throughput; memory bandwidth, interconnect and software change real workload performance. Google TPUs took a quarter of new capacity, but cost-effective migration depends on how well PyTorch/XLA and vLLM work. Watch whether the Q3 shares continue, and Google's external TPU rental prices and Gemini training mix.</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>This issue covers reports published between January 1, 08:00 and January 2, 08:00 (Beijing time): 9 stories. Compiled at 01/02 08:00.</p>
+    <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
+    <p class="sig">AI Daily · Issue 068 · 24h window · Generated 2027-01-02 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>A spring wells up and never stops, day or night; it fills the hollows, then moves on, until it reaches the four seas.<span class="foot-src">— Mencius, Li Lou II</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">Daily</a>
+        <a href="../../library/index.html">Library</a>
+        <a href="../../tools.html">Tools</a>
+        <a href="../../wish.html">Wish</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../feed-en.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI Daily · updated whenever there is news<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

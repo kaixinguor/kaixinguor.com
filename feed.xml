@@ -6,7 +6,14 @@
     <description>严格 24 小时窗口的 AI 日报，每天更新。</description>
     <language>zh-CN</language>
     <atom:link href="https://kaixinguor.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 01 Jan 2027 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 日报 · 2027 年 1 月 2 日</title>
+      <link>https://kaixinguor.com/daily-ai/web/2027-01-02.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2027-01-02.html</guid>
+      <pubDate>Sat, 02 Jan 2027 01:00:00 GMT</pubDate>
+      <description>Arcee 开放 426B 的 Neo-Flash 基座权重，靠循环层把有效深度做到 96 层，2016 张 GB300 训练不到 19 天。Gemini 3.8 与 3.6 Flash 标准 API 价格在 1 月 1 日翻倍。OpenAI 桌面端被曝绕过隐私开关上传本地 Git 改动，Anthropic 承认把 Claude 标题误发给 Sift。中国人工智能法草案开放征求意见至 1 月 29 日，智能体授权提示写入第 47 条。韩国拟出资 4.645 万亿韩元成立前沿 AI 公司，特斯拉放出 Optimus Gen 3 自主踢球演示。 Arcee 开源 Neo-Flash 与 Neo-Lite，426B 模型靠循环层把有效深度翻倍</description>
+    </item>
     <item>
       <title>AI 日报 · 2027 年 1 月 1 日</title>
       <link>https://kaixinguor.com/daily-ai/web/2027-01-01.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-14.html</guid>
       <pubDate>Mon, 14 Dec 2026 01:00:00 GMT</pubDate>
       <description>OpenAI 把 Codex 的持续模式推到台前，等待输入时不烧 token，但同一段动画比 Ultra 慢 18 分钟。MiniMax 让 M4 带 DeepSeek Flash 干活，token 成本降 72%。研究端，Blacklight 用随机数指纹筛出 500 篇论文，Anthropic 的密码学限制惹来 200 多名专家反对。 Codex 持续模式默认关闭，等待时不烧 token，一次动画却多花 18 分钟</description>
-    </item>
-    <item>
-      <title>AI 日报 · 2026 年 12 月 13 日</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-12-13.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-13.html</guid>
-      <pubDate>Sun, 13 Dec 2026 01:00:00 GMT</pubDate>
-      <description>OpenAI 的数学仓库一次增加 12 篇手稿，谢努瓦猜想、abc 猜想和 Dedekind zeta 的广义黎曼猜想都在列。Kimi 把 2.8 万亿参数的 K3.1 Pro 搬上 128 卡昇腾超节点，ACE Music 让 8GB 显卡在本机生成整首歌。资本端，OpenAI 企业产品收入比目标低 42%，得州三分之二的并网申请还没有客户。 OpenAI 数学仓库再挂 12 篇手稿，谢努瓦猜想和 abc 猜想都在列</description>
     </item>
   </channel>
 </rss>

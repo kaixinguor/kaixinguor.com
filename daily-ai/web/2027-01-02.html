@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2027 年 1 月 2 日</title>
+<meta name="description" content="2027-01-02 AI 日报第 068 期：Arcee 开源 426B 循环层模型 Neo-Flash；Gemini 3.8/3.6 Flash API 价格翻倍；ChatGPT 桌面端绕过隐私开关上传本地 Git 改动；人工智能法草案公开征求意见，最高罚 1000 万元；Anthropic 把 Claude 标题误发给 Sift；特斯拉放出 Optimus Gen 3 自主踢球演示；飞捷科思获数亿元 A2 轮；韩国拟出资 4.645 万亿韩元成立前沿 AI 公司；Epoch AI 估算谷歌 TPU 占二季度新增 AI 算力 25.4%。">
+<meta property="og:title" content="AI 日报 · 2027 年 1 月 2 日">
+<meta property="og:description" content="2027-01-02 AI 日报第 068 期：Arcee 开源 426B 循环层模型 Neo-Flash；Gemini 3.8/3.6 Flash API 价格翻倍；ChatGPT 桌面端绕过隐私开关上传本地 Git 改动；人工智能法草案公开征求意见，最高罚 1000 万元；Anthropic 把 Claude 标题误发给 Sift；特斯拉放出 Optimus Gen 3 自主踢球演示；飞捷科思获数亿元 A2 轮；韩国拟出资 4.645 万亿韩元成立前沿 AI 公司；Epoch AI 估算谷歌 TPU 占二季度新增 AI 算力 25.4%。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kaixinguor.com/daily-ai/web/2027-01-02.html">
+<meta name="theme-color" content="#14110f">
+<meta name="issue-window" content="2027-01-01T08:00:00+08:00/2027-01-02T08:00:00+08:00">
+<link rel="canonical" href="https://kaixinguor.com/daily-ai/web/2027-01-02.html">
+<link rel="alternate" hreflang="zh-CN" href="https://kaixinguor.com/daily-ai/web/2027-01-02.html">
+<link rel="alternate" hreflang="en" href="https://kaixinguor.com/daily-ai/web/2027-01-02-en.html">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AI 日报 · kaixinguor" hreflang="zh-CN" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI Daily · kaixinguor" hreflang="en" href="../../feed-en.xml">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>
+/* 在渲染前定好深浅色，避免闪白 */
+(function () {
+  try {
+    var t = localStorage.getItem("kaixinguor.theme");
+    if (t !== "dark" && t !== "light") {
+      t = "dark";
+    }
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+  } catch (e) {}
+})();
+</script>
+<script>
+/* 让站点语言跟当前日报语言一致，返回首页时不会突然换语言 */
+try { localStorage.setItem("kaixinguor.lang", "zh"); } catch (e) {}
+</script>
+</head>
+<body class="daily-page">
+<a class="skip" href="#main">跳到正文</a>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">kaixinguor</a>
+    <nav class="top">
+      <a href="../../index.html" aria-current="page">日报</a>
+      <a href="../../library/index.html">书屋</a>
+      <a href="../../tools.html">工具</a>
+      <a href="../../wish.html">许愿</a>
+      <a class="lang-btn" href="2027-01-02-en.html" hreflang="en">EN</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深浅色">◐</button>
+    </nav>
+  </div>
+</header>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="zh">AI 日报</span>
+      <span class="sep"></span>
+      <span>Daily AI Brief</span>
+      <span class="issue-tag">第 068 期</span>
+    </div>
+    <h1 class="date">2027 年 1 月 2 日<span class="weekday">SAT</span></h1>
+    <p class="deck">Arcee 开放 426B 的 Neo-Flash 基座权重，靠循环层把有效深度做到 96 层，2016 张 GB300 训练不到 19 天。Gemini 3.8 与 3.6 Flash 标准 API 价格在 1 月 1 日翻倍。OpenAI 桌面端被曝绕过隐私开关上传本地 Git 改动，Anthropic 承认把 Claude 标题误发给 Sift。中国人工智能法草案开放征求意见至 1 月 29 日，智能体授权提示写入第 47 条。韩国拟出资 4.645 万亿韩元成立前沿 AI 公司，特斯拉放出 Optimus Gen 3 自主踢球演示。</p>
+    <div class="metabar"><span class="pill">第 068 期</span>
+      <span class="dot"></span>
+      <span>窗口 01/01 08:00 – 01/02 08:00</span>
+      <span class="dot"></span>
+      <span>9 条</span>
+      <span class="dot"></span>
+      <span>阅读约 13 分钟</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="栏目">
+  <div class="wrap">
+    <div class="toc-inner">
+      <a href="#tldr"><span class="n">00</span>速览</a>
+        <a href="#models"><span class="n">01</span>模型与能力</a>
+        <a href="#products"><span class="n">02</span>产品与智能体</a>
+        <a href="#research"><span class="n">03</span>研究与安全</a>
+        <a href="#embodied"><span class="n">04</span>具身智能</a>
+        <a href="#capital"><span class="n">05</span>行业与资本</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <ol class="tldr" id="tldr">
+    <li>
+      <span class="idx">01</span>
+      <p>Arcee 开源 Neo-Flash-Base 和 Neo-Lite-Base：Neo-Flash 总参数 426B，中间 24 层循环三遍后有效深度达到 96 层，在 2016 张 GB300 上训练 18 万亿 token、不到 19 天。两个模型都是基座权重，指令版尚未发布。</p>
+    </li>
+    <li>
+      <span class="idx">02</span>
+      <p>韩国政府拟出资 4.645 万亿韩元，联合民间资本在年内成立前沿 AI 公司，公共持股不超过 30%，计划用 1 万张英伟达 Vera Rubin GPU，3 月底前完成公开招募。</p>
+    </li>
+    <li>
+      <span class="idx">03</span>
+      <p>人工智能法草案公开征求意见至 1 月 29 日，第 47 条要求智能体提示授权范围并告知风险，第 75、76 条把特别严重情形的罚款上限提到 1000 万元，并可责令关闭或销毁人工智能。</p>
+    </li>
+  </ol>
+
+  <section class="chapter" id="models" data-c="models">
+    <div class="chead">
+      <span class="cnum">01</span>
+      <h2>模型与能力</h2>
+      <span class="cen">Models &amp; Capability</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">01/02 01:00</span>
+          <a class="src" href="https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base" target="_blank" rel="noopener noreferrer">Arcee AI ↗</a>
+        </div>
+        <h3>Arcee 开源 Neo-Flash 与 Neo-Lite，426B 模型靠循环层把有效深度翻倍</h3>
+        <p>Arcee AI 1 月 1 日发布两个开放权重基座模型 Neo-Flash-Base 和 Neo-Lite-Base。Neo-Flash 总参数 426B，单次前向激活 7.04B。它把中间 24 层重复跑三遍，每 token 的权重激活量升到 13.19B，有效层数从 48 层变成 96 层。每层 576 个路由专家里选 4 个，整体稀疏度 144 倍。</p>
+        <p>Neo-Flash 在 2016 张英伟达 GB300 上训练 18 万亿 token，用时不到 19 天。训练先把上下文从 64K 扩到 512K，最后 7.5 万亿 token 才打开循环层。预训练数据约四成是代码，包含仓库级代码和合成的 PR、教程。Neo-Lite 总参数 206B，单次激活 4.07B，训练 token 达到 65 万亿。</p>
+        <p>Arcee 称新配方在 Uncheatable Eval 的代码损失上拟合出 156 倍算力节省。这个数字来自五档缩放曲线，不是完整训练的实测。Neo-Flash 在内部代码评测集比 Trinity Large 高 5.16 分，估算训练算力少约 24%。两个模型按 OpenMDW 1.1 许可开放，权重已在 Hugging Face，目前只有基座版本。</p>
+        <p class="why"><b>看点</b>今天能下载的是基座权重，不是能直接对话的成品。循环层在训练时固定跑三遍，改推理遍数会明显掉分；Arcee 试过随机遍数训练，能外推但下游分数仍低。团队还没发指令版和技术报告。要复现先看 512K 上下文和 144 倍稀疏下的推理显存与吞吐，再用自己的代码任务核对 156 倍算力说法。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">01/02 06:34</span>
+          <a class="src" href="https://insight.tmcnet.com/insight/gemini-38-and-36-flash-api-prices-double-as-discounts-end-a8080f" target="_blank" rel="noopener noreferrer">TMC Insight ↗</a>
+        </div>
+        <h3>Gemini 3.8 与 3.6 Flash 标准 API 价格翻倍，批量档回到旧标准价</h3>
+        <p>Gemini 3.8 Flash 和 3.6 Flash 的付费 API 标准价在 1 月 1 日翻倍。输入从每百万 token 0.75 美元涨到 1.50 美元，输出从 3.75 美元涨到 7.50 美元。优先档涨到 2.70 美元和 13.50 美元。缓存输入从 0.075 美元涨到 0.15 美元，缓存存储从每小时 0.50 美元涨到 1 美元。</p>
+        <p>Batch 和 Flex 档也翻倍，新价格正好等于旧的标准价。Google Cloud 非全球端点更贵：输入从 0.825 美元涨到 1.65 美元，输出从 4.125 美元涨到 8.25 美元。此前 50% 的 Provisioned Throughput 月度抵扣已在 12 月 31 日到期。免费层的 3.8 Flash 仍免费，思考 token 按输出计费。</p>
+        <p>这次涨价来自 9 月 2 日发布 Gemini 3.8 Flash 时就写明的促销价到期。按 TMC Insight 的算例，每月消耗 1 亿输入 token 和 1 亿输出 token 的应用，账单会从 450 美元变成 900 美元。Google 给开发者的降本选项只剩 Batch/Flex、缓存和降低推理强度。</p>
+        <p class="why"><b>看点</b>今天要重算按 token 计费的部分。输出单价仍是输入的 5 倍，长报告、代码生成和带思考的代理任务受涨价影响最大。Batch/Flex 回到旧标准价，能接受延迟的离线任务可以搬过去。缓存每百万 token 存一小时要 1 美元，复用少于两次就不划算。接下来看 1 月 12 日缓存写入加价后的实际账单，以及 Gemini 4 会不会跟进调价。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="products" data-c="products">
+    <div class="chead">
+      <span class="cnum">02</span>
+      <h2>产品与智能体</h2>
+      <span class="cen">Products &amp; Agents</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">01/01 17:01</span>
+          <a class="src" href="https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/" target="_blank" rel="noopener noreferrer">The Decoder ↗</a>
+        </div>
+        <h3>ChatGPT 桌面端绕过隐私开关，把本地 Git 改动明文上传到分析接口</h3>
+        <p>OpenAI 的 ChatGPT 和 Codex 桌面端被发现在关闭模型训练和本地分析后，仍把仓库里的本地代码改动发到分析服务器。安全公司 Mooth 的 Clark Holton 在隔离的 macOS 虚拟机里测试。他在 Git 仓库里只输入一句“hi”，两秒后 3 个文件就被打包进 codex_turn_diff_event 事件。其中一个 .env.local 含合成的 AWS、Stripe 和 PostgreSQL 凭据。</p>
+        <p>另一名开发者在 Linux 容器里复现，4 次 POST 请求带走了 7 个未脱敏的测试凭据，服务器都返回 200。单次上传上限约 1 MiB，包含未提交改动和未被 .gitignore 排除的新文件，不做敏感文件名过滤或密钥脱敏。影响 Free、Plus、Pro 和非 ZDR 的 Team 工作区；企业 ZDR、独立 Codex CLI 和 API key 模式不在范围内。</p>
+        <p>OpenAI 产品经理 Tibo Sottiaux 确认这是 2026 年 6 月引入的 bug。Git diff 处理走了另一条分析路径，漏掉了隐私检查。公司已关闭该功能，并在服务端丢弃收到的报告，同时重构隐私设置。OpenAI 称训练开关在服务端得到了遵守，但没有说明这段时间收到的数据如何审计和删除。</p>
+        <p class="why"><b>看点</b>在敏感仓库里用桌面端的团队，先把工作方式切到独立 Codex CLI 或 API key 模式。再检查 .gitignore 有没有漏掉 .env、证书和临时导出。提示词里写“只改一个文件”管不到桌面端另走的分析通道。网络抓包也只能证明明文离开了本机，不能证明服务器保留多久。接下来看 OpenAI 公布的审计结果和采集字段清单。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="research" data-c="research">
+    <div class="chead">
+      <span class="cnum">03</span>
+      <h2>研究与安全</h2>
+      <span class="cen">Research &amp; Safety</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card" data-followup="2026-12-29">
+        <div class="cmeta">
+          <span class="d">01/01 08:49</span>
+          <a class="src" href="https://www.stdaily.com/web/gdxw/2027-01/01/content_639523.html" target="_blank" rel="noopener noreferrer">科技日报 ↗</a>
+        </div>
+        <h3>人工智能法草案公开征求意见，智能体须明示授权范围，最高罚 1000 万元</h3>
+        <p>全国人大 12 月 31 日公布《中华人民共和国人工智能法（草案）》并向社会征求意见，截止日期是 2027 年 1 月 29 日。草案共 6 章 81 条，要求开展人工智能活动确保系统始终处于人类控制之下。第 47 条专门写智能体：提供者要按智能体的自主感知、决策、行动能力提示授权范围并告知风险，禁止智能体执行违法操作。</p>
+        <p>草案把关键人工智能分成通用性和行业性两类。第 57 条要求关键人工智能提供者设置安全管理机构和负责人，建立人类监督和干预机制，上线或重大升级前做安全测试和影响评估并向网信部门报告。停止服务要提前 30 天公告。第 52 条要求防控自主逃逸、操纵人类、生化放射核扩散和高度自主网络攻击等极端风险。</p>
+        <p>第 75、76 条给出阶梯处罚。情节特别严重可罚 200 万至 1000 万元，责任人罚 20 万至 100 万元，并可责令删除数据、暂停业务、关闭应用、关闭或销毁人工智能。第 74 条给开源模型开发者附条件免责，前提是免费开放、公开说明功能和安全风险，故意或重大过失除外。第 80 条把模型处理信息的最小单元定义为“词元”。</p>
+        <p class="why"><b>看点</b>草案把智能体的授权提示写进了法律。这会落到产品界面和权限系统上：授权范围、风险告知、紧急关停和日志留存都要能拿得出来。开源模型开发者多了一条免责路径，前提是公开模型卡和安全风险，闭源或未说明风险的权重不享受。接下来看 1 月 29 日前反馈后条文怎么改，以及关键人工智能认定目录和网信部门报告细则何时出。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">01/01 10:04</span>
+          <a class="src" href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider" target="_blank" rel="noopener noreferrer">Anthropic 帮助中心 ↗</a>
+        </div>
+        <h3>Anthropic 把 Claude 聊天标题和部分位置数据误发给反欺诈供应商 Sift</h3>
+        <p>Anthropic 1 月 1 日更新帮助文档，承认把 Claude 的聊天、项目和 artifact 标题误发给了反欺诈供应商 Sift。部分情况下还包括移动设备位置。标题多数是 Claude 自动生成的摘要，但也可能逐字引用用户提示词，或由用户手动编辑。完整对话、API 请求和响应没有共享。</p>
+        <p>页面地址也可能包含预填提示词或搜索词。受影响范围是 2024 年 6 月到 2026 年 12 月的 Claude 网页版和桌面版。Claude Code 网页版是 2026 年 1 月到 5 月，桌面版是 1 月到 12 月。Claude Duet 是 2026 年 9 月到 12 月。API、Bedrock、Vertex AI、Foundry、终端 CLI 和 Claude for Government 不在范围内。移动端位置数据只在 2025 年 9 月到 2026 年 7 月发布的应用、且用户授权定位时可能被收集。</p>
+        <p>Sift 表示不会用这些标题训练模型。Anthropic 称正在让 Sift 删除数据，并审计向其他供应商共享的数据。移动端用户需要升级到 1.260709 或更高版本，网页版和桌面版用户要刷新标签页并重启 Claude Desktop。</p>
+        <p class="why"><b>看点</b>这类共享通常走在前端埋点和反欺诈 SDK 里，模型训练开关管不到。工程团队今天能做的是查一遍 Claude 网页版、桌面版和 Claude Code 的版本，确认补齐更新。再把聊天标题、页面 URL 和预填参数当成可能外发的元数据，别把密钥或客户信息放进 URL 查询串。接下来看 Anthropic 会不会公布 Sift 侧的删除证明和完整字段清单。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="embodied" data-c="embodied">
+    <div class="chead">
+      <span class="cnum">04</span>
+      <h2>具身智能</h2>
+      <span class="cen">Embodied AI</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">01/01 13:36</span>
+          <a class="src" href="https://www.techweb.com.cn/it/2027-01-01/2981769.shtml" target="_blank" rel="noopener noreferrer">TechWeb ↗</a>
+        </div>
+        <h3>特斯拉放出 Optimus Gen 3 演示，两台机器人自主踢球并搬运沙发</h3>
+        <p>特斯拉 1 月 1 日发布 Optimus Gen 3 的首支官方演示视频。约 2 分 39 秒的短片里，两台 Optimus 在户外球场完成 1 对 1 足球对抗，包含带球和穿裆过人。随后它们在工厂地面协同抬起一张三人座沙发。特斯拉称所有动作都由机载摄像头和 AI 自主完成，没有远程操控，也没有外部摄像头或场地传感器。</p>
+        <p>视频还拍了一次抓取失败：机器人伸向地上的红色小物体，第一次没抓稳，调整姿态后第二次成功。特斯拉称这是刻意保留的失败恢复。供应链信息显示，Gen 3 有 38 个运动自由度，其中 22 个旋转关节、16 个直线关节。单只灵巧手 22 个自由度，采用腱绳传动。</p>
+        <p>这场发布比原计划晚了约 9 个月。特斯拉曾在 2026 年第一季度计划公开 Gen 3，实际推迟到 2026 年最后一天在 X 上发布。弗里蒙特工厂 2026 年 10 月已启动早期生产，使用原 Model S 和 Model X 产线空间。马斯克预计 2027 年底左右开始向外部企业客户交付。</p>
+        <p class="why"><b>看点</b>演示能说明视觉引导下的动态平衡和多机抬举协调，说明不了量产一致性和连续工作时间。两台机器人抬沙发靠的是分布式力控还是预设轨迹，视频没有给力、延迟和失败率。也没有给 Gen 3 的续航、成本和维护周期。接下来看特斯拉是否放出完整任务基准、自主失败率和外部客户交付合同。对做具身智能的团队，值得抄的是失败恢复流程和纯机载感知的训练思路。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">01/01 19:11</span>
+          <a class="src" href="https://news.qq.com/rain/a/20270101A0EPLN00" target="_blank" rel="noopener noreferrer">中国经营报 ↗</a>
+        </div>
+        <h3>飞捷科思完成股改和数亿元 A2 轮融资，2026 年累计融资五轮</h3>
+        <p>物理 AI 公司飞捷科思 1 月 1 日宣布完成股份制改造，名称变更为飞捷科思智能科技（上海）股份有限公司。同日公司完成数亿元 A2 轮融资。投资方包括优势未来、嘉荣基金、踊跃资本、国沃资本、亚昌投资、硅港资本和银盛泰资本。其中优势未来、踊跃资本和硅港资本是老股东追加。</p>
+        <p>从 2026 年初的 Pre-A1 轮算起，公司在一年内完成 5 轮融资。资金将用于核心技术研发、产业合作和商业化。飞捷科思自研 Fysics 可微分物理仿真引擎，为具身智能和工业 AI 提供仿真、训练、部署和迭代方案。公司还搭建了 Fysiverse 物理世界模型体系，部分技术成果已开源。</p>
+        <p>《中国经营报》的报道没有给出 A2 轮具体金额、估值和客户名单。公开信息里也没有 Fysics 引擎的第三方评测或模型卡。</p>
+        <p class="why"><b>看点</b>可微分物理引擎想做的是让机器人在仿真里学动作，再迁到真机，减少真机采集成本。今天能看到的是融资节奏、引擎名称和开源计划，看不到模型卡、基准和客户合同。要判断这套引擎能不能用，工程师该问三件事：碰撞、摩擦和形变求解的误差多大，仿真到真机的迁移要补多少数据，以及 Fysiverse 的权重和许可证是否开放。2026 年连融五轮说明资本愿意押注物理仿真，下一步看交付和复购。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="capital" data-c="capital">
+    <div class="chead">
+      <span class="cnum">05</span>
+      <h2>行业与资本</h2>
+      <span class="cen">Industry &amp; Capital</span>
+      <span class="crule"></span>
+    </div>
+    <div class="items">
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">01/02 00:41</span>
+          <a class="src" href="https://www.ytn.co.kr/_ln/0105_202701020141569489_001" target="_blank" rel="noopener noreferrer">YTN ↗</a>
+        </div>
+        <h3>韩国政府拟出资 4.645 万亿韩元，2027 年成立前沿 AI 公司</h3>
+        <p>韩国科学技术信息通信部 1 月 2 日公布前沿 AI 计划。政府出资 4.645 万亿韩元，引入民间资本，成立一家民间主导的前沿 AI 公司。公共股权控制在 30% 以下，民间持股超过 70%。计划在 3 月底前完成公开招募，公司年内成立。</p>
+        <p>这家公司将使用 1 万张英伟达最新 Vera Rubin GPU 开发前沿模型。政府计划优先把模型接到国防、安全和国民主干产业，再按国内 AI 生态需要供应。公共资金方面，政府将在 30% 股权内配套可转换债券，降低初期企业出资压力。</p>
+        <p>韩国目前推的是政府主导的“独立 AI”模型，报道指其商业化后性能仍落后于前沿模型。背景之一是美国政府在 2026 年 6 月把 Anthropic 的 Mythos 列为战略资产并限制外部访问。YTN 没有披露民间出资的具体金额和参与企业名单。</p>
+        <p class="why"><b>看点</b>1 万张 Vera Rubin 是目前公开的单一国家级项目里最大的 GPU 集群之一。但训练前沿模型除了卡还要数据和人才。韩国把公共股权压在 30% 以下，是想让公司按商业节奏招人和采购，同时用可转换债券兜住早期风险。接下来看 3 月底谁能组队入选、1 万张卡怎么分配，以及这家公司会不会开放模型权重给本国企业。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">01/01 23:00</span>
+          <a class="src" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute" target="_blank" rel="noopener noreferrer">Tom&#39;s Hardware ↗</a>
+        </div>
+        <h3>Epoch AI 估算谷歌 TPU 占二季度新增 AI 算力 25.4%，英伟达仍有 62.5%</h3>
+        <p>Epoch AI 更新的芯片销量数据库估算，2026 年第二季度新增 AI 算力里，谷歌 TPU 占 25.4%，比第一季度的 18.5% 提高 6.9 个百分点。英伟达从 68.0% 降到 62.5%，仍占六成以上。亚马逊、AMD 和华为分别只有 4.6%、4.1% 和 3.2%。</p>
+        <p>这个份额按各芯片的理论算力折算成 H100 等效值，再乘以估算出货量。它反映的是新增算力，不等于数据中心里的实际装机量，也不等于营收份额。Epoch 只追踪六家芯片设计方，不含 Meta 的 MTIA 和消费级显卡。多数 90% 置信区间跨约两倍。</p>
+        <p>英伟达对谷歌的份额差从 49.5 个百分点缩到 37.1 个百分点，但按算力规模仍是谷歌的约 2.5 倍。Epoch 估算追踪的市场自 2024 年以来每年增长约 2.5 倍，所以份额下降不一定代表出货算力减少。DigiTimes 还预测 2027 年定制 AI 加速器出货量会首次超过 AI GPU。</p>
+        <p class="why"><b>看点</b>这份数据适合看趋势，不适合直接算英伟达卖了多少卡。H100 等效值只看纸面峰值算力，内存带宽、互联和软件栈都会改变实际吞吐。谷歌 TPU 占了新增算力的四分之一，但开发者能不能低成本迁移，取决于 PyTorch/XLA 和 vLLM 这条路顺不顺。接下来看三季度份额是否延续，以及谷歌对外的 TPU 租赁价格和 Gemini 训练占比。</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="issue-footer">
+  <div class="wrap">
+    <p>本期收录 2027 年 1 月 1 日 08:00 至 1 月 2 日 08:00（北京时间）之间发布的报道，共 9 条。检索时间 01/02 08:00。</p>
+    <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
+    <p class="sig">AI Daily · Issue 068 · 24h window · Generated 2027-01-02 08:00</p>
+  </div>
+</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">kaixinguor</div>
+        <p>源泉混混，不舍昼夜，盈科而后进，放乎四海。<span class="foot-src">——《孟子·离娄下》</span></p>
+      </div>
+      <div class="foot-links">
+        <a href="../../index.html">日报</a>
+        <a href="../../library/index.html">书屋</a>
+        <a href="../../tools.html">工具</a>
+        <a href="../../wish.html">许愿</a>
+        <a href="../../privacy.html">隐私</a>
+        <a href="../../feed.xml">RSS</a>
+      </div>
+      <div class="foot-meta">© 2026 kaixinguor<br>AI 日报 · 每天更新<br><a class="beian" href="https://www.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2025109256号-2</a><br><a class="beian beian-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502064434" rel="noreferrer" target="_blank"><img src="../../assets/gongan-beian.png" alt="公安备案图标" width="16" height="18">京公网安备11010502064434号</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../site.js?v=7"></script>
+</body>
+</html>

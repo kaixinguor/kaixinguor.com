@@ -6,7 +6,14 @@
     <description>A strict 24-hour AI daily. Updated whenever there is news.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 01 Jan 2027 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Daily · January 2, 2027</title>
+      <link>https://kaixinguor.com/daily-ai/web/2027-01-02-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2027-01-02-en.html</guid>
+      <pubDate>Sat, 02 Jan 2027 01:00:00 GMT</pubDate>
+      <description>Arcee opened two base models: Neo-Flash-Base, a 426B-parameter looped transformer that reaches 96 effective layers, trained on 2,016 GB300 GPUs in under 19 days. Google doubled standard API prices for Gemini 3.8 and 3.6 Flash on January 1. OpenAI&#39;s desktop app bypassed privacy switches and uploaded local Git changes, while Anthropic said it sent Claude chat titles to fraud vendor Sift. China&#39;s draft AI law opened public comment through January 29 and would require agent authorization notices. South Korea plans a 4.645 trillion won frontier AI company, and Tesla showed Optimus Gen 3 playing soccer autonomously. Arcee opens Neo-Flash and Neo-Lite, using looped layers to double effective depth</description>
+    </item>
     <item>
       <title>AI Daily · January 1, 2027</title>
       <link>https://kaixinguor.com/daily-ai/web/2027-01-01-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-14-en.html</guid>
       <pubDate>Mon, 14 Dec 2026 01:00:00 GMT</pubDate>
       <description>OpenAI put Codex&#39;s persistent mode in the spotlight: waiting costs no tokens, but the same animation took 18 minutes longer than Ultra. MiniMax paired M4 with DeepSeek Flash to cut token cost by 72%. In research, Blacklight used random-number fingerprints to flag 500 papers, and Anthropic&#39;s cryptography limits drew an open letter from more than 200 experts. Codex persistent mode ships off by default, resting for free but 18 minutes slower on one animation</description>
-    </item>
-    <item>
-      <title>AI Daily · December 13, 2026</title>
-      <link>https://kaixinguor.com/daily-ai/web/2026-12-13-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-ai/web/2026-12-13-en.html</guid>
-      <pubDate>Sun, 13 Dec 2026 01:00:00 GMT</pubDate>
-      <description>OpenAI&#39;s math repository added 12 manuscripts in one batch, covering Schanuel&#39;s conjecture, the abc conjecture and the extended Riemann hypothesis for Dedekind zeta functions. Kimi put its 2.8-trillion-parameter K3.1 Pro through training and inference on a 128-GPU Ascend supernode, and ACE Music showed a whole song generated on an 8GB laptop GPU. On the business side, OpenAI&#39;s enterprise product revenue came in 42% below target, and two-thirds of Texas data-center grid requests still have no customer. OpenAI adds 12 math manuscripts, including Schanuel&#39;s conjecture and abc</description>
     </item>
   </channel>
 </rss>

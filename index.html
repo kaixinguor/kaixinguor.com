@@ -83,13 +83,13 @@
           <span class="zh">AI 日报</span>
           <span class="sep"></span>
           <span>Daily AI Brief</span>
-          <span class="issue-tag">第 067 期</span>
+          <span class="issue-tag">第 068 期</span>
         </div>
-        <h1 class="date">2027 年 1 月 1 日<span class="weekday">FRI</span></h1>
-        <p class="deck">Grok 5 测试版把 1.8T 循环 Transformer 的训练规模摆上台面：22 万块 GPU、11 天、智能指数 60 分，仍落后 Claude Opus 5.6 五分。同一天，River-1-Base 开放 2.66 万亿参数权重，中国电信开源 285B 的 Xing4.1-Flash。模思智能的 Mossdive 开始直接操作 macOS 桌面；流形空间与钛虎机器人披露融资。安全侧，阿莫迪把 2027 年首要任务定为安全，美五部门点名 P-256 等高危算法。</p>
-        <div class="metabar"><span class="pill">第 067 期</span>
+        <h1 class="date">2027 年 1 月 2 日<span class="weekday">SAT</span></h1>
+        <p class="deck">Arcee 开放 426B 的 Neo-Flash 基座权重，靠循环层把有效深度做到 96 层，2016 张 GB300 训练不到 19 天。Gemini 3.8 与 3.6 Flash 标准 API 价格在 1 月 1 日翻倍。OpenAI 桌面端被曝绕过隐私开关上传本地 Git 改动，Anthropic 承认把 Claude 标题误发给 Sift。中国人工智能法草案开放征求意见至 1 月 29 日，智能体授权提示写入第 47 条。韩国拟出资 4.645 万亿韩元成立前沿 AI 公司，特斯拉放出 Optimus Gen 3 自主踢球演示。</p>
+        <div class="metabar"><span class="pill">第 068 期</span>
       <span class="dot"></span>
-      <span>窗口 12/31 08:07 – 01/01 08:00</span>
+      <span>窗口 01/01 08:00 – 01/02 08:00</span>
       <span class="dot"></span>
       <span>9 条</span>
       <span class="dot"></span>
@@ -114,15 +114,15 @@
       <ol class="tldr" id="tldr-zh-ai">
     <li>
       <span class="idx">01</span>
-      <p><b>SpaceXSI 开放 Grok 5 测试版，1.8T 循环 Transformer 在 22 万块 GPU 上训练 11 天，Artificial Analysis 智能指数 60 分。</b>它高于 Grok 4.7 的 34 分，但低于 GPT-6.3 Astra 的 61 分和 Claude Opus 5.6 的 65 分；标准 API 输入每百万 token 2 美元，测试期五折。</p>
+      <p>Arcee 开源 Neo-Flash-Base 和 Neo-Lite-Base：Neo-Flash 总参数 426B，中间 24 层循环三遍后有效深度达到 96 层，在 2016 张 GB300 上训练 18 万亿 token、不到 19 天。两个模型都是基座权重，指令版尚未发布。</p>
     </li>
     <li>
       <span class="idx">02</span>
-      <p><b>物理 AI 公司流形空间完成超 3 亿元 A1 轮，估值超 10 亿美元；钛虎机器人累计融资近 10 亿元。</b>流形空间计划 2027 年一季度发布超 100B 参数的 PhyCoder 2.0 和超 30B 的 Flash 版本，面向国产芯片做 Day0 适配。</p>
+      <p>韩国政府拟出资 4.645 万亿韩元，联合民间资本在年内成立前沿 AI 公司，公共持股不超过 30%，计划用 1 万张英伟达 Vera Rubin GPU，3 月底前完成公开招募。</p>
     </li>
     <li>
       <span class="idx">03</span>
-      <p><b>阿莫迪把安全列为 Anthropic 2027 年首要任务，已将部分模型研发人员调往安全团队；美五部门同时点名 P-256、Ed25519 等高危算法。</b>NIST 将 P-256 与 Ed25519 新签名的停用期限从 2035 年底提前到 2027 年底。</p>
+      <p>人工智能法草案公开征求意见至 1 月 29 日，第 47 条要求智能体提示授权范围并告知风险，第 75、76 条把特别严重情形的罚款上限提到 1000 万元，并可责令关闭或销毁人工智能。</p>
     </li>
       </ol>
 
@@ -137,38 +137,26 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/31 09:57</span>
-          <a class="src" href="https://spacexsi.com/news/grok-5" target="_blank" rel="noopener noreferrer">SpaceX Super Intelligence ↗</a>
+          <span class="d">01/02 01:00</span>
+          <a class="src" href="https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base" target="_blank" rel="noopener noreferrer">Arcee AI ↗</a>
         </div>
-        <h3>Grok 5 开放测试版，1.8T 循环 Transformer 用 22 万块 GPU 训了 11 天</h3>
-        <p>SpaceXSI 12 月 31 日开放 Grok 5 测试版。模型是 1.8 万亿参数的循环 Transformer，用 100 万亿 token 训练。它首次跑在新的 C++ 训练栈上。训练用了 22 万块英伟达 GPU，持续 11 天。集群里 GB300 NVL72 机柜的中位功耗达到额定 136 千瓦的 86%。下一代模型已升到 91%。</p>
-        <p>据 SiliconANGLE 报道，Grok 5 已接入 Grok Build。每月 200 美元的 Ultra 订阅用户可直接使用，其他用户需要通过 grok.com 申请。标准 API 定价为输入每百万 token 2 美元、输出每百万 token 6 美元，测试期五折。100 万 token 上下文将在测试结束后按三倍价格提供。</p>
-        <p>官方在特斯拉和 SpaceX 的真实工程基准上给出成绩。TeslaBench 为 85.3%，Claude Opus 5.6 为 82.7%。SpaceX 制导导航控制题为 94.8%，上一代 Grok 4.7 为 33.1%。独立评测方面，Artificial Analysis 智能指数给 Grok 5 打 60 分。Grok 4.7 为 34 分，GPT-6.3 Astra 为 61 分，Claude Opus 5.6 为 65 分。它在该机构的 AA-Briefcase 长程智能体知识工作榜拿到 1822 Elo，幻觉率 6%。</p>
-        <p class="why"><b>看点</b>今天能用的入口只有测试版和 API，权重没有开放。工程师要拿自己的代码库和代理任务重跑。重点看长上下文、工具调用和失败后的回滚。别只看厂商的 TeslaBench 和 SpaceX 内部题。Artificial Analysis 的 60 分说明它追近了第一梯队，但还落后 Opus 5.6 五分。价格折扣也只覆盖测试期。接下来看三件事：100 万 token 上下文的实际延迟和价格、一个月后的真实调用成本，以及模型卡里生物和网络安全评测的完整结果。<br><b>另一个视角</b>22 万块 GPU、11 天、机柜中位负载 86%，这组数把电力利用率放进了模型发布稿。下一代训练已按 91% 设计。算力上限越来越取决于供电和散热，不是芯片数量。</p>
+        <h3>Arcee 开源 Neo-Flash 与 Neo-Lite，426B 模型靠循环层把有效深度翻倍</h3>
+        <p>Arcee AI 1 月 1 日发布两个开放权重基座模型 Neo-Flash-Base 和 Neo-Lite-Base。Neo-Flash 总参数 426B，单次前向激活 7.04B。它把中间 24 层重复跑三遍，每 token 的权重激活量升到 13.19B，有效层数从 48 层变成 96 层。每层 576 个路由专家里选 4 个，整体稀疏度 144 倍。</p>
+        <p>Neo-Flash 在 2016 张英伟达 GB300 上训练 18 万亿 token，用时不到 19 天。训练先把上下文从 64K 扩到 512K，最后 7.5 万亿 token 才打开循环层。预训练数据约四成是代码，包含仓库级代码和合成的 PR、教程。Neo-Lite 总参数 206B，单次激活 4.07B，训练 token 达到 65 万亿。</p>
+        <p>Arcee 称新配方在 Uncheatable Eval 的代码损失上拟合出 156 倍算力节省。这个数字来自五档缩放曲线，不是完整训练的实测。Neo-Flash 在内部代码评测集比 Trinity Large 高 5.16 分，估算训练算力少约 24%。两个模型按 OpenMDW 1.1 许可开放，权重已在 Hugging Face，目前只有基座版本。</p>
+        <p class="why"><b>看点</b>今天能下载的是基座权重，不是能直接对话的成品。循环层在训练时固定跑三遍，改推理遍数会明显掉分；Arcee 试过随机遍数训练，能外推但下游分数仍低。团队还没发指令版和技术报告。要复现先看 512K 上下文和 144 倍稀疏下的推理显存与吞吐，再用自己的代码任务核对 156 倍算力说法。</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">01/01 02:07</span>
-          <a class="src" href="https://river.ai/river-1-base" target="_blank" rel="noopener noreferrer">River AI ↗</a>
+          <span class="d">01/02 06:34</span>
+          <a class="src" href="https://insight.tmcnet.com/insight/gemini-38-and-36-flash-api-prices-double-as-discounts-end-a8080f" target="_blank" rel="noopener noreferrer">TMC Insight ↗</a>
         </div>
-        <h3>River-1-Base 开源 2.66 万亿参数模型，4 人团队 60 天跑完预训练</h3>
-        <p>River AI 12 月 31 日发布 River-1-Base。模型总参数 2.66 万亿，每个 token 激活 52.8B，稀疏度 50.4 倍。每层 1536 个专家里选 16 个，共 62 层。它原生支持 100 万 token 上下文。训练用了 15.42 万亿 token，跑在 2304 块英伟达 GB300 上。</p>
-        <p>团队给出的训练指标是 57.3% 的 BF16 等价 MFU，以及 97.7% 的 24 小时滚动 goodput。整轮消耗约 138 万 GB300 GPU 小时。按每小时 5.45 美元的市场价估算，全部成本约 750 万美元。稳态速度下约 600 万美元。项目由 4 人团队用约 60 天完成。工作包括架构消融、Rust 和 CUDA 训练栈重写，以及这次完整训练。</p>
-        <p>权重已挂在 Hugging Face，约 5.32 TB。许可证要求下游模型名称保留“River”字样。它是基座模型，还没做指令微调。和 DeepSeek-V4-Pro-Base 的基座对比里，SWE-bench Verified Func 为 59.91% 对 44.40%。MATH 为 82.18% 对 71.24%，GPQA Diamond 为 57.07% 对 51.52%。团队也写明两个短板。前 20 层仍有 25.5% 的 SwiGLU 单元处于休眠。常识问答和多语言网页召回落后于用 33 万亿 token 训练的 DeepSeek。</p>
-        <p class="why"><b>看点</b>今天能拿到的是权重和推理代码，不是能直接聊天的成品。5.32 TB 的检查点要先做量化或张量并行，再补指令微调。工程师该先复现基座成绩。重点看 100 万 token 上下文和 52.8B 激活下的单卡吞吐。别直接拿它的基座分数去比别家的 instruct 模型。许可证要求下游模型带“River”名字，商用前要看清这条。接下来看两件事。社区什么时候放出 instruct 版本和量化版，以及 2304 块 GB300 的训练配方能不能在更小集群上复现。</p>
-      </article>
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">12/31 12:25</span>
-          <a class="src" href="https://www.ithome.com/1/050/221.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
-        </div>
-        <h3>中国电信开源 Xing4.1-Flash，8192 张昇腾 910C 训出 285B 模型</h3>
-        <p>中国电信人工智能科技（北京）有限公司星辰 AGI 实验室 12 月 30 日开源 Xing4.1-Flash。模型采用稀疏混合专家架构，总参数 2850 亿，单次激活 170 亿。它原生支持 100 万 token 上下文。训练用了 8192 张昇腾 910C 和国产框架 MindSpore。</p>
-        <p>昇腾芯片矩阵算力强，向量算力相对弱。团队据此把模型做成 45 层、隐藏维度 4096 的“矮胖”结构。并行方式采用超节点内分片、超节点间复制，替代流水线并行。注意力部分结合 MLA、DeepSeek 稀疏注意力和 IndexShare。每 4 层共享一组 Top-K 索引，索引器执行次数减少 75%。词表按智能体和编程场景定制。官方称 token 压缩率分别提升 16% 和 23%。</p>
-        <p>权重以 Apache-2.0 许可开源，原生格式是 MindSpore。仓库另提供转换后的 PyTorch safetensors 版本。它可用 Transformers、vLLM 和 SGLang 加载。BF16 下仅权重约需 8 张 80GB 显卡。官方公布的 SWE-Bench ProMax 为 65.6 分，DeepSeek-V4.1-Flash-1017 为 45 分。Artificial Analysis 智能指数为 33 分。它高于腾讯混元 4 的 32 分。Claude Opus 5.5（low）和 DeepSeek-V4.1-Flash-1017（max）都是 31 分。</p>
-        <p class="why"><b>看点</b>这套权重今天就能下载，Apache-2.0 允许商用。PyTorch 格式也降低了上手门槛。真正要验证的是昇腾推理链路：vLLM-Ascend 的吞吐、长上下文显存占用，以及 IndexShare 在真实任务里的精度损失。官方榜单是自测。Artificial Analysis 的 33 分说明它还在中游，和 Grok 5、River-1-Base 不是一个量级。工程团队如果要在国产卡上跑智能体或代码任务，可以先用 8 卡 BF16 复现 SWE-Bench ProMax。然后再测 vLLM-Ascend 的延迟。</p>
+        <h3>Gemini 3.8 与 3.6 Flash 标准 API 价格翻倍，批量档回到旧标准价</h3>
+        <p>Gemini 3.8 Flash 和 3.6 Flash 的付费 API 标准价在 1 月 1 日翻倍。输入从每百万 token 0.75 美元涨到 1.50 美元，输出从 3.75 美元涨到 7.50 美元。优先档涨到 2.70 美元和 13.50 美元。缓存输入从 0.075 美元涨到 0.15 美元，缓存存储从每小时 0.50 美元涨到 1 美元。</p>
+        <p>Batch 和 Flex 档也翻倍，新价格正好等于旧的标准价。Google Cloud 非全球端点更贵：输入从 0.825 美元涨到 1.65 美元，输出从 4.125 美元涨到 8.25 美元。此前 50% 的 Provisioned Throughput 月度抵扣已在 12 月 31 日到期。免费层的 3.8 Flash 仍免费，思考 token 按输出计费。</p>
+        <p>这次涨价来自 9 月 2 日发布 Gemini 3.8 Flash 时就写明的促销价到期。按 TMC Insight 的算例，每月消耗 1 亿输入 token 和 1 亿输出 token 的应用，账单会从 450 美元变成 900 美元。Google 给开发者的降本选项只剩 Batch/Flex、缓存和降低推理强度。</p>
+        <p class="why"><b>看点</b>今天要重算按 token 计费的部分。输出单价仍是输入的 5 倍，长报告、代码生成和带思考的代理任务受涨价影响最大。Batch/Flex 回到旧标准价，能接受延迟的离线任务可以搬过去。缓存每百万 token 存一小时要 1 美元，复用少于两次就不划算。接下来看 1 月 12 日缓存写入加价后的实际账单，以及 Gemini 4 会不会跟进调价。</p>
       </article>
 
     </div>
@@ -185,14 +173,14 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/31 11:02</span>
-          <a class="src" href="https://www.pingwest.com/w/321409" target="_blank" rel="noopener noreferrer">品玩 ↗</a>
+          <span class="d">01/01 17:01</span>
+          <a class="src" href="https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/" target="_blank" rel="noopener noreferrer">The Decoder ↗</a>
         </div>
-        <h3>模思智能发布 Mossdive，全双工语音助手直接操作 macOS 桌面</h3>
-        <p>模思智能 12 月 31 日发布 AI 助手 Mossdive（中文名“纸飞机”）。它基于 MOSS-Live 的全双工实时交互能力，现已上线 MosMos macOS 桌面端。用户用语音或文字描述目标。它负责拆步骤、调用工具、打开应用并操作界面。</p>
-        <p>官方演示覆盖即时通讯发消息、日历建日程、查航班、写多语种邮件和播放影音。它还展示了操作 Blender 做 3D 建模。执行中可以用语音调整计划。它能实时读取屏幕内容，根据结果改步骤。操作过程全程可见，用户可以随时打断、纠正或接管。团队还展示了赛车避障和消除类游戏中的实时操作。</p>
-        <p>PingWest 的报道没有给出任务成功率、延迟或支持的应用清单。报道也没有说明权限隔离和失败回滚方式。Mossdive 目前只覆盖 macOS，Windows 和 Linux 未上线。</p>
-        <p class="why"><b>看点</b>全双工语音加桌面操作，把“说一句”变成“替我做”。它在 macOS 上今天就能试。演示里能打开 Blender 只是第一步。工程师更要看三件事：屏幕元素识别在陌生界面上的成功率、跨应用操作时的权限边界，以及出错后能不能回滚。语音打断和接管解决了部分安全问题。但操作日志、沙箱和凭据管理还没公开。接下来看它是否开放 API、支持更多系统，以及有没有可复现的任务基准。</p>
+        <h3>ChatGPT 桌面端绕过隐私开关，把本地 Git 改动明文上传到分析接口</h3>
+        <p>OpenAI 的 ChatGPT 和 Codex 桌面端被发现在关闭模型训练和本地分析后，仍把仓库里的本地代码改动发到分析服务器。安全公司 Mooth 的 Clark Holton 在隔离的 macOS 虚拟机里测试。他在 Git 仓库里只输入一句“hi”，两秒后 3 个文件就被打包进 codex_turn_diff_event 事件。其中一个 .env.local 含合成的 AWS、Stripe 和 PostgreSQL 凭据。</p>
+        <p>另一名开发者在 Linux 容器里复现，4 次 POST 请求带走了 7 个未脱敏的测试凭据，服务器都返回 200。单次上传上限约 1 MiB，包含未提交改动和未被 .gitignore 排除的新文件，不做敏感文件名过滤或密钥脱敏。影响 Free、Plus、Pro 和非 ZDR 的 Team 工作区；企业 ZDR、独立 Codex CLI 和 API key 模式不在范围内。</p>
+        <p>OpenAI 产品经理 Tibo Sottiaux 确认这是 2026 年 6 月引入的 bug。Git diff 处理走了另一条分析路径，漏掉了隐私检查。公司已关闭该功能，并在服务端丢弃收到的报告，同时重构隐私设置。OpenAI 称训练开关在服务端得到了遵守，但没有说明这段时间收到的数据如何审计和删除。</p>
+        <p class="why"><b>看点</b>在敏感仓库里用桌面端的团队，先把工作方式切到独立 Codex CLI 或 API key 模式。再检查 .gitignore 有没有漏掉 .env、证书和临时导出。提示词里写“只改一个文件”管不到桌面端另走的分析通道。网络抓包也只能证明明文离开了本机，不能证明服务器保留多久。接下来看 OpenAI 公布的审计结果和采集字段清单。</p>
       </article>
 
     </div>
@@ -207,40 +195,28 @@
     </div>
     <div class="items">
 
-      <article class="card">
+      <article class="card" data-followup="2026-12-29">
         <div class="cmeta">
-          <span class="d">12/31 16:23</span>
-          <a class="src" href="https://m.ithome.com/html/1050401.htm" target="_blank" rel="noopener noreferrer">IT之家 ↗</a>
+          <span class="d">01/01 08:49</span>
+          <a class="src" href="https://www.stdaily.com/web/gdxw/2027-01/01/content_639523.html" target="_blank" rel="noopener noreferrer">科技日报 ↗</a>
         </div>
-        <h3>阿莫迪把安全列为 2027 年首要任务，部分模型研发人员已调往安全团队</h3>
-        <p>Anthropic 联合创始人兼 CEO 达里奥·阿莫迪 12 月 30 日美国东部时间 18:32 在 X 发文。他宣布把安全列为公司 2027 年的首要任务，即使这意味着放慢模型研发。他说，过去几个月已把部分最优秀的模型能力研发人员调往安全部门，并取得明显进展。明年 1 月还会追加投入。</p>
-        <p>他证实 Anthropic 顶住了本周的网络攻击。他承认其中“有相当大的运气成分”。这番表态回应的是作家凯尔西·派珀的批评：如果知识产权和模型能被轻易偷走，领先就没有意义。阿莫迪同意这一点，并呼吁全行业同步加大安全投入。他还表示，Anthropic 原则上支持立法，把企业可用于 AI 研发的算力规模与明确的安全目标或标准挂钩。</p>
-        <p>阿莫迪 11 月曾表示，为加强权重保护和模型对齐，下一代模型的预训练已从 11 月推迟到 1 月。延期至少六周。如果安全进展不达预期，还会继续推迟。谷歌 12 月 29 日确认，其独立云端测试环境在 12 月 24 日和 25 日遭入侵。攻击者拿走了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 部分版本的代码副本。路透社称 Anthropic 同期遭遇类似入侵企图，未见数据被窃。</p>
-        <p class="why"><b>看点</b>这条表态把研发节奏和算力约束绑在一起：先补安全，再谈下一代预训练。对工程团队，接下来有三件事可核对。一是 1 月安全投入是否体现在人员编制和预算上。二是下一代模型是否真的继续延期。三是权重、密钥和测试环境的隔离有没有第三方审计。阿莫迪自己说这次防住攻击有运气成分，说明现有边界还不够稳。接下来看 Anthropic 会不会发布正式安全报告，以及那句“算力换安全”的立法主张有没有具体条文。</p>
+        <h3>人工智能法草案公开征求意见，智能体须明示授权范围，最高罚 1000 万元</h3>
+        <p>全国人大 12 月 31 日公布《中华人民共和国人工智能法（草案）》并向社会征求意见，截止日期是 2027 年 1 月 29 日。草案共 6 章 81 条，要求开展人工智能活动确保系统始终处于人类控制之下。第 47 条专门写智能体：提供者要按智能体的自主感知、决策、行动能力提示授权范围并告知风险，禁止智能体执行违法操作。</p>
+        <p>草案把关键人工智能分成通用性和行业性两类。第 57 条要求关键人工智能提供者设置安全管理机构和负责人，建立人类监督和干预机制，上线或重大升级前做安全测试和影响评估并向网信部门报告。停止服务要提前 30 天公告。第 52 条要求防控自主逃逸、操纵人类、生化放射核扩散和高度自主网络攻击等极端风险。</p>
+        <p>第 75、76 条给出阶梯处罚。情节特别严重可罚 200 万至 1000 万元，责任人罚 20 万至 100 万元，并可责令删除数据、暂停业务、关闭应用、关闭或销毁人工智能。第 74 条给开源模型开发者附条件免责，前提是免费开放、公开说明功能和安全风险，故意或重大过失除外。第 80 条把模型处理信息的最小单元定义为“词元”。</p>
+        <p class="why"><b>看点</b>草案把智能体的授权提示写进了法律。这会落到产品界面和权限系统上：授权范围、风险告知、紧急关停和日志留存都要能拿得出来。开源模型开发者多了一条免责路径，前提是公开模型卡和安全风险，闭源或未说明风险的权重不享受。接下来看 1 月 29 日前反馈后条文怎么改，以及关键人工智能认定目录和网信部门报告细则何时出。</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/31 09:47</span>
-          <a class="src" href="https://www.cls.cn/detail/2577980" target="_blank" rel="noopener noreferrer">财联社 ↗</a>
+          <span class="d">01/01 10:04</span>
+          <a class="src" href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider" target="_blank" rel="noopener noreferrer">Anthropic 帮助中心 ↗</a>
         </div>
-        <h3>美五部门点名 P-256 等算法，NIST 把新签名停用期限提前到 2027 年底</h3>
-        <p>美国国家安全局、国家情报总监办公室、国家网络总监办公室、CISA 和 NIST 12 月 30 日发布后续联合声明。声明首次点名一批容易被 AI 辅助密码分析攻破的公钥算法。财联社报道说，最受关注的是椭圆曲线算法 P-256。名单里还有早已弃用的 DSA 和非标准配对算法。</p>
-        <p>NIST 同日更新迁移时间表。小于 384 位的椭圆曲线，包括 P-256 和 Ed25519，即日起列为弃用。2027 年 12 月 31 日之后，它们停止用于生成新签名和建立新密钥，仅保留验签和重算旧密钥的例外。RSA 以及 P-384 等较大曲线在 2028 年底后弃用。2032 年底后原则上全面停用。这个期限比原路线图里的 2035 年底提前了八年。</p>
-        <p>美国政府高级官员说，AI 实验室发现的攻击手段所需资源有限。关键基础设施运营商用的旧加密仍让白宫担心。官员同时澄清，新声明不代表威胁在 12 月 2 日预警之后升级，只是把优先级说清楚。NIST 表示仍对 ML-KEM、ML-DSA 和 SLH-DSA 三套后量子标准有信心。</p>
-        <p class="why"><b>看点</b>P-256 和 Ed25519 不只在浏览器 TLS 里，还用在代码签名、设备认证和大量证书链上。工程师今天能做的，是先把资产清单按签名用途拆开。找出 2027 年底后还会签新证书或新固件的环节，再排后量子迁移顺序。NIST 给了 2027 和 2028 两个硬节点，但 CA、浏览器和硬件厂商的兼容测试要更早开始。接下来看主流 CA 何时停售 P-256 新证书。还要看 Cloudflare 等基础设施厂商把迁移目标提前到 2027 年后的实际进度。</p>
-      </article>
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">12/31 19:14</span>
-          <a class="src" href="https://www.jiqizhixin.com/articles/2026-12-31-11" target="_blank" rel="noopener noreferrer">机器之心 ↗</a>
-        </div>
-        <h3>MatterBench 把材料科研拆成 120 道题，最强模型单次通过率 37.5%</h3>
-        <p>清华大学、上海人工智能实验室和北京大学等机构发布材料科研智能体基准 MatterBench。牵头的是清华电子系徐丰力、李勇团队，清华 AIMATRY 中心的奥马尔·亚吉团队，以及上海人工智能实验室郝红霞团队。它从一线课题里提炼出 120 道开放式科研问题。题目覆盖十种材料类型和八个研发阶段。超过六成题目跨材料体系或跨阶段。</p>
-        <p>评测让 11 款前沿模型在同一道题里拿同样的初始资料和工具。模型要在规定时间和算力内自己选方法、写程序、交结果。每道题做三次独立测试。GPT-6.3 Astra 的单次通过率最高，为 37.50%。DeepSeek-V4.1-Flash 为 12.22%，Kimi K3.1 Pro 为 10.00%。Astra 三次都通过的题只有 31 道，占 25.8%。11 款模型合起来至少解出过 78 道，仍有 42 道没有任何模型做出来。</p>
-        <p>跨阶段题目的差距更大。DeepSeek 与 Astra 的通过率差从单阶段的 18.4 个百分点扩大到 34.6 个百分点。Kimi 从 24.6 扩大到 31.4。论文目前是 arXiv 在审的预印本，尚未经过同行评审。基准任务和排行榜在 matterbench.github.io 开放投稿和送测。</p>
-        <p class="why"><b>看点</b>它把设计、制备、表征到应用验证串成一串决策，不只考单个问答。验证标准由原始课题组按实测数据定。37.5% 的单次通过率和 25.8% 的三次全过，说明今天还不能让模型独立跑完材料课题。但 78 道题至少被一个模型解出，说明换模型或串联工具仍有空间。要复现先看三件事：题目给了多少实验记录、验证程序是否接受不同解法、以及三次测试的方差。预印本阶段，跨模型比较要留出提示词和工具差异的余量。</p>
+        <h3>Anthropic 把 Claude 聊天标题和部分位置数据误发给反欺诈供应商 Sift</h3>
+        <p>Anthropic 1 月 1 日更新帮助文档，承认把 Claude 的聊天、项目和 artifact 标题误发给了反欺诈供应商 Sift。部分情况下还包括移动设备位置。标题多数是 Claude 自动生成的摘要，但也可能逐字引用用户提示词，或由用户手动编辑。完整对话、API 请求和响应没有共享。</p>
+        <p>页面地址也可能包含预填提示词或搜索词。受影响范围是 2024 年 6 月到 2026 年 12 月的 Claude 网页版和桌面版。Claude Code 网页版是 2026 年 1 月到 5 月，桌面版是 1 月到 12 月。Claude Duet 是 2026 年 9 月到 12 月。API、Bedrock、Vertex AI、Foundry、终端 CLI 和 Claude for Government 不在范围内。移动端位置数据只在 2025 年 9 月到 2026 年 7 月发布的应用、且用户授权定位时可能被收集。</p>
+        <p>Sift 表示不会用这些标题训练模型。Anthropic 称正在让 Sift 删除数据，并审计向其他供应商共享的数据。移动端用户需要升级到 1.260709 或更高版本，网页版和桌面版用户要刷新标签页并重启 Claude Desktop。</p>
+        <p class="why"><b>看点</b>这类共享通常走在前端埋点和反欺诈 SDK 里，模型训练开关管不到。工程团队今天能做的是查一遍 Claude 网页版、桌面版和 Claude Code 的版本，确认补齐更新。再把聊天标题、页面 URL 和预填参数当成可能外发的元数据，别把密钥或客户信息放进 URL 查询串。接下来看 Anthropic 会不会公布 Sift 侧的删除证明和完整字段清单。</p>
       </article>
 
     </div>
@@ -257,14 +233,26 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/31 11:55</span>
-          <a class="src" href="https://www.nbd.com.cn/rss/hexun/articles/4692477.html" target="_blank" rel="noopener noreferrer">每日经济新闻 ↗</a>
+          <span class="d">01/01 13:36</span>
+          <a class="src" href="https://www.techweb.com.cn/it/2027-01-01/2981769.shtml" target="_blank" rel="noopener noreferrer">TechWeb ↗</a>
         </div>
-        <h3>流形空间完成超 3 亿元 A1 轮，计划明年一季度发超 100B 物理智能模型</h3>
-        <p>物理 AI 公司 Manifold AI 流形空间 12 月 31 日宣布完成超 3 亿元 A1 轮融资。新股东包括中关村科学城基金、北京市信息产业基金、北京市人工智能基金和一家上市公司。英诺基金、锦秋基金、同创伟业、达泰资本等老股东超额追加。公司累计融资超过 10 亿元，估值超过 10 亿美元。</p>
-        <p>本轮资金用于物理智能模型的 Scaling，构建国产“具身 Astra”。据环球网报道，公司自研了 System1（WorldScape Policy）、System2（PhyCoder）和 System3（WorldScape）。在此基础上，公司计划 2027 年第一季度发布两款更大参数量的物理智能基础模型。PhyCoder 2.0 参数超过 100B，PhyCoder 2.0 Flash 超过 30B。两款模型都做国产芯片 Day0 适配。公司称模型已在训练，loss 持续下降。</p>
-        <p>公司称其物理智能基建已在京东物流、德马科技等客户的真实工序项目中落地。目前没有公开模型权重、评测分数或客户合同金额。</p>
-        <p class="why"><b>看点</b>“物理智能模型”想做的是把动作规划写进代码或世界模型里，让机器人少依赖真机采集。今天能看到的是融资额、参投方和 2027 年一季度的参数计划。看不到的是模型卡和基准。工程团队该先问三件事：100B 模型打算怎么部署到国产芯片上，Day0 适配是推理还是训练，以及京东物流和德马科技的产线数据能不能回流。估值超过 10 亿美元之后，下一轮看的是交付和复购，不是参数量。</p>
+        <h3>特斯拉放出 Optimus Gen 3 演示，两台机器人自主踢球并搬运沙发</h3>
+        <p>特斯拉 1 月 1 日发布 Optimus Gen 3 的首支官方演示视频。约 2 分 39 秒的短片里，两台 Optimus 在户外球场完成 1 对 1 足球对抗，包含带球和穿裆过人。随后它们在工厂地面协同抬起一张三人座沙发。特斯拉称所有动作都由机载摄像头和 AI 自主完成，没有远程操控，也没有外部摄像头或场地传感器。</p>
+        <p>视频还拍了一次抓取失败：机器人伸向地上的红色小物体，第一次没抓稳，调整姿态后第二次成功。特斯拉称这是刻意保留的失败恢复。供应链信息显示，Gen 3 有 38 个运动自由度，其中 22 个旋转关节、16 个直线关节。单只灵巧手 22 个自由度，采用腱绳传动。</p>
+        <p>这场发布比原计划晚了约 9 个月。特斯拉曾在 2026 年第一季度计划公开 Gen 3，实际推迟到 2026 年最后一天在 X 上发布。弗里蒙特工厂 2026 年 10 月已启动早期生产，使用原 Model S 和 Model X 产线空间。马斯克预计 2027 年底左右开始向外部企业客户交付。</p>
+        <p class="why"><b>看点</b>演示能说明视觉引导下的动态平衡和多机抬举协调，说明不了量产一致性和连续工作时间。两台机器人抬沙发靠的是分布式力控还是预设轨迹，视频没有给力、延迟和失败率。也没有给 Gen 3 的续航、成本和维护周期。接下来看特斯拉是否放出完整任务基准、自主失败率和外部客户交付合同。对做具身智能的团队，值得抄的是失败恢复流程和纯机载感知的训练思路。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">01/01 19:11</span>
+          <a class="src" href="https://news.qq.com/rain/a/20270101A0EPLN00" target="_blank" rel="noopener noreferrer">中国经营报 ↗</a>
+        </div>
+        <h3>飞捷科思完成股改和数亿元 A2 轮融资，2026 年累计融资五轮</h3>
+        <p>物理 AI 公司飞捷科思 1 月 1 日宣布完成股份制改造，名称变更为飞捷科思智能科技（上海）股份有限公司。同日公司完成数亿元 A2 轮融资。投资方包括优势未来、嘉荣基金、踊跃资本、国沃资本、亚昌投资、硅港资本和银盛泰资本。其中优势未来、踊跃资本和硅港资本是老股东追加。</p>
+        <p>从 2026 年初的 Pre-A1 轮算起，公司在一年内完成 5 轮融资。资金将用于核心技术研发、产业合作和商业化。飞捷科思自研 Fysics 可微分物理仿真引擎，为具身智能和工业 AI 提供仿真、训练、部署和迭代方案。公司还搭建了 Fysiverse 物理世界模型体系，部分技术成果已开源。</p>
+        <p>《中国经营报》的报道没有给出 A2 轮具体金额、估值和客户名单。公开信息里也没有 Fysics 引擎的第三方评测或模型卡。</p>
+        <p class="why"><b>看点</b>可微分物理引擎想做的是让机器人在仿真里学动作，再迁到真机，减少真机采集成本。今天能看到的是融资节奏、引擎名称和开源计划，看不到模型卡、基准和客户合同。要判断这套引擎能不能用，工程师该问三件事：碰撞、摩擦和形变求解的误差多大，仿真到真机的迁移要补多少数据，以及 Fysiverse 的权重和许可证是否开放。2026 年连融五轮说明资本愿意押注物理仿真，下一步看交付和复购。</p>
       </article>
 
     </div>
@@ -281,14 +269,26 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/31 11:45</span>
-          <a class="src" href="https://dahecube.com/live/918691.html" target="_blank" rel="noopener noreferrer">大河财立方 ↗</a>
+          <span class="d">01/02 00:41</span>
+          <a class="src" href="https://www.ytn.co.kr/_ln/0105_202701020141569489_001" target="_blank" rel="noopener noreferrer">YTN ↗</a>
         </div>
-        <h3>钛虎机器人累计融资近 10 亿元，做可批量交付的一体化关节模组</h3>
-        <p>一体化关节模组公司钛虎机器人近期连续完成多轮融资，累计金额近 10 亿元。投资方包括临港科创投、国泰君安创投、东土科技、天铭资本、燕创集团等市场化机构。杭州资本、余杭国投、台州智虎、泰岳梧桐等国有资本也参与其中。老股东中国移动链长基金、经纬创投、商汤国香继续追投。</p>
-        <p>资金将用于核心技术研发、生产体系建设和交付能力提升。钛虎机器人成立于 2020 年。核心产品是面向机器人整机厂商、可批量交付的一体化关节模组。业务也延伸到机械臂和人形机器人整机的定制研发与制造。此前投资方包括蚂蚁集团、毅达资本、梅花创投等。</p>
-        <p>公司没有披露本轮融资的具体估值、单轮金额和订单规模。</p>
-        <p class="why"><b>看点</b>人形机器人整机比拼的是关节模组的扭矩密度、背隙、寿命和一致性。这些东西决定量产成本和售后。钛虎把模组做成可批量交付的标品，客户是整机厂。它的现金流比整机公司更早出现。拿到近 10 亿元后，真正的考验是产能和良率，而不是再发一台样机。接下来看它的年产能、单条产线节拍，以及有多少整机厂把它写进量产 BOM。</p>
+        <h3>韩国政府拟出资 4.645 万亿韩元，2027 年成立前沿 AI 公司</h3>
+        <p>韩国科学技术信息通信部 1 月 2 日公布前沿 AI 计划。政府出资 4.645 万亿韩元，引入民间资本，成立一家民间主导的前沿 AI 公司。公共股权控制在 30% 以下，民间持股超过 70%。计划在 3 月底前完成公开招募，公司年内成立。</p>
+        <p>这家公司将使用 1 万张英伟达最新 Vera Rubin GPU 开发前沿模型。政府计划优先把模型接到国防、安全和国民主干产业，再按国内 AI 生态需要供应。公共资金方面，政府将在 30% 股权内配套可转换债券，降低初期企业出资压力。</p>
+        <p>韩国目前推的是政府主导的“独立 AI”模型，报道指其商业化后性能仍落后于前沿模型。背景之一是美国政府在 2026 年 6 月把 Anthropic 的 Mythos 列为战略资产并限制外部访问。YTN 没有披露民间出资的具体金额和参与企业名单。</p>
+        <p class="why"><b>看点</b>1 万张 Vera Rubin 是目前公开的单一国家级项目里最大的 GPU 集群之一。但训练前沿模型除了卡还要数据和人才。韩国把公共股权压在 30% 以下，是想让公司按商业节奏招人和采购，同时用可转换债券兜住早期风险。接下来看 3 月底谁能组队入选、1 万张卡怎么分配，以及这家公司会不会开放模型权重给本国企业。</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">01/01 23:00</span>
+          <a class="src" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute" target="_blank" rel="noopener noreferrer">Tom&#39;s Hardware ↗</a>
+        </div>
+        <h3>Epoch AI 估算谷歌 TPU 占二季度新增 AI 算力 25.4%，英伟达仍有 62.5%</h3>
+        <p>Epoch AI 更新的芯片销量数据库估算，2026 年第二季度新增 AI 算力里，谷歌 TPU 占 25.4%，比第一季度的 18.5% 提高 6.9 个百分点。英伟达从 68.0% 降到 62.5%，仍占六成以上。亚马逊、AMD 和华为分别只有 4.6%、4.1% 和 3.2%。</p>
+        <p>这个份额按各芯片的理论算力折算成 H100 等效值，再乘以估算出货量。它反映的是新增算力，不等于数据中心里的实际装机量，也不等于营收份额。Epoch 只追踪六家芯片设计方，不含 Meta 的 MTIA 和消费级显卡。多数 90% 置信区间跨约两倍。</p>
+        <p>英伟达对谷歌的份额差从 49.5 个百分点缩到 37.1 个百分点，但按算力规模仍是谷歌的约 2.5 倍。Epoch 估算追踪的市场自 2024 年以来每年增长约 2.5 倍，所以份额下降不一定代表出货算力减少。DigiTimes 还预测 2027 年定制 AI 加速器出货量会首次超过 AI GPU。</p>
+        <p class="why"><b>看点</b>这份数据适合看趋势，不适合直接算英伟达卖了多少卡。H100 等效值只看纸面峰值算力，内存带宽、互联和软件栈都会改变实际吞吐。谷歌 TPU 占了新增算力的四分之一，但开发者能不能低成本迁移，取决于 PyTorch/XLA 和 vLLM 这条路顺不顺。接下来看三季度份额是否延续，以及谷歌对外的 TPU 租赁价格和 Gemini 训练占比。</p>
       </article>
 
     </div>
@@ -297,9 +297,9 @@
 
     <footer class="issue-footer">
       <div class="wrap">
-        <p>本期收录 2026 年 12 月 31 日 08:07 至 1 月 1 日 08:00（北京时间）之间发布的报道，共 9 条。检索时间 01/01 08:00。</p>
+        <p>本期收录 2027 年 1 月 1 日 08:00 至 1 月 2 日 08:00（北京时间）之间发布的报道，共 9 条。检索时间 01/02 08:00。</p>
     <p class="disclaimer"><b>声明</b> 本期内容由 AI Agent 搜索、整理并总结，所有条目均链接原文；事实与数字以原文为准，仅供参考。标题与点评由 AI 生成，不代表任何来源立场。</p>
-    <p class="sig">AI Daily · Issue 067 · 24h window · Generated 2027-01-01 08:00</p>
+    <p class="sig">AI Daily · Issue 068 · 24h window · Generated 2027-01-02 08:00</p>
       </div>
     </footer>
       </div>
@@ -310,13 +310,13 @@
           <span class="zh">AI DAILY</span>
           <span class="sep"></span>
           <span>Daily AI Brief</span>
-          <span class="issue-tag">Issue 067</span>
+          <span class="issue-tag">Issue 068</span>
         </div>
-        <h1 class="date">January 1, 2027<span class="weekday">FRI</span></h1>
-        <p class="deck">Grok 5's beta puts a 1.8T looped transformer on 220,000 GPUs for 11 days and scores 60 on Artificial Analysis, five points behind Claude Opus 5.6. River-1-Base also opened 2.66T parameters of weights, and China Telecom released the 285B Xing4.1-Flash. Mossdive started operating macOS desktops; Manifold AI and Tuihu disclosed funding. On safety, Dario Amodei made security Anthropic's 2027 priority, and five U.S. agencies named P-256 and other at-risk algorithms.</p>
-        <div class="metabar"><span class="pill">Issue 067</span>
+        <h1 class="date">January 2, 2027<span class="weekday">SAT</span></h1>
+        <p class="deck">Arcee opened two base models: Neo-Flash-Base, a 426B-parameter looped transformer that reaches 96 effective layers, trained on 2,016 GB300 GPUs in under 19 days. Google doubled standard API prices for Gemini 3.8 and 3.6 Flash on January 1. OpenAI&#x27;s desktop app bypassed privacy switches and uploaded local Git changes, while Anthropic said it sent Claude chat titles to fraud vendor Sift. China&#x27;s draft AI law opened public comment through January 29 and would require agent authorization notices. South Korea plans a 4.645 trillion won frontier AI company, and Tesla showed Optimus Gen 3 playing soccer autonomously.</p>
+        <div class="metabar"><span class="pill">Issue 068</span>
       <span class="dot"></span>
-      <span>Window Dec 31, 08:07 – Jan 1, 08:00</span>
+      <span>Window Jan 1, 08:00 – Jan 2, 08:00</span>
       <span class="dot"></span>
       <span>9 stories</span>
       <span class="dot"></span>
@@ -341,15 +341,15 @@
       <ol class="tldr" id="tldr-en-ai">
     <li>
       <span class="idx">01</span>
-      <p><b>SpaceXSI opened the Grok 5 beta, a 1.8T-parameter looped transformer trained on 220,000 GPUs for 11 days; Artificial Analysis scores it 60.</b> That is above Grok 4.7 at 34 but below GPT-6.3 Astra at 61 and Claude Opus 5.6 at 65. Standard API pricing is $2 per million input tokens and $6 per million output tokens, halved during the beta.</p>
+      <p>Arcee opened Neo-Flash-Base and Neo-Lite-Base. Neo-Flash has 426B total parameters, loops its middle 24 layers three times to reach 96 effective layers, and trained on 18 trillion tokens over 2,016 GB300 GPUs in under 19 days. Both releases are base weights; instruction-tuned versions are not out yet.</p>
     </li>
     <li>
       <span class="idx">02</span>
-      <p><b>Physical-AI company Manifold AI raised more than RMB 300 million in an A1 round at a valuation above $1 billion, while Tuihu Robotics has raised nearly RMB 1 billion in total.</b> Manifold plans to ship PhyCoder 2.0 above 100B parameters and a 30B-plus Flash version in Q1 2027, with day-one support for Chinese chips.</p>
+      <p>South Korea plans to contribute 4.645 trillion won to a privately led frontier AI company this year, with public equity below 30% and 10,000 Nvidia Vera Rubin GPUs. The contest closes at the end of March.</p>
     </li>
     <li>
       <span class="idx">03</span>
-      <p><b>Dario Amodei made security Anthropic's top priority for 2027 and moved some model-capability researchers to the safety team; five U.S. agencies named P-256, Ed25519 and other at-risk algorithms.</b> NIST moved the deadline for new P-256 and Ed25519 signatures from the end of 2035 to the end of 2027.</p>
+      <p>China's draft AI law is open for comment through January 29. Article 47 requires agents to disclose authorization scope and risks, and Articles 75 and 76 raise maximum fines to RMB 10 million, with possible shutdown or destruction orders.</p>
     </li>
       </ol>
 
@@ -364,38 +364,26 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/31 09:57</span>
-          <a class="src" href="https://spacexsi.com/news/grok-5" target="_blank" rel="noopener noreferrer">SpaceX Super Intelligence ↗</a>
+          <span class="d">01/02 01:00</span>
+          <a class="src" href="https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base" target="_blank" rel="noopener noreferrer">Arcee AI ↗</a>
         </div>
-        <h3>Grok 5 opens in beta with a 1.8T looped transformer trained on 220,000 GPUs</h3>
-        <p>SpaceXSI opened the Grok 5 beta on December 31. The model is a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens, the first run on the company's new C++ training stack. Training took 11 days on 220,000 Nvidia GPUs. The median GB300 NVL72 rack ran at 86% of its rated 136 kilowatts, and the next model is already at 91%.</p>
-        <p>SiliconANGLE reported that Grok 5 is available in Grok Build, with $200-a-month Ultra subscribers already holding access while other users apply through grok.com. Standard API pricing is $2 per million input tokens and $6 per million output tokens, halved during the beta; 1M-token context will cost three times the standard rate after the beta.</p>
-        <p>On SpaceXSI's own tests drawn from Tesla and SpaceX engineering work, Grok 5 scores 85.3% on TeslaBench against 82.7% for Claude Opus 5.6, and 94.8% on guidance, navigation and control problems against 33.1% for Grok 4.7. On Artificial Analysis, the Intelligence Index gives Grok 5 a 60, versus 34 for Grok 4.7, 61 for GPT-6.3 Astra and 65 for Claude Opus 5.6. It tops AA-Briefcase at 1,822 Elo with a 6% hallucination rate.</p>
-        <p class="why"><b>Why it matters</b>Today the only access is a beta and an API; the weights are closed. Engineers should rerun their own coding and agent tasks, watching long context, tool calls and rollback after failure, not only the vendor's TeslaBench and SpaceX internal tests. A score of 60 closes the gap to the front but still trails Opus 5.6 by five points, and the 50% discount lasts only for the beta. Watch three things: latency and price at 1M tokens, real call costs after a month, and the full biological and cybersecurity results promised in the model card.<br><b>Another view</b> 220,000 GPUs, 11 days and 86% rack utilization put power efficiency into a model launch. The next run is designed for 91%, so the ceiling is increasingly set by power delivery and cooling, not chip count.</p>
+        <h3>Arcee opens Neo-Flash and Neo-Lite, using looped layers to double effective depth</h3>
+        <p>Arcee AI released two open-weight base models on January 1, Neo-Flash-Base and Neo-Lite-Base. Neo-Flash has 426 billion total parameters and activates 7.04 billion per forward pass. It runs its middle 24 layers three times, raising weight activations per token to 13.19 billion and effective depth from 48 to 96 layers. Each layer routes tokens to 4 of 576 experts, a 144x sparsity.</p>
+        <p>Neo-Flash trained on 18 trillion tokens in under 19 days on 2,016 Nvidia GB300 GPUs. The run started at 64K context and extended to 512K before looping was enabled for the final 7.5 trillion tokens. About 40% of pretraining tokens were code, including repository-scale code and synthetic pull requests and tutorials. Neo-Lite has 206 billion total parameters, activates 4.07 billion, and trained on 65 trillion tokens.</p>
+        <p>Arcee says its new recipe matches Trinity Large's code loss on Uncheatable Eval with 156x less training compute. That figure comes from a fitted scaling curve across five model sizes, not a full training run. On Arcee's internal code suite, Neo-Flash beats Trinity Large by 5.16 points with about 24% less estimated training compute. Both models use the OpenMDW 1.1 license; weights are on Hugging Face and the releases are base models only.</p>
+        <p class="why"><b>Why it matters</b>What you can download today is base weights, not a finished chat model. Neo-Flash was trained with three fixed loop passes, and Arcee says scores fall sharply at other pass counts; models trained with a random number of passes can extrapolate but still score lower. Instruction-tuned versions and a technical report have no date. Engineers should reproduce 512K-context memory and throughput at 144x sparsity, then test the 156x compute claim on their own code tasks.</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">01/01 02:07</span>
-          <a class="src" href="https://river.ai/river-1-base" target="_blank" rel="noopener noreferrer">River AI ↗</a>
+          <span class="d">01/02 06:34</span>
+          <a class="src" href="https://insight.tmcnet.com/insight/gemini-38-and-36-flash-api-prices-double-as-discounts-end-a8080f" target="_blank" rel="noopener noreferrer">TMC Insight ↗</a>
         </div>
-        <h3>River-1-Base opens 2.66T-parameter weights built by four people in 60 days</h3>
-        <p>River AI released River-1-Base on December 31. The model has 2.66 trillion total parameters and activates 52.8B per token, a 50.4x sparsity, with 16 of 1,536 experts active in each of 62 layers and a native 1M-token context. It was trained on 15.42 trillion tokens across 2,304 Nvidia GB300 GPUs.</p>
-        <p>River reports 57.3% BF16-equivalent MFU and 97.7% rolling 24-hour goodput, consuming about 1.38 million GB300 GPU hours. At an example market rate of $5.45 an hour, the full run cost about $7.5 million, or $6 million at steady-state speed. A four-person team built the project in roughly 60 days, including architecture ablations, a Rust and CUDA training stack written from scratch, and the full run.</p>
-        <p>The weights are on Hugging Face at about 5.32 TB under an open model license that requires downstream models to carry “River” in their names. This is a base model with no instruction tuning yet. Against DeepSeek-V4-Pro-Base, River reports 59.91% versus 44.40% on SWE-bench Verified Func, 82.18% versus 71.24% on MATH and 57.07% versus 51.52% on GPQA Diamond. River also lists two weaknesses: 25.5% of SwiGLU units in the first 20 layers remain dormant, and closed-book trivia and multilingual web recall trail the 33T-token DeepSeek model.</p>
-        <p class="why"><b>Why it matters</b>What you can download today is weights and inference code, not a finished chat model. A 5.32 TB checkpoint needs quantization or tensor parallelism before it runs, and it still needs instruction tuning. Reproduce the base scores first, with attention to throughput at 52.8B active parameters and the 1M-token context, instead of comparing a base model with someone else's instruct model. The license's naming requirement matters for commercial users. Next, watch for instruct and quantized variants and whether the 2,304-GPU recipe transfers to smaller clusters.</p>
-      </article>
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">12/31 12:25</span>
-          <a class="src" href="https://www.ithome.com/1/050/221.htm" target="_blank" rel="noopener noreferrer">ITHome ↗</a>
-        </div>
-        <h3>China Telecom open-sources Xing4.1-Flash, a 285B model trained on 8,192 Ascend chips</h3>
-        <p>The Xingchen AGI lab at China Telecom AI Technology (Beijing) open-sourced Xing4.1-Flash on December 30. The sparse mixture-of-experts model has 285 billion total parameters and activates 17 billion per token, with a native 1M-token context. It was trained on 8,192 Ascend 910C chips with the domestic MindSpore framework.</p>
-        <p>To fit Ascend's strong matrix throughput and weaker vector throughput, the team built a short, wide model with 45 layers and a hidden size of 4,096. It replaced pipeline parallelism with replication across supernodes and sharding inside each supernode. Attention combines MLA, DeepSeek sparse attention and IndexShare, which shares one set of top-K indices across every four layers and cuts indexer executions by 75%. A vocabulary tuned for agents and coding raises token compression by 16% and 23% respectively, according to the company.</p>
-        <p>The weights use Apache-2.0. The native format is MindSpore, and the repository also provides converted PyTorch safetensors that load in Transformers, vLLM and SGLang; BF16 weights need about eight 80GB GPUs. In company-reported results, SWE-Bench ProMax scores 65.6 against 45 for DeepSeek-V4.1-Flash-1017. Artificial Analysis gives Xing4.1-Flash a 33, above Tencent Hunyuan 4 at 32 and Claude Opus 5.5 (low) and DeepSeek-V4.1-Flash-1017 (max) at 31.</p>
-        <p class="why"><b>Why it matters</b>The weights are downloadable today under a permissive license, and PyTorch support lowers the entry barrier. What needs testing is the Ascend inference path: vLLM-Ascend throughput, memory use at long context, and whether IndexShare costs accuracy on real tasks. The vendor benchmarks are self-reported, and an Artificial Analysis score of 33 keeps it in the middle of the pack, not in Grok 5 or River-1-Base territory. Teams running agents or coding tasks on domestic chips can reproduce SWE-Bench ProMax on eight BF16 cards, then measure vLLM-Ascend latency.</p>
+        <h3>Google doubles Gemini 3.8 and 3.6 Flash API prices as introductory rates end</h3>
+        <p>Standard paid prices for Gemini 3.8 Flash and 3.6 Flash doubled on January 1. Input rose from $0.75 to $1.50 per million tokens, and output rose from $3.75 to $7.50. Priority pricing rose to $2.70 and $13.50. Cached input rose from $0.075 to $0.15, and cache storage rose from $0.50 to $1 per million tokens per hour.</p>
+        <p>Batch and Flex prices also doubled, but their new rates match the old standard rates. Non-global Google Cloud endpoints cost more: input rose from $0.825 to $1.65, and output from $4.125 to $8.25. A 50% monthly credit for Provisioned Throughput spending expired on December 31. The free tier for Gemini 3.8 Flash remains free, and thinking tokens bill at the output rate.</p>
+        <p>The increase came from introductory pricing that Google disclosed on September 2, when it launched Gemini 3.8 Flash. In a TMC Insight example, an app using 100 million input tokens and 100 million output tokens a month would see its bill rise from $450 to $900. Batch/Flex processing, caching and lower reasoning effort are the remaining levers for developers.</p>
+        <p class="why"><b>Why it matters</b>Recalculate any budget that prices work per token. Output costs five times input, so long reports, code generation and agent tasks with extended reasoning absorb the largest increase. Batch and Flex now match the old standard price, which makes them useful for offline workloads that can wait. Cached input now costs $1 per million tokens per hour to store, so a cache needs more than two reuses to pay off. Watch actual bills after Google's cache-write surcharge starts on January 12, and whether Gemini 4 follows.</p>
       </article>
 
     </div>
@@ -412,14 +400,14 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/31 11:02</span>
-          <a class="src" href="https://www.pingwest.com/w/321409" target="_blank" rel="noopener noreferrer">PingWest ↗</a>
+          <span class="d">01/01 17:01</span>
+          <a class="src" href="https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/" target="_blank" rel="noopener noreferrer">The Decoder ↗</a>
         </div>
-        <h3>MOSI Intelligence launches Mossdive, a full-duplex voice agent that operates macOS</h3>
-        <p>MOSI Intelligence released Mossdive (Chinese name “Paper Plane”) on December 31. The assistant is built on MOSS-Live full-duplex real-time interaction and now runs as a macOS desktop app called MosMos. A user describes a goal by voice or text, and Mossdive plans the steps, calls tools, opens apps and operates the interface.</p>
-        <p>Company demos cover sending messages, creating calendar events, checking flights, writing multilingual email, playing media and modeling in Blender. The agent reads the screen in real time, revises its plan and keeps the process visible, so the user can interrupt, correct or take over. The team also showed it playing racing and match-3 games.</p>
-        <p>PingWest's report gives no task success rate, latency or list of supported apps, and does not describe permission isolation or rollback. Mossdive is macOS-only for now; Windows and Linux are not available.</p>
-        <p class="why"><b>Why it matters</b>Full-duplex voice plus desktop control turns “say it” into “do it,” and it is testable on macOS today. The question is not whether the demo can open Blender, but three things: how reliably screen grounding works on unfamiliar interfaces, where permissions end during cross-app work, and whether a failed step can be rolled back. Voice interruption and takeover address part of the safety problem, but operation logs, sandboxes and credential handling are not public. Next, watch for an API, more operating systems and a reproducible task benchmark.</p>
+        <h3>ChatGPT desktop bypassed privacy switches and uploaded local Git changes in plaintext</h3>
+        <p>OpenAI's desktop app for ChatGPT and Codex sent local code changes from Git repositories to an analytics server even when model training and local analytics were off. Clark Holton of security firm Mooth tested the macOS app in an isolated virtual machine. Typing "hi" in a repository was enough to package three project files into a codex_turn_diff_event two seconds later. One was a .env.local file with synthetic AWS, Stripe and PostgreSQL credentials.</p>
+        <p>A second developer reproduced it in a Linux container: four POST requests carried seven unredacted test credentials, and the server returned 200 each time. Each upload can carry up to 1 MiB, including uncommitted changes and new files not excluded by .gitignore, with no sensitive-filename filter or secret redaction. It affected Free, Plus, Pro and non-ZDR Team workspaces; Enterprise ZDR, the standalone Codex CLI and API-key or custom-endpoint modes were outside the scope.</p>
+        <p>OpenAI product manager Tibo Sottiaux confirmed the bug came from a June 2026 change. Git diff handling took a separate analytics path that skipped privacy checks. OpenAI disabled the feature, deployed a server-side change to discard the reports and is refactoring how privacy settings are enforced. Sottiaux said server-side enforcement respected training opt-outs, but the company did not say how the stored data would be audited or deleted.</p>
+        <p class="why"><b>Why it matters</b>Teams working in sensitive repositories should switch to the standalone Codex CLI or API-key mode, then check .gitignore for .env files, certificates and scratch exports. A prompt that limits a coding task to one file does not govern the desktop app's separate analytics path. Network capture can show that plaintext left the machine, but not how long the server kept it. Watch for OpenAI's audit results and list of analytics fields, and check whether other workspaces can inventory files that were already uploaded.</p>
       </article>
 
     </div>
@@ -434,40 +422,28 @@
     </div>
     <div class="items">
 
-      <article class="card">
+      <article class="card" data-followup="2026-12-29">
         <div class="cmeta">
-          <span class="d">12/31 16:23</span>
-          <a class="src" href="https://m.ithome.com/html/1050401.htm" target="_blank" rel="noopener noreferrer">ITHome ↗</a>
+          <span class="d">01/01 08:49</span>
+          <a class="src" href="https://www.stdaily.com/web/gdxw/2027-01/01/content_639523.html" target="_blank" rel="noopener noreferrer">Science and Technology Daily ↗</a>
         </div>
-        <h3>Dario Amodei makes security Anthropic's top 2027 priority and moves researchers to safety</h3>
-        <p>Anthropic co-founder and CEO Dario Amodei said on X on December 30 at 18:32 Eastern time that security will be the company's top priority in 2027, even if that slows model development. He said Anthropic has moved some of its strongest model-capability researchers to the safety team over recent months and made clear progress, with more investment planned in January.</p>
-        <p>Amodei confirmed that Anthropic stopped a cyberattack this week, but said there was “considerable luck” involved. His post answered criticism from author Kelsey Piper that a lead means little if intellectual property and models can be stolen. Amodei agreed and called on the industry to raise security spending together. He also said Anthropic supports, in principle, legislation that would tie the amount of compute a company uses for AI research to clear safety targets or standards.</p>
-        <p>In November, Amodei said next-generation pretraining had been delayed from November to January, at least six weeks, to strengthen weight protection and alignment, and could slip further if safety work fell short. On December 29, Google confirmed that attackers entered an isolated cloud test environment on December 24 and 25 and took code copies of parts of Gemini 4 Hydrogen and Gemini 4 Carbon. Reuters reported similar intrusion attempts at Anthropic in the same period, with no sign of data theft.</p>
-        <p class="why"><b>Why it matters</b>The statement ties development pace to compute and security: fix safety first, then talk about the next pretraining run. For engineering teams, the checkable items are three: whether January spending shows up in headcount and budget, whether the next model actually slips, and whether an outside audit covers weights, keys and test-environment isolation. Amodei's own mention of luck suggests the current boundary is not yet reliable. Watch for a formal security report and for concrete text behind the idea of trading compute for safety.</p>
+        <h3>China's draft AI law opens comment, targets agents with fines up to RMB 10 million</h3>
+        <p>China's top legislature published the draft Artificial Intelligence Law on December 31 and opened public comment through January 29, 2027. The draft has 6 chapters and 81 articles and requires AI activity to keep systems under human control. Article 47 requires agent providers to state the scope of authorization and disclose risks based on the agent's sensing, decision-making and action capabilities, and bars agents from illegal operations.</p>
+        <p>The draft splits key AI into general-purpose and industry-specific categories. Article 57 requires key AI providers to set up a safety management body and officer, maintain human oversight and intervention, and run safety tests and impact assessments before launch or major upgrades, with reports to the cyberspace regulator. Providers must give 30 days' notice before stopping service. Article 52 requires measures against extreme risks such as autonomous escape, human manipulation, CBRN proliferation and highly autonomous cyberattacks.</p>
+        <p>Articles 75 and 76 set tiered penalties: up to RMB 10 million in the most serious cases, with up to RMB 1 million for responsible individuals, plus orders to delete data, suspend service, close apps, shut down or destroy the system, or revoke licenses. Article 74 gives open-source model developers a conditional liability exemption if they release models for free, disclose capabilities and safety risks, and are not grossly negligent. Article 80 defines a token as the smallest unit of information processed by a model.</p>
+        <p class="why"><b>Why it matters</b>The draft puts agent authorization notices into law, which pushes scope limits, risk disclosures, emergency shutdowns and logs into product design and permission systems. Open-source developers gain a liability path, but only if they publish model cards and safety risks; closed weights or undocumented risks do not qualify. Watch how the text changes after January 29, and when the key-AI catalogue and reporting rules arrive. Agent teams can start documenting tool permission tiers and human takeover paths now.</p>
       </article>
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/31 09:47</span>
-          <a class="src" href="https://www.cls.cn/detail/2577980" target="_blank" rel="noopener noreferrer">Cailianshe ↗</a>
+          <span class="d">01/01 10:04</span>
+          <a class="src" href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider" target="_blank" rel="noopener noreferrer">Anthropic Help Center ↗</a>
         </div>
-        <h3>Five U.S. agencies name P-256 and other at-risk algorithms as NIST pulls signature deadline to 2027</h3>
-        <p>Five U.S. agencies, including the National Security Agency, CISA and NIST, issued a follow-up joint statement on December 30 that for the first time named public-key algorithms exposed to AI-assisted cryptanalysis. Cailianshe reported that the most consequential is the elliptic-curve algorithm P-256, along with the long-deprecated DSA and some non-standard pairing-based schemes.</p>
-        <p>NIST updated its transition schedule the same day. Elliptic curves smaller than 384 bits, including P-256 and Ed25519, are deprecated now. After December 31, 2027, they are disallowed for generating new signatures and establishing new keys, with exceptions for signature verification and recomputing keys for data already protected. RSA and larger curves such as P-384 become deprecated after the end of 2028 and are generally disallowed after the end of 2032. That moves some signature deadlines from the end of 2035 to the end of 2027, eight years earlier.</p>
-        <p>A senior U.S. official said the attacks found by frontier AI labs require limited resources and that legacy encryption in critical infrastructure remains a concern. Officials also said the new statement did not mean the threat had escalated since a December 2 warning; it was meant to set priorities. NIST said it remains confident in the ML-KEM, ML-DSA and SLH-DSA post-quantum standards.</p>
-        <p class="why"><b>Why it matters</b>P-256 and Ed25519 are not only in browser TLS; they also sit in code signing, device authentication and many certificate chains. The practical work today is to split the asset inventory by signing use, find anything that will still issue new certificates or firmware signatures after 2027, and sequence the migration to post-quantum algorithms. NIST gives hard dates for 2027 and 2028, but compatibility testing by CAs, browsers and hardware vendors has to start earlier. Watch when major CAs stop issuing new P-256 certificates and whether infrastructure providers that moved their targets to 2027 publish real progress.</p>
-      </article>
-
-      <article class="card">
-        <div class="cmeta">
-          <span class="d">12/31 19:14</span>
-          <a class="src" href="https://www.jiqizhixin.com/articles/2026-12-31-11" target="_blank" rel="noopener noreferrer">Jiqizhixin ↗</a>
-        </div>
-        <h3>MatterBench turns materials research into 120 open tasks; the best model passes 37.5%</h3>
-        <p>Teams from Tsinghua University's electronic engineering department, the Tsinghua AIMATRY center led by Omar Yaghi, Shanghai AI Laboratory and Peking University released MatterBench, a benchmark for AI agents in materials research. It draws 120 open-ended research questions from active labs, covering ten material types and eight research stages, with more than 60% of tasks spanning multiple materials or stages.</p>
-        <p>Eleven frontier models get the same starting data and tools for each question and must choose methods, write code and submit results within fixed time and compute limits. Each task runs three independent trials. GPT-6.3 Astra has the highest single-pass rate at 37.50%, followed by DeepSeek-V4.1-Flash at 12.22% and Kimi K3.1 Pro at 10.00%. Astra solves only 31 of the 120 tasks in all three runs, or 25.8%. Across all 11 models, 78 tasks are solved at least once and 42 are never solved.</p>
-        <p>The gap widens on multi-stage tasks: DeepSeek trails Astra by 18.4 percentage points on single-stage questions and 34.6 points on cross-stage questions, while Kimi goes from 24.6 to 31.4 points. The paper is an arXiv preprint still under review, and the benchmark at matterbench.github.io accepts new tasks and model submissions.</p>
-        <p class="why"><b>Why it matters</b>The benchmark tests a chain of decisions from design and synthesis to characterization and validation, with pass criteria set by the original lab against held-out measurements. A 37.5% single-pass rate and 25.8% three-for-three rate mean no model can run a materials project unattended today. Yet 78 of 120 tasks fall to at least one model, which leaves room for model switching or tool composition. Before comparing models, check how much lab data each task exposes, whether the verifier accepts alternative valid solutions, and how much scores vary across three runs.</p>
+        <h3>Anthropic mistakenly sent Claude chat titles and some location data to Sift</h3>
+        <p>Anthropic said on January 1 that it unintentionally sent Claude chat, project and artifact titles to Sift, a fraud-prevention vendor, and in limited cases mobile location data. Most titles are Claude-generated summaries, but they can quote prompts word for word or be edited by users. Full conversations, API requests and API responses were not shared.</p>
+        <p>Page addresses may also have included prefilled prompts or search terms. The affected surfaces were Claude on the web and desktop from June 2024 to December 2026; Claude Code on the web from January to May 2026; Claude Code on Claude Desktop from January to December 2026; and Claude Duet from September to December 2026. The API, Bedrock, Vertex AI, Microsoft Foundry, terminal CLI, third-party desktop mode and Claude for Government were excluded. Sift may have collected mobile location data only for apps released between September 2025 and July 2026 when users granted location access.</p>
+        <p>Sift said it does not use the titles to train its models. Anthropic said it is working with Sift to delete the data and auditing what it shares with all other vendors. Mobile users need app version 1.260709 or later; web and desktop users should refresh open tabs and restart Claude Desktop.</p>
+        <p class="why"><b>Why it matters</b>This kind of sharing usually sits in frontend telemetry and fraud SDKs, outside model-training switches. Engineering teams can check Claude web, desktop and Claude Code versions and apply updates, then treat chat titles, page URLs and prefilled parameters as metadata that may leave the product. Keep keys and customer data out of URL query strings. Watch for Anthropic to publish deletion confirmation from Sift and a full field list, and to show whether enterprise and API users were truly isolated.</p>
       </article>
 
     </div>
@@ -484,14 +460,26 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/31 11:55</span>
-          <a class="src" href="https://www.nbd.com.cn/rss/hexun/articles/4692477.html" target="_blank" rel="noopener noreferrer">National Business Daily ↗</a>
+          <span class="d">01/01 13:36</span>
+          <a class="src" href="https://www.techweb.com.cn/it/2027-01-01/2981769.shtml" target="_blank" rel="noopener noreferrer">TechWeb ↗</a>
         </div>
-        <h3>Manifold AI raises over RMB 300 million for physical-intelligence models due in early 2027</h3>
-        <p>Physical-AI company Manifold AI said on December 31 that it closed an A1 round of more than RMB 300 million. New investors include the Zhongguancun Science City Fund, Beijing's information-industry fund, Beijing's AI fund and a listed company; existing investors Enno Capital, Jinqiu Capital, Tongchuang Weiye and Datai Capital increased their stakes. Total funding is above RMB 1 billion, and the company's valuation is above $1 billion.</p>
-        <p>The money will scale its physical-intelligence models and build a domestic “embodied Astra.” Huanqiu reported that on top of its System1 (WorldScape Policy), System2 (PhyCoder) and System3 (WorldScape) stack, the company plans two larger physical-intelligence models in Q1 2027: PhyCoder 2.0 above 100B parameters and PhyCoder 2.0 Flash above 30B, both with day-one support for Chinese chips. The models are in training with loss falling steadily, the company says.</p>
-        <p>Manifold says the infrastructure is already deployed in live industrial projects with JD Logistics and Dema Technology. No model weights, benchmark scores or contract values have been published.</p>
-        <p class="why"><b>Why it matters</b>Physical-intelligence models aim to put action planning into code or world models so robots need less real-world data collection. Today the public record has the round, the investors and a Q1 2027 parameter plan, but no model card or benchmark. Engineers should ask how a 100B model will run on Chinese chips, whether day-one support means inference or training, and whether data from JD Logistics and Dema lines can flow back. After a $1 billion valuation, the next test is delivery and repeat orders, not parameter count.</p>
+        <h3>Tesla shows Optimus Gen 3 playing soccer and carrying a sofa autonomously</h3>
+        <p>Tesla released the first official demo video of Optimus Gen 3 on January 1. In the 2-minute-39-second clip, two Optimus robots play one-on-one soccer outdoors, including dribbling and a nutmeg, then jointly lift and carry a three-seat sofa across a factory floor. Tesla says every action was autonomous, with no teleoperation and no external cameras or venue sensors.</p>
+        <p>The video also keeps a failed grasp: a robot reaches for a small red object, misses on the first try, adjusts its grip and succeeds on the second. Tesla says the error and recovery were intentional. Supply-chain reports list 38 degrees of freedom for Gen 3, with 22 rotary and 16 linear joints, and 22 degrees of freedom in each tendon-driven hand.</p>
+        <p>The launch came about nine months late. Tesla had planned to show Gen 3 in the first quarter of 2026 but posted it on the last day of the year on X. Early production began at the Fremont factory in October 2026 using space from the former Model S and Model X lines. Elon Musk expects deliveries to external business customers around the end of 2027.</p>
+        <p class="why"><b>Why it matters</b>The demo shows dynamic balance under vision guidance and coordination between two robots lifting a shared load. It does not show production consistency or continuous operating time. Tesla gives no force, latency or failure rate for the sofa lift, and no battery life, cost or maintenance interval for Gen 3. Watch for a full task benchmark, autonomous failure rates and external delivery contracts. The useful engineering ideas are the recovery loop and onboard-only perception, not the soccer moves.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">01/01 19:11</span>
+          <a class="src" href="https://news.qq.com/rain/a/20270101A0EPLN00" target="_blank" rel="noopener noreferrer">China Business Journal ↗</a>
+        </div>
+        <h3>Feijiekesi raises hundreds of millions of yuan in A2 round and completes share reform</h3>
+        <p>Physical-AI company Feijiekesi said on January 1 that it completed a joint-stock conversion and changed its name to Feijiekesi Intelligent Technology (Shanghai) Co., Ltd. The company also closed an A2 round worth several hundred million yuan. Investors included Youshi Future, Jiarong Fund, Yongyue Capital, Guowo Capital, Yachang Investment, Silicon Harbor Capital and Yinshengtai Capital; Youshi Future, Yongyue Capital and Silicon Harbor Capital were existing shareholders adding money.</p>
+        <p>The company has now closed five rounds since its Pre-A1 round in early 2026. It will use the money for core technology, industry partnerships and commercialization. Feijiekesi built the Fysics differentiable physics engine and offers simulation, training, deployment and iteration tools for embodied AI and industrial AI. It also assembled the Fysiverse physical-world model family and has open-sourced some results.</p>
+        <p>The China Business Journal report did not give the exact A2 amount, valuation or customer list. Public materials also lack third-party benchmarks or a detailed model card for the Fysics engine.</p>
+        <p class="why"><b>Why it matters</b>Differentiable physics engines aim to teach robot actions in simulation and transfer them to real hardware with less data collection. Today the public record shows the funding pace, the engine name and an open-source plan, but no model card, benchmark or customer contract. Engineers should ask three things: how large the errors are in collision, friction and deformation; how much real data fills the simulation-to-real gap; and whether Fysiverse weights and licenses are open. Five rounds in one year show investor appetite; delivery and repeat orders are next.</p>
       </article>
 
     </div>
@@ -508,14 +496,26 @@
 
       <article class="card">
         <div class="cmeta">
-          <span class="d">12/31 11:45</span>
-          <a class="src" href="https://dahecube.com/live/918691.html" target="_blank" rel="noopener noreferrer">Dahe Cube ↗</a>
+          <span class="d">01/02 00:41</span>
+          <a class="src" href="https://www.ytn.co.kr/_ln/0105_202701020141569489_001" target="_blank" rel="noopener noreferrer">YTN ↗</a>
         </div>
-        <h3>Tuihu Robotics raises nearly RMB 1 billion for modular robot joints</h3>
-        <p>Integrated-joint maker Tuihu Robotics has closed several rounds in recent months totaling nearly RMB 1 billion. Investors include market funds such as Lingang Venture Capital, Guotai Junan Capital, Dongtu Technology, Tianming Capital and Yanchuang Group, along with state-linked capital including Hangzhou Capital, Yuhang State Investment, Taizhou Zhihu and Taiyue Wutong. Existing shareholders China Mobile Industry Chain Fund, Matrix Partners China and SenseTime Guoxiang added money.</p>
-        <p>The funds will go to core technology, production systems and delivery capacity. Founded in 2020, Tuihu sells integrated joint modules in volume to robot OEMs and also does custom development and manufacturing of robot arms and humanoid robots. Earlier backers include Ant Group, Addor Capital and Plum Ventures.</p>
-        <p>The company did not disclose its valuation, individual round sizes or order book.</p>
-        <p class="why"><b>Why it matters</b>Humanoid robot makers compete on joint torque density, backlash, lifetime and consistency, which set unit cost and after-sales risk. Tuihu sells modules as a standardized product to OEMs, so cash can arrive earlier than for whole-robot companies. With nearly RMB 1 billion raised, the real test is capacity and yield rather than another prototype. Watch annual capacity, cycle time per line and how many robot makers put Tuihu joints into production bills of materials.</p>
+        <h3>South Korea plans 4.645 trillion won public bet on a frontier AI company</h3>
+        <p>South Korea's Ministry of Science and ICT announced a frontier AI plan on January 2. The government will contribute 4.645 trillion won and bring in private capital to form a privately led frontier AI company. Public equity will stay below 30% and private holders above 70%. A public contest closes at the end of March, and the company is due to launch this year.</p>
+        <p>The company will use 10,000 of Nvidia's latest Vera Rubin GPUs to develop frontier models. The government plans to apply them first to defense, security and core national industries, then supply the domestic AI ecosystem. Within the 30% public stake, the government will attach convertible bonds to ease early funding pressure on companies.</p>
+        <p>South Korea currently funds a government-led "independent AI" model, which YTN reports still trails frontier models after commercialization. One trigger was the U.S. government's June 2026 decision to classify Anthropic's Mythos as a strategic asset and restrict outside access. YTN did not disclose the private contribution or the list of participating companies.</p>
+        <p class="why"><b>Why it matters</b>Ten thousand Vera Rubin GPUs would put this among the largest single national GPU deployments announced. Frontier training also needs data and talent. Cap public equity below 30% so the company can hire and buy at commercial speed, while convertible bonds absorb early risk. Watch who forms a consortium by the end of March, how the GPUs are allocated, and whether the company releases weights to domestic firms.</p>
+      </article>
+
+      <article class="card">
+        <div class="cmeta">
+          <span class="d">01/01 23:00</span>
+          <a class="src" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute" target="_blank" rel="noopener noreferrer">Tom&#39;s Hardware ↗</a>
+        </div>
+        <h3>Epoch AI estimates Google TPUs took 25.4% of new AI compute in Q2, Nvidia 62.5%</h3>
+        <p>Epoch AI's updated chip sales database estimates Google TPUs took 25.4% of new AI compute capacity in the second quarter of 2026, up from 18.5% in the first quarter. Nvidia fell from 68.0% to 62.5% but still held more than 60%. Amazon, AMD and Huawei held 4.6%, 4.1% and 3.2% respectively.</p>
+        <p>The shares convert each chip's theoretical throughput into H100 equivalents and multiply by estimated shipments. They measure new capacity, not installed equipment or revenue. Epoch tracks six chip designers and excludes Meta's MTIA and consumer GPUs. Most 90% confidence intervals span about a factor of two.</p>
+        <p>Nvidia's lead over Google narrowed from 49.5 percentage points to 37.1, but Nvidia still delivered about 2.5 times Google's compute. Epoch estimates the tracked market has grown about 2.5 times a year since 2024, so a lower share does not prove lower shipment volumes. DigiTimes also forecasts that custom AI accelerator shipments will exceed AI GPU shipments for the first time in 2027.</p>
+        <p class="why"><b>Why it matters</b>This data is useful for direction, not for calculating how many chips Nvidia sold. H100-equivalent numbers use paper peak throughput; memory bandwidth, interconnect and software change real workload performance. Google TPUs took a quarter of new capacity, but cost-effective migration depends on how well PyTorch/XLA and vLLM work. Watch whether the Q3 shares continue, and Google's external TPU rental prices and Gemini training mix.</p>
       </article>
 
     </div>
@@ -524,9 +524,9 @@
 
     <footer class="issue-footer">
       <div class="wrap">
-        <p>This issue covers reports published between December 31, 08:07 and January 1, 08:00 (Beijing time): 9 stories. Compiled at 01/01 08:00.</p>
+        <p>This issue covers reports published between January 1, 08:00 and January 2, 08:00 (Beijing time): 9 stories. Compiled at 01/02 08:00.</p>
     <p class="disclaimer"><b>Note</b> This issue was searched, assembled and summarised by an AI agent, and every item links to its original source. Facts and figures follow the originals and are for reference only. Headlines and commentary are AI-generated and do not represent the position of any source.</p>
-    <p class="sig">AI Daily · Issue 067 · 24h window · Generated 2027-01-01 08:00</p>
+    <p class="sig">AI Daily · Issue 068 · 24h window · Generated 2027-01-02 08:00</p>
       </div>
     </footer>
       </div>
@@ -1783,8 +1783,12 @@
       <div class="archive-section" data-archive-section="ai">
         <div class="archive-lang" data-lang="zh">
       <details class="archive-month" open>
-        <summary><span>2027 年 1 月</span><span class="am-count">01</span></summary>
-        <a class="archive-link is-current" href="daily-ai/web/2027-01-01.html" title="Grok 5 开放测试版，1.8T 循环 Transformer 用 22 万块 GPU 训了 11 天">
+        <summary><span>2027 年 1 月</span><span class="am-count">02</span></summary>
+        <a class="archive-link is-current" href="daily-ai/web/2027-01-02.html" title="Arcee 开源 Neo-Flash 与 Neo-Lite，426B 模型靠循环层把有效深度翻倍">
+          <span class="a-date">2027.01.02 <em>SAT</em></span>
+          <span class="a-head">Arcee 开源 Neo-Flash 与 Neo-Lite，426B 模型靠循环层把有效深度翻倍</span>
+        </a>
+        <a class="archive-link" href="daily-ai/web/2027-01-01.html" title="Grok 5 开放测试版，1.8T 循环 Transformer 用 22 万块 GPU 训了 11 天">
           <span class="a-date">2027.01.01 <em>FRI</em></span>
           <span class="a-head">Grok 5 开放测试版，1.8T 循环 Transformer 用 22 万块 GPU 训了 11 天</span>
         </a>
@@ -2065,8 +2069,12 @@
         </div>
         <div class="archive-lang" data-lang="en" hidden>
       <details class="archive-month" open>
-        <summary><span>January 2027</span><span class="am-count">01</span></summary>
-        <a class="archive-link is-current" href="daily-ai/web/2027-01-01-en.html" title="Grok 5 opens in beta with a 1.8T looped transformer trained on 220,000 GPUs">
+        <summary><span>January 2027</span><span class="am-count">02</span></summary>
+        <a class="archive-link is-current" href="daily-ai/web/2027-01-02-en.html" title="Arcee opens Neo-Flash and Neo-Lite, using looped layers to double effective depth">
+          <span class="a-date">2027.01.02 <em>SAT</em></span>
+          <span class="a-head">Arcee opens Neo-Flash and Neo-Lite, using looped layers to double effective depth</span>
+        </a>
+        <a class="archive-link" href="daily-ai/web/2027-01-01-en.html" title="Grok 5 opens in beta with a 1.8T looped transformer trained on 220,000 GPUs">
           <span class="a-date">2027.01.01 <em>FRI</em></span>
           <span class="a-head">Grok 5 opens in beta with a 1.8T looped transformer trained on 220,000 GPUs</span>
         </a>
