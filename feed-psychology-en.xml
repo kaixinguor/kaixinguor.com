@@ -6,7 +6,14 @@
     <description>A psychology daily: social and behavioural science, clinical care and the technology of the mind.</description>
     <language>en</language>
     <atom:link href="https://kaixinguor.com/feed-psychology-en.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 01 Jan 2027 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Psychology Daily · January 2, 2027</title>
+      <link>https://kaixinguor.com/daily-psychology/web/2027-01-02-en.html</link>
+      <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2027-01-02-en.html</guid>
+      <pubDate>Sat, 02 Jan 2027 01:00:00 GMT</pubDate>
+      <description>Among 691 adults aged 55 and older in two Bolivian Amazon communities, loneliness was about 12% among the Tsimane and 9% among the Moseten, in the range reported in high-income countries. A meta-analysis of 67 studies covering 43,545 students estimated pooled exam anxiety prevalence at 48.43%. Beijing&#39;s tiered-care plan asks community clinics and secondary hospitals to take on more mental health and psychological care. American Alzheimer&#39;s patients with comorbid depression averaged $13,719 more in annual health care costs. Paid listening sessions list 30 minutes of voice at 9.9 yuan, even with free AI available. Among 500 Turkish young adults, online exclusion was associated with lower mindful attention. In two Bolivian Indigenous communities, loneliness among 691 older adults matched high-income countries</description>
+    </item>
     <item>
       <title>Psychology Daily · January 1, 2027</title>
       <link>https://kaixinguor.com/daily-psychology/web/2027-01-01-en.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-12-14-en.html</guid>
       <pubDate>Mon, 14 Dec 2026 01:00:00 GMT</pubDate>
       <description>Five studies with 1,133 people trace involution through tighter cultural norms, narrower success criteria and a stronger sense of competition. In 1,625 people with a primary psychotic disorder or bipolar disorder, medication periods rebuilt from prescriptions were associated with a 25% lower rehospitalisation hazard over a median 11.3 years. About 8% of 147,947 US adult suicide deaths had a family problem recorded as a precipitant, and 72% of those involved family conflict. Shanghai launched a citywide workplace EAP led by its national psychiatric centre, while an eye-and-forehead AI model reported 90% accuracy for autism screening on public datasets. Tighter cultural norms linked to more involution in five studies with 1,133 people</description>
-    </item>
-    <item>
-      <title>Psychology Daily · December 13, 2026</title>
-      <link>https://kaixinguor.com/daily-psychology/web/2026-12-13-en.html</link>
-      <guid isPermaLink="true">https://kaixinguor.com/daily-psychology/web/2026-12-13-en.html</guid>
-      <pubDate>Sun, 13 Dec 2026 01:00:00 GMT</pubDate>
-      <description>In 173 anxiety-related videos, TikTok earned a median quality score of 3 out of 5 and Bilibili 2; 78% of the videos never explained what causes anxiety. In the same window, CCTV reported on a 202-person trial from the Chinese Academy of Sciences: self-help AI counselling eased depression, anxiety and loneliness after a one-week intervention, but only the anxiety gain survived a one-week follow-up. A hospital in Qingpu, Shanghai, has opened a free half-day clinic for older adults, and eight RCTs with 891 participants put the pooled effect of augmented reality on anxiety at 0.37 standard deviations. In 173 anxiety videos, TikTok scored a median 3 on quality; Bilibili scored 2</description>
     </item>
   </channel>
 </rss>
